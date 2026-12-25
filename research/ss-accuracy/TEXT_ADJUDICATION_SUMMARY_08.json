@@ -1,0 +1,41 @@
+{
+  "reviewed": 89,
+  "decisions": {
+    "ALL_SITES_ATTESTED_MIXED_EDITION": 27,
+    "OPEN_INCOMPLETE_EVIDENCE": 21,
+    "COMPETING_READINGS_ATTESTED": 26,
+    "COMPETING_READINGS_INCOMPLETE": 3,
+    "GRETIL_CORROBORATED_ALL_SITES": 7,
+    "ARCHIVE_CORROBORATED_ALL_SITES": 5
+  },
+  "resolved": 12,
+  "open": 77,
+  "all_sites_attested": 65,
+  "newly_attested_sites": 21,
+  "source_alignment": {
+    "SHUKLA_1957_PARAMESVARA_OCR": 76,
+    "EB_MUM_TYPED": 58,
+    "CSU_RANGANATHA_ETEXT": 31
+  },
+  "whole_exact": {
+    "SHUKLA_1957_PARAMESVARA_OCR": 1,
+    "EB_MUM_TYPED": 22,
+    "CSU_RANGANATHA_ETEXT": 6
+  },
+  "source_extracts": {
+    "SHUKLA_1957_PARAMESVARA_OCR": {
+      "source_url": "https://archive.org/details/suryasiddhanta-shukla",
+      "sha256": "04f813ec511d8a8c62862eaec422b884278698c494ab9186eb14395fdd822866"
+    },
+    "EB_MUM_TYPED": {
+      "source_url": "https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/sUryasiddhAntaH/",
+      "sha256": "a18531d124c8b5cc7e1ceceedcc934e95a70ccf01af59a7783db57c207edb686"
+    },
+    "CSU_RANGANATHA_ETEXT": {
+      "source_url": "https://www.csu-lucknow.edu.in/e-books/suryasiddhant/index.html",
+      "sha256": "c7aba64ad5da11fc9c28b15bf1a992efc9cc8a7a9b107f38c7d3534d5ab25e28"
+    }
+  },
+  "critical_certified": 0,
+  "qualification": "Edition evidence only. Related EB/CSU lineages are not independent manuscripts; OCR and unlinked apparatus are not used to choose an authorial reading."
+}

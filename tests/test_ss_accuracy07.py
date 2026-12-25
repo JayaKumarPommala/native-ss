@@ -65,7 +65,7 @@ class Accuracy07(unittest.TestCase):
             self.assertIsNone(v.armillary_assembly(20,w)['meru_axis']['total_length_angula'])
             self.assertEqual(z['drive']['hydraulic_or_other_mechanical_calibration'],'NOT_SPECIFIED')
     def test_ledger(self):
-        f=read('MASTER_FORMULA_LEDGER.csv');g=read('SOURCE_GAP_RESOLUTION_07.csv')
+        f=read('SS_ONLY_BINDING_AUDIT_07.csv');g=read('SOURCE_GAP_RESOLUTION_07.csv')
         self.assertEqual(len(f),125);self.assertEqual(len(g),3)
         self.assertEqual({x['formula_id'] for x in g},{x['formula_id'] for x in f if x['accuracy07_prior_scope']=='TEXTUAL_CONSTRUCTION'})
         self.assertEqual(sum(x['present_scope']=='EXACT_DECLARED_ARITHMETIC' for x in f),78)

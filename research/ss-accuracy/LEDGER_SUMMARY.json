@@ -39,7 +39,7 @@
   "verses_without_formula_link": 67,
   "fully_certified_chapters": 0,
   "normalization_policy": "NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. Revision 2 separately reconciles GRETIL e/o +a (explicit elision) with omitted archive avagraha, and anusvāra versus the homorganic nasal immediately before a stop. Prior classification retained. No other spelling substitutions.",
-  "note": "125 executable groups; all three remaining source-defined procedures implemented, with physical and boundary gates retained. All 204 V6 open readings re-collated; 115 edition-scoped decisions, 89 open. No critical or independent astronomical certification.",
+  "note": "All 125 formula groups executable through 14 chapter routes; source-defined fixtures passed. 89 open V7 readings reviewed, 12 edition-scoped resolutions, 77 open. No critical textual or independent observational certification.",
   "source_v3_operations": 15,
   "source_v3_formula_groups_refined": 38,
   "source_v3_promoted_exact_declared_groups": 8,
@@ -367,5 +367,61 @@
       }
     },
     "qualification": "Edition-scoped comparison; Hall and GRETIL Hall witness are related, linked quotes not independent, OCR errors not promoted, alternatives retained."
+  },
+  "source_v8_profile": "SS_SOURCE_RULES_V8",
+  "source_v8_operations": 145,
+  "source_v8_formula_groups": 125,
+  "source_v8_chapters": 14,
+  "source_v8_text": {
+    "reviewed": 89,
+    "decisions": {
+      "ALL_SITES_ATTESTED_MIXED_EDITION": 27,
+      "OPEN_INCOMPLETE_EVIDENCE": 21,
+      "COMPETING_READINGS_ATTESTED": 26,
+      "COMPETING_READINGS_INCOMPLETE": 3,
+      "GRETIL_CORROBORATED_ALL_SITES": 7,
+      "ARCHIVE_CORROBORATED_ALL_SITES": 5
+    },
+    "resolved": 12,
+    "open": 77,
+    "all_sites_attested": 65,
+    "newly_attested_sites": 21,
+    "source_alignment": {
+      "SHUKLA_1957_PARAMESVARA_OCR": 76,
+      "EB_MUM_TYPED": 58,
+      "CSU_RANGANATHA_ETEXT": 31
+    },
+    "whole_exact": {
+      "SHUKLA_1957_PARAMESVARA_OCR": 1,
+      "EB_MUM_TYPED": 22,
+      "CSU_RANGANATHA_ETEXT": 6
+    },
+    "source_extracts": {
+      "SHUKLA_1957_PARAMESVARA_OCR": {
+        "source_url": "https://archive.org/details/suryasiddhanta-shukla",
+        "sha256": "04f813ec511d8a8c62862eaec422b884278698c494ab9186eb14395fdd822866"
+      },
+      "EB_MUM_TYPED": {
+        "source_url": "https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/sUryasiddhAntaH/",
+        "sha256": "a18531d124c8b5cc7e1ceceedcc934e95a70ccf01af59a7783db57c207edb686"
+      },
+      "CSU_RANGANATHA_ETEXT": {
+        "source_url": "https://www.csu-lucknow.edu.in/e-books/suryasiddhant/index.html",
+        "sha256": "c7aba64ad5da11fc9c28b15bf1a992efc9cc8a7a9b107f38c7d3534d5ab25e28"
+      }
+    },
+    "critical_certified": 0,
+    "qualification": "Edition evidence only. Related EB/CSU lineages are not independent manuscripts; OCR and unlinked apparatus are not used to choose an authorial reading."
+  },
+  "source_v8_validation": {
+    "profile": "SS_SOURCE_RULES_V8",
+    "chapters": 14,
+    "unique_formula_groups": 125,
+    "chapter_group_fixture_passes": 132,
+    "chapter_group_fixture_failures": 0,
+    "operations": 145,
+    "astronomical_observation_certified": 0,
+    "critical_text_certified": 0,
+    "qualification": "One explicit expected result per formula group per linked chapter, not exhaustive domain correctness or independent astronomical observations."
   }
 }

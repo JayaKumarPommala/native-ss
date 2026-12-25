@@ -2,15 +2,16 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
-## SS-ACCURACY-07
+## SS-ACCURACY-08
 
 - 14 chapters, 500 Sanskrit verse records, 125 formula groups, 40 atomic rules and 171 parameters.
-- All three remaining source-defined procedures implemented: eight motion classes, calibrated water-clock specification and armillary geometry/rotation. Unspecified physical mechanisms and exact motion boundaries remain open.
-- 78 exact declared arithmetic groups and 47 declared procedures; all 125 map to 141 SS-only operators.
-- All 204 outstanding Sanskrit reading records reviewed: 115 edition-scoped decisions, 89 open. Evidence supports every edit site in 162 records (including 4 normalized verse boundaries). No critical manuscript or independent astronomical certification.
-- Frozen baseline and data unchanged; V6 and earlier profiles remain available.
+- 78 exact declared arithmetic groups and 47 declared procedures; all 125 map to 145 SS-only operators, now accessible through chapter and engine execution APIs.
+- 132 chapter-to-formula source-defined fixture assertions passed; the native V.7–17 solar contact procedure has explicit observer geometry, source witness, and iteration residuals.
+- All 89 outstanding Sanskrit reading records re-reviewed: 12 edition-scoped resolutions, 77 open. Of these, 53 have evidence at all edit sites but competing/mixed readings; 24 have missing evidence. This is not critical text authentication.
+- No independent observational astronomical certification. Source-only mathematics cannot serve as its own independent observational evidence.
+- Frozen baseline/data and V7 and earlier profiles are unchanged.
 
-[Accuracy-07 report](research/ss-accuracy/ACCURACY07_REPORT.md) · [Formula ledger](research/ss-accuracy/MASTER_FORMULA_LEDGER.csv) · [Verse ledger](research/ss-accuracy/MASTER_VERSE_LEDGER.csv) · [Reading adjudication](research/ss-accuracy/VERSE_ADJUDICATION_07.csv) · [Remaining readings](research/ss-accuracy/TEXT_REVIEW_QUEUE_07.csv) · [Three group audit](research/ss-accuracy/SOURCE_GAP_RESOLUTION_07.csv) · [Static source reader](https://jayakumarpommala.github.io/native-ss/)
+[Accuracy-08 report](research/ss-accuracy/ACCURACY08_REPORT.md) · [Formula ledger](research/ss-accuracy/MASTER_FORMULA_LEDGER.csv) · [Verse ledger](research/ss-accuracy/MASTER_VERSE_LEDGER.csv) · [Reading adjudication](research/ss-accuracy/VERSE_ADJUDICATION_08.csv) · [Remaining readings](research/ss-accuracy/TEXT_REVIEW_QUEUE_08.csv) · [Chapter validation](research/ss-accuracy/CHAPTER_VALIDATION_08.csv) · [All-chapter request](examples/ss_accuracy08_all_chapters.json) · [Static source reader](https://jayakumarpommala.github.io/native-ss/)
 
 ## Run
 
@@ -24,8 +25,16 @@ bash run_ss_only_checks.sh
 Source-only JSON request through optimized/solver_v4.py:
 
 ```json
-{"mode":"source_accuracy","profile":"SS_SOURCE_RULES_V7","operation":"eclipse_magnitude","arguments":{"eclipsed_arcmin":"32","occulter_arcmin":"80","latitude_arcmin":"24"}}
+{"mode":"source_accuracy","profile":"SS_SOURCE_RULES_V8","operation":"eclipse_magnitude","arguments":{"eclipsed_arcmin":"32","occulter_arcmin":"80","latitude_arcmin":"24"}}
 ```
+
+To execute the complete declared-input example:
+
+```sh
+PYTHONPATH=optimized python -c 'import json; from ss_accuracy.api import run_accuracy_request; print(json.dumps(run_accuracy_request(json.load(open("examples/ss_accuracy08_all_chapters.json"))), ensure_ascii=False))'
+```
+
+Use `chapter_manifest` to list registered groups, `chapter_execute` to run one chapter, or `engine_execute` to evaluate explicitly ordered chapter steps. Declare dependencies with `{"$result":"previous-step-id","path":["field"]}`. Missing groups and unresolved source results are returned, not inferred.
 
 Specify a named SS jyā witness when requested. RANGANATHA_RECURRENCE and GRETIL_NUMBER_WORDS remain separate. No automatic choice of a contested text reading or absolute epoch axis.
 

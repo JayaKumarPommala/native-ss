@@ -1,0 +1,1620 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_SOURCE_RULES_V8",
+  "operation": "engine_execute",
+  "arguments": {
+    "steps": [
+      {
+        "id": "1:F.ahargana",
+        "chapter": 1,
+        "formula_id": "F.ahargana",
+        "operation": "ahargana_calendar",
+        "arguments": {
+          "years": 4960,
+          "months": 9,
+          "tithis": 7,
+          "year_origin": "KALI_START",
+          "intercalation_adjustment": 0
+        }
+      },
+      {
+        "id": "1:F.angle_units",
+        "chapter": 1,
+        "formula_id": "F.angle_units",
+        "operation": "angle_units",
+        "arguments": {
+          "longitude_deg": "181.5"
+        }
+      },
+      {
+        "id": "1:F.angular_motion",
+        "chapter": 1,
+        "formula_id": "F.angular_motion",
+        "operation": "angular_motion",
+        "arguments": {
+          "orbit_yojana": 324000
+        }
+      },
+      {
+        "id": "1:F.day_counts",
+        "chapter": 1,
+        "formula_id": "F.day_counts",
+        "operation": "day_counts",
+        "arguments": {}
+      },
+      {
+        "id": "1:F.desantara",
+        "chapter": 1,
+        "formula_id": "F.desantara",
+        "operation": "desantara",
+        "arguments": {
+          "daily_motion_deg": 12,
+          "eastward_distance_yojana": 100,
+          "local_circumference_yojana": 6000
+        }
+      },
+      {
+        "id": "1:F.earth_circumference",
+        "chapter": 1,
+        "formula_id": "F.earth_circumference",
+        "operation": "earth_circumference_symbolic",
+        "arguments": {}
+      },
+      {
+        "id": "1:F.elapsed",
+        "chapter": 1,
+        "formula_id": "F.elapsed",
+        "operation": "elapsed_creation",
+        "arguments": {}
+      },
+      {
+        "id": "1:F.epoch",
+        "chapter": 1,
+        "formula_id": "F.epoch",
+        "operation": "epoch_anchors",
+        "arguments": {}
+      },
+      {
+        "id": "1:F.geo_longitude",
+        "chapter": 1,
+        "formula_id": "F.geo_longitude",
+        "operation": "geo_longitude",
+        "arguments": {
+          "observed_minus_computed_nadi": 10,
+          "local_circumference_yojana": 6000
+        }
+      },
+      {
+        "id": "1:F.jupiter_cycle",
+        "chapter": 1,
+        "formula_id": "F.jupiter_cycle",
+        "operation": "jupiter_year",
+        "arguments": {
+          "revolutions": 6,
+          "sign_zero_based": 3
+        }
+      },
+      {
+        "id": "1:F.latitude",
+        "chapter": 1,
+        "formula_id": "F.latitude",
+        "operation": "latitude_from_stage",
+        "arguments": {
+          "body": "MOON",
+          "longitude_deg": 90,
+          "node_deg": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "1:F.mean_longitude",
+        "chapter": 1,
+        "formula_id": "F.mean_longitude",
+        "operation": "mean_longitude",
+        "arguments": {
+          "body": "SUN",
+          "elapsed_civil_days": 1577917828,
+          "origin_deg": 42
+        }
+      },
+      {
+        "id": "1:F.panchanga_end",
+        "chapter": 1,
+        "formula_id": "F.panchanga_end",
+        "operation": "panchanga_linear_end",
+        "arguments": {
+          "sun_longitude_deg": 0,
+          "moon_longitude_deg": 0,
+          "sun_true_motion_arcmin_day": 60,
+          "moon_true_motion_arcmin_day": 780
+        }
+      },
+      {
+        "id": "1:F.revolutions",
+        "chapter": 1,
+        "formula_id": "F.revolutions",
+        "operation": "mean_motion",
+        "arguments": {
+          "body": "MOON"
+        }
+      },
+      {
+        "id": "1:F.tatkalika",
+        "chapter": 1,
+        "formula_id": "F.tatkalika",
+        "operation": "tatkalika",
+        "arguments": {
+          "longitude_deg": 359,
+          "daily_motion_deg": 12,
+          "nadi": 10
+        }
+      },
+      {
+        "id": "1:F.time_chain",
+        "chapter": 1,
+        "formula_id": "F.time_chain",
+        "operation": "time_chain",
+        "arguments": {
+          "prana": 21600
+        }
+      },
+      {
+        "id": "1:F.weekday",
+        "chapter": 1,
+        "formula_id": "F.weekday",
+        "operation": "weekday_remainders",
+        "arguments": {
+          "civil_days": 8
+        }
+      },
+      {
+        "id": "1:F.weekday_start",
+        "chapter": 1,
+        "formula_id": "F.weekday_start",
+        "operation": "weekday_start",
+        "arguments": {
+          "eastward_distance_yojana": 1000,
+          "local_circumference_yojana": 6000
+        }
+      },
+      {
+        "id": "1:F.yugas",
+        "chapter": 1,
+        "formula_id": "F.yugas",
+        "operation": "yuga_structure",
+        "arguments": {}
+      },
+      {
+        "id": "2:F.arc_from_sine",
+        "chapter": 2,
+        "formula_id": "F.arc_from_sine",
+        "operation": "inverse_sine_jya",
+        "arguments": {
+          "jya": 225,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.bhujantara",
+        "chapter": 2,
+        "formula_id": "F.bhujantara",
+        "operation": "bhujantara",
+        "arguments": {
+          "true_longitude_deg": 0,
+          "true_motion_arcmin_day": 720,
+          "signed_solar_equation_arcmin": 30
+        }
+      },
+      {
+        "id": "2:F.cara",
+        "chapter": 2,
+        "formula_id": "F.cara",
+        "operation": "cara",
+        "arguments": {
+          "declination_deg": 20,
+          "equinoctial_shadow_angula": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.correction_sequence",
+        "chapter": 2,
+        "formula_id": "F.correction_sequence",
+        "operation": "planet_state",
+        "arguments": {
+          "elapsed_days": 123,
+          "body": "MARS",
+          "witness": "RANGANATHA_RECURRENCE",
+          "motion_radius": "TRIJYA"
+        }
+      },
+      {
+        "id": "2:F.declination",
+        "chapter": 2,
+        "formula_id": "F.declination",
+        "operation": "declination",
+        "arguments": {
+          "longitude_deg": 0,
+          "ayanamsa_deg": 0,
+          "latitude_arcmin": 60,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.equation_sign",
+        "chapter": 2,
+        "formula_id": "F.equation_sign",
+        "operation": "correction",
+        "arguments": {
+          "body": "MARS",
+          "kind": "MANDA",
+          "position_deg": 0,
+          "reference_deg": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.latitude",
+        "chapter": 2,
+        "formula_id": "F.latitude",
+        "operation": "latitude_from_stage",
+        "arguments": {
+          "body": "MOON",
+          "longitude_deg": 90,
+          "node_deg": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.latitude_direction",
+        "chapter": 2,
+        "formula_id": "F.latitude_direction",
+        "operation": "latitude_from_stage",
+        "arguments": {
+          "body": "MOON",
+          "longitude_deg": 90,
+          "node_deg": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.manda",
+        "chapter": 2,
+        "formula_id": "F.manda",
+        "operation": "correction",
+        "arguments": {
+          "body": "MARS",
+          "kind": "MANDA",
+          "position_deg": 0,
+          "reference_deg": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.motion_class",
+        "chapter": 2,
+        "formula_id": "F.motion_class",
+        "operation": "motion_classification",
+        "arguments": {
+          "motion_arcmin_day": -5,
+          "mean_motion_arcmin_day": 10,
+          "motion_trend_arcmin_day2": 1
+        }
+      },
+      {
+        "id": "2:F.panchanga",
+        "chapter": 2,
+        "formula_id": "F.panchanga",
+        "operation": "panchanga_angles",
+        "arguments": {
+          "sun_longitude_deg": 0,
+          "moon_longitude_deg": 12
+        }
+      },
+      {
+        "id": "2:F.panchanga_end",
+        "chapter": 2,
+        "formula_id": "F.panchanga_end",
+        "operation": "panchanga_linear_end",
+        "arguments": {
+          "sun_longitude_deg": 0,
+          "moon_longitude_deg": 0,
+          "sun_true_motion_arcmin_day": 60,
+          "moon_true_motion_arcmin_day": 780
+        }
+      },
+      {
+        "id": "2:F.planet_day",
+        "chapter": 2,
+        "formula_id": "F.planet_day",
+        "operation": "planet_day",
+        "arguments": {
+          "motion_arcminutes_day": 100,
+          "sign_rising_prana": 1800
+        }
+      },
+      {
+        "id": "2:F.retrogression",
+        "chapter": 2,
+        "formula_id": "F.retrogression",
+        "operation": "station_rule",
+        "arguments": {
+          "body": "MARS",
+          "commutation_deg": 164
+        }
+      },
+      {
+        "id": "2:F.sighra",
+        "chapter": 2,
+        "formula_id": "F.sighra",
+        "operation": "correction",
+        "arguments": {
+          "body": "MARS",
+          "kind": "SIGHRA",
+          "position_deg": 0,
+          "reference_deg": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.sine_interp",
+        "chapter": 2,
+        "formula_id": "F.sine_interp",
+        "operation": "sine_sample",
+        "arguments": {
+          "angle_deg": "15/8",
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.sine_recursion",
+        "chapter": 2,
+        "formula_id": "F.sine_recursion",
+        "operation": "sine_recursion",
+        "arguments": {}
+      },
+      {
+        "id": "2:F.sun_moon_true",
+        "chapter": 2,
+        "formula_id": "F.sun_moon_true",
+        "operation": "planet_state",
+        "arguments": {
+          "elapsed_days": 123,
+          "body": "SUN",
+          "witness": "RANGANATHA_RECURRENCE",
+          "motion_radius": "TRIJYA"
+        }
+      },
+      {
+        "id": "2:F.true_declination",
+        "chapter": 2,
+        "formula_id": "F.true_declination",
+        "operation": "declination",
+        "arguments": {
+          "longitude_deg": 0,
+          "ayanamsa_deg": 0,
+          "latitude_arcmin": 60,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.true_motion",
+        "chapter": 2,
+        "formula_id": "F.true_motion",
+        "operation": "planet_state",
+        "arguments": {
+          "elapsed_days": 123,
+          "body": "SUN",
+          "witness": "RANGANATHA_RECURRENCE",
+          "motion_radius": "TRIJYA"
+        }
+      },
+      {
+        "id": "2:F.variable_epicycle",
+        "chapter": 2,
+        "formula_id": "F.variable_epicycle",
+        "operation": "correction",
+        "arguments": {
+          "body": "MARS",
+          "kind": "MANDA",
+          "position_deg": 0,
+          "reference_deg": 90,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "2:F.versine",
+        "chapter": 2,
+        "formula_id": "F.versine",
+        "operation": "sine_sample",
+        "arguments": {
+          "angle_deg": 90,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.altitude",
+        "chapter": 3,
+        "formula_id": "F.altitude",
+        "operation": "altitude",
+        "arguments": {
+          "day_measure_jya": 3438,
+          "hour_angle_deg": 0,
+          "day_radius_jya": 3438,
+          "colatitude_jya": 3438,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.amplitude",
+        "chapter": 3,
+        "formula_id": "F.amplitude",
+        "operation": "amplitude",
+        "arguments": {
+          "declination_jya": 100,
+          "colatitude_jya": 3438
+        }
+      },
+      {
+        "id": "3:F.ayanamsa",
+        "chapter": 3,
+        "formula_id": "F.ayanamsa",
+        "operation": "ayanamsa",
+        "arguments": {
+          "elapsed_days": "394479457/600",
+          "first_correction": "ADD"
+        }
+      },
+      {
+        "id": "3:F.corner_altitude",
+        "chapter": 3,
+        "formula_id": "F.corner_altitude",
+        "operation": "corner_altitude",
+        "arguments": {
+          "amplitude_jya": 0,
+          "equinoctial_shadow_angula": 0
+        }
+      },
+      {
+        "id": "3:F.decl_from_agra",
+        "chapter": 3,
+        "formula_id": "F.decl_from_agra",
+        "operation": "decl_from_agra",
+        "arguments": {
+          "signed_measure_of_amplitude_angula": 0,
+          "hypotenuse_angula": 12,
+          "colatitude_jya": 3438,
+          "max_declination_jya": 1397,
+          "quadrant": 1,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.directions",
+        "chapter": 3,
+        "formula_id": "F.directions",
+        "operation": "directions",
+        "arguments": {
+          "morning_tip": [
+            -3,
+            4
+          ],
+          "afternoon_tip": [
+            3,
+            4
+          ]
+        }
+      },
+      {
+        "id": "3:F.gnomon",
+        "chapter": 3,
+        "formula_id": "F.gnomon",
+        "operation": "gnomon",
+        "arguments": {
+          "shadow_angula": 5
+        }
+      },
+      {
+        "id": "3:F.hour_angle_from_shadow",
+        "chapter": 3,
+        "formula_id": "F.hour_angle_from_shadow",
+        "operation": "hour_angle_from_shadow",
+        "arguments": {
+          "shadow_angula": 0,
+          "hypotenuse_angula": 12,
+          "colatitude_jya": 3438,
+          "diurnal_radius_jya": 3438,
+          "day_measure_jya": 3438,
+          "side": "WEST",
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.lagna",
+        "chapter": 3,
+        "formula_id": "F.lagna",
+        "operation": "lagna",
+        "arguments": {
+          "sun_deg": 0,
+          "elapsed_prana": 1670,
+          "rising_prana": [
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670,
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670
+          ]
+        }
+      },
+      {
+        "id": "3:F.latitude_from_shadow",
+        "chapter": 3,
+        "formula_id": "F.latitude_from_shadow",
+        "operation": "latitude_from_shadow",
+        "arguments": {
+          "signed_equinoctial_shadow_angula": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.madhyalagna",
+        "chapter": 3,
+        "formula_id": "F.madhyalagna",
+        "operation": "madhyalagna",
+        "arguments": {
+          "sun_deg": 0,
+          "signed_meridian_distance_nadi": 0
+        }
+      },
+      {
+        "id": "3:F.mean_from_true",
+        "chapter": 3,
+        "formula_id": "F.mean_from_true",
+        "operation": "mean_from_true",
+        "arguments": {
+          "true_sun_deg": 78,
+          "apsis_deg": 78,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.noon_shadow",
+        "chapter": 3,
+        "formula_id": "F.noon_shadow",
+        "operation": "noon_shadow",
+        "arguments": {
+          "latitude_deg": 20,
+          "declination_deg": 20,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.observed_ayanamsa",
+        "chapter": 3,
+        "formula_id": "F.observed_ayanamsa",
+        "operation": "observed_ayanamsa",
+        "arguments": {
+          "observed_solar_longitude_deg": 1,
+          "computed_solar_longitude_deg": 359
+        }
+      },
+      {
+        "id": "3:F.prime_vertical",
+        "chapter": 3,
+        "formula_id": "F.prime_vertical",
+        "operation": "prime_vertical",
+        "arguments": {
+          "declination_jya": 100,
+          "latitude_jya": 200,
+          "colatitude_jya": 3000,
+          "equinoctial_shadow_angula": "4/5"
+        }
+      },
+      {
+        "id": "3:F.rising_times",
+        "chapter": 3,
+        "formula_id": "F.rising_times",
+        "operation": "rising_times",
+        "arguments": {
+          "equinoctial_shadow_angula": 0,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.shadow_base",
+        "chapter": 3,
+        "formula_id": "F.shadow_base",
+        "operation": "shadow_base",
+        "arguments": {
+          "declination_jya": 0,
+          "colatitude_jya": 3438,
+          "equinoctial_shadow_angula": 5,
+          "hypotenuse_angula": 13
+        }
+      },
+      {
+        "id": "3:F.shadow_from_altitude",
+        "chapter": 3,
+        "formula_id": "F.shadow_from_altitude",
+        "operation": "shadow_from_altitude",
+        "arguments": {
+          "altitude_jya": 3438
+        }
+      },
+      {
+        "id": "3:F.shadow_path",
+        "chapter": 3,
+        "formula_id": "F.shadow_path",
+        "operation": "shadow_path",
+        "arguments": {
+          "points": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "id": "3:F.shadow_tip",
+        "chapter": 3,
+        "formula_id": "F.shadow_tip",
+        "operation": "shadow_tip",
+        "arguments": {
+          "shadow_length_angula": 5,
+          "equinoctial_shadow_angula": 3,
+          "signed_amplitude_angula": 0,
+          "side": "AFTERNOON"
+        }
+      },
+      {
+        "id": "3:F.sun_from_shadow",
+        "chapter": 3,
+        "formula_id": "F.sun_from_shadow",
+        "operation": "sun_from_shadow",
+        "arguments": {
+          "latitude_deg": 20,
+          "zenith_distance_deg": 20,
+          "shadow_direction": "NORTH",
+          "max_declination_jya": 1397,
+          "quadrant": 2,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "3:F.time_from_lagna",
+        "chapter": 3,
+        "formula_id": "F.time_from_lagna",
+        "operation": "time_from_lagna",
+        "arguments": {
+          "sun_longitude_deg": 0,
+          "lagna_deg": 30,
+          "rising_prana": [
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670,
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670
+          ]
+        }
+      },
+      {
+        "id": "4:F.contacts",
+        "chapter": 4,
+        "formula_id": "F.contacts",
+        "operation": "tabular_lunar_eclipse",
+        "arguments": {
+          "mid_day": 100,
+          "sun_deg": 0,
+          "moon_deg": 180,
+          "node_deg": 180,
+          "sun_motion_arcmin_day": 60,
+          "moon_motion_arcmin_day": 790,
+          "node_motion_arcmin_day": -3,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "4:F.diameters",
+        "chapter": 4,
+        "formula_id": "F.diameters",
+        "operation": "diameters",
+        "arguments": {
+          "sun_true_motion_arcmin_day": "23328000000/394479457",
+          "moon_true_motion_arcmin_day": "311868014400/394479457"
+        }
+      },
+      {
+        "id": "4:F.digits",
+        "chapter": 4,
+        "formula_id": "F.digits",
+        "operation": "projection_digits",
+        "arguments": {
+          "daylight_ghatika": 30,
+          "unnata_ghatika": 15,
+          "measures_arcmin": [
+            32
+          ]
+        }
+      },
+      {
+        "id": "4:F.eclipse_condition",
+        "chapter": 4,
+        "formula_id": "F.eclipse_condition",
+        "operation": "tabular_lunar_eclipse",
+        "arguments": {
+          "mid_day": 100,
+          "sun_deg": 0,
+          "moon_deg": 180,
+          "node_deg": 180,
+          "sun_motion_arcmin_day": 60,
+          "moon_motion_arcmin_day": 790,
+          "node_motion_arcmin_day": -3,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "4:F.eclipse_magnitude",
+        "chapter": 4,
+        "formula_id": "F.eclipse_magnitude",
+        "operation": "eclipse_magnitude",
+        "arguments": {
+          "eclipsed_arcmin": 32,
+          "occulter_arcmin": 80,
+          "latitude_arcmin": 24
+        }
+      },
+      {
+        "id": "4:F.grasa_at",
+        "chapter": 4,
+        "formula_id": "F.grasa_at",
+        "operation": "eclipse_at_offset",
+        "arguments": {
+          "eclipsed_arcmin": 30,
+          "occulter_arcmin": 80,
+          "latitude_arcmin": 3,
+          "relative_motion_arcmin_day": 720,
+          "offset_ghatika": "1/3"
+        }
+      },
+      {
+        "id": "4:F.half_duration",
+        "chapter": 4,
+        "formula_id": "F.half_duration",
+        "operation": "eclipse_half_duration",
+        "arguments": {
+          "eclipsed_arcmin": 6,
+          "occulter_arcmin": 4,
+          "latitude_arcmin": 3,
+          "relative_motion_arcmin_day": 60
+        }
+      },
+      {
+        "id": "4:F.lunar_eclipse",
+        "chapter": 4,
+        "formula_id": "F.lunar_eclipse",
+        "operation": "tabular_lunar_eclipse",
+        "arguments": {
+          "mid_day": 100,
+          "sun_deg": 0,
+          "moon_deg": 180,
+          "node_deg": 180,
+          "sun_motion_arcmin_day": 60,
+          "moon_motion_arcmin_day": 790,
+          "node_motion_arcmin_day": -3,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "4:F.time_for_grasa",
+        "chapter": 4,
+        "formula_id": "F.time_for_grasa",
+        "operation": "time_for_grasa",
+        "arguments": {
+          "eclipsed_arcmin": 6,
+          "occulter_arcmin": 4,
+          "latitude_arcmin": 3,
+          "relative_motion_arcmin_day": 60,
+          "source_grasa_arcmin": 0
+        }
+      },
+      {
+        "id": "4:F.valana",
+        "chapter": 4,
+        "formula_id": "F.valana",
+        "operation": "valana_tabular",
+        "arguments": {
+          "observer_latitude_deg": 0,
+          "hour_angle_deg": 0,
+          "eclipsed_longitude_deg": 90,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "5:F.lambana",
+        "chapter": 5,
+        "formula_id": "F.lambana",
+        "operation": "parallax_tabular",
+        "arguments": {
+          "sun_deg": 90,
+          "reference_deg": 0,
+          "signed_drkksepa_jya": 0,
+          "mean_relative_arcmin_day": 720,
+          "witness": "RANGANATHA_RECURRENCE",
+          "latitude_rule": "MEAN_MOTION"
+        }
+      },
+      {
+        "id": "5:F.nati",
+        "chapter": 5,
+        "formula_id": "F.nati",
+        "operation": "parallax_tabular",
+        "arguments": {
+          "sun_deg": 90,
+          "reference_deg": 0,
+          "signed_drkksepa_jya": 70,
+          "mean_relative_arcmin_day": 720,
+          "witness": "RANGANATHA_RECURRENCE",
+          "latitude_rule": "DIVIDE_70"
+        }
+      },
+      {
+        "id": "5:F.parallax_full",
+        "chapter": 5,
+        "formula_id": "F.parallax_full",
+        "operation": "parallax_tabular",
+        "arguments": {
+          "sun_deg": 90,
+          "reference_deg": 0,
+          "signed_drkksepa_jya": 3438,
+          "mean_relative_arcmin_day": 720,
+          "witness": "RANGANATHA_RECURRENCE",
+          "latitude_rule": "MEAN_MOTION"
+        }
+      },
+      {
+        "id": "5:F.solar_eclipse",
+        "chapter": 5,
+        "formula_id": "F.solar_eclipse",
+        "operation": "tabular_solar_eclipse",
+        "arguments": {
+          "true_middle_day": 100,
+          "sun_deg": 0,
+          "moon_deg": 0,
+          "node_deg": 0,
+          "sun_motion_arcmin_day": 60,
+          "moon_motion_arcmin_day": 790,
+          "node_motion_arcmin_day": -3,
+          "reference_deg": 0,
+          "reference_motion_deg_day": 360,
+          "signed_drkksepa_jya": 0,
+          "mean_relative_arcmin_day": 720,
+          "witness": "RANGANATHA_RECURRENCE",
+          "latitude_rule": "MEAN_MOTION"
+        }
+      },
+      {
+        "id": "6:F.eclipse_colour",
+        "chapter": 6,
+        "formula_id": "F.eclipse_colour",
+        "operation": "colour_rule",
+        "arguments": {
+          "kind": "LUNAR",
+          "covered_fraction": "4/5",
+          "stage": "EGRESS",
+          "reading": "RANGANATHA"
+        }
+      },
+      {
+        "id": "6:F.perceptible",
+        "chapter": 6,
+        "formula_id": "F.perceptible",
+        "operation": "perceptibility_rule",
+        "arguments": {
+          "kind": "LUNAR",
+          "covered_arcmin": 3,
+          "diameter_arcmin": 36,
+          "reading": "RANGANATHA",
+          "horizon_context": "ORDINARY"
+        }
+      },
+      {
+        "id": "6:F.phase_on_path",
+        "chapter": 6,
+        "formula_id": "F.phase_on_path",
+        "operation": "projection_path",
+        "arguments": {
+          "ingress": [
+            -3,
+            4
+          ],
+          "middle": [
+            0,
+            5
+          ],
+          "egress": [
+            3,
+            4
+          ],
+          "obscuration_digits": 2,
+          "eclipsed_diameter_digits": 6,
+          "eclipsing_diameter_digits": 8
+        }
+      },
+      {
+        "id": "6:F.projection",
+        "chapter": 6,
+        "formula_id": "F.projection",
+        "operation": "projection_path",
+        "arguments": {
+          "ingress": [
+            -3,
+            4
+          ],
+          "middle": [
+            0,
+            5
+          ],
+          "egress": [
+            3,
+            4
+          ],
+          "obscuration_digits": 2,
+          "eclipsed_diameter_digits": 6,
+          "eclipsing_diameter_digits": 8
+        }
+      },
+      {
+        "id": "7:F.conj_status",
+        "chapter": 7,
+        "formula_id": "F.conj_status",
+        "operation": "conjunction",
+        "arguments": {
+          "first_deg": 359,
+          "second_deg": 1,
+          "first_motion_arcmin_day": 120,
+          "second_motion_arcmin_day": 60
+        }
+      },
+      {
+        "id": "7:F.conjunction",
+        "chapter": 7,
+        "formula_id": "F.conjunction",
+        "operation": "conjunction",
+        "arguments": {
+          "first_deg": 359,
+          "second_deg": 1,
+          "first_motion_arcmin_day": 120,
+          "second_motion_arcmin_day": 60
+        }
+      },
+      {
+        "id": "7:F.drkkarma",
+        "chapter": 7,
+        "formula_id": "F.drkkarma",
+        "operation": "drkkarma",
+        "arguments": {
+          "longitude_deg": 30,
+          "latitude_arcmin": 60,
+          "equinoctial_shadow_angula": 6,
+          "meridian_distance_nadi": 10,
+          "half_day_or_night_nadi": 15,
+          "side": "EAST",
+          "declination_plus_90_deg": 24
+        }
+      },
+      {
+        "id": "7:F.gnomon_demo",
+        "chapter": 7,
+        "formula_id": "F.gnomon_demo",
+        "operation": "gnomon_construction",
+        "arguments": {
+          "first_shadow_xy": [
+            3,
+            4
+          ],
+          "second_shadow_xy": [
+            3,
+            0
+          ],
+          "signed_gap_arcmin": 96,
+          "daylight_ghatika": 32,
+          "unnata_ghatika": 0
+        }
+      },
+      {
+        "id": "7:F.meeting_kind",
+        "chapter": 7,
+        "formula_id": "F.meeting_kind",
+        "operation": "meeting_kind",
+        "arguments": {
+          "first": "MOON",
+          "second": "JUPITER"
+        }
+      },
+      {
+        "id": "7:F.planet_diameters",
+        "chapter": 7,
+        "formula_id": "F.planet_diameters",
+        "operation": "planet_diameters",
+        "arguments": {
+          "body": "MARS",
+          "fourth_hypotenuse": 3438,
+          "reading": "RADIUS_PLUS_FOURTH"
+        }
+      },
+      {
+        "id": "7:F.separation",
+        "chapter": 7,
+        "formula_id": "F.separation",
+        "operation": "separation",
+        "arguments": {
+          "first_latitude_arcmin": -3,
+          "second_latitude_arcmin": 5
+        }
+      },
+      {
+        "id": "7:F.yuddha",
+        "chapter": 7,
+        "formula_id": "F.yuddha",
+        "operation": "yuddha_geometry",
+        "arguments": {
+          "latitude_gap_arcmin": 3,
+          "first_diameter_arcmin": 2,
+          "second_diameter_arcmin": 4,
+          "reading": "RECEIVED_STRICT"
+        }
+      },
+      {
+        "id": "8:F.rohini_cart",
+        "chapter": 8,
+        "formula_id": "F.rohini_cart",
+        "operation": "rohini_cart_rule",
+        "arguments": {
+          "longitude_deg": 47,
+          "latitude_deg": -3,
+          "reading": "RANGANATHA_POINT"
+        }
+      },
+      {
+        "id": "8:F.star_catalogue",
+        "chapter": 8,
+        "formula_id": "F.star_catalogue",
+        "operation": "star_catalogue",
+        "arguments": {}
+      },
+      {
+        "id": "8:F.star_conjunction",
+        "chapter": 8,
+        "formula_id": "F.star_conjunction",
+        "operation": "star_conjunction",
+        "arguments": {
+          "planet_apparent_deg": 10,
+          "star_polar_deg": 11,
+          "planet_motion_arcmin_day": -60
+        }
+      },
+      {
+        "id": "8:F.star_dhruvaka",
+        "chapter": 8,
+        "formula_id": "F.star_dhruvaka",
+        "operation": "star_dhruvaka",
+        "arguments": {
+          "elapsed_asterisms": 0,
+          "value_tens_arcmin": 48
+        }
+      },
+      {
+        "id": "9:F.heliacal_days",
+        "chapter": 9,
+        "formula_id": "F.heliacal_days",
+        "operation": "heliacal",
+        "arguments": {
+          "body": "MARS",
+          "sun_deg": 0,
+          "body_deg": 20,
+          "body_apparent_deg": 20,
+          "sun_motion_arcmin_day": 60,
+          "body_motion_arcmin_day": 30,
+          "rising_prana": [
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670,
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670
+          ],
+          "horizon": "WEST",
+          "reference": "SUNSET"
+        }
+      },
+      {
+        "id": "9:F.heliacal_kalamsa",
+        "chapter": 9,
+        "formula_id": "F.heliacal_kalamsa",
+        "operation": "heliacal",
+        "arguments": {
+          "body": "MARS",
+          "sun_deg": 0,
+          "body_deg": 20,
+          "body_apparent_deg": 20,
+          "sun_motion_arcmin_day": 60,
+          "body_motion_arcmin_day": 30,
+          "rising_prana": [
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670,
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670
+          ],
+          "horizon": "WEST",
+          "reference": "SUNSET"
+        }
+      },
+      {
+        "id": "9:F.heliacal_rule",
+        "chapter": 9,
+        "formula_id": "F.heliacal_rule",
+        "operation": "heliacal_class",
+        "arguments": {
+          "body": "MARS",
+          "sun_motion_arcmin_day": 60,
+          "body_motion_arcmin_day": 30,
+          "horizon": "WEST",
+          "reading": "RECEIVED_NAMED_BRANCH"
+        }
+      },
+      {
+        "id": "9:F.kalamsa",
+        "chapter": 9,
+        "formula_id": "F.kalamsa",
+        "operation": "heliacal",
+        "arguments": {
+          "body": "MARS",
+          "sun_deg": 0,
+          "body_deg": 20,
+          "body_apparent_deg": 20,
+          "sun_motion_arcmin_day": 60,
+          "body_motion_arcmin_day": 30,
+          "rising_prana": [
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670,
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670
+          ],
+          "horizon": "WEST",
+          "reference": "SUNSET"
+        }
+      },
+      {
+        "id": "9:F.ksetramsa",
+        "chapter": 9,
+        "formula_id": "F.ksetramsa",
+        "operation": "ksetramsa",
+        "arguments": {
+          "visibility_time_degrees": 12,
+          "sign_rising_prana": 1800
+        }
+      },
+      {
+        "id": "9:F.star_visibility",
+        "chapter": 9,
+        "formula_id": "F.star_visibility",
+        "operation": "star_visibility_rule",
+        "arguments": {
+          "name": "BHARANI",
+          "time_degrees": 21,
+          "reading": "RECEIVED_SANSKRIT"
+        }
+      },
+      {
+        "id": "10:F.crescent",
+        "chapter": 10,
+        "formula_id": "F.crescent",
+        "operation": "crescent",
+        "arguments": {
+          "signed_base_digits": 0,
+          "moon_diameter_digits": 12,
+          "portion_width_digits": 6,
+          "phase": "WAXING"
+        }
+      },
+      {
+        "id": "10:F.heliacal_kalamsa",
+        "chapter": 10,
+        "formula_id": "F.heliacal_kalamsa",
+        "operation": "heliacal",
+        "arguments": {
+          "body": "MARS",
+          "sun_deg": 0,
+          "body_deg": 20,
+          "body_apparent_deg": 20,
+          "sun_motion_arcmin_day": 60,
+          "body_motion_arcmin_day": 30,
+          "rising_prana": [
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670,
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670
+          ],
+          "horizon": "WEST",
+          "reference": "SUNSET"
+        }
+      },
+      {
+        "id": "10:F.horn",
+        "chapter": 10,
+        "formula_id": "F.horn",
+        "operation": "horn",
+        "arguments": {
+          "sun_declination_deg": 5,
+          "moon_declination_deg": 5,
+          "latitude_deg": 0,
+          "moon_noon_hypotenuse_angula": 12,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "10:F.moon_bright",
+        "chapter": 10,
+        "formula_id": "F.moon_bright",
+        "operation": "moon_bright",
+        "arguments": {
+          "elongation_deg": 90,
+          "moon_diameter_digits": 12
+        }
+      },
+      {
+        "id": "10:F.moon_rise_set",
+        "chapter": 10,
+        "formula_id": "F.moon_rise_set",
+        "operation": "moon_rise_set",
+        "arguments": {
+          "sun_deg": 0,
+          "moon_deg": 40,
+          "sun_motion_arcmin_day": 60,
+          "moon_motion_arcmin_day": 780,
+          "rising_prana": [
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670,
+            1670,
+            1795,
+            1935,
+            1935,
+            1795,
+            1670
+          ],
+          "phase": "WAXING"
+        }
+      },
+      {
+        "id": "11:F.gandanta",
+        "chapter": 11,
+        "formula_id": "F.gandanta",
+        "operation": "gandanta",
+        "arguments": {
+          "moon_deg": 120
+        }
+      },
+      {
+        "id": "11:F.pata",
+        "chapter": 11,
+        "formula_id": "F.pata",
+        "operation": "pata_linear",
+        "arguments": {
+          "start_offset_day": 0,
+          "end_offset_day": 30,
+          "sun_deg": 0,
+          "moon_deg": 180,
+          "node_deg": 0,
+          "sun_motion_arcmin_day": 60,
+          "moon_motion_arcmin_day": 780,
+          "node_motion_arcmin_day": -3,
+          "witness": "RANGANATHA_RECURRENCE",
+          "branch_window_deg": 60,
+          "secondary_equator_window_deg": 5
+        }
+      },
+      {
+        "id": "11:F.third_vyatipata",
+        "chapter": 11,
+        "formula_id": "F.third_vyatipata",
+        "operation": "third_vyatipata",
+        "arguments": {
+          "sun_deg": 100,
+          "moon_deg": 120,
+          "longitude_frame": "SOURCE_AYANAMSA_CORRECTED"
+        }
+      },
+      {
+        "id": "11:F.vyatipata",
+        "chapter": 11,
+        "formula_id": "F.vyatipata",
+        "operation": "pata_linear",
+        "arguments": {
+          "start_offset_day": 0,
+          "end_offset_day": 30,
+          "sun_deg": 0,
+          "moon_deg": 180,
+          "node_deg": 0,
+          "sun_motion_arcmin_day": 60,
+          "moon_motion_arcmin_day": 780,
+          "node_motion_arcmin_day": -3,
+          "witness": "RANGANATHA_RECURRENCE",
+          "branch_window_deg": 60,
+          "secondary_equator_window_deg": 5
+        }
+      },
+      {
+        "id": "12:F.angular_motion",
+        "chapter": 12,
+        "formula_id": "F.angular_motion",
+        "operation": "angular_motion",
+        "arguments": {
+          "orbit_yojana": 324000
+        }
+      },
+      {
+        "id": "12:F.cities",
+        "chapter": 12,
+        "formula_id": "F.cities",
+        "operation": "cities",
+        "arguments": {
+          "subsolar_city": "YAMAKOTI"
+        }
+      },
+      {
+        "id": "12:F.height",
+        "chapter": 12,
+        "formula_id": "F.height",
+        "operation": "orbit_height",
+        "arguments": {
+          "orbit_yojana": 600,
+          "earth_diameter_yojana": 40,
+          "earth_circumference_yojana": 120
+        }
+      },
+      {
+        "id": "12:F.lords",
+        "chapter": 12,
+        "formula_id": "F.lords",
+        "operation": "lords",
+        "arguments": {}
+      },
+      {
+        "id": "12:F.noon_shadow_dir",
+        "chapter": 12,
+        "formula_id": "F.noon_shadow_dir",
+        "operation": "noon_shadow_dir",
+        "arguments": {
+          "latitude_deg": 10,
+          "declination_deg": 20
+        }
+      },
+      {
+        "id": "12:F.orbit",
+        "chapter": 12,
+        "formula_id": "F.orbit",
+        "operation": "orbit_length",
+        "arguments": {
+          "body": "MOON"
+        }
+      },
+      {
+        "id": "12:F.overhead_sun",
+        "chapter": 12,
+        "formula_id": "F.overhead_sun",
+        "operation": "overhead_sun",
+        "arguments": {
+          "earth_circumference_yojana": 5400,
+          "declination_deg": 24,
+          "max_declination_deg": 24
+        }
+      },
+      {
+        "id": "12:F.pitr_day",
+        "chapter": 12,
+        "formula_id": "F.pitr_day",
+        "operation": "pitr_day",
+        "arguments": {}
+      },
+      {
+        "id": "12:F.polar_day",
+        "chapter": 12,
+        "formula_id": "F.polar_day",
+        "operation": "polar_day",
+        "arguments": {
+          "latitude_deg": 80,
+          "declination_deg": 20,
+          "witness": "RANGANATHA_RECURRENCE"
+        }
+      },
+      {
+        "id": "12:F.pole",
+        "chapter": 12,
+        "formula_id": "F.pole",
+        "operation": "pole",
+        "arguments": {
+          "latitude_deg": -20
+        }
+      },
+      {
+        "id": "12:F.star_orbit",
+        "chapter": 12,
+        "formula_id": "F.star_orbit",
+        "operation": "star_orbit",
+        "arguments": {}
+      },
+      {
+        "id": "12:F.tropics",
+        "chapter": 12,
+        "formula_id": "F.tropics",
+        "operation": "tropics",
+        "arguments": {
+          "earth_circumference_yojana": 5400
+        }
+      },
+      {
+        "id": "13:F.armillary",
+        "chapter": 13,
+        "formula_id": "F.armillary",
+        "operation": "armillary_assembly",
+        "arguments": {
+          "latitude_deg": 20,
+          "witness": "RANGANATHA_RECURRENCE",
+          "elapsed_naksatra_nadi": 15
+        }
+      },
+      {
+        "id": "13:F.clocks",
+        "chapter": 13,
+        "formula_id": "F.clocks",
+        "operation": "clock_instrument_model",
+        "arguments": {
+          "sink_count": 60,
+          "peacock_release_count": 15
+        }
+      },
+      {
+        "id": "14:F.ayana_season",
+        "chapter": 14,
+        "formula_id": "F.ayana_season",
+        "operation": "ayana_season",
+        "arguments": {
+          "solar_deg": 270
+        }
+      },
+      {
+        "id": "14:F.jupiter_year",
+        "chapter": 14,
+        "formula_id": "F.jupiter_year",
+        "operation": "jupiter_heliacal_year",
+        "arguments": {
+          "event_day_moon_nakshatra": "KRTTIKA",
+          "event": "SETTING"
+        }
+      },
+      {
+        "id": "14:F.measures",
+        "chapter": 14,
+        "formula_id": "F.measures",
+        "operation": "measures",
+        "arguments": {}
+      },
+      {
+        "id": "14:F.month_names",
+        "chapter": 14,
+        "formula_id": "F.month_names",
+        "operation": "month_names",
+        "arguments": {
+          "full_moon_nakshatra": "KRTTIKA"
+        }
+      },
+      {
+        "id": "14:F.panchanga",
+        "chapter": 14,
+        "formula_id": "F.panchanga",
+        "operation": "panchanga_angles",
+        "arguments": {
+          "sun_longitude_deg": 0,
+          "moon_longitude_deg": 12
+        }
+      },
+      {
+        "id": "14:F.pitr_day",
+        "chapter": 14,
+        "formula_id": "F.pitr_day",
+        "operation": "pitr_day",
+        "arguments": {}
+      },
+      {
+        "id": "14:F.pitr_paksa",
+        "chapter": 14,
+        "formula_id": "F.pitr_paksa",
+        "operation": "pitr_paksa",
+        "arguments": {
+          "solar_deg": 164
+        }
+      },
+      {
+        "id": "14:F.punyakala",
+        "chapter": 14,
+        "formula_id": "F.punyakala",
+        "operation": "punyakala",
+        "arguments": {
+          "solar_diameter_arcmin": 30,
+          "solar_true_motion_arcmin_day": 60
+        }
+      },
+      {
+        "id": "14:F.sadasiti",
+        "chapter": 14,
+        "formula_id": "F.sadasiti",
+        "operation": "sadasiti",
+        "arguments": {}
+      },
+      {
+        "id": "14:F.yugas",
+        "chapter": 14,
+        "formula_id": "F.yugas",
+        "operation": "yuga_structure",
+        "arguments": {}
+      }
+    ]
+  }
+}

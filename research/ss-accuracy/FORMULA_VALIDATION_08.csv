@@ -1,0 +1,133 @@
+﻿chapter,formula_id,verse_ids,operation,result_path,expected,actual,status,scope,observational_certification
+1,F.ahargana,SS.1.48;SS.1.49;SS.1.50,ahargana_calendar,kali_ahargana,1811945,1811945,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.angle_units,SS.1.27;SS.1.28,angle_units,kala,30,30,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.angular_motion,SS.1.25;SS.1.26;SS.12.75;SS.12.76;SS.12.77;SS.12.82;SS.12.83,angular_motion,motion_arcminutes_day,"{""numerator"": 311868014400, ""denominator"": 394479457}","{""numerator"": 311868014400, ""denominator"": 394479457}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.day_counts,SS.1.34;SS.1.35;SS.1.36;SS.1.39,day_counts,civil_days,1577917828,1577917828,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.desantara,SS.1.60;SS.1.61,desantara,signed_longitude_correction_deg,"{""numerator"": -1, ""denominator"": 5}","{""numerator"": -1, ""denominator"": 5}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.earth_circumference,SS.1.59,earth_circumference_symbolic,radicand,10,10,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.elapsed,SS.1.23;SS.1.24;SS.1.45;SS.1.46;SS.1.47;SS.1.56,elapsed_creation,creation_years,17064000,17064000,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.epoch,SS.1.57;SS.1.58,epoch_anchors,kali_elapsed_civil_days,714402296627,714402296627,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.geo_longitude,SS.1.62;SS.1.63;SS.1.64;SS.1.65,geo_longitude,eastward_distance_yojana,1000,"{""numerator"": 1000, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.jupiter_cycle,SS.1.55,jupiter_year,cycle_index_zero_based_from_vijaya,15,15,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.latitude,SS.1.68;SS.1.69;SS.1.70;SS.2.56;SS.2.57,latitude_from_stage,latitude_arcmin,270,"{""numerator"": 270, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.mean_longitude,SS.1.53;SS.1.54,mean_longitude,mean_longitude_degrees,42,"{""numerator"": 42, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.panchanga_end,SS.1.67;SS.2.64;SS.2.65;SS.2.66;SS.2.67;SS.2.68;SS.2.69,panchanga_linear_end,next_boundary_nadi.tithi,60,"{""numerator"": 60, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.revolutions,SS.1.29;SS.1.30;SS.1.31;SS.1.32;SS.1.33;SS.1.37;SS.1.38;SS.1.41;SS.1.42;SS.1.43;SS.1.44,mean_motion,revolutions,57753336,57753336,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.tatkalika,SS.1.67,tatkalika,longitude_degrees,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.time_chain,SS.1.10;SS.1.11;SS.1.12;SS.1.13;SS.1.14,time_chain,nadi,60,"{""numerator"": 60, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.weekday,SS.1.51;SS.1.52,weekday_remainders,day_remainder_from_sunday,1,1,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.weekday_start,SS.1.66,weekday_start,signed_offset_from_local_midnight_nadi,-10,"{""numerator"": -10, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+1,F.yugas,SS.1.15;SS.1.16;SS.1.17;SS.1.18;SS.1.19;SS.1.20;SS.1.21;SS.1.22;SS.1.40;SS.14.21,yuga_structure,kalpa_years,4320000000,4320000000,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.arc_from_sine,SS.2.33,inverse_sine_jya,principal_arc_degrees,"{""numerator"": 15, ""denominator"": 4}","{""numerator"": 15, ""denominator"": 4}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.bhujantara,SS.2.46,bhujantara,signed_correction_arcmin,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.cara,SS.2.60;SS.2.61;SS.2.62;SS.2.63,cara,day_prana,10800,"{""numerator"": 10800, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.correction_sequence,SS.2.43;SS.2.44,planet_state,stages.first_sighra.kind,"""SIGHRA""","""SIGHRA""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.declination,SS.2.28,declination,source_true_declination_deg,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.equation_sign,SS.2.1;SS.2.2;SS.2.3;SS.2.4;SS.2.5;SS.2.9;SS.2.10;SS.2.11,correction,sign,"""ZERO""","""ZERO""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.latitude,SS.1.68;SS.1.69;SS.1.70;SS.2.56;SS.2.57,latitude_from_stage,latitude_arcmin,270,"{""numerator"": 270, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.latitude_direction,SS.2.6;SS.2.7;SS.2.8,latitude_from_stage,direction,"""NORTH""","""NORTH""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.manda,SS.2.29;SS.2.39;SS.2.45,correction,equation_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.motion_class,SS.2.12;SS.2.13;SS.2.14,motion_classification,source_class,"""VAKRĀ""","""VAKRĀ""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.panchanga,SS.2.64;SS.2.65;SS.2.66;SS.2.67;SS.2.68;SS.2.69;SS.14.12;SS.14.13,panchanga_angles,tithi_index_zero_based,1,1,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.panchanga_end,SS.1.67;SS.2.64;SS.2.65;SS.2.66;SS.2.67;SS.2.68;SS.2.69,panchanga_linear_end,next_boundary_nadi.tithi,60,"{""numerator"": 60, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.planet_day,SS.2.59,planet_day,planet_day_prana,21700,"{""numerator"": 21700, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.retrogression,SS.2.52;SS.2.53;SS.2.54;SS.2.55,station_rule,state,"""RETROGRADE""","""RETROGRADE""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.sighra,SS.2.40;SS.2.41;SS.2.42,correction,equation_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.sine_interp,SS.2.17;SS.2.18;SS.2.19;SS.2.20;SS.2.21;SS.2.22;SS.2.30;SS.2.31;SS.2.32,sine_sample,jya,"{""numerator"": 225, ""denominator"": 2}","{""numerator"": 225, ""denominator"": 2}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.sine_recursion,SS.2.15;SS.2.16,sine_recursion,computed_table.1,225,225,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.sun_moon_true,SS.2.43,planet_state,latitude_arcmin,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.true_declination,SS.2.58,declination,source_true_declination_deg,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.true_motion,SS.2.47;SS.2.48;SS.2.49;SS.2.50;SS.2.51,planet_state,motion_direction,"""DIRECT""","""DIRECT""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.variable_epicycle,SS.2.34;SS.2.35;SS.2.36;SS.2.37;SS.2.38,correction,epicycle_deg,72,"{""numerator"": 72, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+2,F.versine,SS.2.22;SS.2.23;SS.2.24;SS.2.25;SS.2.26;SS.2.27,sine_sample,versine,3438,"{""numerator"": 3438, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.altitude,SS.3.34;SS.3.35;SS.3.36,altitude,altitude_deg,90,"{""numerator"": 90, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.amplitude,SS.3.22;SS.3.27,amplitude,signed_amplitude_jya,100,"{""numerator"": 100, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.ayanamsa,SS.3.9;SS.3.10,ayanamsa,ayanamsa_deg,27,"{""numerator"": 27, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.corner_altitude,SS.3.28;SS.3.29;SS.3.30;SS.3.31;SS.3.32,corner_altitude,altitude_jya.radicand,11819844,"{""numerator"": 11819844, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.decl_from_agra,SS.3.40;SS.3.41,decl_from_agra,longitude_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.directions,SS.3.1;SS.3.2;SS.3.3;SS.3.4,directions,east_vector,"[6, 0]","[{""numerator"": 6, ""denominator"": 1}, {""numerator"": 0, ""denominator"": 1}]",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.gnomon,SS.3.8,gnomon,hypotenuse_squared_angula,169,"{""numerator"": 169, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.hour_angle_from_shadow,SS.3.37;SS.3.38;SS.3.39,hour_angle_from_shadow,signed_hour_angle_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.lagna,SS.3.46;SS.3.47;SS.3.48,lagna,longitude_deg,30,"{""numerator"": 30, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.latitude_from_shadow,SS.3.13;SS.3.14,latitude_from_shadow,latitude_deg_approx,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.madhyalagna,SS.3.49,madhyalagna,longitude_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.mean_from_true,SS.3.20,mean_from_true,mean_longitude_deg_approx,78,"{""numerator"": 78, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.noon_shadow,SS.3.20;SS.3.21;SS.3.22,noon_shadow,shadow_direction,"""NONE""","""NONE""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.observed_ayanamsa,SS.3.11;SS.3.12,observed_ayanamsa,observed_minus_computed_deg,2,"{""numerator"": 2, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.prime_vertical,SS.3.25;SS.3.26,prime_vertical,hypotenuse_from_latitude_jya_angula,24,"{""numerator"": 24, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.rising_times,SS.3.42;SS.3.43;SS.3.44;SS.3.45,rising_times,rising_prana,"[1670, 1795, 1935, 1935, 1795, 1670, 1670, 1795, 1935, 1935, 1795, 1670]","[{""numerator"": 1670, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1670, ""denominator"": 1}, {""numerator"": 1670, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1670, ""denominator"": 1}]",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.shadow_base,SS.3.22;SS.3.23;SS.3.24;SS.3.25;SS.3.27;SS.3.28,shadow_base,signed_north_shadow_base_angula,5,"{""numerator"": 5, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.shadow_from_altitude,SS.3.33,shadow_from_altitude,shadow_squared_angula,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.shadow_path,SS.3.41;SS.3.42,shadow_path,radius_squared,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.shadow_tip,SS.3.5;SS.3.6;SS.3.7,shadow_tip,east_squared_angula,16,"{""numerator"": 16, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.sun_from_shadow,SS.3.15;SS.3.16;SS.3.17;SS.3.18;SS.3.19,sun_from_shadow,longitude_deg,180,"{""numerator"": 180, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+3,F.time_from_lagna,SS.3.50;SS.3.51,time_from_lagna,elapsed_since_sunrise_prana,1670,"{""numerator"": 1670, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.contacts,SS.4.16;SS.4.17,tabular_lunar_eclipse,contacts.external_first.status,"""BRACKETED""","""BRACKETED""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.diameters,SS.4.1;SS.4.2;SS.4.3;SS.4.4;SS.4.5,diameters,moon_arcmin,32,"{""numerator"": 32, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.digits,SS.4.26,projection_digits,measures_angula.0,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.eclipse_condition,SS.4.6;SS.4.7;SS.4.8;SS.4.9,tabular_lunar_eclipse,magnitude.classification,"""TOTAL""","""TOTAL""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.eclipse_magnitude,SS.4.10;SS.4.11,eclipse_magnitude,covered_arcmin,32,"{""numerator"": 32, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.grasa_at,SS.4.18;SS.4.19;SS.4.20;SS.4.21,eclipse_at_offset,separation_arcmin.lower,5,"{""numerator"": 5, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.half_duration,SS.4.12;SS.4.13;SS.4.14;SS.4.15,eclipse_half_duration,external.half_ghatika.lower,4,"{""numerator"": 4, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.lunar_eclipse,SS.4.1;SS.4.2;SS.4.3;SS.4.4;SS.4.5;SS.4.8;SS.4.10;SS.4.11;SS.4.12;SS.4.13;SS.4.14;SS.4.15;SS.4.16;SS.4.17,tabular_lunar_eclipse,status,"""SOURCE_CONTACT_BRACKETS""","""SOURCE_CONTACT_BRACKETS""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.time_for_grasa,SS.4.22;SS.4.23,time_for_grasa,offset_ghatika.lower,4,"{""numerator"": 4, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+4,F.valana,SS.4.24;SS.4.25,valana_tabular,valana_signed_angula,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+5,F.lambana,SS.5.3;SS.5.4;SS.5.5;SS.5.6;SS.5.7;SS.5.8;SS.5.9,parallax_tabular,lambana_ghatika_lower,4,"{""numerator"": 4, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+5,F.nati,SS.5.10;SS.5.11;SS.5.12,parallax_tabular,avanati_arcmin,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+5,F.parallax_full,SS.5.1;SS.5.2;SS.5.3;SS.5.4;SS.5.5;SS.5.6;SS.5.7;SS.5.8;SS.5.9;SS.5.10;SS.5.11;SS.5.12,parallax_tabular,avanati_arcmin,48,"{""numerator"": 48, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+5,F.solar_eclipse,SS.5.9;SS.5.12;SS.5.13;SS.5.14;SS.5.15;SS.5.16;SS.5.17,tabular_solar_eclipse,status,"""SOURCE_LOCAL_CONTACTS""","""SOURCE_LOCAL_CONTACTS""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+6,F.eclipse_colour,SS.6.23,colour_rule,source_colour,"""DARK_COPPER""","""DARK_COPPER""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+6,F.perceptible,SS.6.13,perceptibility_rule,source_assertion,"""NOT_VISIBLE_AT_THRESHOLD""","""NOT_VISIBLE_AT_THRESHOLD""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+6,F.phase_on_path,SS.6.17;SS.6.18;SS.6.19;SS.6.20;SS.6.21;SS.6.22,projection_path,intersection_status,"""CONCENTRIC_UNDERDETERMINED""","""CONCENTRIC_UNDERDETERMINED""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+6,F.projection,SS.6.1;SS.6.2;SS.6.3;SS.6.4;SS.6.5;SS.6.6;SS.6.7;SS.6.8;SS.6.9;SS.6.10;SS.6.11;SS.6.12;SS.6.14;SS.6.15;SS.6.16,projection_path,radius.lower,5,"{""numerator"": 5, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.conj_status,SS.7.2;SS.7.3,conjunction,event,"""FUTURE""","""FUTURE""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.conjunction,SS.7.3;SS.7.4;SS.7.5;SS.7.6,conjunction,signed_days,2,"{""numerator"": 2, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.drkkarma,SS.7.7;SS.7.8;SS.7.9;SS.7.10;SS.7.11,drkkarma,aksa_arcmin,-20,"{""numerator"": -20, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.gnomon_demo,SS.7.15;SS.7.16;SS.7.17,gnomon_construction,staff_exposed_angula,96,"{""numerator"": 96, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.meeting_kind,SS.7.1,meeting_kind,source_kind,"""MEETING""","""MEETING""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.planet_diameters,SS.7.13;SS.7.14,planet_diameters,corrected_arcmin,2,"{""numerator"": 2, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.separation,SS.7.12,separation,separation_arcmin,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+7,F.yuddha,SS.7.18;SS.7.19;SS.7.24,yuddha_geometry,half_sum_arcmin,3,"{""numerator"": 3, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+8,F.rohini_cart,SS.8.13,rohini_cart_rule,source_numeric_predicate,true,true,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+8,F.star_catalogue,SS.8.2;SS.8.3;SS.8.4;SS.8.5;SS.8.6;SS.8.7;SS.8.8;SS.8.9;SS.8.10;SS.8.11;SS.8.12;SS.8.16;SS.8.17;SS.8.18;SS.8.19;SS.8.20;SS.8.21,star_catalogue,junction_stars.0.polar_longitude_deg,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+8,F.star_conjunction,SS.8.14;SS.8.15,star_conjunction,signed_days,-1,"{""numerator"": -1, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+8,F.star_dhruvaka,SS.8.1,star_dhruvaka,polar_longitude_deg,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+9,F.heliacal_days,SS.9.10;SS.9.11,heliacal,source_linear_days,"{""numerator"": 560, ""denominator"": 167}","{""numerator"": 560, ""denominator"": 167}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+9,F.heliacal_kalamsa,SS.9.4;SS.9.5;SS.9.6;SS.9.7;SS.9.8;SS.9.9;SS.10.1,heliacal,time_degrees,"{""numerator"": 167, ""denominator"": 9}","{""numerator"": 167, ""denominator"": 9}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+9,F.heliacal_rule,SS.9.1;SS.9.2;SS.9.3;SS.9.4,heliacal_class,event,"""SETTING""","""SETTING""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+9,F.kalamsa,SS.9.5;SS.9.11;SS.9.16,heliacal,threshold_time_degrees,17,17,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+9,F.ksetramsa,SS.9.16,ksetramsa,visibility_arc_degrees,12,"{""numerator"": 12, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+9,F.star_visibility,SS.9.12;SS.9.13;SS.9.14;SS.9.15;SS.9.17;SS.9.18,star_visibility_rule,threshold_class,"""AT""","""AT""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+10,F.crescent,SS.10.10;SS.10.11;SS.10.12;SS.10.13;SS.10.14;SS.10.15,crescent,internal_edge.kind,"""STRAIGHT_LINE""","""STRAIGHT_LINE""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+10,F.heliacal_kalamsa,SS.9.4;SS.9.5;SS.9.6;SS.9.7;SS.9.8;SS.9.9;SS.10.1,heliacal,time_degrees,"{""numerator"": 167, ""denominator"": 9}","{""numerator"": 167, ""denominator"": 9}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+10,F.horn,SS.10.6;SS.10.7;SS.10.8,horn,hypotenuse_squared_angula,144,"{""numerator"": 144, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+10,F.moon_bright,SS.10.9,moon_bright,portion_width_digits,6,"{""numerator"": 6, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+10,F.moon_rise_set,SS.10.1;SS.10.2;SS.10.3;SS.10.4;SS.10.5,moon_rise_set,event,"""MOONSET""","""MOONSET""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+11,F.gandanta,SS.11.21,gandanta,source_class,"""GANDANTA_FIRST_PADA""","""GANDANTA_FIRST_PADA""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+11,F.pata,SS.11.6;SS.11.7;SS.11.8;SS.11.9;SS.11.10;SS.11.11;SS.11.12;SS.11.13;SS.11.14;SS.11.15;SS.11.19,pata_linear,events.0.residual_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+11,F.third_vyatipata,SS.11.20,third_vyatipata,within_seventeenth_yoga,true,true,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+11,F.vyatipata,SS.11.1;SS.11.2;SS.11.6;SS.11.7;SS.11.8;SS.11.9;SS.11.10;SS.11.11;SS.11.12;SS.11.13;SS.11.14,pata_linear,events.0.residual_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.angular_motion,SS.1.25;SS.1.26;SS.12.75;SS.12.76;SS.12.77;SS.12.82;SS.12.83,angular_motion,motion_arcminutes_day,"{""numerator"": 311868014400, ""denominator"": 394479457}","{""numerator"": 311868014400, ""denominator"": 394479457}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.cities,SS.12.34;SS.12.35;SS.12.36;SS.12.37;SS.12.38;SS.12.39;SS.12.40;SS.12.41;SS.12.52;SS.12.70;SS.12.71,cities,city_events.LANKA,"""SUNRISE""","""SUNRISE""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.height,SS.12.84,orbit_height,height_yojana,80,"{""numerator"": 80, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.lords,SS.12.78;SS.12.79,lords,day_order_from_saturn.1,"""SUN""","""SUN""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.noon_shadow_dir,SS.12.69,noon_shadow_dir,source_direction,"""SOUTH""","""SOUTH""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.orbit,SS.12.81;SS.12.82;SS.12.85;SS.12.86;SS.12.87;SS.12.88;SS.12.89;SS.12.90,orbit_length,source_orbit_yojana,324000,"{""numerator"": 324000, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.overhead_sun,SS.12.59;SS.12.60;SS.12.63;SS.12.65,overhead_sun,polar_circle_distance_yojana,990,"{""numerator"": 990, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.pitr_day,SS.12.74;SS.14.14,pitr_day,synodic_month_mean_civil_days,"{""numerator"": 394479457, ""denominator"": 13358334}","{""numerator"": 394479457, ""denominator"": 13358334}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.polar_day,SS.12.45;SS.12.46;SS.12.47;SS.12.48;SS.12.49;SS.12.50;SS.12.51;SS.12.55;SS.12.56;SS.12.57;SS.12.58;SS.12.61;SS.12.62;SS.12.64;SS.12.66;SS.12.67,polar_day,day_prana,21600,21600,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.pole,SS.12.42;SS.12.43;SS.12.44;SS.12.72;SS.12.73,pole,north_pole_altitude_deg,-20,"{""numerator"": -20, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.star_orbit,SS.12.80;SS.12.89,star_orbit,printed_star_orbit_yojana,259890000,259890000,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+12,F.tropics,SS.12.68,tropics,distance_from_equator_yojana,360,"{""numerator"": 360, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+13,F.armillary,SS.13.3;SS.13.4;SS.13.5;SS.13.6;SS.13.7;SS.13.8;SS.13.9;SS.13.10;SS.13.11;SS.13.12;SS.13.13;SS.13.14;SS.13.15,armillary_assembly,drive.westward_rotation_deg,270,"{""numerator"": 270, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+13,F.clocks,SS.13.16;SS.13.17;SS.13.19;SS.13.20;SS.13.21;SS.13.22;SS.13.23;SS.13.24,clock_instrument_model,elapsed_prana,21600,"{""numerator"": 21600, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.ayana_season,SS.14.7;SS.14.8;SS.14.9;SS.14.10,ayana_season,ayana,"""UTTARAYANA""","""UTTARAYANA""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.jupiter_year,SS.14.17,jupiter_heliacal_year,year_name,"""KARTTIKA""","""KARTTIKA""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.measures,SS.14.1;SS.14.2;SS.14.3;SS.14.18;SS.14.19;SS.14.20,measures,mean_civil_days.SIDEREAL_DAY,"{""numerator"": 394479457, ""denominator"": 395559457}","{""numerator"": 394479457, ""denominator"": 395559457}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.month_names,SS.14.15;SS.14.16,month_names,month_name,"""KARTTIKA""","""KARTTIKA""",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.panchanga,SS.2.64;SS.2.65;SS.2.66;SS.2.67;SS.2.68;SS.2.69;SS.14.12;SS.14.13,panchanga_angles,tithi_index_zero_based,1,1,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.pitr_day,SS.12.74;SS.14.14,pitr_day,synodic_month_mean_civil_days,"{""numerator"": 394479457, ""denominator"": 13358334}","{""numerator"": 394479457, ""denominator"": 13358334}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.pitr_paksa,SS.14.6,pitr_paksa,in_remaining_virgo_arc,true,true,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.punyakala,SS.14.11,punyakala,before_ingress_nadi,15,"{""numerator"": 15, ""denominator"": 1}",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.sadasiti,SS.14.4;SS.14.5,sadasiti,four_named_boundary_degrees,"[266, 352, 78, 164]","[266, 352, 78, 164]",PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED
+14,F.yugas,SS.1.15;SS.1.16;SS.1.17;SS.1.18;SS.1.19;SS.1.20;SS.1.21;SS.1.22;SS.1.40;SS.14.21,yuga_structure,kalpa_years,4320000000,4320000000,PASS,SOURCE_DEFINED_DECLARED_INPUT_FIXTURE,NOT_CERTIFIED

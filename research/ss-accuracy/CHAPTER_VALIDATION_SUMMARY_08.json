@@ -1,0 +1,11 @@
+{
+  "profile": "SS_SOURCE_RULES_V8",
+  "chapters": 14,
+  "unique_formula_groups": 125,
+  "chapter_group_fixture_passes": 132,
+  "chapter_group_fixture_failures": 0,
+  "operations": 145,
+  "astronomical_observation_certified": 0,
+  "critical_text_certified": 0,
+  "qualification": "One explicit expected result per formula group per linked chapter, not exhaustive domain correctness or independent astronomical observations."
+}

@@ -4,7 +4,7 @@ from dataclasses import is_dataclass, asdict
 import math
 import numpy as np
 from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, context_rules
-from . import ss_only, ss_v5, ss_v6, ss_v7
+from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8
 from ss_recovered.api import UNVE
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -42,7 +42,9 @@ def run_accuracy_request(req):
     if not isinstance(profile,str) or not isinstance(op,str) or not isinstance(args,dict):
         raise ValueError('profile, operation and argument object required')
     _finite_inputs(args)
-    if profile==ss_v7.PROFILE and op in ss_v7.OPERATORS:
+    if profile==ss_v8.PROFILE and op in ss_v8.OPERATORS:
+        ret=ss_v8.OPERATORS[op](**args)
+    elif profile==ss_v7.PROFILE and op in ss_v7.OPERATORS:
         ret=ss_v7.OPERATORS[op](**args)
     elif profile==ss_v6.PROFILE and op in ss_v6.OPERATORS:
         ret=ss_v6.OPERATORS[op](**args)

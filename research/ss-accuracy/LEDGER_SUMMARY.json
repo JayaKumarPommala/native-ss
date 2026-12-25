@@ -33,8 +33,8 @@
   "source_v2_operations": 36,
   "source_v2_previously_unbound_groups": 35,
   "formula_scope": {
-    "EXACT_DECLARED_ARITHMETIC": 58,
-    "PARTIAL_EXECUTABLE_BINDING": 67
+    "EXACT_DECLARED_ARITHMETIC": 72,
+    "PARTIAL_EXECUTABLE_BINDING": 53
   },
   "verses_without_formula_link": 67,
   "fully_certified_chapters": 0,
@@ -50,5 +50,11 @@
     "NONALGORITHMIC_CONTEXT": 41,
     "CONTEXT_LINK_ONLY": 19,
     "SOURCE_RULE_OR_STRUCTURAL_LINK": 7
-  }
+  },
+  "source_v4_profile": "SS_SOURCE_RULES_V4",
+  "source_v4_operations": 108,
+  "source_v4_formula_groups_bound": 125,
+  "source_v4_new_exact_declared_groups": 14,
+  "source_v4_previous_partial_groups_reviewed": 67,
+  "source_v4_authentication_complete": 0
 }

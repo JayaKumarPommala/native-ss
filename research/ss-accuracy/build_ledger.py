@@ -227,3 +227,5 @@ print(json.dumps(manifest,indent=2,ensure_ascii=False))
 # Apply the additive Accuracy-03 evidence (leaves the archived verse records unchanged).
 import runpy
 runpy.run_path(str(ROOT/'accuracy03_update_ledger.py'),run_name='__main__')
+
+runpy.run_path(str(ROOT/'accuracy04_update_ledger.py'),run_name='__main__')

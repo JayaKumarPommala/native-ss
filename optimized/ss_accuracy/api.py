@@ -6,6 +6,7 @@ from importlib import import_module
 import math
 import numpy as np
 from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, context_rules
+from . import ss_only
 from ss_recovered.api import ICRE, UNVE, _icre
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -71,7 +72,9 @@ def run_accuracy_request(req):
     if not isinstance(profile,str) or not isinstance(op,str) or not isinstance(args,dict):
         raise ValueError('profile, operation and argument object required')
     _finite_inputs(args)
-    if profile==EXACT_PROFILE and op in exact.OPERATORS:
+    if profile==ss_only.PROFILE and op in ss_only.OPERATORS:
+        ret=ss_only.OPERATORS[op](**args)
+    elif profile==EXACT_PROFILE and op in exact.OPERATORS:
         ret=exact.OPERATORS[op](**args)
     elif profile==source_rules.PROFILE and op in source_rules.OPERATORS:
         ret=source_rules.OPERATORS[op](**args)

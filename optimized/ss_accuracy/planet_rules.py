@@ -8,7 +8,6 @@ from decimal import Decimal,localcontext
 from fractions import Fraction as Q
 from . import exact as e
 from .epoch_rules import phase_state, BODIES, INNER, PLANETS
-from ss_recovered.icre_astro.ss_ch2_verse_motion import verse_true_daily_motion
 
 MP={'SUN':(14,Q(41,3)),'MOON':(32,Q(95,3)),'MARS':(75,72),'MERCURY':(30,28),
     'JUPITER':(33,32),'VENUS':(12,11),'SATURN':(49,48)}
@@ -86,7 +85,7 @@ def declination(longitude_deg,ayanamsa_deg,latitude_arcmin,witness):
             'verse_ids':['SS.2.28','SS.2.58'],
             'qualification':'Signed addition of vikṣepa is the source approximation, not a full 3D rotation.'}
 
-def planet_trace(value,axis,body,witness,*,motion_radius):
+def planet_trace(value,axis,body,witness,*,motion_radius,_legacy_diagnostic=True):
     if body not in BODIES:raise ValueError('seven source bodies only; nodes are phase_state outputs')
     if motion_radius not in ('TRIJYA','COSINE_FINAL_SIGHRA'):raise ValueError('explicit II.50–51 radius branch required')
     phase=phase_state(value,axis)['grahas'][body]
@@ -121,7 +120,9 @@ def planet_trace(value,axis,body,witness,*,motion_radius):
     if h is not None:
         kwargs.update(sighrocca_motion_arcmin_day=float(vref),final_sighra_hypotenuse=float(h),
                       effective_second_radius=float(radius) if motion_radius=='COSINE_FINAL_SIGHRA' else None)
-    motion=verse_true_daily_motion(**kwargs)
+    if _legacy_diagnostic:
+        from ss_recovered.icre_astro.ss_ch2_verse_motion import verse_true_daily_motion
+        motion=verse_true_daily_motion(**kwargs)
     # Independent rational replay of the same declared radius choice.
     delta=Q(table[i+1]-table[i],225)*(v-va)*m2['epicycle_deg']/360
     manda_v=v+(delta if 90<=an<270 else -delta)
@@ -134,7 +135,7 @@ def planet_trace(value,axis,body,witness,*,motion_radius):
             'latitude_direction':'NORTH' if beta>0 else 'SOUTH' if beta<0 else 'ZERO',
             'motion_radius':motion_radius,'motion_radius_jya':None if h is None else radius,
             'traditional_motion_arcmin_day':true_v,'traditional_manda_motion_arcmin_day':manda_v,
-            'icre_literal_motion_float64':motion,'motion_direction':'DIRECT' if true_v>0 else 'RETROGRADE' if true_v<0 else 'STATIONARY',
+            **({'icre_literal_motion_float64':motion} if _legacy_diagnostic else {}),'motion_direction':'DIRECT' if true_v>0 else 'RETROGRADE' if true_v<0 else 'STATIONARY',
             'commutation_threshold_deg':threshold,'threshold_retrograde':retro,
             'verse_ids':['SS.2.29–45','SS.2.47–58'],
             'qualification':'Explicit pure-tabular reconstruction; sqrt approximated to 60 digits; traditional bhukti and literal commutation separate from numerical derivative and observation.'}

@@ -4,7 +4,13 @@ An isolated copy of the existing V4 engine and its latest shared birth-trajector
 
 ## Current phase: precision and accuracy
 
-[SS-ACCURACY-03: Master ledger of all 14 chapters](research/ss-accuracy/ACCURACY03_REPORT.md) includes all 500 Sanskrit verses in IAST and generated Devanagari, all 125 recovered formula groups, rule bindings, source reading differences, and numerical validation evidence. No chapter is certified complete; the baseline and previous benchmark evidence remain unchanged. Run `bash run_accuracy_checks.sh` for correctness without performance benchmarking.
+[SS-ACCURACY-04: SS-only source profile](research/ss-accuracy/ACCURACY04_REPORT.md) is the active precision path. The master ledger keeps all 14 chapters, 500 Sanskrit verses, and 125 formula groups; 72 exact declared arithmetic groups and 53 partial. No chapter is fully certified. Use `SS_SOURCE_RULES_V4` for source-only operations; archival recovered profiles remain reproducible but are not used by the new path. Run `bash run_ss_only_checks.sh` for correctness without ICRE comparisons or benchmark evidence changes. See the [SS-only binding audit](research/ss-accuracy/SS_ONLY_BINDING_AUDIT_04.csv).
+
+```json
+{"mode":"source_accuracy","profile":"SS_SOURCE_RULES_V4","operation":"planet_state","arguments":{"elapsed_days":1811945,"body":"MERCURY","witness":"RANGANATHA_RECURRENCE","motion_radius":"TRIJYA"}}
+```
+
+Historical [Accuracy-03 source report](research/ss-accuracy/ACCURACY03_REPORT.md) is retained unchanged.
 
 ## Layout
 

@@ -491,5 +491,30 @@
     "critical_certified": 0,
     "observational_certified": 0,
     "qualification": "Declared-input fixtures with explicit expected results plus retained source-rule assertions. Not exhaustive input-domain proof, independent observation, or critical textual authentication."
+  },
+  "source_v10_text": {
+    "reviewed": 76,
+    "resolved": 2,
+    "open": 74,
+    "decisions": {
+      "ALL_SITES_ATTESTED_MIXED_EDITION": 27,
+      "GRETIL_CORROBORATED_ALL_SITES": 2,
+      "OPEN_INCOMPLETE_EVIDENCE": 15,
+      "COMPETING_READINGS_ATTESTED": 29,
+      "COMPETING_READINGS_INCOMPLETE": 3
+    },
+    "sites": 153,
+    "newly_attested_sites": 6,
+    "all_sites_attested": 58,
+    "critical_certified": 0,
+    "extract_sha256": {
+      "ss06/ranganatha_print.txt": "b5d7154904345de9ee980d0767ada3d7c70cc3023d3dc6e294d2d97d17e47677",
+      "ss07/hall_print.txt": "cdd7e01e4e75504b11479a36a9c7ce9cd7aff75f90253147bae079360516eb9e",
+      "ss07/kamalakara_print.txt": "e546bc0cd48dc143fe469e670a3c228256ba1ad3ebcd4b169676377923134418",
+      "ss08/shukla_ocr.txt": "04f813ec511d8a8c62862eaec422b884278698c494ab9186eb14395fdd822866",
+      "ss09/kap_ocr.txt": "03ab040efa8a22127f72936fd83cee4f5c8f72b7ef67302096bcf718945e66c1",
+      "ss06/ebharati.txt": "93d53e380e76e0eb392a4e1fcf32f8234f93c5d3a15c44c4c9eacdee70604fe2",
+      "native_ss_gretil_retrieved.txt": "0f1c376ecc025d6296f7470c003560669b200ed25979441ba7328e5999c8a175"
+    }
   }
 }

@@ -2,7 +2,13 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
-## SS-ACCURACY-09
+## SS-ACCURACY-10
+
+The V9 engine passed the 14 new chapter boundary tests and the existing registered fixtures. All 76 outstanding verses were reviewed at 153 variant sites. SS I.33 and V.10 have new edition-level decisions. Of 500 records, 426 now have normalized agreement or an edition decision. The remaining 74 include 56 with competing or mixed readings and 18 with incomplete evidence. Critical authentication and independent observational certification remain open.
+
+[Report](research/ss-accuracy/ACCURACY10_REPORT.md) · [Variant evidence](research/ss-accuracy/LOCUS_EVIDENCE_10.csv) · [Pending readings](research/ss-accuracy/TEXT_REVIEW_QUEUE_10.csv) · [Validation log](research/ss-accuracy/VALIDATION_10.log)
+
+## SS-ACCURACY-09 (historical)
 
 - All 14 chapters, 500 Sanskrit verse records, 125 formula groups, 40 atomic rules and 171 parameters.
 - All 145 active API operations tested; 162 explicit operator fixture assertions, 170/170 chapter-group-operation links and 40/40 atomic source-rule routes passed.

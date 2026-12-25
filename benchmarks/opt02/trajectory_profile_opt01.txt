@@ -1,0 +1,85 @@
+2219 witnesses, 5.56808s under profiler Counter({'DBM_calls': 15050, 'DBM_negative_cycle': 11809, 'cells': 2037, 'order_and_ages': 2037, 'pre': 420, 'nominal_years': 182, 'monotonic_roots': 47, 'BK_vj': 28, 'B_time_points': 7, 'K_month': 1, 'H_noon': 1, 'max_angular_nano_deg': 1})
+         3735873 function calls (3735863 primitive calls) in 5.568 seconds
+
+   Ordered by: cumulative time
+   List reduced from 164 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.220    0.220    5.568    5.568 constraint_rerun.py:37(find)
+     2219    0.021    0.000    3.245    0.001 native_model.py:283(state)
+    11096    0.018    0.000    3.126    0.000 native_model.py:111(pl)
+    11096    0.141    0.000    3.107    0.000 native_model.py:105(_planet)
+    22192    0.288    0.000    1.626    0.000 native_model.py:94(scor)
+    30961    0.160    0.000    1.406    0.000 native_model.py:92(mcor)
+    53153    0.518    0.000    1.283    0.000 native_model.py:83(inv)
+    75346    0.493    0.000    1.155    0.000 native_model.py:80(sine)
+     2220    0.013    0.000    0.714    0.000 native_model.py:279(lunar_state)
+     3968    0.123    0.000    0.652    0.000 variable_phase.py:9(loc)
+     2219    0.002    0.000    0.647    0.000 native_model.py:132(graha)
+     8769    0.025    0.000    0.630    0.000 native_model.py:99(lum)
+        1    0.000    0.000    0.490    0.490 chronology.py:94(a_cells)
+    41281    0.349    0.000    0.426    0.000 phase_model.py:19(mean)
+   128499    0.157    0.000    0.381    0.000 _function_base_impl.py:1527(interp)
+       24    0.014    0.001    0.372    0.015 chronology.py:79(daylight)
+    79983    0.061    0.000    0.356    0.000 fromnumeric.py:2477(any)
+    80662    0.243    0.000    0.350    0.000 native_model.py:46(wrap)
+     1680    0.009    0.000    0.338    0.000 chronology.py:83(resid)
+    61253    0.067    0.000    0.324    0.000 fromnumeric.py:2241(clip)
+    82202    0.110    0.000    0.306    0.000 fromnumeric.py:89(_wrapreduction_any_all)
+    61301    0.040    0.000    0.258    0.000 fromnumeric.py:51(_wrapfunc)
+   199581    0.237    0.000    0.237    0.000 native_model.py:45(mod)
+     7964    0.058    0.000    0.233    0.000 native_model.py:186(theta)
+   322243    0.207    0.000    0.207    0.000 {built-in method builtins.abs}
+    61251    0.032    0.000    0.204    0.000 {method 'clip' of 'numpy.ndarray' objects}
+    19865    0.148    0.000    0.184    0.000 phase_model.py:22(ap)
+    82203    0.179    0.000    0.179    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    61253    0.173    0.000    0.173    0.000 _methods.py:98(_clip)
+     2219    0.081    0.000    0.161    0.000 dbm.py:21(witness)
+    17269    0.125    0.000    0.153    0.000 dbm.py:18(close)
+    12095    0.130    0.000    0.151    0.000 phase_model.py:27(ayana)
+    15050    0.014    0.000    0.145    0.000 chronology.py:29(close)
+    38279    0.110    0.000    0.135    0.000 native_model.py:47(inside)
+   128499    0.121    0.000    0.121    0.000 {built-in method numpy._core._multiarray_umath.interp}
+
+
+         3735873 function calls (3735863 primitive calls) in 5.568 seconds
+
+   Ordered by: internal time
+   List reduced from 164 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    53153    0.518    0.000    1.283    0.000 native_model.py:83(inv)
+    75346    0.493    0.000    1.155    0.000 native_model.py:80(sine)
+    41281    0.349    0.000    0.426    0.000 phase_model.py:19(mean)
+    22192    0.288    0.000    1.626    0.000 native_model.py:94(scor)
+    80662    0.243    0.000    0.350    0.000 native_model.py:46(wrap)
+   199581    0.237    0.000    0.237    0.000 native_model.py:45(mod)
+        1    0.220    0.220    5.568    5.568 constraint_rerun.py:37(find)
+   322243    0.207    0.000    0.207    0.000 {built-in method builtins.abs}
+    82203    0.179    0.000    0.179    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    61253    0.173    0.000    0.173    0.000 _methods.py:98(_clip)
+    30961    0.160    0.000    1.406    0.000 native_model.py:92(mcor)
+   128499    0.157    0.000    0.381    0.000 _function_base_impl.py:1527(interp)
+    19865    0.148    0.000    0.184    0.000 phase_model.py:22(ap)
+    11096    0.141    0.000    3.107    0.000 native_model.py:105(_planet)
+    12095    0.130    0.000    0.151    0.000 phase_model.py:27(ayana)
+    17269    0.125    0.000    0.153    0.000 dbm.py:18(close)
+     3968    0.123    0.000    0.652    0.000 variable_phase.py:9(loc)
+   128499    0.121    0.000    0.121    0.000 {built-in method numpy._core._multiarray_umath.interp}
+   539136    0.111    0.000    0.111    0.000 {built-in method numpy.asarray}
+    38279    0.110    0.000    0.135    0.000 native_model.py:47(inside)
+    82202    0.110    0.000    0.306    0.000 fromnumeric.py:89(_wrapreduction_any_all)
+     2219    0.081    0.000    0.161    0.000 dbm.py:21(witness)
+    61253    0.067    0.000    0.324    0.000 fromnumeric.py:2241(clip)
+    79983    0.061    0.000    0.356    0.000 fromnumeric.py:2477(any)
+    72576    0.058    0.000    0.060    0.000 dbm.py:14(add)
+     7964    0.058    0.000    0.233    0.000 native_model.py:186(theta)
+   128499    0.056    0.000    0.073    0.000 _type_check_impl.py:270(iscomplexobj)
+     4130    0.054    0.000    0.076    0.000 variable_phase.py:6(radec)
+    66570    0.049    0.000    0.049    0.000 {method 'tolist' of 'numpy.ndarray' objects}
+    61301    0.040    0.000    0.258    0.000 fromnumeric.py:51(_wrapfunc)
+    17269    0.039    0.000    0.039    0.000 _index_tricks_impl.py:813(fill_diagonal)
+    33667    0.038    0.000    0.038    0.000 {built-in method numpy.array}
+    17269    0.037    0.000    0.118    0.000 dbm.py:11(__init__)
+    12292    0.036    0.000    0.053    0.000 vj.py:9(phases)
+    61251    0.032    0.000    0.204    0.000 {method 'clip' of 'numpy.ndarray' objects}

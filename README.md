@@ -1,6 +1,6 @@
-# Native Sūrya Siddhānta engine optimization — iteration OPT-01
+# Native Sūrya Siddhānta engine optimization — iteration OPT-02
 
-An isolated copy of the existing V4 engine and its latest shared birth-trajectory solver, not a replacement astronomical theory. Work began 2026-12-25.
+An isolated copy of the existing V4 engine and its latest shared birth-trajectory solver, not a replacement astronomical theory. Work began 2026-12-25. OPT-02 batches deterministic planetary witness charts and daylight roots without altering constraints or astronomical constants.
 
 ## Layout
 
@@ -9,7 +9,9 @@ An isolated copy of the existing V4 engine and its latest shared birth-trajector
 - `tests/`: numerical, inverse and common-trajectory regression harness; hard parity gate.
 - `benchmarks/`: raw timings, profiler output, comparison JSON and validation log.
 - `data/`: unchanged archived phase seeds for the existing full bounded research rerun.
-- `ENGINE_OPTIMIZATION_REPORT.md`: measured findings, limitations, next work.
+- `ENGINE_OPTIMIZATION_REPORT.md`: archived OPT-01 results and provenance.
+- `OPT02_ENGINE_OPTIMIZATION_REPORT.md`: current end-to-end results, bottleneck profile, numerical validation and limitations.
+- `benchmarks/opt02/`: raw OPT-02 timing, profiling and parity evidence.
 
 ## Run
 
@@ -20,7 +22,7 @@ python -m pip install -r requirements.txt
 bash run_checks.sh
 ```
 
-The regression suite builds the DBM from source, runs both kernels, compares output hashes, and benchmarks both. A timing is not a correctness gate. Test and benchmark outputs are regenerated in `benchmarks/`. On machines without bash, run the commands individually.
+The regression suite builds the DBM from source, runs both kernels, compares output hashes (including batched state and daylight-cell tests), and benchmarks both. A timing is not a correctness gate. Test and benchmark outputs are regenerated in `benchmarks/opt02/`; the OPT-01 evidence at the root of `benchmarks/` remains archived. On machines without bash, run the commands individually.
 
 Existing inverse API and JSON format:
 
@@ -33,6 +35,21 @@ Full original bounded epoch-free trajectory search (writes its own files in the 
 
 ```sh
 bash run_full_trajectory.sh optimized
+```
+
+The full-engine benchmark stages all three versions in temporary directories, runs
+the original six-worker bounded trajectory search from a fresh process, compares
+the complete JSON and decompressed JSONL hashes, and reports rotating-order medians.
+Run from a Git checkout containing the pinned OPT-01 commit:
+
+```sh
+python benchmarks/full_engine.py --repeat 3 --output benchmarks/opt02/full_engine.json
+```
+
+For a focused worker profile:
+
+```sh
+python benchmarks/profile_trajectory.py --output benchmarks/opt02/trajectory_profile_opt02.txt
 ```
 
 This runs the existing sampling procedure, not an exhaustive enumeration of the complete Mahāyuga. The full V3 seed-scan entry point in family_vector.py additionally expects its original external V3 Parquet/event directory; that archive is not included here.

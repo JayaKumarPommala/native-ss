@@ -1,12 +1,18 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+# Keep OPT-01 measurements at benchmarks/ intact by default.
+out="${1:-benchmarks/opt02}"
+mkdir -p "$out"
 sh baseline/build_dbm.sh
 sh optimized/build_dbm.sh
-python tests/regression.py baseline --output benchmarks/reference.json
-python tests/regression.py optimized --output benchmarks/optimized.json
-python tests/trajectory_regression.py baseline --output benchmarks/trajectory_baseline.json
-python tests/trajectory_regression.py optimized --output benchmarks/trajectory_optimized.json
-python tests/compare.py
-python benchmarks/benchmark.py baseline --output benchmarks/timing_baseline.json
-python benchmarks/benchmark.py optimized --output benchmarks/timing_optimized.json
+python tests/regression.py baseline --output "$out/reference.json"
+python tests/regression.py optimized --output "$out/optimized.json"
+python tests/trajectory_regression.py baseline --output "$out/trajectory_baseline.json"
+python tests/trajectory_regression.py optimized --output "$out/trajectory_optimized.json"
+python tests/batched_regression.py baseline --output "$out/batched_baseline.json"
+python tests/batched_regression.py optimized --output "$out/batched_optimized.json"
+python tests/compare.py --benchmark-dir "$out"
+python benchmarks/benchmark.py baseline --output "$out/timing_baseline.json"
+python benchmarks/benchmark.py optimized --output "$out/timing_optimized.json"
+python benchmarks/inverse_cli.py --output "$out/inverse_cli.json"

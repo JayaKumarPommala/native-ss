@@ -90,6 +90,41 @@ def find(task):
  if not pre:return ct,out
  alo=min(q.bounds(0,5)[0] for _,_,q,*_ in pre);ahi=max(q.bounds(0,5)[1] for _,_,q,*_ in pre)
  A=a_cells(m,alo,ahi,{r[0] for r in pre},ct)
+ # OPT-02: batch only deterministic SS chart calculations. Preserve exact five-
+ # time bit patterns, the original witness order, and per-witness VJ/DBM gates.
+ # Bound the working set per task; no cross-seed/global or approximate cache.
+ pending=[]
+ def flush_witnesses():
+  nonlocal limb_resid
+  if not pending:return
+  unique={};times=[];indices=[]
+  for x,*_ in pending:
+   ts=x[1:6];key=ts.tobytes()
+   j=unique.get(key)
+   if j is None:
+    j=len(times);unique[key]=j;times.append(ts)
+   indices.append(j)
+  batch=np.stack(times)
+  ss_batch=m.state(batch);venus=m.graha(batch,'Venus')
+  for (x,tier,a_bounds,typ,p,mode,sv),j in zip(pending,indices):
+   ts=x[1:6];v=ts-x[6];ss={name:values[j] for name,values in ss_batch.items()}
+   vs=V.lon(v,V.S);vm=V.lon(v,V.M);ve=mod(vm-vs)
+   # independent forward validation, exact angles and birth order.
+   if not (np.all(np.diff(ts)>0) and inside(ss['moon'][0],226+2/3,240) and inside(ss['phase'][1],60,72) and inside(ss['lagna'][1],180,210) and inside(ss['moon'][2],40,53+1/3) and inside(ss['phase'][2],264,276) and inside(ss['yoga'][2],173+1/3,186+2/3) and inside(ss['lagna'][2],30,60) and inside(ss['moon'][3],120,133+1/3) and inside(ss['Jupiter'][3],120,150) and inside(ss['moon'][4],133+1/3,160) and inside(ve[1],60,72) and inside(ve[2],264,276) and inside(vm[2],40,53+1/3) and inside(vm[0],226+2/3,240) and inside(vm[3],120,133+1/3) and inside(vm[4],133+1/3,160)):ct['validation_failed']+=1;continue
+   bd=int(np.floor(ts[1]));gap=-1-bd
+   if gap%7:raise AssertionError('weekday mismatch')
+   if limb_resid is None:
+    limb_resid=float(m.hclock(k,'limb'))
+    if abs(limb_resid)>ROOT_DEG_TOL:raise AssertionError('root mismatch')
+   # state(ts) already computed these seven independent grahas. Reuse the
+   # exact same arrays, rather than calculating each epicycle twice.
+   planets={g:ss[{'Sun':'sun','Moon':'moon','Rahu':'node'}.get(g,g)]
+            for g in ('Sun','Moon','Mercury','Mars','Jupiter','Saturn','Rahu')}
+   planets['Venus']=venus[j]
+   planets['Ketu']=mod(ss['node']+180)
+   r=dict(source=source,seed=[s,sg,d],weekday=m.weekday(),epsilon=eps,mode=mode,tier=tier,month=typ,paksha=p,svati=sv and bool(inside(vm[1],186+2/3,200)),gap_sunrises=gap,midnight_delta_min=(k-mid)*1440,limb_resid_deg=limb_resid,relative=(ts-ts[0]).tolist(),local=ts.tolist(),A_bounds_relative=[u-ts[0] for u in a_bounds],arrival_ages=((x[7]-ts[[0,3,4]])/366).tolist(),VJ_origin=float(x[6]),SS={kk:np.asarray(vv).tolist() for kk,vv in ss.items()},VJ=dict(Sun=vs.tolist(),Moon=vm.tolist(),elong=ve.tolist()),grahas={g:np.asarray(planets[g]).tolist() for g in ('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Rahu','Ketu')})
+   out.append(r);ct[tier]+=1
+  pending.clear()
  for typ,p,q0,mode,bi,ki,sv in pre:
   v0,v1,*_=q0.bounds(6,5)
   for a0,a1 in V.arwins(v0,v1,typ):
@@ -103,22 +138,9 @@ def find(task):
     for tier,z in qs:
      x=z.witness()
      if x is None:continue
-     ts=x[1:6];v=ts-x[6];ss=m.state(ts);vs=V.lon(v,V.S);vm=V.lon(v,V.M);ve=mod(vm-vs)
-     # independent forward validation, exact angles and birth order.
-     if not (np.all(np.diff(ts)>0) and inside(ss['moon'][0],226+2/3,240) and inside(ss['phase'][1],60,72) and inside(ss['lagna'][1],180,210) and inside(ss['moon'][2],40,53+1/3) and inside(ss['phase'][2],264,276) and inside(ss['yoga'][2],173+1/3,186+2/3) and inside(ss['lagna'][2],30,60) and inside(ss['moon'][3],120,133+1/3) and inside(ss['Jupiter'][3],120,150) and inside(ss['moon'][4],133+1/3,160) and inside(ve[1],60,72) and inside(ve[2],264,276) and inside(vm[2],40,53+1/3) and inside(vm[0],226+2/3,240) and inside(vm[3],120,133+1/3) and inside(vm[4],133+1/3,160)):ct['validation_failed']+=1;continue
-     bd=int(np.floor(ts[1]));gap=-1-bd
-     if gap%7:raise AssertionError('weekday mismatch')
-     if limb_resid is None:
-      limb_resid=float(m.hclock(k,'limb'))
-      if abs(limb_resid)>ROOT_DEG_TOL:raise AssertionError('root mismatch')
-     # state(ts) already computed these seven independent grahas. Reuse the
-     # exact same arrays, rather than calculating each epicycle twice.
-     planets={g:ss[{'Sun':'sun','Moon':'moon','Rahu':'node'}.get(g,g)]
-              for g in ('Sun','Moon','Mercury','Mars','Jupiter','Saturn','Rahu')}
-     planets['Venus']=m.graha(ts,'Venus')
-     planets['Ketu']=mod(ss['node']+180)
-     r=dict(source=source,seed=[s,sg,d],weekday=m.weekday(),epsilon=eps,mode=mode,tier=tier,month=typ,paksha=p,svati=sv and bool(inside(vm[1],186+2/3,200)),gap_sunrises=gap,midnight_delta_min=(k-mid)*1440,limb_resid_deg=limb_resid,relative=(ts-ts[0]).tolist(),local=ts.tolist(),A_bounds_relative=[u-ts[0] for u in z.bounds(0,5)[:2]],arrival_ages=((x[7]-ts[[0,3,4]])/366).tolist(),VJ_origin=float(x[6]),SS={kk:np.asarray(vv).tolist() for kk,vv in ss.items()},VJ=dict(Sun=vs.tolist(),Moon=vm.tolist(),elong=ve.tolist()),grahas={g:np.asarray(planets[g]).tolist() for g in ('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Rahu','Ketu')})
-     out.append(r);ct[tier]+=1
+     pending.append((x,tier,z.bounds(0,5)[:2],typ,p,mode,sv))
+     if len(pending)>=128:flush_witnesses()
+ flush_witnesses()
  # avoid repeated time samples obscuring distinctly feasible branches.
  return ct,out
 def main():

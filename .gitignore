@@ -5,3 +5,9 @@ __pycache__/
 baseline/angular_seeds_table.npy
 optimized/angular_seeds_table.npy
 optimized/inverse_result.json
+baseline/*.log
+optimized/*.log
+baseline/constraint_rerun_results.json
+optimized/constraint_rerun_results.json
+baseline/constraint_rerun_witnesses.jsonl.gz
+optimized/constraint_rerun_witnesses.jsonl.gz

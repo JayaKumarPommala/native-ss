@@ -1,0 +1,85 @@
+2219 witnesses, 1.18013s under profiler Counter({'DBM_calls': 15050, 'DBM_negative_cycle': 11809, 'cells': 2037, 'order_and_ages': 2037, 'pre': 420, 'nominal_years': 182, 'monotonic_roots': 47, 'BK_vj': 28, 'B_time_points': 7, 'K_month': 1, 'H_noon': 1, 'max_angular_nano_deg': 1})
+         1057453 function calls (1057443 primitive calls) in 1.180 seconds
+
+   Ordered by: cumulative time
+   List reduced from 176 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.033    0.033    1.180    1.180 constraint_rerun.py:37(find)
+       18    0.164    0.009    0.443    0.025 constraint_rerun.py:97(flush_witnesses)
+     2619    0.004    0.000    0.141    0.000 native_model.py:99(lum)
+        1    0.000    0.000    0.127    0.127 chronology.py:94(a_cells)
+    38279    0.102    0.000    0.125    0.000 native_model.py:47(inside)
+     2219    0.060    0.000    0.123    0.000 dbm.py:21(witness)
+    17269    0.097    0.000    0.120    0.000 dbm.py:18(close)
+    15050    0.012    0.000    0.115    0.000 chronology.py:29(close)
+     1624    0.009    0.000    0.102    0.000 vj.py:24(arwins)
+     2801    0.006    0.000    0.102    0.000 native_model.py:92(mcor)
+      969    0.001    0.000    0.101    0.000 native_model.py:252(ph)
+       66    0.001    0.000    0.100    0.002 phase_model.py:54(phase_event)
+    17269    0.025    0.000    0.082    0.000 dbm.py:11(__init__)
+    14602    0.010    0.000    0.079    0.000 dbm.py:13(copy)
+     2037    0.002    0.000    0.073    0.000 {method 'extend' of 'list' objects}
+     2219    0.002    0.000    0.071    0.000 constraint_rerun.py:137(<genexpr>)
+     2219    0.018    0.000    0.069    0.000 chronology.py:124(nominal)
+    35392    0.019    0.000    0.068    0.000 dbm.py:17(interval)
+     2983    0.025    0.000    0.067    0.000 native_model.py:83(inv)
+    72576    0.049    0.000    0.050    0.000 dbm.py:14(add)
+    12292    0.033    0.000    0.049    0.000 vj.py:9(phases)
+       26    0.000    0.000    0.043    0.002 phase_model.py:30(month_at)
+     3166    0.015    0.000    0.043    0.000 native_model.py:80(sine)
+     9861    0.015    0.000    0.043    0.000 fromnumeric.py:89(_wrapreduction_any_all)
+       18    0.000    0.000    0.039    0.002 native_model.py:283(state)
+     7642    0.006    0.000    0.036    0.000 fromnumeric.py:2477(any)
+   156701    0.036    0.000    0.036    0.000 {built-in method numpy.asarray}
+    66570    0.036    0.000    0.036    0.000 {method 'tolist' of 'numpy.ndarray' objects}
+       91    0.000    0.000    0.035    0.000 native_model.py:111(pl)
+      157    0.006    0.000    0.034    0.000 variable_phase.py:9(loc)
+       91    0.001    0.000    0.034    0.000 native_model.py:105(_planet)
+    46536    0.015    0.000    0.033    0.000 vj.py:4(intersect)
+    19758    0.030    0.000    0.030    0.000 native_model.py:45(mod)
+    17269    0.028    0.000    0.028    0.000 _index_tricks_impl.py:813(fill_diagonal)
+       25    0.001    0.000    0.028    0.001 chronology.py:65(mono_band)
+
+
+         1057453 function calls (1057443 primitive calls) in 1.180 seconds
+
+   Ordered by: internal time
+   List reduced from 176 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       18    0.164    0.009    0.443    0.025 constraint_rerun.py:97(flush_witnesses)
+    38279    0.102    0.000    0.125    0.000 native_model.py:47(inside)
+    17269    0.097    0.000    0.120    0.000 dbm.py:18(close)
+     2219    0.060    0.000    0.123    0.000 dbm.py:21(witness)
+    72576    0.049    0.000    0.050    0.000 dbm.py:14(add)
+   156701    0.036    0.000    0.036    0.000 {built-in method numpy.asarray}
+    66570    0.036    0.000    0.036    0.000 {method 'tolist' of 'numpy.ndarray' objects}
+        1    0.033    0.033    1.180    1.180 constraint_rerun.py:37(find)
+    12292    0.033    0.000    0.049    0.000 vj.py:9(phases)
+    19758    0.030    0.000    0.030    0.000 native_model.py:45(mod)
+    17269    0.028    0.000    0.028    0.000 _index_tricks_impl.py:813(fill_diagonal)
+    17269    0.025    0.000    0.082    0.000 dbm.py:11(__init__)
+     9862    0.025    0.000    0.025    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    33667    0.025    0.000    0.025    0.000 {built-in method numpy.array}
+     2983    0.025    0.000    0.067    0.000 native_model.py:83(inv)
+     3160    0.020    0.000    0.027    0.000 phase_model.py:19(mean)
+    35392    0.019    0.000    0.068    0.000 dbm.py:17(interval)
+     2269    0.018    0.000    0.020    0.000 _function_base_impl.py:1391(diff)
+     2219    0.018    0.000    0.069    0.000 chronology.py:124(nominal)
+     8862    0.018    0.000    0.018    0.000 vj.py:3(lon)
+     4284    0.016    0.000    0.025    0.000 vj.py:17(solwin)
+    34538    0.016    0.000    0.016    0.000 _internal.py:263(__init__)
+    46536    0.015    0.000    0.033    0.000 vj.py:4(intersect)
+     3166    0.015    0.000    0.043    0.000 native_model.py:80(sine)
+     2710    0.015    0.000    0.021    0.000 phase_model.py:22(ap)
+     9861    0.015    0.000    0.043    0.000 fromnumeric.py:89(_wrapreduction_any_all)
+    15050    0.012    0.000    0.115    0.000 chronology.py:29(close)
+    14602    0.010    0.000    0.079    0.000 dbm.py:13(copy)
+     4533    0.010    0.000    0.019    0.000 native_model.py:46(wrap)
+     6149    0.010    0.000    0.010    0.000 {built-in method numpy._core._multiarray_umath.interp}
+    47368    0.010    0.000    0.010    0.000 {built-in method builtins.max}
+     8876    0.009    0.000    0.018    0.000 vj.py:5(starwins)
+     1624    0.009    0.000    0.102    0.000 vj.py:24(arwins)
+     3323    0.009    0.000    0.009    0.000 _methods.py:98(_clip)
+    48038    0.009    0.000    0.009    0.000 {built-in method builtins.min}

@@ -95,9 +95,14 @@ def a_cells(m,lo,hi,typs,stats):
  moon=lambda t:m.lum(t,'Moon');stars=mono_band(m,moon,lo,hi,133+1/3,160,stats)
  out=defaultdict(list)
  if not stars:return out
- for a,b in stars:
+ # OPT-02: solve all distinct civil-day dawn/dusk brackets in one vector call.
+ # Daylight uses the original 32 bisections and residual checks independently
+ # per day. Keep each lunar cell's original day grid, order and intersection.
+ days=[np.arange(np.floor(a)-1,np.ceil(b)+1) for a,b in stars]
+ all_days=np.unique(np.concatenate(days));all_dawn,all_dusk=daylight(m,all_days)
+ for (a,b),d in zip(stars,days):
   # daylight exact; lunar naming switches at new Moon (amanta) / full Moon (purnimanta).
-  d=np.arange(np.floor(a)-1,np.ceil(b)+1);dawn,dusk=daylight(m,d)
+  ii=np.searchsorted(all_days,d);dawn=all_dawn[ii];dusk=all_dusk[ii]
   for typ in typs:
    if typ==2:
     bands=mono_band(m,lambda t:m.lum(t,'Sun'),a,b,300,330,stats)

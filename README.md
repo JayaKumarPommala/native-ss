@@ -54,6 +54,34 @@ python benchmarks/profile_trajectory.py --output benchmarks/opt02/trajectory_pro
 
 This runs the existing sampling procedure, not an exhaustive enumeration of the complete Mahāyuga. The full V3 seed-scan entry point in family_vector.py additionally expects its original external V3 Parquet/event directory; that archive is not included here.
 
+## Diagnostic stage loggers
+
+Diagnostics are disabled by default. The optimized trajectory engine records
+exclusive stage wall/CPU times for the parent and every worker task, plus
+inclusive DBM timings, result-pickle bytes and times, pipe call durations, and
+per-process peak RSS. The original numerical outputs are not altered.
+
+```sh
+# Use a fresh, empty directory; choose an absolute path for this wrapper.
+bash run_full_trajectory.sh optimized --telemetry-dir "$(pwd)/trace-run"
+
+# Aggregate the separate process event files.
+python benchmarks/telemetry_run.py --aggregate-only trace-run --output trace-summary.json
+
+# Compare normal execution and instrumentation overhead, with exact parity.
+python benchmarks/telemetry_run.py --repeat 3 --output telemetry-benchmark
+
+# Inverse or fixed-time forward request telemetry.
+cd optimized
+python solver_v4.py --input input_1906.json --output inverse_result.json --telemetry-dir ../trace-inverse
+```
+
+See [Telemetry and Bottleneck Report](TELEMETRY_BOTTLENECK_REPORT.md) and
+[measured raw logs](benchmarks/telemetry/) for the current diagnostic results.
+IPC pipe timings include blocking and waiting. Worker cumulative time is not
+serial wall time; overlapping method timers are not additive. Peak RSS is
+per process and must not be added as an aggregate peak.
+
 ## Rules
 
 No epoch hints, no model calibration, no altered planetary constants, no modern ephemeris substitution. Preserve the baseline's coordinate conventions and unsupported-input behavior. Do not silently relax numerical or textual constraints for speed. Only promote after matching the original engine's numerical and interval outputs. Physical accuracy against externally measured sky positions is a separately tracked research question.

@@ -1,0 +1,11 @@
+round 1 normal    8.528s; exact OPT-02 output parity
+round 1 telemetry 9.496s; exact OPT-02 output parity
+round 2 telemetry 9.689s; exact OPT-02 output parity
+round 2 normal    8.578s; exact OPT-02 output parity
+round 3 normal    8.688s; exact OPT-02 output parity
+round 3 telemetry 9.669s; exact OPT-02 output parity
+inverse rejection normal: 0.704s exact response parity
+inverse rejection telemetry: 0.743s exact response parity
+inverse positive normal: 0.774s exact response parity
+inverse positive telemetry: 0.683s exact response parity
+median seconds {'normal': 8.578208134998931, 'telemetry': 9.668740863999119} diagnostic overhead % 12.712826639759811

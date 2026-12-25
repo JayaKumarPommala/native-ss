@@ -57,7 +57,8 @@ def moon_brackets(g,moon,upper_speed):
     return g[l].copy(),g[h].copy()
 
 def solve(targets,start,end,frame='tropical',m=Native('table',-1),tol=.02,rms_gate=.05,
-          boundary_seconds=.02):
+          boundary_seconds=.02,telemetry=None):
+    if telemetry:telemetry.mark("inverse_validate_inputs")
     if frame not in ('tropical','nirayana'):raise ValueError('invalid frame')
     names=[k for k,x in targets.items() if x is not None and k in SUPPORTED]
     if not names:return {'status':'UNDERDETERMINED','reason':'no supported numeric observations'}
@@ -72,11 +73,13 @@ def solve(targets,start,end,frame='tropical',m=Native('table',-1),tol=.02,rms_ga
     # input endpoint, even when its exact lunar root falls outside the window.
     min_speed=bound('Moon')[1]
     radius=tol/min_speed+1e-8
+    if telemetry:telemetry.mark('inverse_lunar_grid')
     g=np.linspace(start-radius,end+radius,int(np.ceil(end-start+2*radius))+1)
     moon=lambda t:vec(m,t,['Moon'],np.array([obs[j]]),frame)[...,0]
     # Analytic rate bounds already used by V4. On a <180-degree monotone
     # segment a negative-to-positive wrapped residual crosses exactly one
     # target. Recover the original daily brackets, not a new root lattice.
+    if telemetry:telemetry.mark('inverse_moon_brackets')
     if type(m) is Native:
         lo,hi=moon_brackets(g,moon,bound('Moon')[0])
     else:
@@ -85,6 +88,7 @@ def solve(targets,start,end,frame='tropical',m=Native('table',-1),tol=.02,rms_ga
         assert np.all((increments>0)&(increments<20))
         ix=np.flatnonzero((rr[:-1]<=0)&(rr[1:]>0))
         lo,hi=g[ix].copy(),g[ix+1].copy()
+    if telemetry:telemetry.mark("inverse_lunar_bisection")
     for _ in range(40):
         mid=(lo+hi)/2
         left=moon(mid)<0
@@ -95,6 +99,7 @@ def solve(targets,start,end,frame='tropical',m=Native('table',-1),tol=.02,rms_ga
     assert np.max(np.abs(moon(roots)),initial=0)<1e-7
     lo=np.maximum(start,roots-radius);hi=np.minimum(end,roots+radius)
     ok=(hi>=lo);roots,lo,hi=roots[ok],lo[ok],hi[ok]
+    if telemetry:telemetry.mark("inverse_planetary_gate")
     v=np.array([speed(k,frame) for k in names])
     rv=vec(m,np.clip(roots,start,end),names,obs,frame)
     mid=(lo+hi)/2;pm=np.abs(vec(m,mid,names,obs,frame))
@@ -102,6 +107,7 @@ def solve(targets,start,end,frame='tropical',m=Native('table',-1),tol=.02,rms_ga
     gate=np.all(low<=tol,axis=1)&(np.sqrt(np.mean(low*low,axis=1))<=rms_gate)
     # Within each surviving root envelope, bracket all passing segments and
     # report any unresolved boundary pieces at a finite time resolution.
+    if telemetry:telemetry.mark("inverse_interval_refinement")
     lo,hi=lo[gate],hi[gate];accepted=[];uncertain=[];excluded=0;nodes=0
     while len(lo):
         mid=(lo+hi)/2
@@ -116,6 +122,7 @@ def solve(targets,start,end,frame='tropical',m=Native('table',-1),tol=.02,rms_ga
         l,h,c=lo[keep],hi[keep],mid[keep]
         if np.any((c<=l)|(c>=h)):raise ArithmeticError('time resolution exceeded')
         lo,hi=np.concatenate([l,c]),np.concatenate([c,h])
+    if telemetry:telemetry.mark("inverse_result_build")
     a=merge(accepted);u=merge(uncertain)
     sr=np.sqrt(np.mean(rv*rv,axis=1));i=int(np.argmin(sr)) if len(sr) else None
     best=None if i is None else {'native_day':float(np.clip(roots[i],start,end)),'ist':ist_label(np.clip(roots[i],start,end)),
@@ -161,7 +168,8 @@ def parse_time(value,ending=False):
     if ending and len(value)==10:d+=dt.timedelta(days=1)
     return b.datetime_to_native(d)
 
-def run_request(req):
+def run_request(req,telemetry=None):
+    if telemetry:telemetry.mark("request_validation_conversion")
     cfg=req.get('solver',{})
     if cfg.get('allow_constant_calibration') or cfg.get('allow_modern_ephemeris_substitution'):
         raise ValueError('V4 is strictly native and uncalibrated')
@@ -174,11 +182,13 @@ def run_request(req):
     rms=req.get('fit_gate',{}).get('max_rms_deg',.05)
     m=Native('table',-1)
     if abs(end-start)<1e-14:
+        if telemetry:telemetry.mark('forward_chart')
         a=m.ayana(start) if frame=='tropical' else 0.
         return {'status':'FORWARD_ONLY','time_ist':ist_label(start),'zodiac':frame,
                 'grahas':{k:float(mod(m.graha(start,k)+a)) for k in SUPPORTED},
                 'note':'A fixed timestamp is not a blind search.'}
-    result=solve(targets,start,end,frame,m,tol,rms)
+    result=solve(targets,start,end,frame,m,tol,rms,telemetry=telemetry)
+    if telemetry:telemetry.mark("request_metadata")
     result['constraint_scope']='Supported numeric longitudes only. Houses, star references and motion flags are separately reported, never silently treated as validated.'
     result['native_time_basis']='Fixed IST (UTC+05:30); SS 2.46 apparent-time routine is not added to a mean civil-time input.'
     result['tolerance_defaulted']=('planet_longitude_error_deg' not in req.get('tolerances',{}) or 'max_rms_deg' not in req.get('fit_gate',{}))
@@ -186,12 +196,28 @@ def run_request(req):
 
 if __name__=='__main__':
     import argparse,itertools
-    parser=argparse.ArgumentParser();parser.add_argument('--input');parser.add_argument('--output',default='solver_v4_results.json')
+    parser=argparse.ArgumentParser();parser.add_argument('--input');parser.add_argument('--output',default='solver_v4_results.json');parser.add_argument('--telemetry-dir',help='Write opt-in inverse request stage telemetry to an empty directory')
     args=parser.parse_args()
     logging.basicConfig(level=logging.INFO,format='%(asctime)s %(message)s',handlers=[logging.StreamHandler(),logging.FileHandler('solver_v4.log','w')])
+    metrics=None
+    if args.telemetry_dir:
+        if not args.input:parser.error('--telemetry-dir requires --input')
+        import engine_telemetry as trace
+        trace.configure(args.telemetry_dir,new=True,ipc=False)
+        metrics=trace.Clock('request_file_read')
     if args.input:
-        results=run_request(json.loads(Path(args.input).read_text()))
+        request_text=Path(args.input).read_text()
+        if metrics:metrics.mark('request_json_decode')
+        results=run_request(json.loads(request_text),telemetry=metrics)
     else:
         start=b.datetime_to_native(b.START);end=b.datetime_to_native(b.END)
         results={'synthetic_tests':tests(),'1906_blind':[solve(b.TARGETS,start,end,'tropical',Native(n,s)) for n,s in itertools.product(['table','smooth'],[-1,1])]}
-    Path(args.output).write_text(json.dumps(results,indent=2)+'\n')
+    if metrics:metrics.mark('response_json_encode')
+    response=json.dumps(results,indent=2)+'\n'
+    if metrics:metrics.mark('response_file_write')
+    Path(args.output).write_text(response)
+    if metrics:
+        stats=metrics.finish()
+        trace.event('inverse_run',status=results['status'],output_bytes=Path(args.output).stat().st_size,root_count=results.get('root_count',0),initial_band_count=results.get('initial_band_count',0),refinement_nodes=results.get('refinement_nodes',0),**stats)
+        LOG.info('telemetry saved to %s; inverse major stages (seconds): %s',args.telemetry_dir,{k:round(v/1e9,4) for k,v in sorted(stats['stages_ns'].items(),key=lambda x:-x[1])[:6]})
+        trace.shutdown()

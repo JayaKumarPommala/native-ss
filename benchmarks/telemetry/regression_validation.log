@@ -1,0 +1,37 @@
+baseline numeric values 1572064 inverse cases 22
+optimized numeric values 1572064 inverse cases 22
+baseline seed [391, -1, 42692305] witnesses 2219 ms 7864.694385
+baseline seed [482, -1, 1337559802] witnesses 0 ms 30.74837
+baseline seed [524, 1, 170613231] witnesses 0 ms 17.615039
+baseline weekday seeds 285393 envelope 231 candidates 84 screen median ms 170.56737
+optimized seed [391, -1, 42692305] witnesses 2219 ms 910.596637
+optimized seed [482, -1, 1337559802] witnesses 0 ms 25.173162
+optimized seed [524, 1, 170613231] witnesses 0 ms 15.172829
+optimized weekday seeds 285393 envelope 231 candidates 84 screen median ms 124.293112
+baseline 167680 chart values 160 daylight days 32 cell cases
+optimized 167680 chart values 160 daylight days 32 cell cases
+PASS: 167,680 additional batched chart values, 160 daylight days, 32 exact cell probes.
+PASS: exact output parity; baseline source hash; unchanged Lagadha and solver constraint files.
+1,572,064 numeric values, 22 inverse cases, 2,000,000 generated seeds, 84 identical geometric candidates, 2,219 identical downstream witnesses.
+baseline moon_100k 11.734567
+baseline navagraha_100k 179.910205
+baseline scalar_moon_1k 75.211868
+baseline inverse_1527y_full_rejection 339.132591
+baseline inverse_1527y_positive 217.727503
+optimized moon_100k 9.772771
+optimized navagraha_100k 169.468331
+optimized scalar_moon_1k 60.846983
+optimized inverse_1527y_full_rejection 195.897255
+optimized inverse_1527y_positive 115.718328
+rejection baseline 0.858s REJECTED bf2446a71242
+rejection optimized 0.847s REJECTED bf2446a71242
+rejection optimized 0.783s REJECTED bf2446a71242
+rejection baseline 0.885s REJECTED bf2446a71242
+rejection baseline 0.854s REJECTED bf2446a71242
+rejection optimized 0.777s REJECTED bf2446a71242
+positive baseline 0.769s FEASIBLE 1e7957ab786d
+positive optimized 0.685s FEASIBLE 1e7957ab786d
+positive optimized 0.765s FEASIBLE 1e7957ab786d
+positive baseline 0.788s FEASIBLE 1e7957ab786d
+positive baseline 0.752s FEASIBLE 1e7957ab786d
+positive optimized 0.692s FEASIBLE 1e7957ab786d

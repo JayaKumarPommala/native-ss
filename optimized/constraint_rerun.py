@@ -34,30 +34,36 @@ def age(q,mode):
  for i,a in zip((1,4,5),ages):
   q.interval(i,7,a*366,(a+1)*SY) if mode=='completed' else q.interval(i,7,a*366,(a+1)*SY)
  for i in range(1,5):q.add(i+1,i,0,True)
-def find(task):
+def find(task, telemetry=None):
  row,source=task;s,sg,d=map(int,row[:3]);k,mid,eps=map(float,row[3:6]);m=FreePhase('table',sg,d,s,eps);ct=C();out=[]
  limb_resid=None
+ if telemetry:telemetry.mark('K_month_screen')
  kt=m.months(k)
  if not kt:return ct, out
  ct['K_month']+=1
  # All eligible weekday-compatible B days; no fixed lunation or nodal sign.
+ if telemetry:telemetry.mark('B_weekday_lunar_screen')
  bd=np.arange(-740,0,dtype=float);bd=bd[bd.astype(int)%7==6]
  ph=m.ph(bd+.5);bd=bd[inside(ph,58,74)]
  if not len(bd):return ct,out
+ if telemetry:telemetry.mark('B_middle_day_state')
  l,h=m.middle_window(bd);B=np.linspace(l,h,17).T.ravel();state=m.lunar_state(B)
  ix=np.flatnonzero(inside(state['phase'],60,72)&inside(state['lagna'],180,210))
  ct['B_time_points']+=len(ix)
  if not len(ix):return ct,out
+ if telemetry:telemetry.mark('H_noon_planet_screen')
  hd=np.arange(0,741,dtype=float);he=m.ph(hd+.5);hm=m.lum(hd+.5,'Moon')
  hd=hd[inside(hm,119.3,134)&(inside(he,143.3,156.7)|inside(he,323.3,336.7))]
  H=m.solar_event(hd,True);he=m.ph(H);hm=m.lum(H,'Moon');j=m.pl(H,'Jupiter')
  Hs={p:H[inside(hm,120,133+1/3)&inside(he,*r)&inside(j,120,150)] for p,r in enumerate(((144,156),(324,336)))}
  if not any(map(len,Hs.values())):return ct,out
  ct['H_noon']+=1
+ if telemetry:telemetry.mark('Y_noon_lunar_screen')
  yd=np.arange(-740,0,dtype=float);yd=yd[inside(m.lum(yd+.5,'Moon'),226,240.7)]
  Y=m.solar_event(yd,True);Y=Y[inside(m.lum(Y,'Moon'),226+2/3,240)]
  # Arjuna's daytime and both Phalgunis, with conditional Phalguna month label.
  # Existing a_cells provides exact daylight/moon/month intervals.
+ if telemetry:telemetry.mark('preliminary_interval_enumeration')
  pre=[]
  for i in ix:
   b=float(B[i]);bt=set(m.months(b))&set(kt)
@@ -88,6 +94,7 @@ def find(task):
            if close(q,ct):pre.append((typ,p,q,mode,bi,ki,bool(inside(state['moon'][i],186+2/3,200))))
  ct['pre']+=len(pre)
  if not pre:return ct,out
+ if telemetry:telemetry.mark('A_daylight_month_cells')
  alo=min(q.bounds(0,5)[0] for _,_,q,*_ in pre);ahi=max(q.bounds(0,5)[1] for _,_,q,*_ in pre)
  A=a_cells(m,alo,ahi,{r[0] for r in pre},ct)
  # OPT-02: batch only deterministic SS chart calculations. Preserve exact five-
@@ -97,6 +104,7 @@ def find(task):
  def flush_witnesses():
   nonlocal limb_resid
   if not pending:return
+  if telemetry:telemetry.mark('witness_batch_prepare')
   unique={};times=[];indices=[]
   for x,*_ in pending:
    ts=x[1:6];key=ts.tobytes()
@@ -105,8 +113,10 @@ def find(task):
     j=len(times);unique[key]=j;times.append(ts)
    indices.append(j)
   batch=np.stack(times)
+  if telemetry:telemetry.mark('witness_native_chart')
   ss_batch=m.state(batch);venus=m.graha(batch,'Venus')
   for (x,tier,a_bounds,typ,p,mode,sv),j in zip(pending,indices):
+   if telemetry:telemetry.mark('witness_forward_validation')
    ts=x[1:6];v=ts-x[6];ss={name:values[j] for name,values in ss_batch.items()}
    vs=V.lon(v,V.S);vm=V.lon(v,V.M);ve=mod(vm-vs)
    # independent forward validation, exact angles and birth order.
@@ -118,6 +128,7 @@ def find(task):
     if abs(limb_resid)>ROOT_DEG_TOL:raise AssertionError('root mismatch')
    # state(ts) already computed these seven independent grahas. Reuse the
    # exact same arrays, rather than calculating each epicycle twice.
+   if telemetry:telemetry.mark('witness_record_build')
    planets={g:ss[{'Sun':'sun','Moon':'moon','Rahu':'node'}.get(g,g)]
             for g in ('Sun','Moon','Mercury','Mars','Jupiter','Saturn','Rahu')}
    planets['Venus']=venus[j]
@@ -125,6 +136,8 @@ def find(task):
    r=dict(source=source,seed=[s,sg,d],weekday=m.weekday(),epsilon=eps,mode=mode,tier=tier,month=typ,paksha=p,svati=sv and bool(inside(vm[1],186+2/3,200)),gap_sunrises=gap,midnight_delta_min=(k-mid)*1440,limb_resid_deg=limb_resid,relative=(ts-ts[0]).tolist(),local=ts.tolist(),A_bounds_relative=[u-ts[0] for u in a_bounds],arrival_ages=((x[7]-ts[[0,3,4]])/366).tolist(),VJ_origin=float(x[6]),SS={kk:np.asarray(vv).tolist() for kk,vv in ss.items()},VJ=dict(Sun=vs.tolist(),Moon=vm.tolist(),elong=ve.tolist()),grahas={g:np.asarray(planets[g]).tolist() for g in ('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Rahu','Ketu')})
    out.append(r);ct[tier]+=1
   pending.clear()
+  if telemetry:telemetry.mark('final_interval_enumeration')
+ if telemetry:telemetry.mark('final_interval_enumeration')
  for typ,p,q0,mode,bi,ki,sv in pre:
   v0,v1,*_=q0.bounds(6,5)
   for a0,a1 in V.arwins(v0,v1,typ):
@@ -134,7 +147,9 @@ def find(task):
     ct['cells']+=1
     # annual calendar-year conditions as sensitivity, not literal interval.
     qs=[('order_and_ages',q)]
+    if telemetry:start_nominal=time.perf_counter_ns()
     qs.extend(('nominal_years',z) for z in nominal(m,q,q.bounds(0,1)[0],q.bounds(0,4)[0],ct))
+    if telemetry:telemetry.detail('nominal.enumeration',time.perf_counter_ns()-start_nominal)
     for tier,z in qs:
      x=z.witness()
      if x is None:continue
@@ -143,33 +158,90 @@ def find(task):
  flush_witnesses()
  # avoid repeated time samples obscuring distinctly feasible branches.
  return ct,out
-def main():
+def find_profiled(task):
+ from engine_telemetry import profile_task
+ return profile_task(task,find)
+
+def main(telemetry_dir=None):
+ try:
+  return _run(telemetry_dir)
+ finally:
+  if telemetry_dir is not None:
+   from engine_telemetry import shutdown
+   shutdown()
+
+def _run(telemetry_dir=None):
+ metrics=None;pool_options={};worker=find
+ if telemetry_dir is not None:
+  import os
+  import engine_telemetry as trace
+  trace.configure(telemetry_dir,new=True)
+  metrics=trace.Clock('seed_generation')
+  worker=find_profiled
+  pool_options=dict(initializer=trace.worker_initializer,initargs=(str(Path(telemetry_dir).resolve()),os.getpid()))
  rng=np.random.default_rng(74187);N=2000000
  seeds=np.column_stack((rng.integers(0,1000,N),rng.choice([-1,1],N),rng.integers(0,D,N)))
  # Existing weekday origin explicitly retained. Not an absolute date clue.
+ if metrics:metrics.mark('weekday_filter')
  seeds=seeds[(BASE+seeds[:,2]+seeds[:,0]*(D%7)-1)%7==3]
+ if metrics:metrics.mark('independent_geometry_screen')
  k,c=k_candidates(seeds);log.info('independent sample %d; reference Wednesday %d; K envelope %d; K geometric candidates %d',N,len(seeds),c,len(k))
  # Old reference seed is a regression only, no preference for its 371 gap.
+ if metrics:metrics.mark('archive_load_filter_shuffle')
  ar=np.load(P/'angular_seeds_table.npy');ar=ar[(BASE+ar[:,2]+ar[:,0]*(D%7)-1)%7==3]
  rng.shuffle(ar)
+ if metrics:metrics.mark('archive_geometry_screen')
  ka,ca=k_candidates(ar[:10000]);log.info('archive regression sample %d; K envelope %d; candidates %d',min(len(ar),10000),ca,len(ka))
+ if metrics:metrics.mark('task_construction')
  known=np.array([[391,-1,42692305]],dtype=np.int64);kb,_=k_candidates(known)
  tasks=[(r,'independent') for r in k]+[(r,'regression') for r in kb]+[(r,'archive_sample') for r in ka[:250]]
  totals=C();reports={};nresults=0
- with gzip.open(P/'constraint_rerun_witnesses.jsonl.gz','wt',compresslevel=3) as stream, ProcessPoolExecutor(max_workers=6) as ex:
-  for i,(ct,rs) in enumerate(ex.map(find,tasks,chunksize=3),1):
-   totals.update(ct);nresults+=len(rs)
-   for r in rs:
-    stream.write(json.dumps(r,separators=(',',':'))+'\n')
-    key=(r['source'],tuple(r['seed']),r['tier'],r['mode'],r['month'],r['paksha'],r['gap_sunrises'],r['svati'])
-    if key not in reports:
-     reports[key]={'count':0,'min':r['relative'][:],'max':r['relative'][:],'example':r}
-    a=reports[key];a['count']+=1
-    a['min']=np.minimum(a['min'],r['relative']).tolist();a['max']=np.maximum(a['max'],r['relative']).tolist()
-    if abs(r['midnight_delta_min'])<abs(a['example']['midnight_delta_min']):a['example']=r
-   if i%20==0 or i==len(tasks):log.info('processed %d/%d counters %s, witnesses %d, groups %d',i,len(tasks),dict(totals),nresults,len(reports))
+ if metrics:metrics.mark('gzip_open')
+ with gzip.open(P/'constraint_rerun_witnesses.jsonl.gz','wt',compresslevel=3) as stream:
+  if metrics:metrics.mark('pool_startup_submit')
+  with ProcessPoolExecutor(max_workers=6,**pool_options) as ex:
+   results=iter(ex.map(worker,tasks,chunksize=3))
+   i=0
+   while True:
+    if metrics:metrics.mark('ordered_result_wait')
+    try:ct,rs=next(results)
+    except StopIteration:break
+    i+=1
+    if metrics:metrics.mark('parent_result_accounting')
+    totals.update(ct);nresults+=len(rs)
+    for r in rs:
+     if metrics:metrics.mark('witness_json_encode')
+     line=json.dumps(r,separators=(',',':'))+'\n'
+     if metrics:metrics.mark('gzip_text_write')
+     stream.write(line)
+     if metrics:metrics.mark('group_aggregation')
+     key=(r['source'],tuple(r['seed']),r['tier'],r['mode'],r['month'],r['paksha'],r['gap_sunrises'],r['svati'])
+     if key not in reports:
+      reports[key]={'count':0,'min':r['relative'][:],'max':r['relative'][:],'example':r}
+     a=reports[key];a['count']+=1
+     a['min']=np.minimum(a['min'],r['relative']).tolist();a['max']=np.maximum(a['max'],r['relative']).tolist()
+     if abs(r['midnight_delta_min'])<abs(a['example']['midnight_delta_min']):a['example']=r
+    if metrics:metrics.mark('progress_logging')
+    if i%20==0 or i==len(tasks):log.info('processed %d/%d counters %s, witnesses %d, groups %d',i,len(tasks),dict(totals),nresults,len(reports))
+   if metrics:metrics.mark('pool_shutdown')
+  if metrics:metrics.mark('gzip_finalize')
+ if metrics:metrics.mark('summary_build')
  log.info('complete; %s',dict(totals))
  out={'scope':'sample, not exhaustive; fixed native epsilon; no dated calendar', 'counts':dict(totals),'tasks':len(tasks),'independent_seeds':N,'reference_wednesday':len(seeds),'independent_K_candidates':len(k),'archive_K_candidates':len(ka),'witness_count':nresults,'groups':list(reports.values())}
- (P/'constraint_rerun_results.json').write_text(json.dumps(out,indent=2))
+ if metrics:metrics.mark('summary_json_encode')
+ summary=json.dumps(out,indent=2)
+ if metrics:metrics.mark('summary_file_write')
+ (P/'constraint_rerun_results.json').write_text(summary)
+ if metrics:
+  result=metrics.finish()
+  trace.event('parent_run',tasks=len(tasks),witnesses=nresults,groups=len(reports),
+              compressed_bytes=(P/'constraint_rerun_witnesses.jsonl.gz').stat().st_size,
+              summary_bytes=(P/'constraint_rerun_results.json').stat().st_size,**result)
+  log.info('telemetry saved to %s; parent major stages (seconds): %s',telemetry_dir,
+           {k:round(v/1e9,4) for k,v in sorted(result['stages_ns'].items(),key=lambda x:-x[1])[:6]})
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+ import argparse
+ parser=argparse.ArgumentParser(description=__doc__)
+ parser.add_argument('--telemetry-dir',help='Write opt-in stage and multiprocessing event JSONL to an empty directory')
+ main(parser.parse_args().telemetry_dir)

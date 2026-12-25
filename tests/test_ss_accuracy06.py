@@ -103,7 +103,7 @@ class Accuracy06(unittest.TestCase):
         f=read('MASTER_FORMULA_LEDGER.csv');g=read('SOURCE_GAP_RESOLUTION_06.csv')
         self.assertEqual(len(f),125);self.assertEqual(len(g),13)
         self.assertEqual({a['formula_id'] for a in g},{a['formula_id'] for a in f if a['accuracy06_prior_scope']=='TEXTUAL_CONSTRUCTION'})
-        self.assertTrue(all(b.split(':')[-1] in v.OPERATORS for a in f for b in a['executable_binding'].split(';')))
+        self.assertTrue(all(b.split(':')[-1] in v.OPERATORS for a in read('SS_ONLY_BINDING_AUDIT_06.csv') for b in a['executable_binding'].split(';')))
         rows=read('VERSE_ADJUDICATION_06.csv')
         self.assertEqual(len(rows),311);self.assertEqual(len({r['verse_id'] for r in rows}),311)
         self.assertEqual(len(read('MASTER_VERSE_LEDGER.csv')),500)

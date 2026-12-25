@@ -1,13 +1,13 @@
 # Sūrya Siddhānta source ledger
 
-Current iteration: [SS-ACCURACY-06](ACCURACY06_REPORT.md).
+Current iteration: [SS-ACCURACY-07](ACCURACY07_REPORT.md).
 
 - MASTER_VERSE_LEDGER.csv preserves the original 500 Sanskrit verse records (IAST and mechanical Devanagari display).
 - VERSE_AUTHENTICATION_05.csv records the received-text digest verification, normalized difference spans, and quotation-linked commentary comparison, with source locators.
 - VERSE_ADJUDICATION_06.csv records 311 edition-level decisions, exact support and two corrected numbering labels.
-- TEXT_REVIEW_QUEUE_06.csv preserves 204 unresolved edition readings; the previous queue remains historical.
-- MASTER_FORMULA_LEDGER.csv and SS_ONLY_BINDING_AUDIT_06.csv link all 125 groups to the active SS-only profile and state the gate per group.
-- SOURCE_GAP_RESOLUTION_06.csv records 13 reviewed groups with source gates.
+- VERSE_ADJUDICATION_07.csv reviews all 204 V6 queue records; TEXT_REVIEW_QUEUE_07.csv retains 89 open readings, with 115 edition-scoped resolutions. Historical queues remain archived.
+- MASTER_FORMULA_LEDGER.csv and SS_ONLY_BINDING_AUDIT_07.csv link all 125 groups to the active SS-only profile and state the gate per group.
+- SOURCE_GAP_RESOLUTION_07.csv records the three newly implemented source-defined procedures with explicit physical and boundary gates. Earlier audit files are historical.
 - MASTER_ATOMIC_RULE_LEDGER.csv, PARAMETER_LEDGER.csv and SOURCE_ISSUE_LEDGER.csv retain individual SS source evidence.
 - CHAPTER_STATUS.csv provides scope by chapter; chapter certification is not inferred from an executable formula.
 

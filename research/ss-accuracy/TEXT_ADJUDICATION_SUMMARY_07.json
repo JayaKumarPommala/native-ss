@@ -1,0 +1,46 @@
+{
+  "reviewed": 204,
+  "decisions": {
+    "GRETIL_CORROBORATED_ALL_SITES": 81,
+    "ALL_SITES_ATTESTED_MIXED_EDITION": 27,
+    "ARCHIVE_CORROBORATED_ALL_SITES": 30,
+    "OPEN_INCOMPLETE_EVIDENCE": 38,
+    "COMPETING_READINGS_ATTESTED": 20,
+    "COMPETING_READINGS_INCOMPLETE": 4,
+    "VERSE_BOUNDARY_NORMALIZED_AGREEMENT": 4
+  },
+  "edition_reading_records_resolved": 115,
+  "edition_reading_records_open": 89,
+  "aligned_numbered_loci": {
+    "MUM_TEXT": 187,
+    "RANGANATHA_DIGITAL": 120,
+    "KAMALAKARA_1991": 121,
+    "HALL_PRINT_TRANSCRIPTION": 180
+  },
+  "records_with_explicit_edition_apparatus": 0,
+  "all_edit_sites_attested_or_boundary_resolved": 162,
+  "critical_authentication_completed": 0,
+  "witnesses": {
+    "GRETIL": {
+      "sha256": "0f1c376ecc025d6296f7470c003560669b200ed25979441ba7328e5999c8a175",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+    },
+    "MUM_TEXT": {
+      "sha256": "93d53e380e76e0eb392a4e1fcf32f8234f93c5d3a15c44c4c9eacdee70604fe2",
+      "url": "https://www.ebharatisampat.in/pdfs/ebharati-pdf-1621407056Suryasidhanta-text-only.pdf"
+    },
+    "RANGANATHA_DIGITAL": {
+      "sha256": "b5d7154904345de9ee980d0767ada3d7c70cc3023d3dc6e294d2d97d17e47677",
+      "url": "https://www.sanskrit.nic.in/DigitalBook/S/suryasiddhanta.pdf"
+    },
+    "KAMALAKARA_1991": {
+      "sha256": "e546bc0cd48dc143fe469e670a3c228256ba1ad3ebcd4b169676377923134418",
+      "url": "https://wilbourhall.org/pdfs/SuryaSiddhanta.pdf"
+    },
+    "HALL_PRINT_TRANSCRIPTION": {
+      "sha256": "cdd7e01e4e75504b11479a36a9c7ce9cd7aff75f90253147bae079360516eb9e",
+      "url": "https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sUrya-siddhAntaH_saTIkaH_BI/"
+    }
+  },
+  "qualification": "Edition-scoped comparison; Hall and GRETIL Hall witness are related, linked quotes not independent, OCR errors not promoted, alternatives retained."
+}

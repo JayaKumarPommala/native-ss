@@ -43,11 +43,11 @@ for path,source in [
     ('optimized/ss_recovered/classical_parallax.py',u/'classical_parallax.py'),
     ('optimized/ss_recovered/ss_source_parallax_rules.py',u/'ss_source_parallax_rules.py')]:
     a=(ROOT/path).read_bytes();b=source.read_bytes()
-    adapted= b.replace(b'import classical_parallax as cp',b'from . import classical_parallax as cp')
+    adapted= b.replace(b'import classical_parallax as cp',b'from . import classical_parallax as cp').replace(b'from ss_geometry import disks',b'from .ss_geometry_disks import disks')
     assert a==b or a==adapted
     files.append({'repository_path':path,'archive':str(source.relative_to(base)),'source_sha256':hashlib.sha256(b).hexdigest(),
                   'repository_sha256':hashlib.sha256(a).hexdigest(),'adaptation':'none' if a==b else 'relative package import only'})
 out={'archive_parity_cases':len(results),'results':results,'promoted_sources':files,
      'qualification':'Exact equality to recovered original operations, not independent astronomical accuracy validation.'}
-(ROOT/'research/ss-accuracy/ARCHIVE_PARITY.json').write_text(json.dumps(out,indent=2)+'\n')
+(ROOT/'research/ss-accuracy'/ (sys.argv[2] if len(sys.argv)>2 else 'ARCHIVE_PARITY_RECHECK_03.json')).write_text(json.dumps(out,indent=2)+'\n')
 print('Exact archived source comparisons:',len(results),'files:',len(files))

@@ -223,3 +223,7 @@ manifest={'database_sha256':hashlib.sha256(db_path.read_bytes()).hexdigest(),
           'note':'500 verse-level comparisons not critical textual authentication; all 125 formula groups remain open for source and applicable accuracy certification.'}
 (ROOT/'LEDGER_SUMMARY.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
 print(json.dumps(manifest,indent=2,ensure_ascii=False))
+
+# Apply the additive Accuracy-03 evidence (leaves the archived verse records unchanged).
+import runpy
+runpy.run_path(str(ROOT/'accuracy03_update_ledger.py'),run_name='__main__')

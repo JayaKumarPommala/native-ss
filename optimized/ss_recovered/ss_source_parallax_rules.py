@@ -135,7 +135,7 @@ def longitude_half_adjustment(side,half_days,middle_shift_days,contact_shift_day
     return _reply(rule=rule,corrected_half_days=half_days+diff,signed_correction_days=diff)
 
 def _frozen_context(core,conj):
-    from ss_geometry import disks
+    from .ss_geometry_disks import disks
     t=conj['apparent_conjunction_jd'];vs=core.speed(t,'Sun');vm=core.speed(t,'Moon');vn=core.speed(t,'Rahu')
     if not all(map(math.isfinite,(vs,vm,vn))) or min(vs,vm,vm-vs)<=0:return cp._unknown('positive true luminary and relative motion required')
     ds=disks(vs/float(core.kernel.laws['Sun'].rate/3600),vm/float(core.kernel.laws['Moon'].rate/3600))

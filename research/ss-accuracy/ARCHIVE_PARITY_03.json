@@ -1,0 +1,75 @@
+{
+  "native_profile": "SS_RECEIVED_CONTINUOUS",
+  "nominal_dates": 516,
+  "scalar_comparisons": 8772,
+  "maximum_absolute_differences": {
+    "phase_deg": 0.0,
+    "corrected_deg": 0.0,
+    "speed_deg_day": 0.0,
+    "ayana_deg": 0.0
+  },
+  "atomic_rule_cases": [
+    {
+      "rule": "SS-P08",
+      "status": "COMPUTED",
+      "exact_output_match": true
+    },
+    {
+      "rule": "SS-P12",
+      "status": "COMPUTED",
+      "exact_output_match": true
+    },
+    {
+      "rule": "SS-P13",
+      "status": "COMPUTED",
+      "exact_output_match": true
+    },
+    {
+      "rule": "SS-E11",
+      "status": "COMPUTED",
+      "exact_output_match": true
+    },
+    {
+      "rule": "SS-E14",
+      "status": "COMPUTED",
+      "exact_output_match": true
+    }
+  ],
+  "pipeline_cases": [
+    {
+      "kind": "solar",
+      "status": "COMPUTED",
+      "events": 1,
+      "exact_output_match_same_roots": true,
+      "independent_archived_root_difference_seconds": 0.00013569285024
+    },
+    {
+      "kind": "lunar",
+      "status": "COMPUTED",
+      "events": 1,
+      "exact_output_match_same_roots": true,
+      "independent_archived_root_difference_seconds": 7.805376e-06
+    }
+  ],
+  "archive_modules": [
+    {
+      "file": "source_lunar_events.py",
+      "archive_sha256": "369ccb920e9efbd185b23aa32f70edb48c254f506a19aca8184c3ea2bc9ebe82",
+      "adapted_sha256": "25fbd2c8feeadd856673faf4a02f594f5ea2038c518545f88c33086df6c14ceb",
+      "adaptation": "relative imports only"
+    },
+    {
+      "file": "ss_eclipse_pipeline_r93.py",
+      "archive_sha256": "2b86de5c69373d589970d3598679bfd14b3f80e273c2ad634c30a6eb521ce09e",
+      "adapted_sha256": "c66e8e6a0df4adf70259830baeea2ec8d051a12beea977a8028bc93c43f7c996",
+      "adaptation": "relative imports only"
+    },
+    {
+      "file": "ss_source_parallax_rules.py",
+      "archive_sha256": "62adf32ce6c710624c1879b163469a83230ec1bb5adf33de86b7e69f111bd29c",
+      "adapted_sha256": "67fb0a13dc031c10824546192f032e22c9adeedf45f5b6bbca37e66f44950be2",
+      "adaptation": "relative imports only"
+    }
+  ],
+  "qualification": "Original reference SS-only path parity; callback data and sampled roots not observed eclipse validation. Optional no-JIT import shim when numba absent."
+}

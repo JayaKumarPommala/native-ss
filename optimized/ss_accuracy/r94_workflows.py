@@ -1,0 +1,144 @@
+"""Activate the recovered R94 luminary-only eclipse dependency graph.
+
+Uses the R94 continuous luminary manda, nominal meridian and phase laws,
+not the V4 or ICRE corrected states. The original IV/V/VI stages are reused.
+The root provider is bounded and requires an explicit nominal JD axis.
+"""
+from dataclasses import dataclass
+from fractions import Fraction as Q
+from functools import lru_cache
+from types import SimpleNamespace
+from math import sin, radians, degrees, asin, floor, isfinite
+from scipy.optimize import brentq
+from .epoch_rules import AXES, rational, KALI_DAYS, phase_from_creation
+from . import exact as e
+from ss_recovered import classical_parallax as cp, ss_source_parallax_rules as v
+from ss_recovered import ss_source_eclipse_rules as iv, ss_eclipse_pipeline_r93 as pipeline
+
+AXIS='R94_NOMINAL_JD'
+PROFILE='SS_RECEIVED_CONTINUOUS'
+EPOCH=AXES[AXIS]
+KEYS={'Sun':'SUN','Moon':'MOON','Sun.apsis':'SUN_APSIS','Moon.apsis':'MOON_APOGEE','Rahu':'MOON_NODE'}
+RATES={k:e.mean_motion(v)['daily_motion_degrees'] for k,v in KEYS.items()}
+RATES['Ayana.argument']=Q(360*600,e.CIVIL)
+
+@dataclass(frozen=True)
+class Observer:
+    latitude:float
+    longitude:float
+    model:str
+    def __post_init__(self):
+        if self.model not in ('SS_NOMINAL','SS_NATIVE_PARALLAX') or not -90<=self.latitude<=90 or not -180<=self.longitude<=180:
+            raise ValueError('explicit valid R94 nominal observer required')
+
+class Core:
+    # Minimal R94 native_core protocol: the original callbacks only need
+    # these luminary laws, corrected longitude, ayana and finite-difference speed.
+    def __init__(self):
+        self.engine=SimpleNamespace(profile=PROFILE)
+        self.kernel=SimpleNamespace(laws={k:SimpleNamespace(rate=r*3600) for k,r in RATES.items()})
+    @lru_cache(maxsize=512)
+    def reduced(self,t):
+        d=Q(t)-EPOCH
+        p={k:float(phase_from_creation(b,KALI_DAYS+d)) for k,b in KEYS.items()}
+        p['Ayana.argument']=float(d*RATES['Ayana.argument']%360)
+        return p
+    def corrected(self,t,body):
+        p=self.reduced(Q(t));L=p[body]
+        if body=='Rahu':return {'longitude_deg':L}
+        if body not in ('Sun','Moon'):raise ValueError('R94 luminary-only adapter')
+        # Direct transcription of native_core.NativeCore.corrected, reference
+        # (continuous luminary manda even in its SS_RECEIVED_JYA profile).
+        A=p[body+'.apsis'];s=sin(radians((L-A)%360));c=degrees(asin(((14 if body=='Sun' else 32)-abs(s)/3)*s/360))
+        return {'longitude_deg':(L-c)%360,'apsis_deg':A,'manda_deg':-c}
+    def speed(self,t,body,h=Q(1,500)):
+        t=Q(t);h=Q(h)
+        if h<=0:raise ValueError('positive finite difference step required')
+        if body=='Rahu':return float(RATES[body])
+        a,b=[self.corrected(t+i*h,body)['longitude_deg'] for i in (-1,1)]
+        return ((b-a+180)%360-180)/(2*float(h))
+    def ayana(self,t):
+        x=self.reduced(Q(t))['Ayana.argument'];return .3*(90-abs((x+90)%360-180))
+    def unwrapped_phase_local(self,t,ref):
+        # Subtract the integral number of turns at the session start exactly.
+        mean=(t-EPOCH)*(RATES['Moon']-RATES['Sun'])
+        return float(mean-ref)+self.corrected(t,'Moon')['manda_deg']-self.corrected(t,'Sun')['manda_deg']
+
+class Session:
+    def __init__(self,start,end):
+        self.start,self.end=rational(start),rational(end)
+        self.lo,self.hi=sorted((self.start,self.end))
+        if not 0<self.hi-self.lo<=366:raise ValueError('distinct endpoints, at most 366 nominal days')
+        # Bound rational day arguments to historically useful range and avoid
+        # unsupported float-magnitude regimes in root/contact callbacks.
+        if max(abs(self.lo),abs(self.hi))>10_000_000:raise ValueError('nominal date outside supported numeric window')
+        self.core=Core()
+        self.e=SimpleNamespace(profile=PROFILE,native_core=lambda:self.core)
+    def events(self,kind):
+        if kind not in ('NEW_MOON','FULL_MOON'):raise ValueError('syzygy stream only')
+        shift=0 if kind=='NEW_MOON' else 180
+        base=360*((self.lo-EPOCH)*(RATES['Moon']-RATES['Sun'])//360)+shift
+        def f(x):return self.core.unwrapped_phase_local(self.lo+Q(str(x)),base)
+        end=float(self.hi-self.lo);grid=[i/4 for i in range(int(end*4)+1)]
+        if grid[-1]<end:grid.append(end)
+        values=[f(x) for x in grid]
+        if any(a>=b for a,b in zip(values,values[1:])):
+            return {'status':'UNKNOWN','reason':'nonmonotone sampled phase stream','events':[]}
+        out=[]
+        for i in range(1,len(grid)):
+            for k in range(floor(values[i-1]/360)+1,floor(values[i]/360)+1):
+                x=brentq(lambda t:f(t)-k*360,grid[i-1],grid[i],xtol=1e-10)
+                root=self.lo+Q(str(x))
+                if not self.lo<root<=self.hi:continue
+                out.append({'jd':root,'phase_residual_deg':f(x)-k*360})
+        return {'status':'COMPUTED','ownership':'(low,high]','events':list(reversed(out)) if self.start>self.end else out,
+                'qualification':'quarter-day brackets, sampled monotonicity, nominal model root; not observation.'}
+
+def _axis(axis):
+    if axis!=AXIS:raise ValueError('R94_NOMINAL_JD explicitly required; no cross-profile clock conversion')
+
+def _observer(observer):
+    if not isinstance(observer,dict) or set(observer)!={'latitude','longitude','model'}:
+        raise ValueError('observer must declare latitude, longitude, model')
+    if any(isinstance(observer[k],bool) or not isfinite(float(observer[k])) for k in ('latitude','longitude')):
+        raise ValueError('finite observer coordinates required')
+    return Observer(float(observer['latitude']),float(observer['longitude']),observer['model'])
+
+def syzygies(start,end,axis,kind):
+    _axis(axis);return Session(start,end).events(kind)
+
+def eclipse_pipeline(start,end,axis,observer=None,**options):
+    _axis(axis);session=Session(start,end)
+    obs=None if observer is None else _observer(observer)
+    return {'axis':AXIS,'native_profile':PROFILE,'source_result':pipeline.source_eclipse_pipeline(session,obs,**options)}
+
+def parallax_rule(rule_id,mid,axis,observer,**options):
+    _axis(axis);t=rational(mid)
+    if abs(t)>10_000_000:raise ValueError('nominal date outside supported numeric window')
+    if rule_id not in ('SS-P08','SS-P12','SS-P13'):raise ValueError('unsupported callback rule')
+    return {'axis':AXIS,'native_profile':PROFILE,'source_result':v.SOURCE_RULES[rule_id](Core(),t,_observer(observer),**options)}
+
+def latitude_callback(spec):
+    if not isinstance(spec,dict):raise ValueError('latitude model specification required')
+    if spec.get('model')=='LINEAR_DAILY_MOTION':
+        if set(spec)!={'model','moon_deg','node_deg','moon_daily_deg','node_daily_deg'}:
+            raise ValueError('explicit lunar and signed (retrograde-negative) node daily motions required')
+        m,n,vm,vn=(float(spec[k]) for k in ('moon_deg','node_deg','moon_daily_deg','node_daily_deg'))
+        if not all(map(isfinite,(m,n,vm,vn))) or vm<=0 or vn>0:raise ValueError('positive lunar and nonpositive signed node rate required')
+        return lambda h:iv.lunar_latitude_arcmin(m+h*vm/60,n+h*vn/60) if abs(h)<=120 else None
+    if spec.get('model')=='R94_CORRECTED_LUMINARIES':
+        if set(spec)!={'model','axis','mid'}:raise ValueError('explicit R94 day axis and midpoint required')
+        _axis(spec['axis']);t=rational(spec['mid']);c=Core()
+        if abs(t)>10_000_000:raise ValueError('nominal date outside supported numeric window')
+        def lat(h):
+            if abs(h)>120:return None
+            at=t+Q(str(h))/60
+            return iv.lunar_latitude_arcmin(c.corrected(at,'Moon')['longitude_deg'],c.corrected(at,'Rahu')['longitude_deg'])
+        return lat
+    raise ValueError('supported explicit lunar latitude model required')
+
+def duration_rule(rule_id,latitude_provider,**args):
+    if rule_id not in ('SS-E11','SS-E14'):raise ValueError('unsupported callback rule')
+    return iv.SOURCE_RULES[rule_id](latitude_at_offset_ghatika=latitude_callback(latitude_provider),**args)
+
+OPERATORS={f.__name__:f for f in (syzygies,eclipse_pipeline,parallax_rule,duration_rule)}

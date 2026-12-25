@@ -1,6 +1,6 @@
 # Master source, formula and accuracy ledger
 
-**Current iteration: [SS-ACCURACY-02](ACCURACY02_REPORT.md).** 50 exact declared groups, 75 partial groups, 0 groups without executable binding; 189 normalized text agreements and 311 unresolved readings. No full certification. Below is the archived Accuracy-01 narrative; linked live machine ledgers reflect Accuracy-02.
+**Current iteration: [SS-ACCURACY-03](ACCURACY03_REPORT.md).** 58 exact declared groups, 67 partial groups, 0 groups without executable binding; 40/40 R94 atomic rules accessible with explicit dependencies; 189 normalized text agreements and 311 unresolved readings. All 67 originally unlinked verses reviewed in a separate context register. No full certification. Below is the archived Accuracy-01 narrative; linked live machine ledgers reflect Accuracy-03.
 
 **Precision and source fidelity phase (25 December 2026).** Additive to OPT-04. Frozen `baseline/` and `data/`, default V4 computation, constants and previous benchmarks are not modified. No observational fit or performance tuning is performed in this phase.
 

@@ -1,0 +1,332 @@
+{
+  "source": "Burgess/Whitney 1860 public-domain translation, I.48\u201358 and II.39\u201342",
+  "url": "https://classicalastrologer.com/wp-content/uploads/2018/04/surya_siddhanta_english.pdf",
+  "ahargana_worked": {
+    "year_origin": "KALI_START",
+    "years_elapsed_since_creation": 1955884960,
+    "solar_months": 23470619529,
+    "mean_adhika_months": 721384703,
+    "intercalation_adjustment": 0,
+    "adhika_months_used": 721384703,
+    "adhika_fraction": {
+      "numerator": 476927,
+      "denominator": 720000
+    },
+    "lunar_tithis": 725760126967,
+    "omitted_tithis": 11356018395,
+    "omitted_fraction": {
+      "numerator": 117954521,
+      "denominator": 400750020
+    },
+    "creation_ahargana": 714404108572,
+    "kali_ahargana": 1811945,
+    "delta_from_mean_days": 0,
+    "mean_creation_ahargana": 714404108572,
+    "lords": {
+      "creation_ahargana": 714404108572,
+      "day_current": "Sun",
+      "day_completed": "Saturn",
+      "month_current": "Saturn",
+      "year_current": "Jupiter",
+      "day_ordinal_one_based": 714404108573,
+      "month_ordinal_one_based": 23813470286,
+      "year_ordinal_one_based": 1984455858,
+      "month_lord_ordinal_mod_7": 0,
+      "year_lord_ordinal_mod_7": 5,
+      "qualification": "30- and 360-day blocks, not named regional lunar or solar month/year."
+    },
+    "qualification": "Traditional elapsed months exclude extra month from regular enumeration. +1 requires independently known observed intercalation. No civil-calendar conversion.",
+    "verse_ids": [
+      "SS.1.48",
+      "SS.1.49",
+      "SS.1.50",
+      "SS.1.51",
+      "SS.1.52"
+    ]
+  },
+  "mean_places_1860": [
+    {
+      "key": "SUN",
+      "published_s_d_m_s": [
+        8,
+        17,
+        48,
+        7
+      ],
+      "actual_degrees": 257.8019691403094,
+      "signed_residual_arcsec": 0.08890511375856006,
+      "within_2_arcsec": true
+    },
+    {
+      "key": "MERCURY_SIGHROCCA",
+      "published_s_d_m_s": [
+        4,
+        15,
+        13,
+        8
+      ],
+      "actual_degrees": 135.21883995089763,
+      "signed_residual_arcsec": -0.17617676856617656,
+      "within_2_arcsec": true
+    },
+    {
+      "key": "VENUS_SIGHROCCA",
+      "published_s_d_m_s": [
+        10,
+        21,
+        8,
+        59
+      ],
+      "actual_degrees": 321.1499909360299,
+      "signed_residual_arcsec": 0.9673697076702273,
+      "within_2_arcsec": true
+    },
+    {
+      "key": "MARS",
+      "published_s_d_m_s": [
+        5,
+        24,
+        17,
+        36
+      ],
+      "actual_degrees": 174.29328990381367,
+      "signed_residual_arcsec": -0.15634627077678218,
+      "within_2_arcsec": true
+    },
+    {
+      "key": "JUPITER",
+      "published_s_d_m_s": [
+        2,
+        26,
+        0,
+        7
+      ],
+      "actual_degrees": 86.00199842599154,
+      "signed_residual_arcsec": 0.1943335695678571,
+      "within_2_arcsec": true
+    },
+    {
+      "key": "SATURN",
+      "published_s_d_m_s": [
+        3,
+        20,
+        11,
+        12
+      ],
+      "actual_degrees": 110.18664791966594,
+      "signed_residual_arcsec": -0.06748920261264707,
+      "within_2_arcsec": true
+    },
+    {
+      "key": "MOON",
+      "published_s_d_m_s": [
+        11,
+        15,
+        28,
+        24
+      ],
+      "actual_degrees": 345.3901262087775,
+      "signed_residual_arcsec": -299.54564840115364,
+      "within_2_arcsec": false
+    },
+    {
+      "key": "MOON_APOGEE",
+      "published_s_d_m_s": [
+        10,
+        9,
+        42,
+        26
+      ],
+      "actual_degrees": 309.7075219306033,
+      "signed_residual_arcsec": 1.0789501720491366,
+      "within_2_arcsec": true
+    },
+    {
+      "key": "MOON_NODE",
+      "published_s_d_m_s": [
+        9,
+        24,
+        26,
+        4
+      ],
+      "actual_degrees": 294.4342097895354,
+      "signed_residual_arcsec": -0.8447576726409862,
+      "within_2_arcsec": true
+    }
+  ],
+  "end_krta_slow_points": [
+    {
+      "key": "SUN_APSIS",
+      "published_s_d_m_s": [
+        0,
+        7,
+        28,
+        12
+      ],
+      "actual_degrees": 7.47,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "MERCURY_APSIS",
+      "published_s_d_m_s": [
+        5,
+        4,
+        4,
+        48
+      ],
+      "actual_degrees": 154.08,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "VENUS_APSIS",
+      "published_s_d_m_s": [
+        11,
+        13,
+        21,
+        0
+      ],
+      "actual_degrees": 343.35,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "MARS_APSIS",
+      "published_s_d_m_s": [
+        3,
+        3,
+        14,
+        24
+      ],
+      "actual_degrees": 93.24,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "JUPITER_APSIS",
+      "published_s_d_m_s": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "actual_degrees": 9.0,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "SATURN_APSIS",
+      "published_s_d_m_s": [
+        7,
+        19,
+        35,
+        24
+      ],
+      "actual_degrees": 229.59,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "MERCURY_NODE",
+      "published_s_d_m_s": [
+        8,
+        11,
+        16,
+        48
+      ],
+      "actual_degrees": 251.28,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "VENUS_NODE",
+      "published_s_d_m_s": [
+        4,
+        17,
+        25,
+        48
+      ],
+      "actual_degrees": 137.43,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "MARS_NODE",
+      "published_s_d_m_s": [
+        9,
+        11,
+        20,
+        24
+      ],
+      "actual_degrees": 281.34,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "JUPITER_NODE",
+      "published_s_d_m_s": [
+        8,
+        8,
+        56,
+        24
+      ],
+      "actual_degrees": 248.94,
+      "signed_residual_arcsec": 0
+    },
+    {
+      "key": "SATURN_NODE",
+      "published_s_d_m_s": [
+        4,
+        20,
+        13,
+        12
+      ],
+      "actual_degrees": 140.22,
+      "signed_residual_arcsec": 0
+    }
+  ],
+  "mercury_first_sighra_worked": [
+    {
+      "field": "jya",
+      "published": -2938,
+      "actual": -2937.8837777777776,
+      "difference": 0.11622222222222223
+    },
+    {
+      "field": "kojya",
+      "published": -1784,
+      "actual": -1783.388222222222,
+      "difference": 0.6117777777777778
+    },
+    {
+      "field": "epicycle_deg",
+      "published": {
+        "numerator": 2643,
+        "denominator": 20
+      },
+      "actual": 132.1454671966906,
+      "difference": -0.00453280330941762
+    },
+    {
+      "field": "bhujaphala_jya",
+      "published": -1078,
+      "actual": -1078.4111788445075,
+      "difference": -0.4111788445076052
+    },
+    {
+      "field": "kotiphala_jya",
+      "published": -655,
+      "actual": -654.6296383850861,
+      "difference": 0.3703616149138851
+    },
+    {
+      "field": "hypotenuse_approx",
+      "published": 2984,
+      "actual": 2984.982619810899,
+      "difference": 0.9826198108988409
+    },
+    {
+      "field": "equation_deg",
+      "published": {
+        "numerator": -106,
+        "denominator": 5
+      },
+      "actual": -21.197799834870295,
+      "difference": 0.0022001651297045336
+    }
+  ],
+  "nominal_day_label_comparison": "1860-01-01 Gregorian = 1859-12-20 Julian; V4 anchor difference 1811945 exactly.",
+  "qualification": "Source-computation reproduction, not independent observational accuracy. Digitized one-column Moon reading may reflect print/OCR; no direct scan-level adjudication. No b\u012bja applied."
+}

@@ -1,0 +1,119 @@
+{
+  "deterministic_sample_days": 512,
+  "ranges_kali_elapsed_days": [
+    -1997879,
+    1998127
+  ],
+  "bodies": {
+    "SUN": {
+      "v4_same_table": {
+        "n": 512,
+        "rms_arcsec": 6.691751004982902e-11,
+        "max_abs_arcsec": 2.0463630789890885e-10
+      },
+      "icre_same_table_different_inverse": {
+        "n": 512,
+        "rms_arcsec": 0.6487125686531555,
+        "max_abs_arcsec": 1.3051425930143523
+      }
+    },
+    "MOON": {
+      "v4_same_table": {
+        "n": 512,
+        "rms_arcsec": 6.362829860478016e-11,
+        "max_abs_arcsec": 2.0463630789890885e-10
+      },
+      "icre_same_table_different_inverse": {
+        "n": 512,
+        "rms_arcsec": 3.6175126964333115,
+        "max_abs_arcsec": 8.596210718530983
+      }
+    },
+    "MERCURY": {
+      "v4_same_table": {
+        "n": 512,
+        "rms_arcsec": 7.593504760687697e-11,
+        "max_abs_arcsec": 4.092726157978177e-10
+      },
+      "icre_same_table_different_inverse": {
+        "n": 512,
+        "rms_arcsec": 37.85755667583573,
+        "max_abs_arcsec": 78.31300032014497
+      },
+      "r94_same_mean_inputs": {
+        "n": 512,
+        "rms_arcsec": 7.471349264415843e-11,
+        "max_abs_arcsec": 2.0463630789890885e-10
+      }
+    },
+    "VENUS": {
+      "v4_same_table": {
+        "n": 512,
+        "rms_arcsec": 9.12252201311389e-11,
+        "max_abs_arcsec": 6.139089236967266e-10
+      },
+      "icre_same_table_different_inverse": {
+        "n": 512,
+        "rms_arcsec": 56.331268532811784,
+        "max_abs_arcsec": 106.50205603880067
+      },
+      "r94_same_mean_inputs": {
+        "n": 512,
+        "rms_arcsec": 9.15608137358157e-11,
+        "max_abs_arcsec": 6.139089236967266e-10
+      }
+    },
+    "MARS": {
+      "v4_same_table": {
+        "n": 512,
+        "rms_arcsec": 9.485146731529563e-11,
+        "max_abs_arcsec": 4.092726157978177e-10
+      },
+      "icre_same_table_different_inverse": {
+        "n": 512,
+        "rms_arcsec": 52.48898501783535,
+        "max_abs_arcsec": 115.66909600298914
+      },
+      "r94_same_mean_inputs": {
+        "n": 512,
+        "rms_arcsec": 8.733174365270383e-11,
+        "max_abs_arcsec": 8.185452315956354e-10
+      }
+    },
+    "JUPITER": {
+      "v4_same_table": {
+        "n": 512,
+        "rms_arcsec": 7.135384636562227e-11,
+        "max_abs_arcsec": 2.0463630789890885e-10
+      },
+      "icre_same_table_different_inverse": {
+        "n": 512,
+        "rms_arcsec": 8.309211668729633,
+        "max_abs_arcsec": 22.141045231785483
+      },
+      "r94_same_mean_inputs": {
+        "n": 512,
+        "rms_arcsec": 6.767709748936942e-11,
+        "max_abs_arcsec": 2.0463630789890885e-10
+      }
+    },
+    "SATURN": {
+      "v4_same_table": {
+        "n": 512,
+        "rms_arcsec": 7.606956506857391e-11,
+        "max_abs_arcsec": 2.0463630789890885e-10
+      },
+      "icre_same_table_different_inverse": {
+        "n": 512,
+        "rms_arcsec": 8.054761387772366,
+        "max_abs_arcsec": 24.421817552001812
+      },
+      "r94_same_mean_inputs": {
+        "n": 512,
+        "rms_arcsec": 7.766560387766225e-11,
+        "max_abs_arcsec": 2.0463630789890885e-10
+      }
+    }
+  },
+  "qualification": "Same elapsed mean phases; V4 uses table inverse, ICRE table forward but analytic inverse, R94 standalone planetary stages use table forward/inverse. R94 integrated luminaries have separately preserved continuous manda. Differences are not observational residuals."
+}

@@ -33,11 +33,22 @@
   "source_v2_operations": 36,
   "source_v2_previously_unbound_groups": 35,
   "formula_scope": {
-    "EXACT_DECLARED_ARITHMETIC": 50,
-    "PARTIAL_EXECUTABLE_BINDING": 75
+    "EXACT_DECLARED_ARITHMETIC": 58,
+    "PARTIAL_EXECUTABLE_BINDING": 67
   },
   "verses_without_formula_link": 67,
   "fully_certified_chapters": 0,
   "normalization_policy": "NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. Revision 2 separately reconciles GRETIL e/o +a (explicit elision) with omitted archive avagraha, and anusvāra versus the homorganic nasal immediately before a stop. Prior classification retained. No other spelling substitutions.",
-  "note": "500 verse-level comparisons not critical textual authentication; all 125 formula groups remain open for source and applicable accuracy certification."
+  "note": "500 verse-level comparisons not critical textual authentication; all 125 formula groups remain open for source and applicable accuracy certification.",
+  "source_v3_operations": 15,
+  "source_v3_formula_groups_refined": 38,
+  "source_v3_promoted_exact_declared_groups": 8,
+  "source_v3_r94_dependencies_bound": 5,
+  "source_v3_atomic_rule_api_coverage": 40,
+  "original_unlinked_verses_reviewed": 67,
+  "original_unlinked_classification": {
+    "NONALGORITHMIC_CONTEXT": 41,
+    "CONTEXT_LINK_ONLY": 19,
+    "SOURCE_RULE_OR_STRUCTURAL_LINK": 7
+  }
 }

@@ -1,18 +1,20 @@
-# Native Sūrya Siddhānta engine optimization — iteration OPT-03
+# Native Sūrya Siddhānta engine optimization — iteration OPT-04
 
-An isolated copy of the existing V4 engine and its latest shared birth-trajectory solver, not a replacement astronomical theory. Work began 2026-12-25. OPT-02 batches deterministic planetary witness charts and daylight roots. OPT-03 moves witness JSONL and gzip writing to workers and merges compact manifests without altering constraints or astronomical constants.
+An isolated copy of the existing V4 engine and its latest shared birth-trajectory solver, not a replacement astronomical theory. Work began 2026-12-25. OPT-02 batches deterministic planetary witness charts and daylight roots. OPT-03 moves witness JSONL and gzip writing to workers and merges compact manifests without altering constraints or astronomical constants. OPT-04 adds recovered source profiles alongside the unchanged inverse and trajectory kernels.
 
 ## Layout
 
 - `baseline/`: exact source from the prior V4 repair and birth-trajectory archives; archived verification fixtures. Do not edit this reference.
-- `optimized/`: optimized implementation; identical astronomical constants, phase origins, jyā table, epicycle models, Lagadha calendar, textual constraints and tolerances.
+- `optimized/`: optimized V4 implementation; identical astronomical constants, phase origins, jyā table, epicycle models, Lagadha calendar, textual constraints and tolerances. Explicit recovered source profiles under `ss_recovered/` retain separate conventions.
 - `tests/`: numerical, inverse and common-trajectory regression harness; hard parity gate.
 - `benchmarks/`: raw timings, profiler output, comparison JSON and validation log.
 - `data/`: unchanged archived phase seeds for the existing full bounded research rerun.
 - `ENGINE_OPTIMIZATION_REPORT.md`: archived OPT-01 results and provenance.
 - `OPT02_ENGINE_OPTIMIZATION_REPORT.md`: archived OPT-02 end-to-end results, bottleneck profile, numerical validation and limitations.
 - `benchmarks/opt02/`: raw OPT-02 timing, profiling and parity evidence.
-- [OPT03_ENGINE_OPTIMIZATION_REPORT.md](OPT03_ENGINE_OPTIMIZATION_REPORT.md): current benchmark results, output architecture and remaining bottlenecks.
+- [OPT04_SS_SOURCE_INTEGRATION_REPORT.md](OPT04_SS_SOURCE_INTEGRATION_REPORT.md): recovered implementations, source provenance, exact validation and benchmarks.
+- `benchmarks/opt04/`: all 49 archive comparisons, profile regression, source manifest, and full benchmark evidence.
+- [OPT03_ENGINE_OPTIMIZATION_REPORT.md](OPT03_ENGINE_OPTIMIZATION_REPORT.md): historical benchmark results, output architecture and remaining bottlenecks.
 - `benchmarks/opt03/`: raw full-engine trials, paired instrumentation, regression evidence.
 - `site/`: static benchmark dashboard generator; GitHub Actions builds and deploys the HTML from this branch.
 
@@ -25,7 +27,7 @@ python -m pip install -r requirements.txt
 bash run_checks.sh
 ```
 
-The regression suite builds the DBM from source, runs both kernels, compares output hashes (including batched state and daylight-cell tests), and benchmarks both. A timing is not a correctness gate. Test and benchmark outputs are regenerated in `benchmarks/opt03/regression/`; OPT-01 and OPT-02 evidence remains archived. On machines without bash, run the commands individually.
+The regression suite builds the DBM from source, runs both kernels, compares output hashes (including batched state and daylight-cell tests), and benchmarks both. A timing is not a correctness gate. Test and benchmark outputs are regenerated in `benchmarks/opt04/regression/`; OPT-01 through OPT-03 evidence remains archived. On machines without bash, run the commands individually.
 
 Existing inverse API and JSON format:
 
@@ -43,9 +45,12 @@ bash run_full_trajectory.sh optimized
 The full-engine benchmark stages all three versions in temporary directories, runs
 the original six-worker bounded trajectory search from a fresh process, compares
 the complete JSON and decompressed JSONL hashes, and reports rotating-order medians.
-Run from a Git checkout containing the pinned OPT-02 commit:
+Run from a Git checkout containing the pinned OPT-03 commit:
 
 ```sh
+python benchmarks/opt04_benchmark.py --repeat 3 --output /tmp/opt04-full-engine.json
+python benchmarks/opt04/recovered_benchmark.py
+# Historical comparison of baseline, OPT-02 and OPT-03
 python benchmarks/opt03_benchmark.py --repeat 3 --output /tmp/opt03-full-engine.json
 # Archived comparison: baseline vs pinned OPT-01 and OPT-02
 python benchmarks/full_engine.py --repeat 3 --output /tmp/opt02-full-engine.json
@@ -58,6 +63,22 @@ python benchmarks/profile_trajectory.py --output benchmarks/opt02/trajectory_pro
 ```
 
 This runs the existing sampling procedure, not an exhaustive enumeration of the complete Mahāyuga. The full V3 seed-scan entry point in family_vector.py additionally expects its original external V3 Parquet/event directory; that archive is not included here.
+
+## Recovered SS source requests (OPT-04)
+
+The existing V4 inverse API is unchanged. Use `mode: "source_procedure"` with an explicit
+`profile`, `operation` and `arguments` object to access the archived ICRE chapter-closure
+or UNVE R94 source procedures directly in-process. No implicit epoch or sine-table
+conversion is done. For example:
+
+```json
+{"mode":"source_procedure","profile":"UNVE_CORE_R94","operation":"state","arguments":{"julian_day":[2451545.0],"bodies":["Mars"],"with_velocity":true}}
+```
+
+Save this as a request JSON and pass it to the same `solver_v4.py --input ... --output ...`
+CLI. See the [integration report](OPT04_SS_SOURCE_INTEGRATION_REPORT.md) for the complete
+source audit, profiles, limitations, and registry. The source procedures are arithmetic
+models, not modern ephemerides or substitute V4 constraints.
 
 ## Diagnostic stage loggers
 

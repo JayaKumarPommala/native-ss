@@ -1,0 +1,117 @@
+{
+  "scope": "complete bounded common-trajectory run, not an exhaustive Mahayuga search",
+  "timed": "fresh Python process, imports, seed generation/loading/screen, six worker processes, all interval closures, witness JSONL/gzip and summary writes; build/data staging excluded",
+  "opt03_commit": "1c8490df01507cfc950ce1f8082c1b8717a4b104",
+  "baseline_tree": "e22aa23b910a6e72c6b6ebe70f673619aebc8807",
+  "data_tree": "29b04d2b7715f3b015c598d2f387d9ecdaae6e53",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "logical_cpus": 9,
+  "execution_order": [
+    [
+      "baseline",
+      "opt03",
+      "opt04"
+    ],
+    [
+      "opt03",
+      "opt04",
+      "baseline"
+    ],
+    [
+      "opt04",
+      "baseline",
+      "opt03"
+    ]
+  ],
+  "runs": {
+    "baseline": [
+      {
+        "seconds": 31.428915874999802,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      },
+      {
+        "seconds": 31.375097255000583,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      },
+      {
+        "seconds": 30.39266539199889,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      }
+    ],
+    "opt03": [
+      {
+        "seconds": 6.971354495002743,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      },
+      {
+        "seconds": 6.6796965610010375,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      },
+      {
+        "seconds": 6.328415085001325,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      }
+    ],
+    "opt04": [
+      {
+        "seconds": 6.552461375998973,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      },
+      {
+        "seconds": 6.780005209002411,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      },
+      {
+        "seconds": 6.475979366001411,
+        "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+        "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+      }
+    ]
+  },
+  "median_seconds": {
+    "baseline": 31.375097255000583,
+    "opt03": 6.6796965610010375,
+    "opt04": 6.552461375998973
+  },
+  "result": {
+    "scope": "sample, not exhaustive; fixed native epsilon; no dated calendar",
+    "counts": {
+      "K_month": 335,
+      "B_time_points": 1282,
+      "H_noon": 80,
+      "pre": 8672,
+      "BK_vj": 1815,
+      "DBM_calls": 296503,
+      "DBM_negative_cycle": 229061,
+      "monotonic_roots": 1643,
+      "max_angular_nano_deg": 41,
+      "cells": 38018,
+      "order_and_ages": 38018,
+      "nominal_years": 2570
+    },
+    "tasks": 335,
+    "independent_seeds": 2000000,
+    "reference_wednesday": 285393,
+    "independent_K_candidates": 84,
+    "archive_K_candidates": 2091,
+    "witness_count": 40588,
+    "group_count": 240
+  },
+  "parity": {
+    "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+    "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+  },
+  "speedup_vs_baseline": 4.788291827239838,
+  "speedup_vs_opt03": 1.019417922167098
+}

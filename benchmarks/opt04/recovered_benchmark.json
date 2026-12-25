@@ -1,0 +1,168 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "logical_cpus": 9,
+  "timed": "in-process request dispatch, archived calculation, result normalization and JSON bytes; no subprocess or IPC inside engine",
+  "workloads": {
+    "all_38_procedures": {
+      "requests": 38,
+      "response_bytes": 31240,
+      "sha256": "ac5a2b247754ab8b47431265ec3a960bec123cb11b6a40bb1f7e688217492ac5",
+      "runs": [
+        {
+          "compute_and_response_seconds": 0.0013956149996374734,
+          "json_encode_seconds": 0.0003223940002499148,
+          "end_to_end_seconds": 0.0017180089998873882
+        },
+        {
+          "compute_and_response_seconds": 0.0014828070015937556,
+          "json_encode_seconds": 0.00043795099918497726,
+          "end_to_end_seconds": 0.0019207580007787328
+        },
+        {
+          "compute_and_response_seconds": 0.0013087010011076927,
+          "json_encode_seconds": 0.0003283059995737858,
+          "end_to_end_seconds": 0.0016370070006814785
+        },
+        {
+          "compute_and_response_seconds": 0.0012994639982935041,
+          "json_encode_seconds": 0.00030553300166502595,
+          "end_to_end_seconds": 0.00160499699995853
+        },
+        {
+          "compute_and_response_seconds": 0.0012741569989884738,
+          "json_encode_seconds": 0.00031597199995303527,
+          "end_to_end_seconds": 0.001590128998941509
+        },
+        {
+          "compute_and_response_seconds": 0.0011813529999926686,
+          "json_encode_seconds": 0.00030583299667341635,
+          "end_to_end_seconds": 0.001487185996666085
+        },
+        {
+          "compute_and_response_seconds": 0.0011708640013239346,
+          "json_encode_seconds": 0.0003042190000996925,
+          "end_to_end_seconds": 0.0014750830014236271
+        }
+      ],
+      "median_seconds": {
+        "compute_and_response_seconds": 0.0012994639982935041,
+        "json_encode_seconds": 0.00031597199995303527,
+        "end_to_end_seconds": 0.00160499699995853
+      }
+    },
+    "icre_7168_states": {
+      "requests": 1,
+      "response_bytes": 3727935,
+      "sha256": "f13c24c62d34ff88fceec22f244f5ec2a87cc5a775d3269f91e122d2f3102f9a",
+      "runs": [
+        {
+          "compute_and_response_seconds": 0.3828424570019706,
+          "json_encode_seconds": 0.07364002999747754,
+          "end_to_end_seconds": 0.45648248699944816
+        },
+        {
+          "compute_and_response_seconds": 0.3812565160005761,
+          "json_encode_seconds": 0.07106624899824965,
+          "end_to_end_seconds": 0.45232276499882573
+        },
+        {
+          "compute_and_response_seconds": 0.4064974280008755,
+          "json_encode_seconds": 0.07149827800094499,
+          "end_to_end_seconds": 0.4779957060018205
+        },
+        {
+          "compute_and_response_seconds": 0.3952895840011479,
+          "json_encode_seconds": 0.06245119999948656,
+          "end_to_end_seconds": 0.45774078400063445
+        },
+        {
+          "compute_and_response_seconds": 0.40285591000065324,
+          "json_encode_seconds": 0.05839658399781911,
+          "end_to_end_seconds": 0.46125249399847235
+        },
+        {
+          "compute_and_response_seconds": 0.4172869499998342,
+          "json_encode_seconds": 0.056651554001291515,
+          "end_to_end_seconds": 0.4739385040011257
+        },
+        {
+          "compute_and_response_seconds": 0.3786633999989135,
+          "json_encode_seconds": 0.05442420599865727,
+          "end_to_end_seconds": 0.4330876059975708
+        }
+      ],
+      "median_seconds": {
+        "compute_and_response_seconds": 0.3952895840011479,
+        "json_encode_seconds": 0.06245119999948656,
+        "end_to_end_seconds": 0.45774078400063445
+      }
+    },
+    "unve_5120_states": {
+      "requests": 1,
+      "response_bytes": 410020,
+      "sha256": "7cba6be49a8b1223ebedd7167164464ba2acb5d31a5263f863777f477311ff36",
+      "runs": [
+        {
+          "compute_and_response_seconds": 0.07202572899768711,
+          "json_encode_seconds": 0.016347340002539568,
+          "end_to_end_seconds": 0.08837306900022668
+        },
+        {
+          "compute_and_response_seconds": 0.02626928799872985,
+          "json_encode_seconds": 0.01007604600090417,
+          "end_to_end_seconds": 0.03634533399963402
+        },
+        {
+          "compute_and_response_seconds": 0.025212911001290195,
+          "json_encode_seconds": 0.009845483997196425,
+          "end_to_end_seconds": 0.03505839499848662
+        },
+        {
+          "compute_and_response_seconds": 0.025861705998977413,
+          "json_encode_seconds": 0.009464421000302536,
+          "end_to_end_seconds": 0.03532612699927995
+        },
+        {
+          "compute_and_response_seconds": 0.025125017997197574,
+          "json_encode_seconds": 0.009242275002179667,
+          "end_to_end_seconds": 0.03436729299937724
+        },
+        {
+          "compute_and_response_seconds": 0.025634239002101822,
+          "json_encode_seconds": 0.00932128400017973,
+          "end_to_end_seconds": 0.03495552300228155
+        },
+        {
+          "compute_and_response_seconds": 0.025590949000616092,
+          "json_encode_seconds": 0.00972377599828178,
+          "end_to_end_seconds": 0.03531472499889787
+        }
+      ],
+      "median_seconds": {
+        "compute_and_response_seconds": 0.025634239002101822,
+        "json_encode_seconds": 0.00972377599828178,
+        "end_to_end_seconds": 0.03531472499889787
+      }
+    }
+  },
+  "cold_cli": {
+    "icre_7168_states": {
+      "runs_seconds": [
+        1.2736556629970437,
+        1.359164759000123,
+        1.1984011700005794
+      ],
+      "median_seconds": 1.2736556629970437
+    },
+    "unve_5120_states": {
+      "runs_seconds": [
+        0.559440242999699,
+        0.6037581519995001,
+        0.6553656030009734
+      ],
+      "median_seconds": 0.6037581519995001
+    }
+  }
+}

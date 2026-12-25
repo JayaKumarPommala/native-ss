@@ -1,0 +1,2589 @@
+{
+  "variant": "baseline",
+  "hashes": {
+    "table/-1/Sun": "753703a0ab2d387903f57859252b9a72620073ac1275a0063217f3c9361e868f",
+    "table/-1/scalar/Sun": "9da2882c5c10351b2b4820baac80c65882721a06b3a833cba4e98e0ba76772b8",
+    "table/-1/Moon": "69190dda858cd38bee8157aaee9ce3bd83524a8fb1c00f5c098f2498eebe1e9a",
+    "table/-1/scalar/Moon": "8e67b3e2abffbdcbc9d98130eaeb7493c93778e370ebfd7f9d2b9b6599cbcce2",
+    "table/-1/Mercury": "33a397eeb13d6f4b63b6a593a309bce0401c7ce7ac06657c13c51ae8dd2ae659",
+    "table/-1/scalar/Mercury": "afab1f2a4e2072b97c137e03f65cd256ef5a36dc641284bb3ca8507d4f75fe3c",
+    "table/-1/Venus": "24a1d3446d41e55c862a8842fd94a7a052083289c3b84fc0cff2734ca0787739",
+    "table/-1/scalar/Venus": "fc67c1d3c3271a2205ceb0ca166bc209759094d16902f83472a6d10c130c5d27",
+    "table/-1/Mars": "0c252bdcfeaf526d683771f26366ccf87b415cd43d62f3abb7bb3fd2ded84a84",
+    "table/-1/scalar/Mars": "b042c344961de37739362296541e340d105433647de1ff042f34c485cbb5b718",
+    "table/-1/Jupiter": "8eb9f7edf42bff12795131856c6ab1deff0c7ce2023ef7e7125ad2e1558d7139",
+    "table/-1/scalar/Jupiter": "44d3106dea3f505d6edc041143dfba988d9efcc7eef8393af90af51f9c99b875",
+    "table/-1/Saturn": "2d4f9224817a56d3c7227594bfbf22d9788e8d4139784e633d8b6001047c5066",
+    "table/-1/scalar/Saturn": "a09aa2075641e7420b229c18cc311d2d3e466a1993118184bff9f3620a71065d",
+    "table/-1/Rahu": "7201af75b147b9689e19eae021d90723d68924f5ac12eec68ee00de886af7dee",
+    "table/-1/scalar/Rahu": "5bcb6e853b5bc13663d1490fa221c9461422e15b1c6fa41e5b72183533b9dd32",
+    "table/-1/Ketu": "0dfe48a1eb4bb4e679d7a0bb06463622ba0590143434ca4dc123ea93be7b9c43",
+    "table/-1/scalar/Ketu": "f7564302c05a865fa374e84e1fbd398279318f6f6aa6ac68132c0319e0b2bab3",
+    "table/-1/Mercury/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/-1/Mercury/mandocca": "ffc122be4a0b47f741fa102a4fe0a17ab9648d9f5229f400204daa227324b40d",
+    "table/-1/Mercury/shighrocca": "ee7a6a0650d34cc741d613c33540cb9bc56cd634dc8c18899b3778f27b71ce5b",
+    "table/-1/Mercury/half_shighra": "7defd462dea01c8cab361599f0bc4f57420572c49708d7de6d7148da5e3e6d22",
+    "table/-1/Mercury/half_manda": "78c7f5cfaf56bb99dcfc9e1cffc66dc8aa4610fa720db68e964d88cc1d7328ad",
+    "table/-1/Mercury/intermediate": "f44819afb8a610a032d4ca10d2fda21911f08d017c6e47d6b4fc7cda2dbd0742",
+    "table/-1/Mercury/full_manda": "059f094f6e22813526be0e81e5997a3ecc4c72e06a7b8af701376f0bbbc50694",
+    "table/-1/Mercury/after_manda": "654b0800256ef4abd16bd441ab11db29118ef5a0c059545376ec89b0a8b8e461",
+    "table/-1/Mercury/full_shighra": "aed0a0b53831e0f04ffce421357e180e58732c6c8fabcbffd605a2a8a62c6c75",
+    "table/-1/Mercury/true": "3e0bcdf64788134bb8bfc2eea4d2995db8fa1756630eb557e43490cba2db428d",
+    "table/-1/Venus/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/-1/Venus/mandocca": "9ad17f9f99ed2f2ec58c88a5d26ef1f8cc4e1271aeb51e80c9a977b0c9cdbe7f",
+    "table/-1/Venus/shighrocca": "3c54097c0216a83d55b1a1c06c03cd16d5ec644fe5d27b35ea45d79872cc5e0d",
+    "table/-1/Venus/half_shighra": "1f1f648f1707e2643f7fc9c27d34f6d2b9974f9eb1d41fc5775e72bef76a4cf5",
+    "table/-1/Venus/half_manda": "f426c0962a074278c24afbca76cbd7ea8a89fed82edb81c086110fc324504a0a",
+    "table/-1/Venus/intermediate": "f86508fd53f5de982228c43f2d5f3887360feb16c1a142ecc5b9d935b02d43ed",
+    "table/-1/Venus/full_manda": "f35c2b62874b48a39a877ea4b3e4d869fc8f90272fad1bd7c3185da8346353ff",
+    "table/-1/Venus/after_manda": "35f71f1b55ec5d6772f8b6d1040aafc56d91c02f72e8362b4d11841db2ac0070",
+    "table/-1/Venus/full_shighra": "35d88eb15596327e29c5ec2e21a614a0d92b6da7649d5bc2d985993e24a2a2f5",
+    "table/-1/Venus/true": "69ab2ac5c6afc97b678e34baf2ba39757bab6e7ed72d822ed9c945637d79d555",
+    "table/-1/Mars/mean": "b6ee15ec7bbb1c68192c5628de9a77db4594793e3ae59665411695be145b4914",
+    "table/-1/Mars/mandocca": "b1b759732317650a0f5abd5e1ea315173bc4fb6382ec689360218ab4ced5dbf3",
+    "table/-1/Mars/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/-1/Mars/half_shighra": "18fe98da4dab70568ec04d29b52a14f5626434c7626ab16704039158d680e15b",
+    "table/-1/Mars/half_manda": "76823fcc88ce56c2f7c1479503e5c5d8e7d52321bf8b026c1dc693dac975c3cc",
+    "table/-1/Mars/intermediate": "f0fd2dfd6b32cd9af212e6da02054b3c3b1e955d0582d9c5b967bfb7858fa74b",
+    "table/-1/Mars/full_manda": "ff8af866cc4b8a75e5e38e19ed10ec8ff1cd0d58d48f0dc9dcc9a0219d525b2d",
+    "table/-1/Mars/after_manda": "037e8d2839b8c687c7ed415962847bd611c01a6038a0b2ddcf06c32e8500ed2e",
+    "table/-1/Mars/full_shighra": "07233bac2f0ed100bc909280163f9c74c22a4be81efe249b439203af8257e4d8",
+    "table/-1/Mars/true": "c158ead9fdcd09b8e593cef27ffac2b27f8e7f19487ba0f8c4e561cb334549a1",
+    "table/-1/Jupiter/mean": "c042303ab8e30fd461e3fd506db232db6df7883adc00c33b8adb6ef482dea4cb",
+    "table/-1/Jupiter/mandocca": "1dc4752dd20cf9605ef42081c59ca562b6099dc27a3854565c4d1d7229988e05",
+    "table/-1/Jupiter/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/-1/Jupiter/half_shighra": "985505762c4adfc34a62e6f2f6db686e6bcbe0c51240fb93edd3d7e714b33169",
+    "table/-1/Jupiter/half_manda": "019d0e15f61e35f13b3835324ae778852816d623f219a9f74cd4b60c294e5e3c",
+    "table/-1/Jupiter/intermediate": "476a63a8ec0fa167b37d0da3db9d07005cdbcd574c1cc24cb24b4be69db0a88d",
+    "table/-1/Jupiter/full_manda": "be5e115d27fa4142ce29ce82ad4ba81c623f2ff6b5d8bb2884d2390c4d71e4cf",
+    "table/-1/Jupiter/after_manda": "b6b115963c9d9a4a3871ad3b79e5e897bf011933b4c04933dff2b02149719cdb",
+    "table/-1/Jupiter/full_shighra": "3c0c6e3f7958484baafaa81ea43c1056db26b6cb46ee06a3d97e6aa083348e5c",
+    "table/-1/Jupiter/true": "b627f1d29254dc1a2feb20bd20f13d7b6111dbfa977e3618bf1922fb39346715",
+    "table/-1/Saturn/mean": "746635ca89edb8dd62137f04d583acfc18f20b22b15467b81fdc66f3d4af7db2",
+    "table/-1/Saturn/mandocca": "66dac418c9ea33bc75e80c5daa6598ab361350b70805538114f60f76bd477de5",
+    "table/-1/Saturn/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/-1/Saturn/half_shighra": "6ac874126fc629a3d2861294977c6019507d50ef1b3d6083fb6a3bf85f902584",
+    "table/-1/Saturn/half_manda": "eaab29a9d584596dae3351a4678a8bfe594d21af2324dcda51913086bec509ac",
+    "table/-1/Saturn/intermediate": "5a3552fd69a3f351d56a147cfe24c298262b7f66829ccabef411284d24a1f19a",
+    "table/-1/Saturn/full_manda": "ddb1b2af7d7177e0340bf66a1bf893f1c6cc967f40e5f7c5aa7b7baf844774de",
+    "table/-1/Saturn/after_manda": "be6a5aac4811623b10b59330e514c678379700f6509048b44176acf49dac58ba",
+    "table/-1/Saturn/full_shighra": "eebe8a2d7b13834dd9412a3748665fa0e936842ce692d5552bccb1bde13d33a1",
+    "table/-1/Saturn/true": "b7d9dc299c4f38cf666aa459b2c9fbe8f25574234abbcc6a3d36b5a648ba9185",
+    "table/-1/motion/Sun": "bbf2118887275935b027341202548f0d3917bcd4f0bf44b8900aafc936489493",
+    "table/-1/motion/Moon": "0dc2edfb205392c85a724709c9aed3776b7a69031aa94623a34ba245e5841f4f",
+    "table/-1/motion/Mercury": "606835f39b877c1536a27aab103b43fa2c6d86231597fc183842a1ae50928578",
+    "table/-1/motion/Venus": "f99684ffcf8cedd3937655cde947ff2c4ebcd6f8b7a25a659cfba52911d4b64a",
+    "table/-1/motion/Mars": "5cd8edc356ee3acc22af35d840652ec440a17c13e3b259e598ba39760b48469f",
+    "table/-1/motion/Jupiter": "a54064c8aa30bd78cb40d892f8eca3dee250cd11f531c352306f831d539820a7",
+    "table/-1/motion/Saturn": "b59db07e0fae824b3de549d312fc35eda3006d2bd72dac3e7396e9f8a2208059",
+    "table/-1/ayana": "f4c06af022aca6372b92f4b709a3daabb3f553941bc4e43f045c60aac0a8c95b",
+    "table/-1/batch": "8fcd17e229b95cffa092460a98ce4d6a0ad7d104f40940ff9e3be188d95f453f",
+    "table/-1/midnight": "407cfc519f169bdbb27982f80385ff641086e7d0bfd39fa1b65635c579d1d3fc",
+    "table/-1/noon": "caa6ca554f0da6d77b56c0f5b9bc51c9d761d5ec0bb0420fb792b6231439f078",
+    "table/-1/middle": "2f1cb89b3f0eec0e3a04edb7f48d1f8e8d1707153401b107c9370674f87d5d16",
+    "table/-1/horizon/geo": "f982b89767989d09a51cb5bf6db401dc0b9e5c12016680ca6985f69e62339f4c",
+    "table/-1/horizon/center": "1314ffb24aee58910518d761fc06c704529b044e10db695b101843c69a72ac21",
+    "table/-1/horizon/limb": "c8a58e4333ca4b4b05274a159dd279c954fb72971cdd8be0e9046d6adaac3b7a",
+    "table/-1/phase": "cd5958ed9aae3fa431cc6d94e8c7c9f9ffacc70a80ef950e5a4776e840d63ddd",
+    "table/-1/PhaseModel/0.0": "fa57f0851480dc9911bdb5f6d3a0d5f6d022c08951cfb2ae8f68f9b420342f88",
+    "table/-1/FreePhase/0.0": "fa57f0851480dc9911bdb5f6d3a0d5f6d022c08951cfb2ae8f68f9b420342f88",
+    "table/-1/PhaseModel/-0.731": "aadc91042aa6706ae11de4ec4e9ff255de52735e87297fdc5ce0ccc7305cc438",
+    "table/-1/FreePhase/-0.731": "aadc91042aa6706ae11de4ec4e9ff255de52735e87297fdc5ce0ccc7305cc438",
+    "table/-1/PhaseModel/370.341": "c7d350b90a80eae66a862e6392a077cf3f8409e009cf989cc2281b72b0212e5d",
+    "table/-1/FreePhase/370.341": "c7d350b90a80eae66a862e6392a077cf3f8409e009cf989cc2281b72b0212e5d",
+    "table/-1/PhaseModel/976.846": "ac5ed4d80804fd3e153669ea2a9d4b36622686187903cb01b93ab5547695540b",
+    "table/-1/FreePhase/976.846": "ac5ed4d80804fd3e153669ea2a9d4b36622686187903cb01b93ab5547695540b",
+    "table/1/Sun": "753703a0ab2d387903f57859252b9a72620073ac1275a0063217f3c9361e868f",
+    "table/1/scalar/Sun": "9da2882c5c10351b2b4820baac80c65882721a06b3a833cba4e98e0ba76772b8",
+    "table/1/Moon": "69190dda858cd38bee8157aaee9ce3bd83524a8fb1c00f5c098f2498eebe1e9a",
+    "table/1/scalar/Moon": "8e67b3e2abffbdcbc9d98130eaeb7493c93778e370ebfd7f9d2b9b6599cbcce2",
+    "table/1/Mercury": "33a397eeb13d6f4b63b6a593a309bce0401c7ce7ac06657c13c51ae8dd2ae659",
+    "table/1/scalar/Mercury": "afab1f2a4e2072b97c137e03f65cd256ef5a36dc641284bb3ca8507d4f75fe3c",
+    "table/1/Venus": "24a1d3446d41e55c862a8842fd94a7a052083289c3b84fc0cff2734ca0787739",
+    "table/1/scalar/Venus": "fc67c1d3c3271a2205ceb0ca166bc209759094d16902f83472a6d10c130c5d27",
+    "table/1/Mars": "0c252bdcfeaf526d683771f26366ccf87b415cd43d62f3abb7bb3fd2ded84a84",
+    "table/1/scalar/Mars": "b042c344961de37739362296541e340d105433647de1ff042f34c485cbb5b718",
+    "table/1/Jupiter": "8eb9f7edf42bff12795131856c6ab1deff0c7ce2023ef7e7125ad2e1558d7139",
+    "table/1/scalar/Jupiter": "44d3106dea3f505d6edc041143dfba988d9efcc7eef8393af90af51f9c99b875",
+    "table/1/Saturn": "2d4f9224817a56d3c7227594bfbf22d9788e8d4139784e633d8b6001047c5066",
+    "table/1/scalar/Saturn": "a09aa2075641e7420b229c18cc311d2d3e466a1993118184bff9f3620a71065d",
+    "table/1/Rahu": "7201af75b147b9689e19eae021d90723d68924f5ac12eec68ee00de886af7dee",
+    "table/1/scalar/Rahu": "5bcb6e853b5bc13663d1490fa221c9461422e15b1c6fa41e5b72183533b9dd32",
+    "table/1/Ketu": "0dfe48a1eb4bb4e679d7a0bb06463622ba0590143434ca4dc123ea93be7b9c43",
+    "table/1/scalar/Ketu": "f7564302c05a865fa374e84e1fbd398279318f6f6aa6ac68132c0319e0b2bab3",
+    "table/1/Mercury/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/1/Mercury/mandocca": "ffc122be4a0b47f741fa102a4fe0a17ab9648d9f5229f400204daa227324b40d",
+    "table/1/Mercury/shighrocca": "ee7a6a0650d34cc741d613c33540cb9bc56cd634dc8c18899b3778f27b71ce5b",
+    "table/1/Mercury/half_shighra": "7defd462dea01c8cab361599f0bc4f57420572c49708d7de6d7148da5e3e6d22",
+    "table/1/Mercury/half_manda": "78c7f5cfaf56bb99dcfc9e1cffc66dc8aa4610fa720db68e964d88cc1d7328ad",
+    "table/1/Mercury/intermediate": "f44819afb8a610a032d4ca10d2fda21911f08d017c6e47d6b4fc7cda2dbd0742",
+    "table/1/Mercury/full_manda": "059f094f6e22813526be0e81e5997a3ecc4c72e06a7b8af701376f0bbbc50694",
+    "table/1/Mercury/after_manda": "654b0800256ef4abd16bd441ab11db29118ef5a0c059545376ec89b0a8b8e461",
+    "table/1/Mercury/full_shighra": "aed0a0b53831e0f04ffce421357e180e58732c6c8fabcbffd605a2a8a62c6c75",
+    "table/1/Mercury/true": "3e0bcdf64788134bb8bfc2eea4d2995db8fa1756630eb557e43490cba2db428d",
+    "table/1/Venus/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/1/Venus/mandocca": "9ad17f9f99ed2f2ec58c88a5d26ef1f8cc4e1271aeb51e80c9a977b0c9cdbe7f",
+    "table/1/Venus/shighrocca": "3c54097c0216a83d55b1a1c06c03cd16d5ec644fe5d27b35ea45d79872cc5e0d",
+    "table/1/Venus/half_shighra": "1f1f648f1707e2643f7fc9c27d34f6d2b9974f9eb1d41fc5775e72bef76a4cf5",
+    "table/1/Venus/half_manda": "f426c0962a074278c24afbca76cbd7ea8a89fed82edb81c086110fc324504a0a",
+    "table/1/Venus/intermediate": "f86508fd53f5de982228c43f2d5f3887360feb16c1a142ecc5b9d935b02d43ed",
+    "table/1/Venus/full_manda": "f35c2b62874b48a39a877ea4b3e4d869fc8f90272fad1bd7c3185da8346353ff",
+    "table/1/Venus/after_manda": "35f71f1b55ec5d6772f8b6d1040aafc56d91c02f72e8362b4d11841db2ac0070",
+    "table/1/Venus/full_shighra": "35d88eb15596327e29c5ec2e21a614a0d92b6da7649d5bc2d985993e24a2a2f5",
+    "table/1/Venus/true": "69ab2ac5c6afc97b678e34baf2ba39757bab6e7ed72d822ed9c945637d79d555",
+    "table/1/Mars/mean": "b6ee15ec7bbb1c68192c5628de9a77db4594793e3ae59665411695be145b4914",
+    "table/1/Mars/mandocca": "b1b759732317650a0f5abd5e1ea315173bc4fb6382ec689360218ab4ced5dbf3",
+    "table/1/Mars/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/1/Mars/half_shighra": "18fe98da4dab70568ec04d29b52a14f5626434c7626ab16704039158d680e15b",
+    "table/1/Mars/half_manda": "76823fcc88ce56c2f7c1479503e5c5d8e7d52321bf8b026c1dc693dac975c3cc",
+    "table/1/Mars/intermediate": "f0fd2dfd6b32cd9af212e6da02054b3c3b1e955d0582d9c5b967bfb7858fa74b",
+    "table/1/Mars/full_manda": "ff8af866cc4b8a75e5e38e19ed10ec8ff1cd0d58d48f0dc9dcc9a0219d525b2d",
+    "table/1/Mars/after_manda": "037e8d2839b8c687c7ed415962847bd611c01a6038a0b2ddcf06c32e8500ed2e",
+    "table/1/Mars/full_shighra": "07233bac2f0ed100bc909280163f9c74c22a4be81efe249b439203af8257e4d8",
+    "table/1/Mars/true": "c158ead9fdcd09b8e593cef27ffac2b27f8e7f19487ba0f8c4e561cb334549a1",
+    "table/1/Jupiter/mean": "c042303ab8e30fd461e3fd506db232db6df7883adc00c33b8adb6ef482dea4cb",
+    "table/1/Jupiter/mandocca": "1dc4752dd20cf9605ef42081c59ca562b6099dc27a3854565c4d1d7229988e05",
+    "table/1/Jupiter/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/1/Jupiter/half_shighra": "985505762c4adfc34a62e6f2f6db686e6bcbe0c51240fb93edd3d7e714b33169",
+    "table/1/Jupiter/half_manda": "019d0e15f61e35f13b3835324ae778852816d623f219a9f74cd4b60c294e5e3c",
+    "table/1/Jupiter/intermediate": "476a63a8ec0fa167b37d0da3db9d07005cdbcd574c1cc24cb24b4be69db0a88d",
+    "table/1/Jupiter/full_manda": "be5e115d27fa4142ce29ce82ad4ba81c623f2ff6b5d8bb2884d2390c4d71e4cf",
+    "table/1/Jupiter/after_manda": "b6b115963c9d9a4a3871ad3b79e5e897bf011933b4c04933dff2b02149719cdb",
+    "table/1/Jupiter/full_shighra": "3c0c6e3f7958484baafaa81ea43c1056db26b6cb46ee06a3d97e6aa083348e5c",
+    "table/1/Jupiter/true": "b627f1d29254dc1a2feb20bd20f13d7b6111dbfa977e3618bf1922fb39346715",
+    "table/1/Saturn/mean": "746635ca89edb8dd62137f04d583acfc18f20b22b15467b81fdc66f3d4af7db2",
+    "table/1/Saturn/mandocca": "66dac418c9ea33bc75e80c5daa6598ab361350b70805538114f60f76bd477de5",
+    "table/1/Saturn/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "table/1/Saturn/half_shighra": "6ac874126fc629a3d2861294977c6019507d50ef1b3d6083fb6a3bf85f902584",
+    "table/1/Saturn/half_manda": "eaab29a9d584596dae3351a4678a8bfe594d21af2324dcda51913086bec509ac",
+    "table/1/Saturn/intermediate": "5a3552fd69a3f351d56a147cfe24c298262b7f66829ccabef411284d24a1f19a",
+    "table/1/Saturn/full_manda": "ddb1b2af7d7177e0340bf66a1bf893f1c6cc967f40e5f7c5aa7b7baf844774de",
+    "table/1/Saturn/after_manda": "be6a5aac4811623b10b59330e514c678379700f6509048b44176acf49dac58ba",
+    "table/1/Saturn/full_shighra": "eebe8a2d7b13834dd9412a3748665fa0e936842ce692d5552bccb1bde13d33a1",
+    "table/1/Saturn/true": "b7d9dc299c4f38cf666aa459b2c9fbe8f25574234abbcc6a3d36b5a648ba9185",
+    "table/1/motion/Sun": "bbf2118887275935b027341202548f0d3917bcd4f0bf44b8900aafc936489493",
+    "table/1/motion/Moon": "0dc2edfb205392c85a724709c9aed3776b7a69031aa94623a34ba245e5841f4f",
+    "table/1/motion/Mercury": "606835f39b877c1536a27aab103b43fa2c6d86231597fc183842a1ae50928578",
+    "table/1/motion/Venus": "f99684ffcf8cedd3937655cde947ff2c4ebcd6f8b7a25a659cfba52911d4b64a",
+    "table/1/motion/Mars": "5cd8edc356ee3acc22af35d840652ec440a17c13e3b259e598ba39760b48469f",
+    "table/1/motion/Jupiter": "a54064c8aa30bd78cb40d892f8eca3dee250cd11f531c352306f831d539820a7",
+    "table/1/motion/Saturn": "b59db07e0fae824b3de549d312fc35eda3006d2bd72dac3e7396e9f8a2208059",
+    "table/1/ayana": "c56943b1974fc997c0ad8d906d7fb59755b0c70121ddf98cf82e1da78d166923",
+    "table/1/batch": "8fcd17e229b95cffa092460a98ce4d6a0ad7d104f40940ff9e3be188d95f453f",
+    "table/1/midnight": "b946a49adf2b5ca62b9689fd8f36b55c93098b88f8642e5c73c4a81bd30625d4",
+    "table/1/noon": "b69c76c378c211f3a8d0f666cca184035772d51264ecdb09fa90cb8e02c89772",
+    "table/1/middle": "d1c022ea8cf46af1a4408b6c42607ee4117b9a6f97b4a100cb023c2a6d49005b",
+    "table/1/horizon/geo": "562fe0d7f14d3846f19c8fd631e466f244c1af64b93cfd32c419518fa1fe0351",
+    "table/1/horizon/center": "addece14565770c5e2b1fe8687adec8be00e996ff91968252713544c6cc2a040",
+    "table/1/horizon/limb": "e307f75a0d4141226bf9b4446aeed8d142314625540ec43882c1e3c954a2e361",
+    "table/1/phase": "cd5958ed9aae3fa431cc6d94e8c7c9f9ffacc70a80ef950e5a4776e840d63ddd",
+    "table/1/PhaseModel/0.0": "fa57f0851480dc9911bdb5f6d3a0d5f6d022c08951cfb2ae8f68f9b420342f88",
+    "table/1/FreePhase/0.0": "fa57f0851480dc9911bdb5f6d3a0d5f6d022c08951cfb2ae8f68f9b420342f88",
+    "table/1/PhaseModel/-0.731": "aadc91042aa6706ae11de4ec4e9ff255de52735e87297fdc5ce0ccc7305cc438",
+    "table/1/FreePhase/-0.731": "aadc91042aa6706ae11de4ec4e9ff255de52735e87297fdc5ce0ccc7305cc438",
+    "table/1/PhaseModel/370.341": "c7d350b90a80eae66a862e6392a077cf3f8409e009cf989cc2281b72b0212e5d",
+    "table/1/FreePhase/370.341": "c7d350b90a80eae66a862e6392a077cf3f8409e009cf989cc2281b72b0212e5d",
+    "table/1/PhaseModel/976.846": "ac5ed4d80804fd3e153669ea2a9d4b36622686187903cb01b93ab5547695540b",
+    "table/1/FreePhase/976.846": "ac5ed4d80804fd3e153669ea2a9d4b36622686187903cb01b93ab5547695540b",
+    "smooth/-1/Sun": "01b7ecbf06fb1c53adc4255ee3765e9431ccca945f3d438371abe926f121d631",
+    "smooth/-1/scalar/Sun": "d22e7d8aa3d8d0af9961f598a702679184ccdb47588f16b07e2510f34fe0b08d",
+    "smooth/-1/Moon": "ecfea1f5d32c687b77e440168796749001207831afc193ab880b457ca9b7fb59",
+    "smooth/-1/scalar/Moon": "40fa02fd0faa2e89a9fc82165271b01e01864805aea446d84715dabb16eab2b8",
+    "smooth/-1/Mercury": "dc54085282dfdcf3847bf6a8e9000477a1e17a8fc775bd0a38759e550fb34f25",
+    "smooth/-1/scalar/Mercury": "dcf25f66179a38a5d1df3212273ce430b19ca1b844fccabbff765fd977b0212c",
+    "smooth/-1/Venus": "e9e8361a301ed0d50cf7351dde7752d6bf5ee3d7672fa9badb49e06420ae76dc",
+    "smooth/-1/scalar/Venus": "adac3b6edecb7914b423de7cb04f9a75743b1da67b6e792d49fcaa3d8abf9f30",
+    "smooth/-1/Mars": "e2a690e5be9cd8d8a7810b7b5cf537fe96b29bba354faad32ff9096794c73d7c",
+    "smooth/-1/scalar/Mars": "8c64bf1df1f919e55ab9cb459676ba4b18213195caf57f53a7ecb2274f531422",
+    "smooth/-1/Jupiter": "81268821a40b6cdd2eb6335510acef72a4e7f06871b60e8aa826ee52712f2400",
+    "smooth/-1/scalar/Jupiter": "bacaf1e4d384857ff56cff43701672249c2ae0d13334433875a672a0acf4c23c",
+    "smooth/-1/Saturn": "fd2a99ca71e61d2ec1d31fea1ae86ce7d7b4e061e9f3a7116d545a40abffeacb",
+    "smooth/-1/scalar/Saturn": "7c9459f8da7e2aee70eb44b22552f4f9f62d1da3a9f93c08ea91cc2a35fad01c",
+    "smooth/-1/Rahu": "7201af75b147b9689e19eae021d90723d68924f5ac12eec68ee00de886af7dee",
+    "smooth/-1/scalar/Rahu": "5bcb6e853b5bc13663d1490fa221c9461422e15b1c6fa41e5b72183533b9dd32",
+    "smooth/-1/Ketu": "0dfe48a1eb4bb4e679d7a0bb06463622ba0590143434ca4dc123ea93be7b9c43",
+    "smooth/-1/scalar/Ketu": "f7564302c05a865fa374e84e1fbd398279318f6f6aa6ac68132c0319e0b2bab3",
+    "smooth/-1/Mercury/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/-1/Mercury/mandocca": "ffc122be4a0b47f741fa102a4fe0a17ab9648d9f5229f400204daa227324b40d",
+    "smooth/-1/Mercury/shighrocca": "ee7a6a0650d34cc741d613c33540cb9bc56cd634dc8c18899b3778f27b71ce5b",
+    "smooth/-1/Mercury/half_shighra": "327dc63c02781e8be86de8f4bbf8632a1493f840660aef6712df6db69ce6bb71",
+    "smooth/-1/Mercury/half_manda": "5ccdacd7728a908214723f5872684dcdbb2a75bd18699563e398e9e465eeb25b",
+    "smooth/-1/Mercury/intermediate": "09e86793cbe93dc6c2960a3461ff3ba7a85629a543e8672946b6a73641467ab7",
+    "smooth/-1/Mercury/full_manda": "15e91e289e62552d9bc15a1c5743431f5a5828428ca224f8003f2de1cb896715",
+    "smooth/-1/Mercury/after_manda": "4314d2a7da5e747d9d8bd5c29e708cbbd4f49c67581fd3cebf44803d714ce5fc",
+    "smooth/-1/Mercury/full_shighra": "cfb5c416d8fa76235b6f28c1f9a98fed5baeaaab00384c6ed37bdd93fab0c129",
+    "smooth/-1/Mercury/true": "8f1f4eb8314aa23e4ce933c2a26d19a720930e7d43ef63b6381e87cc9956a906",
+    "smooth/-1/Venus/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/-1/Venus/mandocca": "9ad17f9f99ed2f2ec58c88a5d26ef1f8cc4e1271aeb51e80c9a977b0c9cdbe7f",
+    "smooth/-1/Venus/shighrocca": "3c54097c0216a83d55b1a1c06c03cd16d5ec644fe5d27b35ea45d79872cc5e0d",
+    "smooth/-1/Venus/half_shighra": "29f211750c7a8bec006ae405a3f6d48219d62eae67bc49c6c605ee468e0993f4",
+    "smooth/-1/Venus/half_manda": "7cb66102c11469324481c9259da792b040013b42beff4b3fbe6cfd1a519b771a",
+    "smooth/-1/Venus/intermediate": "1abd34cce870cfbc023ebdb8a1398f75642a0beaf9f1fea8a203810b80ce8d4c",
+    "smooth/-1/Venus/full_manda": "798e9f5c4a10db286891417d3fc63661d3e222a493d748483c63f8f60636b3b2",
+    "smooth/-1/Venus/after_manda": "c61bea4f65b26a08e09ab1faa83333baf96076b3901e3700d9bc06dc44f03dd8",
+    "smooth/-1/Venus/full_shighra": "ce6207411b03175ef4184a0f91f747f33d374c89412ec8d71b7a478faaec5e59",
+    "smooth/-1/Venus/true": "083ef8cb5754762e3daa20567c362687c5a82444004dd3e94c48bdb00a3280dc",
+    "smooth/-1/Mars/mean": "b6ee15ec7bbb1c68192c5628de9a77db4594793e3ae59665411695be145b4914",
+    "smooth/-1/Mars/mandocca": "b1b759732317650a0f5abd5e1ea315173bc4fb6382ec689360218ab4ced5dbf3",
+    "smooth/-1/Mars/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/-1/Mars/half_shighra": "3a515453d42af0a4d40176554bfc19a8495187493159228d1e48cbab7daa32f0",
+    "smooth/-1/Mars/half_manda": "f23ae587f21fcbdc6e333182f310d70235426b32431bb0061e37fa60d72a6acd",
+    "smooth/-1/Mars/intermediate": "77e7638c7d6ce38a07652c27fb9f26ab3c69607595664dc998a104a80cf32656",
+    "smooth/-1/Mars/full_manda": "e2cf9892262311b5260208770710e4ecc350efd845a2524a71f49c6c55a43d3a",
+    "smooth/-1/Mars/after_manda": "52ed871be54944551a6be9baf57c13f5ce6240af86689970e54acb21d8d656c3",
+    "smooth/-1/Mars/full_shighra": "794ce791dfe6887cb5b964b22e29d6bef5e61796b23666e5b76fa955e4ae40cf",
+    "smooth/-1/Mars/true": "5487cf65bd5854d199f4fa41d910d41ebbc7953c28bfab42db9d181d10a61ed0",
+    "smooth/-1/Jupiter/mean": "c042303ab8e30fd461e3fd506db232db6df7883adc00c33b8adb6ef482dea4cb",
+    "smooth/-1/Jupiter/mandocca": "1dc4752dd20cf9605ef42081c59ca562b6099dc27a3854565c4d1d7229988e05",
+    "smooth/-1/Jupiter/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/-1/Jupiter/half_shighra": "7080a6a8a4e769ea64a2ba55ab66bf3517de681c8b40e8c984f9ab52108dc280",
+    "smooth/-1/Jupiter/half_manda": "a3170edc84825f56ce5ca80de071c4bd50d900f5954541ad097998b6367a3967",
+    "smooth/-1/Jupiter/intermediate": "c75574b1cadce440cc98d70e10238c2dd6488f1101d2ddb773eb528d8c07f010",
+    "smooth/-1/Jupiter/full_manda": "e9713f6338c3dc143fdb2253a886e0a60412afc43a4234665cf76ac0da15a7f8",
+    "smooth/-1/Jupiter/after_manda": "d5b2178c6ef797b5cd1140c57712c4cca94901b1a45555fca6cad2618205dac9",
+    "smooth/-1/Jupiter/full_shighra": "de442f9716fde964329e98f4af0844f518d1e86edec5956854397b7db375bdd1",
+    "smooth/-1/Jupiter/true": "f556555d389d74a7f1b09890815e0aef9916846b18196f017828f6d8ed24da6e",
+    "smooth/-1/Saturn/mean": "746635ca89edb8dd62137f04d583acfc18f20b22b15467b81fdc66f3d4af7db2",
+    "smooth/-1/Saturn/mandocca": "66dac418c9ea33bc75e80c5daa6598ab361350b70805538114f60f76bd477de5",
+    "smooth/-1/Saturn/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/-1/Saturn/half_shighra": "40ce4974c3686f96b4bb9aed9616801ebe96ef767e80d505634533b05b95a601",
+    "smooth/-1/Saturn/half_manda": "5eadd461dbc0b3c7bfe2291bf24a03c9775e16acb18e696349d74d24b49581ae",
+    "smooth/-1/Saturn/intermediate": "be2d1c56d647665c692497a68b569f3aed839beb5b1c221faa37465dbb72db6a",
+    "smooth/-1/Saturn/full_manda": "15a7130483498f0561c6257573b0194ac568e6e5eb3c55a442d778274a8d2cc6",
+    "smooth/-1/Saturn/after_manda": "97dbf693e7fa3158e39fd3729bab879db7782007130a85b08342e5969ba63c49",
+    "smooth/-1/Saturn/full_shighra": "fe01ba69024bd504bde9f08cce9ee92961d3167c27c7823f84ebe1a79c6086de",
+    "smooth/-1/Saturn/true": "782b89e7abaae63a46d14420b37a13e3c74aa959c785bdbb256d8fc8f4e0aa74",
+    "smooth/-1/motion/Sun": "e48a88c5bfaf8d618a911e3ff5e05e4362bb0c5062e870b7c9c674bcb20d55db",
+    "smooth/-1/motion/Moon": "80325d5edfd10c6bd7bf7d5485e529185440f3bc6c609fb4a50ddcd24b62a63c",
+    "smooth/-1/motion/Mercury": "3d926bd5daf39596b7f3752d7eb830a98d6fd422bb69cfddb7acc92295675787",
+    "smooth/-1/motion/Venus": "169259433c96cdb86ebcc6f65f389b9793e8b32d9befa306c8967c577a10e4c5",
+    "smooth/-1/motion/Mars": "a14a8eda8360d7327b56a1ea84f8e0968096e497e0805a9d62faf5e91915c45f",
+    "smooth/-1/motion/Jupiter": "d4ff2787d679fbfa1b8ec275b9d1d940ae16cfea3e8d71220424a104fa30a0be",
+    "smooth/-1/motion/Saturn": "778495499115d1228f3c1b0f944c8ad8d14e65498b2bc865ae203079a259938b",
+    "smooth/-1/ayana": "f4c06af022aca6372b92f4b709a3daabb3f553941bc4e43f045c60aac0a8c95b",
+    "smooth/-1/batch": "d84ad3e401b50b2c659c2d6ddbf4f1955a8f386d570d5b452afffe943e47cbc6",
+    "smooth/-1/midnight": "adc86fe76e6e41baf55f28256e32b0a67fbfb6fce6e602ea5699728814589271",
+    "smooth/-1/noon": "5691bda0f487390d929626a94a2efa808c21188ce502b576065f800d7c735e6a",
+    "smooth/-1/middle": "5dc456ab9f832491961d6792e88ddaa8f858c1587f20715339f02ea884ebc2f4",
+    "smooth/-1/horizon/geo": "26992e54ff39a002fe5ac90015e7c485318e32faad48ff4111da0f4adda8965a",
+    "smooth/-1/horizon/center": "1d66c1d947164f9fa226137f5574be6ba69bdea42623f533788c7fb05f1ccaf6",
+    "smooth/-1/horizon/limb": "efd9993d34c4771d68489989356c49e731cc2c56cadbd078ccab8e2edf13889c",
+    "smooth/-1/phase": "502b20ceadd73330254f260d90b05fd7be06b685a2615be2c6b3a75a95d58128",
+    "smooth/-1/PhaseModel/0.0": "e5bb2a3c3f2887480bce0d073c01d9f956d267c1b131e66ce8eab77b55672781",
+    "smooth/-1/FreePhase/0.0": "e5bb2a3c3f2887480bce0d073c01d9f956d267c1b131e66ce8eab77b55672781",
+    "smooth/-1/PhaseModel/-0.731": "7681b2e9f3cb35f68198924fc9505c9aaf3c827aca93006ac52b49569ceb5d1c",
+    "smooth/-1/FreePhase/-0.731": "7681b2e9f3cb35f68198924fc9505c9aaf3c827aca93006ac52b49569ceb5d1c",
+    "smooth/-1/PhaseModel/370.341": "6ac7903da464958e62b0d334b08d4cf9a42185290462760165bd5d79b297f41b",
+    "smooth/-1/FreePhase/370.341": "6ac7903da464958e62b0d334b08d4cf9a42185290462760165bd5d79b297f41b",
+    "smooth/-1/PhaseModel/976.846": "3d276d2e89b3cf4e7cf1ad2bd2311f8a269cbfae4f1e8ba01847ab54d4dd4b0c",
+    "smooth/-1/FreePhase/976.846": "3d276d2e89b3cf4e7cf1ad2bd2311f8a269cbfae4f1e8ba01847ab54d4dd4b0c",
+    "smooth/1/Sun": "01b7ecbf06fb1c53adc4255ee3765e9431ccca945f3d438371abe926f121d631",
+    "smooth/1/scalar/Sun": "d22e7d8aa3d8d0af9961f598a702679184ccdb47588f16b07e2510f34fe0b08d",
+    "smooth/1/Moon": "ecfea1f5d32c687b77e440168796749001207831afc193ab880b457ca9b7fb59",
+    "smooth/1/scalar/Moon": "40fa02fd0faa2e89a9fc82165271b01e01864805aea446d84715dabb16eab2b8",
+    "smooth/1/Mercury": "dc54085282dfdcf3847bf6a8e9000477a1e17a8fc775bd0a38759e550fb34f25",
+    "smooth/1/scalar/Mercury": "dcf25f66179a38a5d1df3212273ce430b19ca1b844fccabbff765fd977b0212c",
+    "smooth/1/Venus": "e9e8361a301ed0d50cf7351dde7752d6bf5ee3d7672fa9badb49e06420ae76dc",
+    "smooth/1/scalar/Venus": "adac3b6edecb7914b423de7cb04f9a75743b1da67b6e792d49fcaa3d8abf9f30",
+    "smooth/1/Mars": "e2a690e5be9cd8d8a7810b7b5cf537fe96b29bba354faad32ff9096794c73d7c",
+    "smooth/1/scalar/Mars": "8c64bf1df1f919e55ab9cb459676ba4b18213195caf57f53a7ecb2274f531422",
+    "smooth/1/Jupiter": "81268821a40b6cdd2eb6335510acef72a4e7f06871b60e8aa826ee52712f2400",
+    "smooth/1/scalar/Jupiter": "bacaf1e4d384857ff56cff43701672249c2ae0d13334433875a672a0acf4c23c",
+    "smooth/1/Saturn": "fd2a99ca71e61d2ec1d31fea1ae86ce7d7b4e061e9f3a7116d545a40abffeacb",
+    "smooth/1/scalar/Saturn": "7c9459f8da7e2aee70eb44b22552f4f9f62d1da3a9f93c08ea91cc2a35fad01c",
+    "smooth/1/Rahu": "7201af75b147b9689e19eae021d90723d68924f5ac12eec68ee00de886af7dee",
+    "smooth/1/scalar/Rahu": "5bcb6e853b5bc13663d1490fa221c9461422e15b1c6fa41e5b72183533b9dd32",
+    "smooth/1/Ketu": "0dfe48a1eb4bb4e679d7a0bb06463622ba0590143434ca4dc123ea93be7b9c43",
+    "smooth/1/scalar/Ketu": "f7564302c05a865fa374e84e1fbd398279318f6f6aa6ac68132c0319e0b2bab3",
+    "smooth/1/Mercury/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/1/Mercury/mandocca": "ffc122be4a0b47f741fa102a4fe0a17ab9648d9f5229f400204daa227324b40d",
+    "smooth/1/Mercury/shighrocca": "ee7a6a0650d34cc741d613c33540cb9bc56cd634dc8c18899b3778f27b71ce5b",
+    "smooth/1/Mercury/half_shighra": "327dc63c02781e8be86de8f4bbf8632a1493f840660aef6712df6db69ce6bb71",
+    "smooth/1/Mercury/half_manda": "5ccdacd7728a908214723f5872684dcdbb2a75bd18699563e398e9e465eeb25b",
+    "smooth/1/Mercury/intermediate": "09e86793cbe93dc6c2960a3461ff3ba7a85629a543e8672946b6a73641467ab7",
+    "smooth/1/Mercury/full_manda": "15e91e289e62552d9bc15a1c5743431f5a5828428ca224f8003f2de1cb896715",
+    "smooth/1/Mercury/after_manda": "4314d2a7da5e747d9d8bd5c29e708cbbd4f49c67581fd3cebf44803d714ce5fc",
+    "smooth/1/Mercury/full_shighra": "cfb5c416d8fa76235b6f28c1f9a98fed5baeaaab00384c6ed37bdd93fab0c129",
+    "smooth/1/Mercury/true": "8f1f4eb8314aa23e4ce933c2a26d19a720930e7d43ef63b6381e87cc9956a906",
+    "smooth/1/Venus/mean": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/1/Venus/mandocca": "9ad17f9f99ed2f2ec58c88a5d26ef1f8cc4e1271aeb51e80c9a977b0c9cdbe7f",
+    "smooth/1/Venus/shighrocca": "3c54097c0216a83d55b1a1c06c03cd16d5ec644fe5d27b35ea45d79872cc5e0d",
+    "smooth/1/Venus/half_shighra": "29f211750c7a8bec006ae405a3f6d48219d62eae67bc49c6c605ee468e0993f4",
+    "smooth/1/Venus/half_manda": "7cb66102c11469324481c9259da792b040013b42beff4b3fbe6cfd1a519b771a",
+    "smooth/1/Venus/intermediate": "1abd34cce870cfbc023ebdb8a1398f75642a0beaf9f1fea8a203810b80ce8d4c",
+    "smooth/1/Venus/full_manda": "798e9f5c4a10db286891417d3fc63661d3e222a493d748483c63f8f60636b3b2",
+    "smooth/1/Venus/after_manda": "c61bea4f65b26a08e09ab1faa83333baf96076b3901e3700d9bc06dc44f03dd8",
+    "smooth/1/Venus/full_shighra": "ce6207411b03175ef4184a0f91f747f33d374c89412ec8d71b7a478faaec5e59",
+    "smooth/1/Venus/true": "083ef8cb5754762e3daa20567c362687c5a82444004dd3e94c48bdb00a3280dc",
+    "smooth/1/Mars/mean": "b6ee15ec7bbb1c68192c5628de9a77db4594793e3ae59665411695be145b4914",
+    "smooth/1/Mars/mandocca": "b1b759732317650a0f5abd5e1ea315173bc4fb6382ec689360218ab4ced5dbf3",
+    "smooth/1/Mars/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/1/Mars/half_shighra": "3a515453d42af0a4d40176554bfc19a8495187493159228d1e48cbab7daa32f0",
+    "smooth/1/Mars/half_manda": "f23ae587f21fcbdc6e333182f310d70235426b32431bb0061e37fa60d72a6acd",
+    "smooth/1/Mars/intermediate": "77e7638c7d6ce38a07652c27fb9f26ab3c69607595664dc998a104a80cf32656",
+    "smooth/1/Mars/full_manda": "e2cf9892262311b5260208770710e4ecc350efd845a2524a71f49c6c55a43d3a",
+    "smooth/1/Mars/after_manda": "52ed871be54944551a6be9baf57c13f5ce6240af86689970e54acb21d8d656c3",
+    "smooth/1/Mars/full_shighra": "794ce791dfe6887cb5b964b22e29d6bef5e61796b23666e5b76fa955e4ae40cf",
+    "smooth/1/Mars/true": "5487cf65bd5854d199f4fa41d910d41ebbc7953c28bfab42db9d181d10a61ed0",
+    "smooth/1/Jupiter/mean": "c042303ab8e30fd461e3fd506db232db6df7883adc00c33b8adb6ef482dea4cb",
+    "smooth/1/Jupiter/mandocca": "1dc4752dd20cf9605ef42081c59ca562b6099dc27a3854565c4d1d7229988e05",
+    "smooth/1/Jupiter/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/1/Jupiter/half_shighra": "7080a6a8a4e769ea64a2ba55ab66bf3517de681c8b40e8c984f9ab52108dc280",
+    "smooth/1/Jupiter/half_manda": "a3170edc84825f56ce5ca80de071c4bd50d900f5954541ad097998b6367a3967",
+    "smooth/1/Jupiter/intermediate": "c75574b1cadce440cc98d70e10238c2dd6488f1101d2ddb773eb528d8c07f010",
+    "smooth/1/Jupiter/full_manda": "e9713f6338c3dc143fdb2253a886e0a60412afc43a4234665cf76ac0da15a7f8",
+    "smooth/1/Jupiter/after_manda": "d5b2178c6ef797b5cd1140c57712c4cca94901b1a45555fca6cad2618205dac9",
+    "smooth/1/Jupiter/full_shighra": "de442f9716fde964329e98f4af0844f518d1e86edec5956854397b7db375bdd1",
+    "smooth/1/Jupiter/true": "f556555d389d74a7f1b09890815e0aef9916846b18196f017828f6d8ed24da6e",
+    "smooth/1/Saturn/mean": "746635ca89edb8dd62137f04d583acfc18f20b22b15467b81fdc66f3d4af7db2",
+    "smooth/1/Saturn/mandocca": "66dac418c9ea33bc75e80c5daa6598ab361350b70805538114f60f76bd477de5",
+    "smooth/1/Saturn/shighrocca": "93afa04c145e38fa7cbb6c3ad1dfebe9a393302cf0b1894c86fb27852b9f66be",
+    "smooth/1/Saturn/half_shighra": "40ce4974c3686f96b4bb9aed9616801ebe96ef767e80d505634533b05b95a601",
+    "smooth/1/Saturn/half_manda": "5eadd461dbc0b3c7bfe2291bf24a03c9775e16acb18e696349d74d24b49581ae",
+    "smooth/1/Saturn/intermediate": "be2d1c56d647665c692497a68b569f3aed839beb5b1c221faa37465dbb72db6a",
+    "smooth/1/Saturn/full_manda": "15a7130483498f0561c6257573b0194ac568e6e5eb3c55a442d778274a8d2cc6",
+    "smooth/1/Saturn/after_manda": "97dbf693e7fa3158e39fd3729bab879db7782007130a85b08342e5969ba63c49",
+    "smooth/1/Saturn/full_shighra": "fe01ba69024bd504bde9f08cce9ee92961d3167c27c7823f84ebe1a79c6086de",
+    "smooth/1/Saturn/true": "782b89e7abaae63a46d14420b37a13e3c74aa959c785bdbb256d8fc8f4e0aa74",
+    "smooth/1/motion/Sun": "e48a88c5bfaf8d618a911e3ff5e05e4362bb0c5062e870b7c9c674bcb20d55db",
+    "smooth/1/motion/Moon": "80325d5edfd10c6bd7bf7d5485e529185440f3bc6c609fb4a50ddcd24b62a63c",
+    "smooth/1/motion/Mercury": "3d926bd5daf39596b7f3752d7eb830a98d6fd422bb69cfddb7acc92295675787",
+    "smooth/1/motion/Venus": "169259433c96cdb86ebcc6f65f389b9793e8b32d9befa306c8967c577a10e4c5",
+    "smooth/1/motion/Mars": "a14a8eda8360d7327b56a1ea84f8e0968096e497e0805a9d62faf5e91915c45f",
+    "smooth/1/motion/Jupiter": "d4ff2787d679fbfa1b8ec275b9d1d940ae16cfea3e8d71220424a104fa30a0be",
+    "smooth/1/motion/Saturn": "778495499115d1228f3c1b0f944c8ad8d14e65498b2bc865ae203079a259938b",
+    "smooth/1/ayana": "c56943b1974fc997c0ad8d906d7fb59755b0c70121ddf98cf82e1da78d166923",
+    "smooth/1/batch": "d84ad3e401b50b2c659c2d6ddbf4f1955a8f386d570d5b452afffe943e47cbc6",
+    "smooth/1/midnight": "5e146ee635ec74d101fca682f9df1787dce351089a5e4b3feded76dc2c9f684c",
+    "smooth/1/noon": "c0821d985955b5ae6444f72010468e880776fd61632ad8949e8f45ecbebc78b8",
+    "smooth/1/middle": "7fcdedc7aa2d5c12fe06a6e5ab551388fd63b3b0bd82c0d5c57ebd18a590b357",
+    "smooth/1/horizon/geo": "a224004f56c8b1809e1c2a30b5f05ed0b9e25f91c5e862d5979c2e4fdcb45890",
+    "smooth/1/horizon/center": "d0fc16511c22f60134f1b600ff91259af1275d6391ddc5e711a944d055e37dc9",
+    "smooth/1/horizon/limb": "430ba377c5cb733a642ea0a3aa66eceaa2db4b6b3c8966731fa2458cb2edd4ab",
+    "smooth/1/phase": "502b20ceadd73330254f260d90b05fd7be06b685a2615be2c6b3a75a95d58128",
+    "smooth/1/PhaseModel/0.0": "e5bb2a3c3f2887480bce0d073c01d9f956d267c1b131e66ce8eab77b55672781",
+    "smooth/1/FreePhase/0.0": "e5bb2a3c3f2887480bce0d073c01d9f956d267c1b131e66ce8eab77b55672781",
+    "smooth/1/PhaseModel/-0.731": "7681b2e9f3cb35f68198924fc9505c9aaf3c827aca93006ac52b49569ceb5d1c",
+    "smooth/1/FreePhase/-0.731": "7681b2e9f3cb35f68198924fc9505c9aaf3c827aca93006ac52b49569ceb5d1c",
+    "smooth/1/PhaseModel/370.341": "6ac7903da464958e62b0d334b08d4cf9a42185290462760165bd5d79b297f41b",
+    "smooth/1/FreePhase/370.341": "6ac7903da464958e62b0d334b08d4cf9a42185290462760165bd5d79b297f41b",
+    "smooth/1/PhaseModel/976.846": "3d276d2e89b3cf4e7cf1ad2bd2311f8a269cbfae4f1e8ba01847ab54d4dd4b0c",
+    "smooth/1/FreePhase/976.846": "3d276d2e89b3cf4e7cf1ad2bd2311f8a269cbfae4f1e8ba01847ab54d4dd4b0c"
+  },
+  "counts": {
+    "table/-1/Sun": 20008,
+    "table/-1/scalar/Sun": 81,
+    "table/-1/Moon": 20008,
+    "table/-1/scalar/Moon": 81,
+    "table/-1/Mercury": 20008,
+    "table/-1/scalar/Mercury": 81,
+    "table/-1/Venus": 20008,
+    "table/-1/scalar/Venus": 81,
+    "table/-1/Mars": 20008,
+    "table/-1/scalar/Mars": 81,
+    "table/-1/Jupiter": 20008,
+    "table/-1/scalar/Jupiter": 81,
+    "table/-1/Saturn": 20008,
+    "table/-1/scalar/Saturn": 81,
+    "table/-1/Rahu": 20008,
+    "table/-1/scalar/Rahu": 81,
+    "table/-1/Ketu": 20008,
+    "table/-1/scalar/Ketu": 81,
+    "table/-1/Mercury/mean": 207,
+    "table/-1/Mercury/mandocca": 207,
+    "table/-1/Mercury/shighrocca": 207,
+    "table/-1/Mercury/half_shighra": 207,
+    "table/-1/Mercury/half_manda": 207,
+    "table/-1/Mercury/intermediate": 207,
+    "table/-1/Mercury/full_manda": 207,
+    "table/-1/Mercury/after_manda": 207,
+    "table/-1/Mercury/full_shighra": 207,
+    "table/-1/Mercury/true": 207,
+    "table/-1/Venus/mean": 207,
+    "table/-1/Venus/mandocca": 207,
+    "table/-1/Venus/shighrocca": 207,
+    "table/-1/Venus/half_shighra": 207,
+    "table/-1/Venus/half_manda": 207,
+    "table/-1/Venus/intermediate": 207,
+    "table/-1/Venus/full_manda": 207,
+    "table/-1/Venus/after_manda": 207,
+    "table/-1/Venus/full_shighra": 207,
+    "table/-1/Venus/true": 207,
+    "table/-1/Mars/mean": 207,
+    "table/-1/Mars/mandocca": 207,
+    "table/-1/Mars/shighrocca": 207,
+    "table/-1/Mars/half_shighra": 207,
+    "table/-1/Mars/half_manda": 207,
+    "table/-1/Mars/intermediate": 207,
+    "table/-1/Mars/full_manda": 207,
+    "table/-1/Mars/after_manda": 207,
+    "table/-1/Mars/full_shighra": 207,
+    "table/-1/Mars/true": 207,
+    "table/-1/Jupiter/mean": 207,
+    "table/-1/Jupiter/mandocca": 207,
+    "table/-1/Jupiter/shighrocca": 207,
+    "table/-1/Jupiter/half_shighra": 207,
+    "table/-1/Jupiter/half_manda": 207,
+    "table/-1/Jupiter/intermediate": 207,
+    "table/-1/Jupiter/full_manda": 207,
+    "table/-1/Jupiter/after_manda": 207,
+    "table/-1/Jupiter/full_shighra": 207,
+    "table/-1/Jupiter/true": 207,
+    "table/-1/Saturn/mean": 207,
+    "table/-1/Saturn/mandocca": 207,
+    "table/-1/Saturn/shighrocca": 207,
+    "table/-1/Saturn/half_shighra": 207,
+    "table/-1/Saturn/half_manda": 207,
+    "table/-1/Saturn/intermediate": 207,
+    "table/-1/Saturn/full_manda": 207,
+    "table/-1/Saturn/after_manda": 207,
+    "table/-1/Saturn/full_shighra": 207,
+    "table/-1/Saturn/true": 207,
+    "table/-1/motion/Sun": 207,
+    "table/-1/motion/Moon": 207,
+    "table/-1/motion/Mercury": 207,
+    "table/-1/motion/Venus": 207,
+    "table/-1/motion/Mars": 207,
+    "table/-1/motion/Jupiter": 207,
+    "table/-1/motion/Saturn": 207,
+    "table/-1/ayana": 20008,
+    "table/-1/batch": 180072,
+    "table/-1/midnight": 33,
+    "table/-1/noon": 33,
+    "table/-1/middle": 66,
+    "table/-1/horizon/geo": 33,
+    "table/-1/horizon/center": 33,
+    "table/-1/horizon/limb": 33,
+    "table/-1/phase": 33,
+    "table/-1/PhaseModel/0.0": 9,
+    "table/-1/FreePhase/0.0": 9,
+    "table/-1/PhaseModel/-0.731": 9,
+    "table/-1/FreePhase/-0.731": 9,
+    "table/-1/PhaseModel/370.341": 9,
+    "table/-1/FreePhase/370.341": 9,
+    "table/-1/PhaseModel/976.846": 9,
+    "table/-1/FreePhase/976.846": 9,
+    "table/1/Sun": 20008,
+    "table/1/scalar/Sun": 81,
+    "table/1/Moon": 20008,
+    "table/1/scalar/Moon": 81,
+    "table/1/Mercury": 20008,
+    "table/1/scalar/Mercury": 81,
+    "table/1/Venus": 20008,
+    "table/1/scalar/Venus": 81,
+    "table/1/Mars": 20008,
+    "table/1/scalar/Mars": 81,
+    "table/1/Jupiter": 20008,
+    "table/1/scalar/Jupiter": 81,
+    "table/1/Saturn": 20008,
+    "table/1/scalar/Saturn": 81,
+    "table/1/Rahu": 20008,
+    "table/1/scalar/Rahu": 81,
+    "table/1/Ketu": 20008,
+    "table/1/scalar/Ketu": 81,
+    "table/1/Mercury/mean": 207,
+    "table/1/Mercury/mandocca": 207,
+    "table/1/Mercury/shighrocca": 207,
+    "table/1/Mercury/half_shighra": 207,
+    "table/1/Mercury/half_manda": 207,
+    "table/1/Mercury/intermediate": 207,
+    "table/1/Mercury/full_manda": 207,
+    "table/1/Mercury/after_manda": 207,
+    "table/1/Mercury/full_shighra": 207,
+    "table/1/Mercury/true": 207,
+    "table/1/Venus/mean": 207,
+    "table/1/Venus/mandocca": 207,
+    "table/1/Venus/shighrocca": 207,
+    "table/1/Venus/half_shighra": 207,
+    "table/1/Venus/half_manda": 207,
+    "table/1/Venus/intermediate": 207,
+    "table/1/Venus/full_manda": 207,
+    "table/1/Venus/after_manda": 207,
+    "table/1/Venus/full_shighra": 207,
+    "table/1/Venus/true": 207,
+    "table/1/Mars/mean": 207,
+    "table/1/Mars/mandocca": 207,
+    "table/1/Mars/shighrocca": 207,
+    "table/1/Mars/half_shighra": 207,
+    "table/1/Mars/half_manda": 207,
+    "table/1/Mars/intermediate": 207,
+    "table/1/Mars/full_manda": 207,
+    "table/1/Mars/after_manda": 207,
+    "table/1/Mars/full_shighra": 207,
+    "table/1/Mars/true": 207,
+    "table/1/Jupiter/mean": 207,
+    "table/1/Jupiter/mandocca": 207,
+    "table/1/Jupiter/shighrocca": 207,
+    "table/1/Jupiter/half_shighra": 207,
+    "table/1/Jupiter/half_manda": 207,
+    "table/1/Jupiter/intermediate": 207,
+    "table/1/Jupiter/full_manda": 207,
+    "table/1/Jupiter/after_manda": 207,
+    "table/1/Jupiter/full_shighra": 207,
+    "table/1/Jupiter/true": 207,
+    "table/1/Saturn/mean": 207,
+    "table/1/Saturn/mandocca": 207,
+    "table/1/Saturn/shighrocca": 207,
+    "table/1/Saturn/half_shighra": 207,
+    "table/1/Saturn/half_manda": 207,
+    "table/1/Saturn/intermediate": 207,
+    "table/1/Saturn/full_manda": 207,
+    "table/1/Saturn/after_manda": 207,
+    "table/1/Saturn/full_shighra": 207,
+    "table/1/Saturn/true": 207,
+    "table/1/motion/Sun": 207,
+    "table/1/motion/Moon": 207,
+    "table/1/motion/Mercury": 207,
+    "table/1/motion/Venus": 207,
+    "table/1/motion/Mars": 207,
+    "table/1/motion/Jupiter": 207,
+    "table/1/motion/Saturn": 207,
+    "table/1/ayana": 20008,
+    "table/1/batch": 180072,
+    "table/1/midnight": 33,
+    "table/1/noon": 33,
+    "table/1/middle": 66,
+    "table/1/horizon/geo": 33,
+    "table/1/horizon/center": 33,
+    "table/1/horizon/limb": 33,
+    "table/1/phase": 33,
+    "table/1/PhaseModel/0.0": 9,
+    "table/1/FreePhase/0.0": 9,
+    "table/1/PhaseModel/-0.731": 9,
+    "table/1/FreePhase/-0.731": 9,
+    "table/1/PhaseModel/370.341": 9,
+    "table/1/FreePhase/370.341": 9,
+    "table/1/PhaseModel/976.846": 9,
+    "table/1/FreePhase/976.846": 9,
+    "smooth/-1/Sun": 20008,
+    "smooth/-1/scalar/Sun": 81,
+    "smooth/-1/Moon": 20008,
+    "smooth/-1/scalar/Moon": 81,
+    "smooth/-1/Mercury": 20008,
+    "smooth/-1/scalar/Mercury": 81,
+    "smooth/-1/Venus": 20008,
+    "smooth/-1/scalar/Venus": 81,
+    "smooth/-1/Mars": 20008,
+    "smooth/-1/scalar/Mars": 81,
+    "smooth/-1/Jupiter": 20008,
+    "smooth/-1/scalar/Jupiter": 81,
+    "smooth/-1/Saturn": 20008,
+    "smooth/-1/scalar/Saturn": 81,
+    "smooth/-1/Rahu": 20008,
+    "smooth/-1/scalar/Rahu": 81,
+    "smooth/-1/Ketu": 20008,
+    "smooth/-1/scalar/Ketu": 81,
+    "smooth/-1/Mercury/mean": 207,
+    "smooth/-1/Mercury/mandocca": 207,
+    "smooth/-1/Mercury/shighrocca": 207,
+    "smooth/-1/Mercury/half_shighra": 207,
+    "smooth/-1/Mercury/half_manda": 207,
+    "smooth/-1/Mercury/intermediate": 207,
+    "smooth/-1/Mercury/full_manda": 207,
+    "smooth/-1/Mercury/after_manda": 207,
+    "smooth/-1/Mercury/full_shighra": 207,
+    "smooth/-1/Mercury/true": 207,
+    "smooth/-1/Venus/mean": 207,
+    "smooth/-1/Venus/mandocca": 207,
+    "smooth/-1/Venus/shighrocca": 207,
+    "smooth/-1/Venus/half_shighra": 207,
+    "smooth/-1/Venus/half_manda": 207,
+    "smooth/-1/Venus/intermediate": 207,
+    "smooth/-1/Venus/full_manda": 207,
+    "smooth/-1/Venus/after_manda": 207,
+    "smooth/-1/Venus/full_shighra": 207,
+    "smooth/-1/Venus/true": 207,
+    "smooth/-1/Mars/mean": 207,
+    "smooth/-1/Mars/mandocca": 207,
+    "smooth/-1/Mars/shighrocca": 207,
+    "smooth/-1/Mars/half_shighra": 207,
+    "smooth/-1/Mars/half_manda": 207,
+    "smooth/-1/Mars/intermediate": 207,
+    "smooth/-1/Mars/full_manda": 207,
+    "smooth/-1/Mars/after_manda": 207,
+    "smooth/-1/Mars/full_shighra": 207,
+    "smooth/-1/Mars/true": 207,
+    "smooth/-1/Jupiter/mean": 207,
+    "smooth/-1/Jupiter/mandocca": 207,
+    "smooth/-1/Jupiter/shighrocca": 207,
+    "smooth/-1/Jupiter/half_shighra": 207,
+    "smooth/-1/Jupiter/half_manda": 207,
+    "smooth/-1/Jupiter/intermediate": 207,
+    "smooth/-1/Jupiter/full_manda": 207,
+    "smooth/-1/Jupiter/after_manda": 207,
+    "smooth/-1/Jupiter/full_shighra": 207,
+    "smooth/-1/Jupiter/true": 207,
+    "smooth/-1/Saturn/mean": 207,
+    "smooth/-1/Saturn/mandocca": 207,
+    "smooth/-1/Saturn/shighrocca": 207,
+    "smooth/-1/Saturn/half_shighra": 207,
+    "smooth/-1/Saturn/half_manda": 207,
+    "smooth/-1/Saturn/intermediate": 207,
+    "smooth/-1/Saturn/full_manda": 207,
+    "smooth/-1/Saturn/after_manda": 207,
+    "smooth/-1/Saturn/full_shighra": 207,
+    "smooth/-1/Saturn/true": 207,
+    "smooth/-1/motion/Sun": 207,
+    "smooth/-1/motion/Moon": 207,
+    "smooth/-1/motion/Mercury": 207,
+    "smooth/-1/motion/Venus": 207,
+    "smooth/-1/motion/Mars": 207,
+    "smooth/-1/motion/Jupiter": 207,
+    "smooth/-1/motion/Saturn": 207,
+    "smooth/-1/ayana": 20008,
+    "smooth/-1/batch": 180072,
+    "smooth/-1/midnight": 33,
+    "smooth/-1/noon": 33,
+    "smooth/-1/middle": 66,
+    "smooth/-1/horizon/geo": 33,
+    "smooth/-1/horizon/center": 33,
+    "smooth/-1/horizon/limb": 33,
+    "smooth/-1/phase": 33,
+    "smooth/-1/PhaseModel/0.0": 9,
+    "smooth/-1/FreePhase/0.0": 9,
+    "smooth/-1/PhaseModel/-0.731": 9,
+    "smooth/-1/FreePhase/-0.731": 9,
+    "smooth/-1/PhaseModel/370.341": 9,
+    "smooth/-1/FreePhase/370.341": 9,
+    "smooth/-1/PhaseModel/976.846": 9,
+    "smooth/-1/FreePhase/976.846": 9,
+    "smooth/1/Sun": 20008,
+    "smooth/1/scalar/Sun": 81,
+    "smooth/1/Moon": 20008,
+    "smooth/1/scalar/Moon": 81,
+    "smooth/1/Mercury": 20008,
+    "smooth/1/scalar/Mercury": 81,
+    "smooth/1/Venus": 20008,
+    "smooth/1/scalar/Venus": 81,
+    "smooth/1/Mars": 20008,
+    "smooth/1/scalar/Mars": 81,
+    "smooth/1/Jupiter": 20008,
+    "smooth/1/scalar/Jupiter": 81,
+    "smooth/1/Saturn": 20008,
+    "smooth/1/scalar/Saturn": 81,
+    "smooth/1/Rahu": 20008,
+    "smooth/1/scalar/Rahu": 81,
+    "smooth/1/Ketu": 20008,
+    "smooth/1/scalar/Ketu": 81,
+    "smooth/1/Mercury/mean": 207,
+    "smooth/1/Mercury/mandocca": 207,
+    "smooth/1/Mercury/shighrocca": 207,
+    "smooth/1/Mercury/half_shighra": 207,
+    "smooth/1/Mercury/half_manda": 207,
+    "smooth/1/Mercury/intermediate": 207,
+    "smooth/1/Mercury/full_manda": 207,
+    "smooth/1/Mercury/after_manda": 207,
+    "smooth/1/Mercury/full_shighra": 207,
+    "smooth/1/Mercury/true": 207,
+    "smooth/1/Venus/mean": 207,
+    "smooth/1/Venus/mandocca": 207,
+    "smooth/1/Venus/shighrocca": 207,
+    "smooth/1/Venus/half_shighra": 207,
+    "smooth/1/Venus/half_manda": 207,
+    "smooth/1/Venus/intermediate": 207,
+    "smooth/1/Venus/full_manda": 207,
+    "smooth/1/Venus/after_manda": 207,
+    "smooth/1/Venus/full_shighra": 207,
+    "smooth/1/Venus/true": 207,
+    "smooth/1/Mars/mean": 207,
+    "smooth/1/Mars/mandocca": 207,
+    "smooth/1/Mars/shighrocca": 207,
+    "smooth/1/Mars/half_shighra": 207,
+    "smooth/1/Mars/half_manda": 207,
+    "smooth/1/Mars/intermediate": 207,
+    "smooth/1/Mars/full_manda": 207,
+    "smooth/1/Mars/after_manda": 207,
+    "smooth/1/Mars/full_shighra": 207,
+    "smooth/1/Mars/true": 207,
+    "smooth/1/Jupiter/mean": 207,
+    "smooth/1/Jupiter/mandocca": 207,
+    "smooth/1/Jupiter/shighrocca": 207,
+    "smooth/1/Jupiter/half_shighra": 207,
+    "smooth/1/Jupiter/half_manda": 207,
+    "smooth/1/Jupiter/intermediate": 207,
+    "smooth/1/Jupiter/full_manda": 207,
+    "smooth/1/Jupiter/after_manda": 207,
+    "smooth/1/Jupiter/full_shighra": 207,
+    "smooth/1/Jupiter/true": 207,
+    "smooth/1/Saturn/mean": 207,
+    "smooth/1/Saturn/mandocca": 207,
+    "smooth/1/Saturn/shighrocca": 207,
+    "smooth/1/Saturn/half_shighra": 207,
+    "smooth/1/Saturn/half_manda": 207,
+    "smooth/1/Saturn/intermediate": 207,
+    "smooth/1/Saturn/full_manda": 207,
+    "smooth/1/Saturn/after_manda": 207,
+    "smooth/1/Saturn/full_shighra": 207,
+    "smooth/1/Saturn/true": 207,
+    "smooth/1/motion/Sun": 207,
+    "smooth/1/motion/Moon": 207,
+    "smooth/1/motion/Mercury": 207,
+    "smooth/1/motion/Venus": 207,
+    "smooth/1/motion/Mars": 207,
+    "smooth/1/motion/Jupiter": 207,
+    "smooth/1/motion/Saturn": 207,
+    "smooth/1/ayana": 20008,
+    "smooth/1/batch": 180072,
+    "smooth/1/midnight": 33,
+    "smooth/1/noon": 33,
+    "smooth/1/middle": 66,
+    "smooth/1/horizon/geo": 33,
+    "smooth/1/horizon/center": 33,
+    "smooth/1/horizon/limb": 33,
+    "smooth/1/phase": 33,
+    "smooth/1/PhaseModel/0.0": 9,
+    "smooth/1/FreePhase/0.0": 9,
+    "smooth/1/PhaseModel/-0.731": 9,
+    "smooth/1/FreePhase/-0.731": 9,
+    "smooth/1/PhaseModel/370.341": 9,
+    "smooth/1/FreePhase/370.341": 9,
+    "smooth/1/PhaseModel/976.846": 9,
+    "smooth/1/FreePhase/976.846": 9
+  },
+  "checks": 1572064,
+  "inverse": [
+    {
+      "reference": "1759-10-24T03:46:07",
+      "target": {
+        "Sun": 189.7966,
+        "Moon": 222.3457,
+        "Saturn": 313.5568
+      },
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 59,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.1367171127,
+            1775352.1399953878
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.158+05:30",
+            "1759-10-24T03:48:28.401+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367169092,
+            1775352.1367171127
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.140+05:30",
+            "1759-10-24T03:43:45.158+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1399953878,
+            1775352.1399955912
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.401+05:30",
+            "1759-10-24T03:48:28.419+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383562502,
+        "ist": "1759-10-24T03:46:06.780+05:30",
+        "rms_deg": 1.7534599709181985e-05,
+        "residuals": {
+          "Sun": -8.989984507934423e-07,
+          "Moon": -4.770299710799009e-10,
+          "Saturn": -3.0357509160694462e-05
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "0863-04-16T17:28:31",
+      "target": {
+        "Sun": 20.5867,
+        "Moon": 262.3698,
+        "Saturn": 181.5718
+      },
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 55,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1447904.7080761404,
+            1447904.7108658282
+          ],
+          "time_ist": [
+            "0863-04-16T17:26:30.578+05:30",
+            "0863-04-16T17:30:31.607+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1447904.708075937,
+            1447904.7080761404
+          ],
+          "time_ist": [
+            "0863-04-16T17:26:30.560+05:30",
+            "0863-04-16T17:26:30.578+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1447904.7108658282,
+            1447904.7108660317
+          ],
+          "time_ist": [
+            "0863-04-16T17:30:31.607+05:30",
+            "0863-04-16T17:30:31.625+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1447904.7094708825,
+        "ist": "0863-04-16T17:28:31.084+05:30",
+        "rms_deg": 2.077814139580858e-05,
+        "residuals": {
+          "Sun": -2.2601092524610067e-05,
+          "Moon": -1.054957010637736e-09,
+          "Saturn": -2.8006858002527224e-05
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "2011-07-09T06:12:43",
+      "target": {
+        "Sun": 82.0821,
+        "Moon": 181.7039,
+        "Saturn": 161.894
+      },
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 55,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1867286.2387707839,
+            1867286.2415618962
+          ],
+          "time_ist": [
+            "2011-07-09T06:10:42.595+05:30",
+            "2011-07-09T06:14:43.747+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1867286.2387705804,
+            1867286.2387707839
+          ],
+          "time_ist": [
+            "2011-07-09T06:10:42.578+05:30",
+            "2011-07-09T06:10:42.595+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1867286.2415618962,
+            1867286.2415620997
+          ],
+          "time_ist": [
+            "2011-07-09T06:14:43.747+05:30",
+            "2011-07-09T06:14:43.765+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1867286.24016634,
+        "ist": "2011-07-09T06:12:43.171+05:30",
+        "rms_deg": 1.1426168901722038e-05,
+        "residuals": {
+          "Sun": 1.8949346440422232e-05,
+          "Moon": 1.8550281311036088e-09,
+          "Saturn": -5.709139458076606e-06
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "1703-09-13T01:55:19",
+      "target": {
+        "Sun": 167.7469,
+        "Moon": 187.7695,
+        "Saturn": 15.5644
+      },
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 55,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1754857.0599252689,
+            1754857.0629023737
+          ],
+          "time_ist": [
+            "1703-09-13T01:53:10.343+05:30",
+            "1703-09-13T01:57:27.565+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1754857.0599250654,
+            1754857.0599252689
+          ],
+          "time_ist": [
+            "1703-09-13T01:53:10.325+05:30",
+            "1703-09-13T01:53:10.343+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1754857.0629023737,
+            1754857.0629025772
+          ],
+          "time_ist": [
+            "1703-09-13T01:57:27.565+05:30",
+            "1703-09-13T01:57:27.582+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1754857.0614138213,
+        "ist": "1703-09-13T01:55:18.954+05:30",
+        "rms_deg": 1.9498784701237662e-05,
+        "residuals": {
+          "Sun": 1.557932139917284e-05,
+          "Moon": -2.0679635781561956e-10,
+          "Saturn": 2.996485540052163e-05
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "clipped lunar tolerance interval, center outside search window",
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1703-09-13T01:55:19.999+05:30",
+        "1703-09-13T01:56:18.999+05:30"
+      ],
+      "root_count": 1,
+      "initial_band_count": 1,
+      "refinement_nodes": 1,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1754857.0614259257,
+            1754857.062108796
+          ],
+          "time_ist": [
+            "1703-09-13T01:55:19.999+05:30",
+            "1703-09-13T01:56:18.999+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1754857.0614259257,
+        "ist": "1703-09-13T01:55:19.999+05:30",
+        "rms_deg": 9.001626950950807e-05,
+        "residuals": {
+          "Sun": 1.128509876480166e-05,
+          "Moon": 0.0001555015747953803,
+          "Saturn": -8.325330327352276e-07
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "REJECTED",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "ignored_bodies": [
+        "Uranus",
+        "Neptune",
+        "Pluto"
+      ],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 0,
+      "refinement_nodes": 0,
+      "accepted_intervals": [],
+      "unresolved_boundary_intervals": [],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1828927.095171086,
+        "ist": "1906-07-01T02:43:55.581+05:30",
+        "rms_deg": 3.3869895913251047,
+        "residuals": {
+          "Sun": -1.6016101977113522,
+          "Moon": 9.445955129194772e-10,
+          "Mercury": -2.801347762504747,
+          "Venus": 1.0329964682438515,
+          "Mars": -1.9633685865469488,
+          "Jupiter": 1.7560181416350815,
+          "Saturn": -7.866618543345908
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02,
+      "constraint_scope": "Supported numeric longitudes only. Houses, star references and motion flags are separately reported, never silently treated as validated.",
+      "native_time_basis": "Fixed IST (UTC+05:30); SS 2.46 apparent-time routine is not added to a mean civil-time input.",
+      "tolerance_defaulted": true
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 59,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 173,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.83350393,
+            1775324.8367708093
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.539+05:30",
+            "1759-09-26T20:31:49.797+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4391897693,
+            1775379.442479033
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:18.796+05:30",
+            "1759-11-20T11:04:02.988+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.8335037264,
+            1775324.83350393
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.521+05:30",
+            "1759-09-26T20:27:07.539+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8367708093,
+            1775324.8367710127
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:49.797+05:30",
+            "1759-09-26T20:31:49.815+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4391893623,
+            1775379.4391897693
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:18.760+05:30",
+            "1759-11-20T10:59:18.796+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.442479033,
+            1775379.44247944
+          ],
+          "time_ist": [
+            "1759-11-20T11:04:02.988+05:30",
+            "1759-11-20T11:04:03.023+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 59,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 173,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.83350393,
+            1775324.8367708093
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.539+05:30",
+            "1759-09-26T20:31:49.797+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4391897693,
+            1775379.442479033
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:18.796+05:30",
+            "1759-11-20T11:04:02.988+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.8335037264,
+            1775324.83350393
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.521+05:30",
+            "1759-09-26T20:27:07.539+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8367708093,
+            1775324.8367710127
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:49.797+05:30",
+            "1759-09-26T20:31:49.815+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4391893623,
+            1775379.4391897693
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:18.760+05:30",
+            "1759-11-20T10:59:18.796+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.442479033,
+            1775379.44247944
+          ],
+          "time_ist": [
+            "1759-11-20T11:04:02.988+05:30",
+            "1759-11-20T11:04:03.023+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 69,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 187,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.8334993706,
+            1775324.8367703198
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.145+05:30",
+            "1759-09-26T20:31:49.755+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4392176485,
+            1775379.4425073192
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:21.204+05:30",
+            "1759-11-20T11:04:05.432+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.833499167,
+            1775324.8334993706
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.128+05:30",
+            "1759-09-26T20:27:07.145+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8367703198,
+            1775324.8367705233
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:49.755+05:30",
+            "1759-09-26T20:31:49.773+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4392172415,
+            1775379.4392176485
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:21.169+05:30",
+            "1759-11-20T10:59:21.204+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4425073192,
+            1775379.4425075226
+          ],
+          "time_ist": [
+            "1759-11-20T11:04:05.432+05:30",
+            "1759-11-20T11:04:05.449+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 69,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 187,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.8334993706,
+            1775324.8367703198
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.145+05:30",
+            "1759-09-26T20:31:49.755+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4392176485,
+            1775379.4425073192
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:21.204+05:30",
+            "1759-11-20T11:04:05.432+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.833499167,
+            1775324.8334993706
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:07.128+05:30",
+            "1759-09-26T20:27:07.145+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8367703198,
+            1775324.8367705233
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:49.755+05:30",
+            "1759-09-26T20:31:49.773+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4392172415,
+            1775379.4392176485
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:21.169+05:30",
+            "1759-11-20T10:59:21.204+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4425073192,
+            1775379.4425075226
+          ],
+          "time_ist": [
+            "1759-11-20T11:04:05.432+05:30",
+            "1759-11-20T11:04:05.449+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 59,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 173,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.8335955134,
+            1775324.8368623927
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:15.452+05:30",
+            "1759-09-26T20:31:57.710+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4390975577,
+            1775379.4423868214
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:10.828+05:30",
+            "1759-11-20T11:03:55.021+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.8335953099,
+            1775324.8335955134
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:15.434+05:30",
+            "1759-09-26T20:27:15.452+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8368623927,
+            1775324.8368625962
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:57.710+05:30",
+            "1759-09-26T20:31:57.728+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4390971507,
+            1775379.4390975577
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:10.793+05:30",
+            "1759-11-20T10:59:10.828+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4423868214,
+            1775379.4423872284
+          ],
+          "time_ist": [
+            "1759-11-20T11:03:55.021+05:30",
+            "1759-11-20T11:03:55.056+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 63,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 177,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.8334123455,
+            1775324.8366792249
+          ],
+          "time_ist": [
+            "1759-09-26T20:26:59.626+05:30",
+            "1759-09-26T20:31:41.885+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136719659,
+            1775352.139997934
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.378+05:30",
+            "1759-10-24T03:48:28.621+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.439281982,
+            1775379.4425712456
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:26.763+05:30",
+            "1759-11-20T11:04:10.955+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.833412142,
+            1775324.8334123455
+          ],
+          "time_ist": [
+            "1759-09-26T20:26:59.609+05:30",
+            "1759-09-26T20:26:59.626+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8366792249,
+            1775324.8366794284
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:41.885+05:30",
+            "1759-09-26T20:31:41.902+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367194555,
+            1775352.136719659
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.360+05:30",
+            "1759-10-24T03:43:45.378+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139997934,
+            1775352.1399981375
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.621+05:30",
+            "1759-10-24T03:48:28.639+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.439281575,
+            1775379.439281982
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:26.728+05:30",
+            "1759-11-20T10:59:26.763+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4425712456,
+            1775379.4425716526
+          ],
+          "time_ist": [
+            "1759-11-20T11:04:10.955+05:30",
+            "1759-11-20T11:04:10.990+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 67,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 183,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.8335910682,
+            1775324.8368620174
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:15.068+05:30",
+            "1759-09-26T20:31:57.678+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.439125427,
+            1775379.4424150977
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:13.236+05:30",
+            "1759-11-20T11:03:57.464+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.8335908647,
+            1775324.8335910682
+          ],
+          "time_ist": [
+            "1759-09-26T20:27:15.050+05:30",
+            "1759-09-26T20:27:15.068+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8368620174,
+            1775324.836862221
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:57.678+05:30",
+            "1759-09-26T20:31:57.695+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.43912502,
+            1775379.439125427
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:13.201+05:30",
+            "1759-11-20T10:59:13.236+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4424150977,
+            1775379.4424153012
+          ],
+          "time_ist": [
+            "1759-11-20T11:03:57.464+05:30",
+            "1759-11-20T11:03:57.482+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1755-09-15T03:46:07.000+05:30",
+        "1763-12-02T03:46:07.000+05:30"
+      ],
+      "root_count": 109,
+      "initial_band_count": 1,
+      "refinement_nodes": 69,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Sun": 0.0,
+          "Moon": 0.0,
+          "Saturn": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Moon"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1759-09-24T03:46:07.000+05:30",
+        "1759-11-23T03:46:07.000+05:30"
+      ],
+      "root_count": 3,
+      "initial_band_count": 3,
+      "refinement_nodes": 189,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775324.8334076721,
+            1775324.8366786214
+          ],
+          "time_ist": [
+            "1759-09-26T20:26:59.222+05:30",
+            "1759-09-26T20:31:41.832+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.136718438,
+            1775352.139999155
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.273+05:30",
+            "1759-10-24T03:48:28.726+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4393098704,
+            1775379.442599541
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:29.172+05:30",
+            "1759-11-20T11:04:13.400+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775324.8334074686,
+            1775324.8334076721
+          ],
+          "time_ist": [
+            "1759-09-26T20:26:59.205+05:30",
+            "1759-09-26T20:26:59.222+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775324.8366786214,
+            1775324.8366788249
+          ],
+          "time_ist": [
+            "1759-09-26T20:31:41.832+05:30",
+            "1759-09-26T20:31:41.850+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1367182345,
+            1775352.136718438
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.255+05:30",
+            "1759-10-24T03:43:45.273+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.139999155,
+            1775352.1399993584
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.726+05:30",
+            "1759-10-24T03:48:28.744+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.4393094634,
+            1775379.4393098704
+          ],
+          "time_ist": [
+            "1759-11-20T10:59:29.137+05:30",
+            "1759-11-20T10:59:29.172+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775379.442599541,
+            1775379.4425997445
+          ],
+          "time_ist": [
+            "1759-11-20T11:04:13.400+05:30",
+            "1759-11-20T11:04:13.417+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383587965,
+        "ist": "1759-10-24T03:46:07.000+05:30",
+        "rms_deg": 0.0,
+        "residuals": {
+          "Moon": 0.0
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    }
+  ]
+}

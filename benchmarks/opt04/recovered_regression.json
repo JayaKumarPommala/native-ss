@@ -1,0 +1,8 @@
+{
+  "operator_cases": 38,
+  "state_dates_per_profile": 256,
+  "state_body_records": 6144,
+  "invalid_request_cases": 9,
+  "independent_original_archive_comparisons": 11302,
+  "result_sha256": "99c7ed29d96e8a3696218415768af883925dd6c2f9ac8f47d1a3c901d404361f"
+}

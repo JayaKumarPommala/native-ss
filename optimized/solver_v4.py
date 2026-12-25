@@ -169,6 +169,10 @@ def parse_time(value,ending=False):
     return b.datetime_to_native(d)
 
 def run_request(req,telemetry=None):
+    if req.get("mode") == "source_procedure":
+        if telemetry:telemetry.mark("recovered_source_profile")
+        from ss_recovered.api import run_source_request
+        return run_source_request(req)
     if telemetry:telemetry.mark("request_validation_conversion")
     cfg=req.get('solver',{})
     if cfg.get('allow_constant_calibration') or cfg.get('allow_modern_ephemeris_substitution'):

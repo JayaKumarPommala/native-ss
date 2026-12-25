@@ -1,0 +1,4771 @@
+{
+  "id": "SS_RECEIVED_CORPUS_2",
+  "version": "1.0.0",
+  "school": "extant-surya-siddhanta",
+  "edition": "user-expanded-ss-(2)-corpus",
+  "source_db_sha256": "5fbe452d8ee97c27738bd4e91762a2c1439161adc7400f49866274035654bdf0",
+  "source_issues_count": 26,
+  "parameters": {
+    "time.vinadi_pranas": {
+      "value": 6.0,
+      "unit": "prāṇa",
+      "verse": "SS.1.11",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.nadi_vinadis": {
+      "value": 60.0,
+      "unit": "vināḍī",
+      "verse": "SS.1.11",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.day_nadis": {
+      "value": 60.0,
+      "unit": "nāḍī",
+      "verse": "SS.1.12",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.month_days": {
+      "value": 30.0,
+      "unit": "day",
+      "verse": "SS.1.12",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.lunar_month_tithis": {
+      "value": 30.0,
+      "unit": "tithi",
+      "verse": "SS.1.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.year_months": {
+      "value": 12.0,
+      "unit": "month",
+      "verse": "SS.1.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.divine_year_years": {
+      "value": 360.0,
+      "unit": "year",
+      "verse": "SS.1.14",
+      "decode_check": "decoded",
+      "notes": "60 × 6 = 360; a human year is one divine day (1.13)."
+    },
+    "time.caturyuga_divine": {
+      "value": 12000.0,
+      "unit": "divine year",
+      "verse": "SS.1.15",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.caturyuga_years": {
+      "value": 4320000.0,
+      "unit": "solar year",
+      "verse": "SS.1.15",
+      "decode_check": "decoded+arith",
+      "notes": "432 × 10,000; equals 12,000 × 360 (1.14–15)."
+    },
+    "time.manvantara_yugas": {
+      "value": 71.0,
+      "unit": "caturyuga",
+      "verse": "SS.1.18",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.manus_per_kalpa": {
+      "value": 14.0,
+      "unit": "manvantara",
+      "verse": "SS.1.19",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.sandhis_per_kalpa": {
+      "value": 15.0,
+      "unit": "sandhi",
+      "verse": "SS.1.19",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.kalpa_yugas": {
+      "value": 1000.0,
+      "unit": "caturyuga",
+      "verse": "SS.1.20",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.brahma_life": {
+      "value": 100.0,
+      "unit": "Brahmā year",
+      "verse": "SS.1.21",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.manus_elapsed": {
+      "value": 6.0,
+      "unit": "manvantara",
+      "verse": "SS.1.22",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "time.yugas_elapsed_7th_manu": {
+      "value": 27.0,
+      "unit": "caturyuga",
+      "verse": "SS.1.22",
+      "decode_check": "decoded",
+      "notes": "trighana = 3³ = 27."
+    },
+    "time.creation_divine_years": {
+      "value": 47400.0,
+      "unit": "divine year",
+      "verse": "SS.1.24",
+      "decode_check": "decoded",
+      "notes": "474 × 100 = 47,400 divine years = 17,064,000 solar years."
+    },
+    "time.years_to_end_krta": {
+      "value": 1953720000.0,
+      "unit": "solar year",
+      "verse": "SS.1.47",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "angle.kala_vikala": {
+      "value": 60.0,
+      "unit": "vikalā",
+      "verse": "SS.1.28",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "angle.bhaga_kala": {
+      "value": 60.0,
+      "unit": "kalā",
+      "verse": "SS.1.28",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "angle.rasi_bhaga": {
+      "value": 30.0,
+      "unit": "bhāga",
+      "verse": "SS.1.28",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "angle.bhagana_rasi": {
+      "value": 12.0,
+      "unit": "rāśi",
+      "verse": "SS.1.28",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.SUN": {
+      "value": 4320000.0,
+      "unit": "revolution",
+      "verse": "SS.1.29",
+      "decode_check": "decoded",
+      "notes": "Same count for the Sun, Mercury and Venus (their mean longitudes equal the Sun’s)."
+    },
+    "rev.MERCURY_mean": {
+      "value": 4320000.0,
+      "unit": "revolution",
+      "verse": "SS.1.29",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.VENUS_mean": {
+      "value": 4320000.0,
+      "unit": "revolution",
+      "verse": "SS.1.29",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MARS_sighra": {
+      "value": 4320000.0,
+      "unit": "revolution",
+      "verse": "SS.1.29",
+      "decode_check": "decoded",
+      "notes": "The śīghrocca of Mars, Jupiter and Saturn is the mean Sun."
+    },
+    "rev.MOON": {
+      "value": 57753336.0,
+      "unit": "revolution",
+      "verse": "SS.1.30",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MARS": {
+      "value": 2296832.0,
+      "unit": "revolution",
+      "verse": "SS.1.30",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MERCURY_sighra": {
+      "value": 17937060.0,
+      "unit": "revolution",
+      "verse": "SS.1.31",
+      "decode_check": "decoded",
+      "notes": "Raw text reads \"śūnyartukhāditryaṅka…\"; the decoded number needs adri (7) for the fourth word."
+    },
+    "rev.JUPITER": {
+      "value": 364220.0,
+      "unit": "revolution",
+      "verse": "SS.1.31",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.VENUS_sighra": {
+      "value": 7022376.0,
+      "unit": "revolution",
+      "verse": "SS.1.32",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.SATURN": {
+      "value": 146568.0,
+      "unit": "revolution",
+      "verse": "SS.1.32",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MOON_APOGEE": {
+      "value": 488203.0,
+      "unit": "revolution",
+      "verse": "SS.1.33",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MOON_NODE": {
+      "value": 232238.0,
+      "unit": "revolution",
+      "verse": "SS.1.33",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "days.sidereal": {
+      "value": 1582237828.0,
+      "unit": "day",
+      "verse": "SS.1.34",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "days.civil": {
+      "value": 1577917828.0,
+      "unit": "day",
+      "verse": "SS.1.37",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "days.lunar": {
+      "value": 1603000080.0,
+      "unit": "tithi",
+      "verse": "SS.1.37",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "months.adhika": {
+      "value": 1593336.0,
+      "unit": "month",
+      "verse": "SS.1.38",
+      "decode_check": "reconstructed",
+      "notes": "Raw text has aṅga (6), giving 1,563,336. Lunar months − solar months (1.35) = 53,433,336 − 51,840,000 = 1,593,336 requires aṅka (9). Reading corrected."
+    },
+    "days.ksaya": {
+      "value": 25082252.0,
+      "unit": "tithi",
+      "verse": "SS.1.38",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "months.solar": {
+      "value": 51840000.0,
+      "unit": "month",
+      "verse": "SS.1.39",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "kalpa.factor": {
+      "value": 1000.0,
+      "unit": "factor",
+      "verse": "SS.1.40",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.SUN_APSIS": {
+      "value": 387.0,
+      "unit": "revolution",
+      "verse": "SS.1.41",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MARS_APSIS": {
+      "value": 204.0,
+      "unit": "revolution",
+      "verse": "SS.1.41",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MERCURY_APSIS": {
+      "value": 368.0,
+      "unit": "revolution",
+      "verse": "SS.1.41",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.JUPITER_APSIS": {
+      "value": 900.0,
+      "unit": "revolution",
+      "verse": "SS.1.42",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.VENUS_APSIS": {
+      "value": 535.0,
+      "unit": "revolution",
+      "verse": "SS.1.42",
+      "decode_check": "decoded",
+      "notes": "535; an online translation is reported to give 635 (project doc verification-ss-source-recovery-report-v0.1 §D)."
+    },
+    "rev.SATURN_APSIS": {
+      "value": 39.0,
+      "unit": "revolution",
+      "verse": "SS.1.42",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MARS_NODE": {
+      "value": 214.0,
+      "unit": "revolution",
+      "verse": "SS.1.43",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.MERCURY_NODE": {
+      "value": 488.0,
+      "unit": "revolution",
+      "verse": "SS.1.43",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.JUPITER_NODE": {
+      "value": 174.0,
+      "unit": "revolution",
+      "verse": "SS.1.43",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.VENUS_NODE": {
+      "value": 903.0,
+      "unit": "revolution",
+      "verse": "SS.1.43",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rev.SATURN_NODE": {
+      "value": 662.0,
+      "unit": "revolution",
+      "verse": "SS.1.44",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "epoch.MOON_APOGEE_lon": {
+      "value": 270.0,
+      "unit": "degree",
+      "verse": "SS.1.58",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "epoch.MOON_NODE_lon": {
+      "value": 180.0,
+      "unit": "degree",
+      "verse": "SS.1.58",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "epoch.planets_lon": {
+      "value": 0.0,
+      "unit": "degree",
+      "verse": "SS.1.57",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "earth.diameter": {
+      "value": 1600.0,
+      "unit": "yojana",
+      "verse": "SS.1.59",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "earth.pi_factor": {
+      "value": 10.0,
+      "unit": "factor",
+      "verse": "SS.1.59",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "lat.MOON": {
+      "value": 270.0,
+      "unit": "arcminute",
+      "verse": "SS.1.68",
+      "decode_check": "decoded",
+      "notes": "One eightieth of the 21,600 minutes of the circle = 270′ = 4°30′."
+    },
+    "lat.JUPITER": {
+      "value": 60.0,
+      "unit": "arcminute",
+      "verse": "SS.1.69",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "lat.MARS": {
+      "value": 90.0,
+      "unit": "arcminute",
+      "verse": "SS.1.69",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "lat.MERCURY": {
+      "value": 120.0,
+      "unit": "arcminute",
+      "verse": "SS.1.69",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "lat.VENUS": {
+      "value": 120.0,
+      "unit": "arcminute",
+      "verse": "SS.1.69",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "lat.SATURN": {
+      "value": 120.0,
+      "unit": "arcminute",
+      "verse": "SS.1.69",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "jupiter.cycle": {
+      "value": 60.0,
+      "unit": "year",
+      "verse": "SS.1.55",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "trig.first_sine": {
+      "value": 225.0,
+      "unit": "arcminute",
+      "verse": "SS.2.15",
+      "decode_check": "decoded",
+      "notes": "One eighth of the minutes in a sign: 1800/8 = 225′ (sine of 3°45′ taken equal to its arc)."
+    },
+    "trig.R": {
+      "value": 3438.0,
+      "unit": "arcminute",
+      "verse": "SS.2.22",
+      "decode_check": "decoded+arith",
+      "notes": "3438′ ≈ 21600/(2π) = 3437.75′."
+    },
+    "trig.maxdecl_sine": {
+      "value": 1397.0,
+      "unit": "arcminute (R=3438)",
+      "verse": "SS.2.28",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.SUN.even": {
+      "value": 14.0,
+      "unit": "degree",
+      "verse": "SS.2.34",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.MOON.even": {
+      "value": 32.0,
+      "unit": "degree",
+      "verse": "SS.2.34",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.SUN.odd": {
+      "value": 13.666666666666666,
+      "unit": "degree",
+      "verse": "SS.2.34",
+      "decode_check": "decoded",
+      "notes": "14° less 20′ = 13°40′."
+    },
+    "manda.MOON.odd": {
+      "value": 31.666666666666668,
+      "unit": "degree",
+      "verse": "SS.2.34",
+      "decode_check": "decoded",
+      "notes": "32° less 20′ = 31°40′."
+    },
+    "manda.MARS.even": {
+      "value": 75.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.MERCURY.even": {
+      "value": 30.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.JUPITER.even": {
+      "value": 33.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.VENUS.even": {
+      "value": 12.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.SATURN.even": {
+      "value": 49.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.MARS.odd": {
+      "value": 72.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.MERCURY.odd": {
+      "value": 28.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.JUPITER.odd": {
+      "value": 32.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.VENUS.odd": {
+      "value": 11.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "manda.SATURN.odd": {
+      "value": 48.0,
+      "unit": "degree",
+      "verse": "SS.2.35",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.MARS.even": {
+      "value": 235.0,
+      "unit": "degree",
+      "verse": "SS.2.36",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.MERCURY.even": {
+      "value": 133.0,
+      "unit": "degree",
+      "verse": "SS.2.36",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.JUPITER.even": {
+      "value": 70.0,
+      "unit": "degree",
+      "verse": "SS.2.36",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.VENUS.even": {
+      "value": 262.0,
+      "unit": "degree",
+      "verse": "SS.2.36",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.SATURN.even": {
+      "value": 39.0,
+      "unit": "degree",
+      "verse": "SS.2.36",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.MARS.odd": {
+      "value": 232.0,
+      "unit": "degree",
+      "verse": "SS.2.37",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.MERCURY.odd": {
+      "value": 132.0,
+      "unit": "degree",
+      "verse": "SS.2.37",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.JUPITER.odd": {
+      "value": 72.0,
+      "unit": "degree",
+      "verse": "SS.2.37",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.VENUS.odd": {
+      "value": 260.0,
+      "unit": "degree",
+      "verse": "SS.2.37",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sighra.SATURN.odd": {
+      "value": 40.0,
+      "unit": "degree",
+      "verse": "SS.2.37",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "retro.MARS": {
+      "value": 164.0,
+      "unit": "degree",
+      "verse": "SS.2.53",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "retro.MERCURY": {
+      "value": 144.0,
+      "unit": "degree",
+      "verse": "SS.2.53",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "retro.JUPITER": {
+      "value": 130.0,
+      "unit": "degree",
+      "verse": "SS.2.53",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "retro.VENUS": {
+      "value": 163.0,
+      "unit": "degree",
+      "verse": "SS.2.53",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "retro.SATURN": {
+      "value": 115.0,
+      "unit": "degree",
+      "verse": "SS.2.53",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "daymotion.divisor": {
+      "value": 1800.0,
+      "unit": "kalā",
+      "verse": "SS.2.59",
+      "decode_check": "decoded",
+      "notes": "1800 = minutes in one sign."
+    },
+    "daymotion.sidereal_pranas": {
+      "value": 21600.0,
+      "unit": "prāṇa",
+      "verse": "SS.2.59",
+      "decode_check": "decoded",
+      "notes": "Implied: one prāṇa per minute of arc of the diurnal rotation (1.11–12: 6 × 60 × 60)."
+    },
+    "gnomon.divisor": {
+      "value": 12.0,
+      "unit": "aṅgula",
+      "verse": "SS.2.61",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "nak.extent": {
+      "value": 800.0,
+      "unit": "arcminute",
+      "verse": "SS.2.64",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "tithi.extent": {
+      "value": 720.0,
+      "unit": "arcminute",
+      "verse": "SS.2.64",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "karana.per_month": {
+      "value": 8.0,
+      "unit": "count",
+      "verse": "SS.2.68",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "gnomon.length": {
+      "value": 12.0,
+      "unit": "aṅgula",
+      "verse": "SS.3.2",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "trep.revs": {
+      "value": 600.0,
+      "unit": "cycle",
+      "verse": "SS.3.9",
+      "decode_check": "decoded",
+      "notes": "\"thirty twenties\" = 600 per mahāyuga → period 7,200 years."
+    },
+    "trep.factor": {
+      "value": 0.30000000000000004,
+      "unit": "factor",
+      "verse": "SS.3.10",
+      "decode_check": "decoded",
+      "notes": "Maximum bhuja 90° → maximum ayanāṃśa 27°."
+    },
+    "rising.ARIES": {
+      "value": 1670.0,
+      "unit": "prāṇa",
+      "verse": "SS.3.44",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "rising.TAURUS": {
+      "value": 1795.0,
+      "unit": "prāṇa",
+      "verse": "SS.3.44",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "rising.GEMINI": {
+      "value": 1935.0,
+      "unit": "prāṇa",
+      "verse": "SS.3.44",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "lagna.divisor": {
+      "value": 30.0,
+      "unit": "degree",
+      "verse": "SS.3.46",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "diam.SUN": {
+      "value": 6500.0,
+      "unit": "yojana",
+      "verse": "SS.4.1",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "diam.MOON": {
+      "value": 480.0,
+      "unit": "yojana",
+      "verse": "SS.4.1",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "diam.minutes_divisor": {
+      "value": 15.0,
+      "unit": "yojana",
+      "verse": "SS.4.3",
+      "decode_check": "decoded",
+      "notes": "Moon’s orbit 324,000 yojanas / 21,600′ = 15 yojanas per minute."
+    },
+    "valana.divisor": {
+      "value": 70.0,
+      "unit": "factor",
+      "verse": "SS.4.25",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "nati.divisor": {
+      "value": 70.0,
+      "unit": "factor",
+      "verse": "SS.5.11",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "nati.alt_factor": {
+      "value": 49.0,
+      "unit": "factor",
+      "verse": "SS.5.11",
+      "decode_check": "decoded",
+      "notes": "3438 / 49 = 70.16, so the two rules agree."
+    },
+    "chedyaka.radius": {
+      "value": 49.0,
+      "unit": "aṅgula",
+      "verse": "SS.6.2",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "vis.moon_fraction": {
+      "value": 0.08333333333333333,
+      "unit": "fraction",
+      "verse": "SS.6.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "vis.sun_minutes": {
+      "value": 3.0,
+      "unit": "arcminute",
+      "verse": "SS.6.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "pdiam.MARS": {
+      "value": 30.0,
+      "unit": "yojana",
+      "verse": "SS.7.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "pdiam.SATURN": {
+      "value": 37.5,
+      "unit": "yojana",
+      "verse": "SS.7.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "pdiam.MERCURY": {
+      "value": 45.0,
+      "unit": "yojana",
+      "verse": "SS.7.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "pdiam.JUPITER": {
+      "value": 52.5,
+      "unit": "yojana",
+      "verse": "SS.7.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "pdiam.VENUS": {
+      "value": 60.0,
+      "unit": "yojana",
+      "verse": "SS.7.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "gnomon.conj_height": {
+      "value": 5.0,
+      "unit": "hasta",
+      "verse": "SS.7.16",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "gnomon.conj_buried": {
+      "value": 1.0,
+      "unit": "hasta",
+      "verse": "SS.7.16",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.AGASTYA.lon": {
+      "value": 90.0,
+      "unit": "degree",
+      "verse": "SS.8.10",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.AGASTYA.lat": {
+      "value": -80.0,
+      "unit": "degree",
+      "verse": "SS.8.10",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.MRGAVYADHA.lon": {
+      "value": 80.0,
+      "unit": "degree",
+      "verse": "SS.8.10",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.MRGAVYADHA.lat": {
+      "value": -40.0,
+      "unit": "degree",
+      "verse": "SS.8.11",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.AGNI.lon": {
+      "value": 52.0,
+      "unit": "degree",
+      "verse": "SS.8.11",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.AGNI.lat": {
+      "value": 8.0,
+      "unit": "degree",
+      "verse": "SS.8.12",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.BRAHMAHRDAYA.lon": {
+      "value": 52.0,
+      "unit": "degree",
+      "verse": "SS.8.11",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.BRAHMAHRDAYA.lat": {
+      "value": 30.0,
+      "unit": "degree",
+      "verse": "SS.8.12",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.PRAJAPATI.lon": {
+      "value": 57.0,
+      "unit": "degree",
+      "verse": "SS.8.20",
+      "decode_check": "decoded",
+      "notes": "52° + 5° = 57°; the same verse also says “at the end of Vṛṣabha” (60°). The two statements differ by 3°."
+    },
+    "star.PRAJAPATI.lat": {
+      "value": 38.0,
+      "unit": "degree",
+      "verse": "SS.8.20",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.APAMVATSA.lat_offset": {
+      "value": 5.0,
+      "unit": "degree",
+      "verse": "SS.8.21",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star.APAS.lat_offset": {
+      "value": 6.0,
+      "unit": "degree",
+      "verse": "SS.8.21",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rohini.cart_lon": {
+      "value": 47.0,
+      "unit": "degree",
+      "verse": "SS.8.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "rohini.cart_lat": {
+      "value": -2.0,
+      "unit": "degree",
+      "verse": "SS.8.13",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.JUPITER": {
+      "value": 11.0,
+      "unit": "degree",
+      "verse": "SS.9.6",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.SATURN": {
+      "value": 15.0,
+      "unit": "degree",
+      "verse": "SS.9.6",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.MARS": {
+      "value": 17.0,
+      "unit": "degree",
+      "verse": "SS.9.6",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.VENUS.west": {
+      "value": 8.0,
+      "unit": "degree",
+      "verse": "SS.9.7",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.VENUS.east": {
+      "value": 10.0,
+      "unit": "degree",
+      "verse": "SS.9.7",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.MERCURY.retro": {
+      "value": 12.0,
+      "unit": "degree",
+      "verse": "SS.9.8",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.MERCURY.fast": {
+      "value": 14.0,
+      "unit": "degree",
+      "verse": "SS.9.8",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.time_divisor": {
+      "value": 1800.0,
+      "unit": "kalā",
+      "verse": "SS.9.11",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "kala.MOON": {
+      "value": 12.0,
+      "unit": "degree",
+      "verse": "SS.10.1",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "cusp.divisor": {
+      "value": 900.0,
+      "unit": "arcminute",
+      "verse": "SS.10.9",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "geo.sun_overhead_fraction": {
+      "value": 0.06666666666666667,
+      "unit": "fraction",
+      "verse": "SS.12.68",
+      "decode_check": "decoded",
+      "notes": "1/15 of 360° = 24°, the obliquity."
+    },
+    "geo.meru_latitude": {
+      "value": 90.0,
+      "unit": "degree",
+      "verse": "SS.12.44",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "star_sphere.factor": {
+      "value": 60.0,
+      "unit": "factor",
+      "verse": "SS.12.80",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "orbit.MOON": {
+      "value": 324000.0,
+      "unit": "yojana",
+      "verse": "SS.12.85",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.MERCURY_sighra": {
+      "value": 1043209.0,
+      "unit": "yojana",
+      "verse": "SS.12.85",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.VENUS_sighra": {
+      "value": 2664637.0,
+      "unit": "yojana",
+      "verse": "SS.12.86",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.SUN": {
+      "value": 4331500.0,
+      "unit": "yojana",
+      "verse": "SS.12.86",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.MARS": {
+      "value": 8146909.0,
+      "unit": "yojana",
+      "verse": "SS.12.87",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.MOON_APOGEE": {
+      "value": 38328484.0,
+      "unit": "yojana",
+      "verse": "SS.12.87",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.JUPITER": {
+      "value": 51375764.0,
+      "unit": "yojana",
+      "verse": "SS.12.88",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.MOON_NODE": {
+      "value": 80572864.0,
+      "unit": "yojana",
+      "verse": "SS.12.88",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.SATURN": {
+      "value": 127668255.0,
+      "unit": "yojana",
+      "verse": "SS.12.89",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "orbit.STARS": {
+      "value": 259890012.0,
+      "unit": "yojana",
+      "verse": "SS.12.89",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "orbit.SKY": {
+      "value": 1.8712080864e+16,
+      "unit": "yojana",
+      "verse": "SS.12.90",
+      "decode_check": "decoded+arith",
+      "notes": null
+    },
+    "clock.sinkings": {
+      "value": 60.0,
+      "unit": "count",
+      "verse": "SS.13.23",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "measures.count": {
+      "value": 9.0,
+      "unit": "count",
+      "verse": "SS.14.1",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sadasiti.SAGITTARIUS": {
+      "value": 266.0,
+      "unit": "degree",
+      "verse": "SS.14.5",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sadasiti.PISCES": {
+      "value": 352.0,
+      "unit": "degree",
+      "verse": "SS.14.5",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sadasiti.GEMINI": {
+      "value": 78.0,
+      "unit": "degree",
+      "verse": "SS.14.5",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sadasiti.VIRGO": {
+      "value": 164.0,
+      "unit": "degree",
+      "verse": "SS.14.5",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "sadasiti.spacing": {
+      "value": 86.0,
+      "unit": "day",
+      "verse": "SS.14.4",
+      "decode_check": "decoded",
+      "notes": null
+    },
+    "tithi.degrees": {
+      "value": 12.0,
+      "unit": "degree",
+      "verse": "SS.14.12",
+      "decode_check": "decoded",
+      "notes": null
+    }
+  },
+  "tables": {
+    "equator_cities": [
+      {
+        "table_id": "equator_cities",
+        "idx": 1,
+        "label": "Yamakoṭi",
+        "value": 90.0,
+        "value2": null,
+        "unit": "degree east of Laṅkā",
+        "verse_id": "SS.12.38",
+        "notes": null
+      },
+      {
+        "table_id": "equator_cities",
+        "idx": 2,
+        "label": "Laṅkā",
+        "value": 0.0,
+        "value2": null,
+        "unit": "degree east of Laṅkā",
+        "verse_id": "SS.12.39",
+        "notes": null
+      },
+      {
+        "table_id": "equator_cities",
+        "idx": 3,
+        "label": "Romaka",
+        "value": -90.0,
+        "value2": null,
+        "unit": "degree east of Laṅkā",
+        "verse_id": "SS.12.39",
+        "notes": null
+      },
+      {
+        "table_id": "equator_cities",
+        "idx": 4,
+        "label": "Siddhapurī",
+        "value": 180.0,
+        "value2": null,
+        "unit": "degree east of Laṅkā",
+        "verse_id": "SS.12.40",
+        "notes": null
+      }
+    ],
+    "junction_star": [
+      {
+        "table_id": "junction_star",
+        "idx": 1,
+        "label": "Aśvinī",
+        "value": 8.0,
+        "value2": 10.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 0×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 2,
+        "label": "Bharaṇī",
+        "value": 20.0,
+        "value2": 12.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 1×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 3,
+        "label": "Kṛttikā",
+        "value": 37.5,
+        "value2": 5.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 2×800′ + 65×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 4,
+        "label": "Rohiṇī",
+        "value": 49.5,
+        "value2": -5.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 3×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 5,
+        "label": "Mṛgaśiras",
+        "value": 63.0,
+        "value2": -10.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 4×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 6,
+        "label": "Ārdrā",
+        "value": 67.33333333333333,
+        "value2": -9.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 5×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 7,
+        "label": "Punarvasu",
+        "value": 93.0,
+        "value2": 6.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 6×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 8,
+        "label": "Puṣya",
+        "value": 106.0,
+        "value2": 0.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 7×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 9,
+        "label": "Āśleṣā",
+        "value": 109.0,
+        "value2": -7.0,
+        "unit": "degree",
+        "verse_id": "SS.8.2",
+        "notes": "polar longitude = 8×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 10,
+        "label": "Maghā",
+        "value": 129.0,
+        "value2": 0.0,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 9×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 11,
+        "label": "Pūrva-Phalgunī",
+        "value": 144.0,
+        "value2": 12.0,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 10×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 12,
+        "label": "Uttara-Phalgunī",
+        "value": 155.0,
+        "value2": 13.0,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 11×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 13,
+        "label": "Hasta",
+        "value": 170.0,
+        "value2": -11.0,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 12×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 14,
+        "label": "Citrā",
+        "value": 180.0,
+        "value2": -2.0,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 13×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 15,
+        "label": "Svāti",
+        "value": 199.0,
+        "value2": 37.0,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 14×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 16,
+        "label": "Viśākhā",
+        "value": 213.0,
+        "value2": -1.5,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 15×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 17,
+        "label": "Anurādhā",
+        "value": 224.0,
+        "value2": -3.0,
+        "unit": "degree",
+        "verse_id": "SS.8.3",
+        "notes": "polar longitude = 16×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 18,
+        "label": "Jyeṣṭhā",
+        "value": 229.0,
+        "value2": -4.0,
+        "unit": "degree",
+        "verse_id": "SS.8.4",
+        "notes": "polar longitude = 17×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 19,
+        "label": "Mūla",
+        "value": 241.0,
+        "value2": -9.0,
+        "unit": "degree",
+        "verse_id": "SS.8.4",
+        "notes": "polar longitude = 18×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 20,
+        "label": "Pūrva-Āṣāḍhā",
+        "value": 254.0,
+        "value2": -5.5,
+        "unit": "degree",
+        "verse_id": "SS.8.4",
+        "notes": "polar longitude = 19×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 21,
+        "label": "Uttara-Āṣāḍhā",
+        "value": 260.0,
+        "value2": -5.0,
+        "unit": "degree",
+        "verse_id": "SS.8.4",
+        "notes": "position given relative to the 800′ portions"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 22,
+        "label": "Abhijit",
+        "value": 266.6666666666667,
+        "value2": 60.0,
+        "unit": "degree",
+        "verse_id": "SS.8.4",
+        "notes": "position given relative to the 800′ portions"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 23,
+        "label": "Śravaṇa",
+        "value": 280.0,
+        "value2": 30.0,
+        "unit": "degree",
+        "verse_id": "SS.8.4",
+        "notes": "position given relative to the 800′ portions"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 24,
+        "label": "Śraviṣṭhā",
+        "value": 290.0,
+        "value2": 36.0,
+        "unit": "degree",
+        "verse_id": "SS.8.5",
+        "notes": "position given relative to the 800′ portions"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 25,
+        "label": "Śatabhiṣaj",
+        "value": 320.0,
+        "value2": -0.5,
+        "unit": "degree",
+        "verse_id": "SS.8.5",
+        "notes": "polar longitude = 23×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 26,
+        "label": "Pūrva-Bhādrapadā",
+        "value": 326.0,
+        "value2": 24.0,
+        "unit": "degree",
+        "verse_id": "SS.8.5",
+        "notes": "polar longitude = 24×800′ + 36×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 27,
+        "label": "Uttara-Bhādrapadā",
+        "value": 337.0,
+        "value2": 26.0,
+        "unit": "degree",
+        "verse_id": "SS.8.5",
+        "notes": "polar longitude = 25×800′ + (decoded)×10′"
+      },
+      {
+        "table_id": "junction_star",
+        "idx": 28,
+        "label": "Revatī",
+        "value": 359.8333333333333,
+        "value2": 0.0,
+        "unit": "degree",
+        "verse_id": "SS.8.6",
+        "notes": "polar longitude = 26×800′ + (decoded)×10′"
+      }
+    ],
+    "junction_star_ecliptic": [
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 1,
+        "label": "Aśvinī",
+        "value": 11.907,
+        "value2": 10.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 2,
+        "label": "Bharaṇī",
+        "value": 24.348,
+        "value2": 12.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 3,
+        "label": "Kṛttikā",
+        "value": 39.033,
+        "value2": 5.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 4,
+        "label": "Rohiṇī",
+        "value": 48.19,
+        "value2": -5.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 5,
+        "label": "Mṛgaśiras",
+        "value": 61.115,
+        "value2": -10.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 6,
+        "label": "Ārdrā",
+        "value": 65.902,
+        "value2": -9.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 7,
+        "label": "Punarvasu",
+        "value": 92.883,
+        "value2": 6.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 8,
+        "label": "Puṣya",
+        "value": 106.0,
+        "value2": 0.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 9,
+        "label": "Āśleṣā",
+        "value": 109.928,
+        "value2": -7.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 10,
+        "label": "Maghā",
+        "value": 129.0,
+        "value2": 0.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 11,
+        "label": "Pūrva-Phalgunī",
+        "value": 140.354,
+        "value2": 12.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 12,
+        "label": "Uttara-Phalgunī",
+        "value": 150.508,
+        "value2": 13.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 13,
+        "label": "Hasta",
+        "value": 174.375,
+        "value2": -11.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 14,
+        "label": "Citrā",
+        "value": 180.8,
+        "value2": -2.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 15,
+        "label": "Svāti",
+        "value": 184.245,
+        "value2": 37.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 16,
+        "label": "Viśākhā",
+        "value": 213.496,
+        "value2": -1.5,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 17,
+        "label": "Anurādhā",
+        "value": 224.838,
+        "value2": -3.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 18,
+        "label": "Jyeṣṭhā",
+        "value": 230.009,
+        "value2": -4.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 19,
+        "label": "Mūla",
+        "value": 242.614,
+        "value2": -9.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 20,
+        "label": "Pūrva-Āṣāḍhā",
+        "value": 254.569,
+        "value2": -5.5,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 21,
+        "label": "Uttara-Āṣāḍhā",
+        "value": 260.326,
+        "value2": -5.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 22,
+        "label": "Abhijit",
+        "value": 264.415,
+        "value2": 60.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 23,
+        "label": "Śravaṇa",
+        "value": 282.527,
+        "value2": 30.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 24,
+        "label": "Śraviṣṭhā",
+        "value": 296.194,
+        "value2": 36.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 25,
+        "label": "Śatabhiṣaj",
+        "value": 319.849,
+        "value2": -0.5,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 26,
+        "label": "Pūrva-Bhādrapadā",
+        "value": 334.621,
+        "value2": 24.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 27,
+        "label": "Uttara-Bhādrapadā",
+        "value": 347.116,
+        "value2": 26.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      },
+      {
+        "table_id": "junction_star_ecliptic",
+        "idx": 28,
+        "label": "Revatī",
+        "value": 359.833,
+        "value2": 0.0,
+        "unit": "degree",
+        "verse_id": "SS.7.10",
+        "notes": "Ecliptic longitude from the polar longitude by inverting the āyana dṛkkarma (7.10) at ayanāṃśa 0 (Kali 3600), as 8.14 directs; check_value = ecliptic − polar."
+      }
+    ],
+    "karana": [
+      {
+        "table_id": "karana",
+        "idx": 1,
+        "label": "Śakuni",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.67",
+        "notes": "second half of kṛṣṇa 14"
+      },
+      {
+        "table_id": "karana",
+        "idx": 2,
+        "label": "Nāga",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.67",
+        "notes": "first half of amāvāsyā"
+      },
+      {
+        "table_id": "karana",
+        "idx": 3,
+        "label": "Catuṣpada",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.67",
+        "notes": "second half of amāvāsyā"
+      },
+      {
+        "table_id": "karana",
+        "idx": 4,
+        "label": "Kiṃstughna",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.67",
+        "notes": "first half of śukla 1"
+      },
+      {
+        "table_id": "karana",
+        "idx": 5,
+        "label": "Bava",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.68",
+        "notes": "from second half of śukla 1, cycling"
+      },
+      {
+        "table_id": "karana",
+        "idx": 6,
+        "label": "Bālava",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.68",
+        "notes": null
+      },
+      {
+        "table_id": "karana",
+        "idx": 7,
+        "label": "Kaulava",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.68",
+        "notes": null
+      },
+      {
+        "table_id": "karana",
+        "idx": 8,
+        "label": "Taitila",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.68",
+        "notes": null
+      },
+      {
+        "table_id": "karana",
+        "idx": 9,
+        "label": "Gara",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.68",
+        "notes": null
+      },
+      {
+        "table_id": "karana",
+        "idx": 10,
+        "label": "Vaṇij",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.68",
+        "notes": null
+      },
+      {
+        "table_id": "karana",
+        "idx": 11,
+        "label": "Viṣṭi",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.2.68",
+        "notes": null
+      }
+    ],
+    "planet_order_outward_in": [
+      {
+        "table_id": "planet_order_outward_in",
+        "idx": 1,
+        "label": "Saturn",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.12.31",
+        "notes": "orbits from highest (Saturn) to lowest (Moon)"
+      },
+      {
+        "table_id": "planet_order_outward_in",
+        "idx": 2,
+        "label": "Jupiter",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.12.31",
+        "notes": "orbits from highest (Saturn) to lowest (Moon)"
+      },
+      {
+        "table_id": "planet_order_outward_in",
+        "idx": 3,
+        "label": "Mars",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.12.31",
+        "notes": "orbits from highest (Saturn) to lowest (Moon)"
+      },
+      {
+        "table_id": "planet_order_outward_in",
+        "idx": 4,
+        "label": "Sun",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.12.31",
+        "notes": "orbits from highest (Saturn) to lowest (Moon)"
+      },
+      {
+        "table_id": "planet_order_outward_in",
+        "idx": 5,
+        "label": "Venus",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.12.31",
+        "notes": "orbits from highest (Saturn) to lowest (Moon)"
+      },
+      {
+        "table_id": "planet_order_outward_in",
+        "idx": 6,
+        "label": "Mercury",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.12.31",
+        "notes": "orbits from highest (Saturn) to lowest (Moon)"
+      },
+      {
+        "table_id": "planet_order_outward_in",
+        "idx": 7,
+        "label": "Moon",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.12.31",
+        "notes": "orbits from highest (Saturn) to lowest (Moon)"
+      }
+    ],
+    "rising_lanka": [
+      {
+        "table_id": "rising_lanka",
+        "idx": 1,
+        "label": "Meṣa (and Mīna, Kanyā, Tulā)",
+        "value": 1670.0,
+        "value2": null,
+        "unit": "prāṇa",
+        "verse_id": "SS.3.44",
+        "notes": null
+      },
+      {
+        "table_id": "rising_lanka",
+        "idx": 2,
+        "label": "Vṛṣabha (and Kumbha, Siṃha, Vṛścika)",
+        "value": 1795.0,
+        "value2": null,
+        "unit": "prāṇa",
+        "verse_id": "SS.3.44",
+        "notes": null
+      },
+      {
+        "table_id": "rising_lanka",
+        "idx": 3,
+        "label": "Mithuna (and Makara, Karka, Dhanus)",
+        "value": 1935.0,
+        "value2": null,
+        "unit": "prāṇa",
+        "verse_id": "SS.3.44",
+        "notes": null
+      }
+    ],
+    "sine": [
+      {
+        "table_id": "sine",
+        "idx": 1,
+        "label": "R·sin(1×3°45′)",
+        "value": 225.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.17",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 2,
+        "label": "R·sin(2×3°45′)",
+        "value": 449.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.17",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 3,
+        "label": "R·sin(3×3°45′)",
+        "value": 671.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.17",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 4,
+        "label": "R·sin(4×3°45′)",
+        "value": 890.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.17",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 5,
+        "label": "R·sin(5×3°45′)",
+        "value": 1105.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.17",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 6,
+        "label": "R·sin(6×3°45′)",
+        "value": 1315.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.17",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 7,
+        "label": "R·sin(7×3°45′)",
+        "value": 1520.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.18",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 8,
+        "label": "R·sin(8×3°45′)",
+        "value": 1719.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.18",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 9,
+        "label": "R·sin(9×3°45′)",
+        "value": 1910.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.18",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 10,
+        "label": "R·sin(10×3°45′)",
+        "value": 2093.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.18",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 11,
+        "label": "R·sin(11×3°45′)",
+        "value": 2267.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.19",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 12,
+        "label": "R·sin(12×3°45′)",
+        "value": 2431.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.19",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 13,
+        "label": "R·sin(13×3°45′)",
+        "value": 2585.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.19",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 14,
+        "label": "R·sin(14×3°45′)",
+        "value": 2728.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.19",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 15,
+        "label": "R·sin(15×3°45′)",
+        "value": 2859.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.20",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 16,
+        "label": "R·sin(16×3°45′)",
+        "value": 2978.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.20",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 17,
+        "label": "R·sin(17×3°45′)",
+        "value": 3084.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.20",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 18,
+        "label": "R·sin(18×3°45′)",
+        "value": 3177.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.20",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 19,
+        "label": "R·sin(19×3°45′)",
+        "value": 3256.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.21",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 20,
+        "label": "R·sin(20×3°45′)",
+        "value": 3321.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.21",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 21,
+        "label": "R·sin(21×3°45′)",
+        "value": 3372.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.21",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 22,
+        "label": "R·sin(22×3°45′)",
+        "value": 3409.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.21",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 23,
+        "label": "R·sin(23×3°45′)",
+        "value": 3431.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.22",
+        "notes": null
+      },
+      {
+        "table_id": "sine",
+        "idx": 24,
+        "label": "R·sin(24×3°45′)",
+        "value": 3438.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.22",
+        "notes": null
+      }
+    ],
+    "star_visibility_arc": [
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 1,
+        "label": "Svāti",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 2,
+        "label": "Agastya",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 3,
+        "label": "Mṛgavyādha",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 4,
+        "label": "Citrā",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 5,
+        "label": "Jyeṣṭhā",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 6,
+        "label": "Punarvasu",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 7,
+        "label": "Abhijit",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 8,
+        "label": "Brahmahṛdaya",
+        "value": 13.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.12",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 9,
+        "label": "Hasta",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 10,
+        "label": "Śravaṇa",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 11,
+        "label": "Pūrva-Phalgunī",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 12,
+        "label": "Uttara-Phalgunī",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 13,
+        "label": "Śraviṣṭhā",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 14,
+        "label": "Rohiṇī",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 15,
+        "label": "Maghā",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 16,
+        "label": "Viśākhā",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 17,
+        "label": "Aśvinī",
+        "value": 14.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.13",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 18,
+        "label": "Kṛttikā",
+        "value": 15.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.14",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 19,
+        "label": "Anurādhā",
+        "value": 15.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.14",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 20,
+        "label": "Mūla",
+        "value": 15.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.14",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 21,
+        "label": "Āśleṣā",
+        "value": 15.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.14",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 22,
+        "label": "Ārdrā",
+        "value": 15.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.14",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 23,
+        "label": "Pūrva-Āṣāḍhā",
+        "value": 15.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.14",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 24,
+        "label": "Uttara-Āṣāḍhā",
+        "value": 15.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.14",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 25,
+        "label": "Bharaṇī",
+        "value": 21.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.15",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 26,
+        "label": "Puṣya",
+        "value": 21.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.15",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 27,
+        "label": "Mṛgaśiras",
+        "value": 21.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.15",
+        "notes": null
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 28,
+        "label": "Śatabhiṣaj",
+        "value": 17.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.15",
+        "notes": "the remaining asterisms (śeṣāṇi): inferred list"
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 29,
+        "label": "Pūrva-Bhādrapadā",
+        "value": 17.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.15",
+        "notes": "the remaining asterisms (śeṣāṇi): inferred list"
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 30,
+        "label": "Uttara-Bhādrapadā",
+        "value": 17.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.15",
+        "notes": "the remaining asterisms (śeṣāṇi): inferred list"
+      },
+      {
+        "table_id": "star_visibility_arc",
+        "idx": 31,
+        "label": "Revatī",
+        "value": 17.0,
+        "value2": null,
+        "unit": "degree",
+        "verse_id": "SS.9.15",
+        "notes": "the remaining asterisms (śeṣāṇi): inferred list"
+      }
+    ],
+    "time_measures": [
+      {
+        "table_id": "time_measures",
+        "idx": 1,
+        "label": "brāhma",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 2,
+        "label": "divya",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 3,
+        "label": "pitrya",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 4,
+        "label": "prājāpatya",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 5,
+        "label": "bārhaspatya (gurava)",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 6,
+        "label": "saura",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 7,
+        "label": "sāvana",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 8,
+        "label": "cāndra",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      },
+      {
+        "table_id": "time_measures",
+        "idx": 9,
+        "label": "nākṣatra (ārkṣa)",
+        "value": null,
+        "value2": null,
+        "unit": null,
+        "verse_id": "SS.14.1",
+        "notes": null
+      }
+    ],
+    "versine": [
+      {
+        "table_id": "versine",
+        "idx": 1,
+        "label": "R·vers(1×3°45′)",
+        "value": 7.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.23",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 2,
+        "label": "R·vers(2×3°45′)",
+        "value": 29.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.23",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 3,
+        "label": "R·vers(3×3°45′)",
+        "value": 66.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.23",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 4,
+        "label": "R·vers(4×3°45′)",
+        "value": 117.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.23",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 5,
+        "label": "R·vers(5×3°45′)",
+        "value": 182.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.23",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 6,
+        "label": "R·vers(6×3°45′)",
+        "value": 261.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.23",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 7,
+        "label": "R·vers(7×3°45′)",
+        "value": 354.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.23",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 8,
+        "label": "R·vers(8×3°45′)",
+        "value": 460.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.24",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 9,
+        "label": "R·vers(9×3°45′)",
+        "value": 579.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.24",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 10,
+        "label": "R·vers(10×3°45′)",
+        "value": 710.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.24",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 11,
+        "label": "R·vers(11×3°45′)",
+        "value": 853.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.24",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 12,
+        "label": "R·vers(12×3°45′)",
+        "value": 1007.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.24",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 13,
+        "label": "R·vers(13×3°45′)",
+        "value": 1171.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.24",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 14,
+        "label": "R·vers(14×3°45′)",
+        "value": 1345.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.25",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 15,
+        "label": "R·vers(15×3°45′)",
+        "value": 1528.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.25",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 16,
+        "label": "R·vers(16×3°45′)",
+        "value": 1719.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.25",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 17,
+        "label": "R·vers(17×3°45′)",
+        "value": 1918.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.25",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 18,
+        "label": "R·vers(18×3°45′)",
+        "value": 2123.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.26",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 19,
+        "label": "R·vers(19×3°45′)",
+        "value": 2333.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.26",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 20,
+        "label": "R·vers(20×3°45′)",
+        "value": 2548.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.26",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 21,
+        "label": "R·vers(21×3°45′)",
+        "value": 2767.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.26",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 22,
+        "label": "R·vers(22×3°45′)",
+        "value": 2989.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.27",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 23,
+        "label": "R·vers(23×3°45′)",
+        "value": 3213.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.27",
+        "notes": null
+      },
+      {
+        "table_id": "versine",
+        "idx": 24,
+        "label": "R·vers(24×3°45′)",
+        "value": 3438.0,
+        "value2": null,
+        "unit": "arcminute (R=3438)",
+        "verse_id": "SS.2.27",
+        "notes": null
+      }
+    ]
+  },
+  "formula_registry": {
+    "F.time_chain": {
+      "label": "Time-unit chain",
+      "verses": [
+        "SS.1.11",
+        "SS.1.12",
+        "SS.1.10",
+        "SS.1.13",
+        "SS.1.14"
+      ],
+      "description": "Six prāṇas make a vināḍī, sixty vināḍīs a nāḍī, sixty nāḍīs a sidereal day.",
+      "expression": "day = 60 nāḍī = 3600 vināḍī = 21600 prāṇa; 1 prāṇa = 1′ of diurnal rotation",
+      "inputs": "none",
+      "outputs": "unit conversions",
+      "source_notes": "The prāṇa–arcminute identity is used in 2.59, 3.43–48, 9.5."
+    },
+    "F.day_counts": {
+      "label": "Day and month counts per mahāyuga",
+      "verses": [
+        "SS.1.34",
+        "SS.1.35",
+        "SS.1.36",
+        "SS.1.39"
+      ],
+      "description": "Civil days = star risings − Sun’s revolutions; lunar months = Moon − Sun revolutions; adhimāsas = lunar − solar months; kṣaya = lunar days − civil days.",
+      "expression": "D = S − N☉; M = N☾ − N☉; adhika = M − 12N☉; kṣaya = 30M − D",
+      "inputs": "revolutions",
+      "outputs": "D, M, adhika, kṣaya",
+      "source_notes": "All four identities hold exactly for the stated numbers (with 1.38 corrected)."
+    },
+    "F.ahargana": {
+      "label": "Ahargaṇa (civil day count)",
+      "verses": [
+        "SS.1.48",
+        "SS.1.49",
+        "SS.1.50"
+      ],
+      "description": "Months elapsed; add proportional intercalary months; convert to tithis; subtract proportional omitted days.",
+      "expression": "m = 12y + mₒ; a = ⌊m·1593336/51840000⌋; t = 30(m + a) + tₒ; A = t − ⌊t·25082252/1603000080⌋",
+      "inputs": "years, months, tithis elapsed",
+      "outputs": "A (civil days at Laṅkā midnight)",
+      "source_notes": "Mean intercalation rule."
+    },
+    "F.weekday": {
+      "label": "Lords of day, month and year",
+      "verses": [
+        "SS.1.51",
+        "SS.1.52"
+      ],
+      "description": "Remainders modulo 7 counted from the Sun.",
+      "expression": "day = A mod 7; month = (2⌊A/30⌋ + 1) mod 7; year = (3⌊A/360⌋ + 1) mod 7",
+      "inputs": "A",
+      "outputs": "planet index",
+      "source_notes": ""
+    },
+    "F.mean_longitude": {
+      "label": "Mean longitude",
+      "verses": [
+        "SS.1.53",
+        "SS.1.54"
+      ],
+      "description": "Day count × revolutions ÷ civil days; nodes subtracted from the circle.",
+      "expression": "λ̄ = 360°·frac(A·N/D); λ_node = 360° − 360°·frac(A·N_node/D)",
+      "inputs": "A, N, D",
+      "outputs": "λ̄",
+      "source_notes": "Apsides and nodes (per kalpa) count from the end of creation (1.46)."
+    },
+    "F.jupiter_cycle": {
+      "label": "Jupiter 60-year cycle",
+      "verses": [
+        "SS.1.55"
+      ],
+      "description": "Jupiter’s elapsed revolutions × 12 + current signs, mod 60, from Vijaya.",
+      "expression": "n = (12·revs + sign) mod 60",
+      "inputs": "Jupiter revolutions and sign",
+      "outputs": "year index",
+      "source_notes": ""
+    },
+    "F.earth_circumference": {
+      "label": "Earth’s circumference",
+      "verses": [
+        "SS.1.59"
+      ],
+      "description": "Square root of ten times the square of the diameter.",
+      "expression": "C = √(10 d²) = d√10",
+      "inputs": "d = 1600",
+      "outputs": "C = 5059.64",
+      "source_notes": "π ≈ √10."
+    },
+    "F.desantara": {
+      "label": "Longitude correction",
+      "verses": [
+        "SS.1.60",
+        "SS.1.61"
+      ],
+      "description": "Daily motion × distance ÷ local circumference; subtract east, add west.",
+      "expression": "Δλ = v·d / (C cos φ)",
+      "inputs": "v, d, φ",
+      "outputs": "Δλ",
+      "source_notes": ""
+    },
+    "F.tatkalika": {
+      "label": "Position at a given time",
+      "verses": [
+        "SS.1.67"
+      ],
+      "description": "Daily motion × nāḍīs ÷ 60.",
+      "expression": "λ(t) = λ₀ + v·n/60",
+      "inputs": "λ₀, v, n",
+      "outputs": "λ(t)",
+      "source_notes": ""
+    },
+    "F.sine_recursion": {
+      "label": "Sine table by second differences",
+      "verses": [
+        "SS.2.15",
+        "SS.2.16"
+      ],
+      "description": "Each difference decreases by the previous sine ÷ 225.",
+      "expression": "s₁ = 225; Δₙ₊₁ = Δₙ − sₙ/225; sₙ₊₁ = sₙ + Δₙ₊₁",
+      "inputs": "none",
+      "outputs": "24 sines",
+      "source_notes": "Exact recursion drifts from the printed table after the 7th entry; see text_tables."
+    },
+    "F.sine_interp": {
+      "label": "Sine by interpolation",
+      "verses": [
+        "SS.2.30",
+        "SS.2.31",
+        "SS.2.32",
+        "SS.2.17",
+        "SS.2.18",
+        "SS.2.19",
+        "SS.2.20",
+        "SS.2.21",
+        "SS.2.22"
+      ],
+      "description": "Number of 225′ steps, plus the remainder × the next difference ÷ 225.",
+      "expression": "R sin θ ≈ sₙ + (sₙ₊₁ − sₙ)·r/225, n = ⌊θ′/225⌋",
+      "inputs": "θ",
+      "outputs": "R sin θ",
+      "source_notes": ""
+    },
+    "F.arc_from_sine": {
+      "label": "Arc from sine",
+      "verses": [
+        "SS.2.33"
+      ],
+      "description": "Inverse interpolation.",
+      "expression": "θ′ = 225n + 225(x − sₙ)/(sₙ₊₁ − sₙ)",
+      "inputs": "x = R sin θ",
+      "outputs": "θ",
+      "source_notes": ""
+    },
+    "F.declination": {
+      "label": "Declination",
+      "verses": [
+        "SS.2.28"
+      ],
+      "description": "Sine of longitude × 1397 ÷ radius; its arc.",
+      "expression": "sin δ = sin λ · 1397/3438",
+      "inputs": "λ (tropical)",
+      "outputs": "δ",
+      "source_notes": "ε = 23.975°."
+    },
+    "F.variable_epicycle": {
+      "label": "Variable epicycle",
+      "verses": [
+        "SS.2.38",
+        "SS.2.34",
+        "SS.2.35",
+        "SS.2.36",
+        "SS.2.37"
+      ],
+      "description": "Even-quadrant epicycle ± (difference) × bhujajyā ÷ R.",
+      "expression": "p(κ) = p_e + (p_o − p_e)|sin κ|",
+      "inputs": "κ, p_e, p_o",
+      "outputs": "p",
+      "source_notes": ""
+    },
+    "F.manda": {
+      "label": "Manda equation (equation of centre)",
+      "verses": [
+        "SS.2.29",
+        "SS.2.39",
+        "SS.2.45"
+      ],
+      "description": "Bhujajyā × epicycle ÷ 360; its arc; positive for anomaly 0–180°.",
+      "expression": "κ = λ_A − λ; μ = arcsin((p/360) sin κ)",
+      "inputs": "λ, λ_A, p",
+      "outputs": "μ",
+      "source_notes": "No hypotenuse in the manda step."
+    },
+    "F.sighra": {
+      "label": "Śīghra equation (equation of conjunction)",
+      "verses": [
+        "SS.2.40",
+        "SS.2.41",
+        "SS.2.42"
+      ],
+      "description": "Bhujaphala × R ÷ hypotenuse, hypotenuse from R ± koṭiphala and bhujaphala.",
+      "expression": "κ = λ_S − λ; q = p/360; K = R√((1 + q cos κ)² + (q sin κ)²); σ = arcsin(R q sin κ / K) = atan2(q sin κ, 1 + q cos κ)",
+      "inputs": "λ, λ_S, p",
+      "outputs": "σ, K",
+      "source_notes": "Exactly the heliocentric→geocentric conversion for circular orbits when q = ratio of radii."
+    },
+    "F.correction_sequence": {
+      "label": "Four-step correction for Mars–Saturn",
+      "verses": [
+        "SS.2.43",
+        "SS.2.44"
+      ],
+      "description": "Half śīghra, half manda, full manda (from the mean), full śīghra.",
+      "expression": "λ₁ = λ̄ + σ(λ̄)/2; λ₂ = λ₁ + μ(λ₁)/2; λ₃ = λ̄ + μ(λ₂); λ = λ₃ + σ(λ₃)",
+      "inputs": "λ̄, apsis, śīghrocca",
+      "outputs": "true λ",
+      "source_notes": "SS order: śīghra first (2.43)."
+    },
+    "F.sun_moon_true": {
+      "label": "True Sun and Moon",
+      "verses": [
+        "SS.2.43"
+      ],
+      "description": "One manda operation.",
+      "expression": "λ = λ̄ + μ(λ̄)",
+      "inputs": "λ̄, apsis",
+      "outputs": "λ",
+      "source_notes": "No evection or variation for the Moon."
+    },
+    "F.bhujantara": {
+      "label": "Equation of time (eccentricity part)",
+      "verses": [
+        "SS.2.46"
+      ],
+      "description": "Daily motion × Sun’s equation in minutes ÷ 21600.",
+      "expression": "Δλ = v·μ☉′/21600",
+      "inputs": "v, μ☉",
+      "outputs": "Δλ",
+      "source_notes": "Obliquity part of the equation of time absent."
+    },
+    "F.true_motion": {
+      "label": "True daily motion",
+      "verses": [
+        "SS.2.47",
+        "SS.2.48",
+        "SS.2.49",
+        "SS.2.50",
+        "SS.2.51"
+      ],
+      "description": "Anomalistic motion × sine difference ÷ 225 × epicycle ÷ 360 (manda); śīghra: (v_S − v)(K − R)/K added.",
+      "expression": "v_m = v̄ − (p/360)·cos κ·(v̄ − v_A); v = v_m + (v_S − v_m)(K − R)/K",
+      "inputs": "v̄, v_A, v_S, κ, K",
+      "outputs": "v_true; retrograde if negative",
+      "source_notes": "First-order derivative of the equations."
+    },
+    "F.retrogression": {
+      "label": "Stationary points",
+      "verses": [
+        "SS.2.53",
+        "SS.2.54",
+        "SS.2.52",
+        "SS.2.55"
+      ],
+      "description": "Retrograde from the stated śīghra anomaly to 360° minus it.",
+      "expression": "retro ⇔ κ_s ≤ κ_śīghra ≤ 360° − κ_s",
+      "inputs": "κ_śīghra",
+      "outputs": "bool",
+      "source_notes": "Mars 164, Mercury 144, Jupiter 130, Venus 163, Saturn 115."
+    },
+    "F.latitude": {
+      "label": "Latitude",
+      "verses": [
+        "SS.2.56",
+        "SS.2.57",
+        "SS.1.68",
+        "SS.1.69",
+        "SS.1.70"
+      ],
+      "description": "Sine of (planet − node) × max latitude ÷ śīghra hypotenuse (R for the Moon); Mercury, Venus use the śīghrocca.",
+      "expression": "β = β_max·R sin(λ − Ω)/K",
+      "inputs": "λ or λ_S, Ω, K",
+      "outputs": "β",
+      "source_notes": ""
+    },
+    "F.true_declination": {
+      "label": "Declination with latitude",
+      "verses": [
+        "SS.2.58"
+      ],
+      "description": "Same direction: add; else subtract.",
+      "expression": "δ′ = δ ± β",
+      "inputs": "δ, β",
+      "outputs": "δ′",
+      "source_notes": "Approximation."
+    },
+    "F.planet_day": {
+      "label": "Length of a planet’s day",
+      "verses": [
+        "SS.2.59"
+      ],
+      "description": "Motion × rising prāṇas ÷ 1800, added to 21600.",
+      "expression": "T = 21600 + v·ρ/1800 prāṇas",
+      "inputs": "v, ρ (sign rising time)",
+      "outputs": "T",
+      "source_notes": ""
+    },
+    "F.cara": {
+      "label": "Ascensional difference",
+      "verses": [
+        "SS.2.60",
+        "SS.2.61",
+        "SS.2.62",
+        "SS.2.63"
+      ],
+      "description": "Earth-sine = R sin δ × palabhā ÷ 12; × R ÷ day-radius; arc in prāṇas.",
+      "expression": "sin(cara) = tan φ tan δ; half-day = 5400 ± cara prāṇas",
+      "inputs": "δ, palabhā",
+      "outputs": "cara, day length",
+      "source_notes": ""
+    },
+    "F.panchanga": {
+      "label": "Nakṣatra, tithi, yoga, karaṇa",
+      "verses": [
+        "SS.2.64",
+        "SS.2.65",
+        "SS.2.66",
+        "SS.2.67",
+        "SS.2.68",
+        "SS.2.69",
+        "SS.14.12",
+        "SS.14.13"
+      ],
+      "description": "Divide by 800′ or 720′; times to boundaries by the motions.",
+      "expression": "n = λ☾/800′; t = (λ☾ − λ☉)/720′; y = (λ☾ + λ☉)/800′; k = (λ☾ − λ☉)/360′",
+      "inputs": "λ☉, λ☾",
+      "outputs": "indices",
+      "source_notes": "See also tithi_index, yoga_index, karana_name."
+    },
+    "F.gnomon": {
+      "label": "Gnomon triangle",
+      "verses": [
+        "SS.3.8"
+      ],
+      "description": "Hypotenuse = √(shadow² + 12²).",
+      "expression": "K = √(S² + 144)",
+      "inputs": "S",
+      "outputs": "K",
+      "source_notes": ""
+    },
+    "F.ayanamsa": {
+      "label": "Trepidation and ayanāṃśa",
+      "verses": [
+        "SS.3.9",
+        "SS.3.10"
+      ],
+      "description": "600 librations per mahāyuga; bhuja × 3/10 = ayanāṃśa.",
+      "expression": "θ = 360°·frac(A·600/D); a = 0.3·bhuja(θ)",
+      "inputs": "A",
+      "outputs": "ayanāṃśa (max 27°)",
+      "source_notes": "Zero at Kali and at Kali 3600 (499 CE); sign convention not in the text."
+    },
+    "F.latitude_from_shadow": {
+      "label": "Latitude from the equinoctial shadow",
+      "verses": [
+        "SS.3.13",
+        "SS.3.14"
+      ],
+      "description": "R sin φ = palabhā × R ÷ K.",
+      "expression": "φ = arctan(palabhā/12)",
+      "inputs": "palabhā",
+      "outputs": "φ",
+      "source_notes": ""
+    },
+    "F.sun_from_shadow": {
+      "label": "Sun’s longitude from the noon shadow",
+      "verses": [
+        "SS.3.16",
+        "SS.3.17",
+        "SS.3.18",
+        "SS.3.19",
+        "SS.3.15"
+      ],
+      "description": "Declination = latitude ∓ zenith distance; sin λ = sin δ/sin ε.",
+      "expression": "δ = φ − z; λ = arcsin(sin δ/sin ε) (by quadrant)",
+      "inputs": "φ, z",
+      "outputs": "λ☉",
+      "source_notes": "Basis of the ayanāṃśa check (3.11)."
+    },
+    "F.amplitude": {
+      "label": "Amplitude",
+      "verses": [
+        "SS.3.22",
+        "SS.3.27"
+      ],
+      "description": "R sin A = R sin δ × R ÷ R cos φ.",
+      "expression": "sin A = sin δ / cos φ",
+      "inputs": "δ, φ",
+      "outputs": "A",
+      "source_notes": ""
+    },
+    "F.altitude": {
+      "label": "Altitude at a given hour angle",
+      "verses": [
+        "SS.3.34",
+        "SS.3.35",
+        "SS.3.36"
+      ],
+      "description": "(antyā − vers H) × day-radius ÷ R × R cos φ ÷ R.",
+      "expression": "sin a = sin φ sin δ + cos φ cos δ cos H",
+      "inputs": "δ, φ, H",
+      "outputs": "R sin a",
+      "source_notes": ""
+    },
+    "F.hour_angle_from_shadow": {
+      "label": "Time from a shadow",
+      "verses": [
+        "SS.3.37",
+        "SS.3.38",
+        "SS.3.39"
+      ],
+      "description": "Inverse of F.altitude via versines.",
+      "expression": "vers H = antyā − unnatajyā",
+      "inputs": "S, δ, φ",
+      "outputs": "H",
+      "source_notes": ""
+    },
+    "F.corner_altitude": {
+      "label": "Altitude when the Sun is at azimuth 45°",
+      "verses": [
+        "SS.3.28",
+        "SS.3.29",
+        "SS.3.30",
+        "SS.3.31",
+        "SS.3.32"
+      ],
+      "description": "Quadratic in the altitude sine with karaṇī and phala.",
+      "expression": "x = √(phala² + karaṇī) ∓ phala; karaṇī = 144(R²/2 − agrā²)/(72 + P²); phala = 12·P·agrā/(72 + P²)",
+      "inputs": "agrā, palabhā P",
+      "outputs": "R sin a",
+      "source_notes": ""
+    },
+    "F.rising_times": {
+      "label": "Rising times of signs",
+      "verses": [
+        "SS.3.42",
+        "SS.3.43",
+        "SS.3.44",
+        "SS.3.45"
+      ],
+      "description": "Right ascensions at Laṅkā; ∓ cara segments at a place.",
+      "expression": "sin α = sin λ cos ε / cos δ; ρᵢ = Δα ∓ Δcara",
+      "inputs": "ε, φ",
+      "outputs": "12 rising times",
+      "source_notes": ""
+    },
+    "F.lagna": {
+      "label": "Ascendant",
+      "verses": [
+        "SS.3.46",
+        "SS.3.47",
+        "SS.3.48"
+      ],
+      "description": "Step through signs subtracting rising times; remainder × 30 ÷ rising time.",
+      "expression": "lagna = sign + rem·30/ρ",
+      "inputs": "λ☉, time",
+      "outputs": "lagna",
+      "source_notes": "Madhyalagna by the same with Laṅkā times (3.49)."
+    },
+    "F.diameters": {
+      "label": "Apparent diameters and shadow",
+      "verses": [
+        "SS.4.1",
+        "SS.4.2",
+        "SS.4.3",
+        "SS.4.4",
+        "SS.4.5"
+      ],
+      "description": "Diameters ∝ true motion; Sun reduced to the Moon’s orbit; ÷ 15 for minutes; shadow by similar triangles.",
+      "expression": "d☉′ = 6500·(v☉/v̄☉)·(324000/4331500)/15; d☾′ = 480·(v☾/v̄☾)/15; shadow = 1600·v☾/v̄☾ − (D☉ − 1600)·480/6500",
+      "inputs": "motions",
+      "outputs": "diameters in minutes",
+      "source_notes": ""
+    },
+    "F.eclipse_magnitude": {
+      "label": "Eclipse magnitude",
+      "verses": [
+        "SS.4.10",
+        "SS.4.11"
+      ],
+      "description": "Half-sum of diameters minus latitude.",
+      "expression": "g = (D₁ + D₂)/2 − |β|",
+      "inputs": "D₁, D₂, β",
+      "outputs": "g, type",
+      "source_notes": ""
+    },
+    "F.half_duration": {
+      "label": "Half-durations",
+      "verses": [
+        "SS.4.12",
+        "SS.4.13",
+        "SS.4.14",
+        "SS.4.15"
+      ],
+      "description": "√((r₁ ± r₂)² − β²) × 60 ÷ relative motion; iterate.",
+      "expression": "h = 60√((r₁ + r₂)² − β²)/(v☾ − v☉)",
+      "inputs": "r₁, r₂, β, motions",
+      "outputs": "nāḍīs",
+      "source_notes": "Iterated (asakṛt) in 4.14–15."
+    },
+    "F.valana": {
+      "label": "Valana (deflection)",
+      "verses": [
+        "SS.4.24",
+        "SS.4.25"
+      ],
+      "description": "ākṣa: sin H × sin φ; āyana: declination of λ + 90°.",
+      "expression": "v = arcsin(sin H sin φ) ± δ(λ + 90°)",
+      "inputs": "H, φ, λ",
+      "outputs": "valana",
+      "source_notes": ""
+    },
+    "F.lambana": {
+      "label": "Parallax in longitude",
+      "verses": [
+        "SS.5.3",
+        "SS.5.4",
+        "SS.5.5",
+        "SS.5.6",
+        "SS.5.7",
+        "SS.5.8",
+        "SS.5.9"
+      ],
+      "description": "udayajyā, madhyajyā → dṛkkṣepa, dṛggati; cheda = (R sin 30°)²/dṛggati; lambana = R sin(λ☉ − λ_M)/cheda.",
+      "expression": "L (ghaṭikā) = R sin(λ☉ − λ_M)·dṛggati/1719²",
+      "inputs": "λ☉, λ_M, dṛggati",
+      "outputs": "lambana",
+      "source_notes": "Max 4 ghaṭikās."
+    },
+    "F.nati": {
+      "label": "Parallax in latitude",
+      "verses": [
+        "SS.5.10",
+        "SS.5.11",
+        "SS.5.12"
+      ],
+      "description": "dṛkkṣepa ÷ 70.",
+      "expression": "n = dṛkkṣepa/70 ≈ 49·dṛkkṣepa/R",
+      "inputs": "dṛkkṣepa",
+      "outputs": "nati (minutes)",
+      "source_notes": "Max 49′."
+    },
+    "F.conjunction": {
+      "label": "Time of conjunction",
+      "verses": [
+        "SS.7.3",
+        "SS.7.4",
+        "SS.7.5",
+        "SS.7.6"
+      ],
+      "description": "Distance ÷ difference (or sum) of motions.",
+      "expression": "Δt = Δλ/(v₁ ∓ v₂)",
+      "inputs": "Δλ, v₁, v₂",
+      "outputs": "days",
+      "source_notes": ""
+    },
+    "F.drkkarma": {
+      "label": "Dṛkkarma (ākṣa and āyana)",
+      "verses": [
+        "SS.7.8",
+        "SS.7.9",
+        "SS.7.10",
+        "SS.7.7",
+        "SS.7.11"
+      ],
+      "description": "ākṣa: β·palabhā/12·H/half-day; āyana: β′·δ°(λ + 90°) seconds.",
+      "expression": "Δ_a = β tan φ·H/h; Δ_y = β′·δ(λ + 90°)″",
+      "inputs": "β, φ, H, λ",
+      "outputs": "corrections",
+      "source_notes": "See also ayana_drkkarma_sec."
+    },
+    "F.star_dhruvaka": {
+      "label": "Junction-star polar longitude",
+      "verses": [
+        "SS.8.1"
+      ],
+      "description": "Portion × 800′ + value × 10′.",
+      "expression": "λ_p = 800′(n − 1) + 10′·v",
+      "inputs": "n, v",
+      "outputs": "λ_p",
+      "source_notes": ""
+    },
+    "F.kalamsa": {
+      "label": "Visibility arc (time-degrees)",
+      "verses": [
+        "SS.9.5",
+        "SS.9.11",
+        "SS.9.16"
+      ],
+      "description": "Difference of rising times ÷ 60; motions × rising ÷ 1800.",
+      "expression": "k = Δρ/60",
+      "inputs": "rising times",
+      "outputs": "kālāṃśa",
+      "source_notes": ""
+    },
+    "F.moon_bright": {
+      "label": "Moon’s illuminated part",
+      "verses": [
+        "SS.10.9"
+      ],
+      "description": "Elongation′ ÷ 900 × disc ÷ 12.",
+      "expression": "w = (E′/900)·D/12",
+      "inputs": "E, D",
+      "outputs": "aṅgulas",
+      "source_notes": "Linear in elongation."
+    },
+    "F.vyatipata": {
+      "label": "Vyatīpāta / vaidhṛta",
+      "verses": [
+        "SS.11.1",
+        "SS.11.2",
+        "SS.11.6",
+        "SS.11.7",
+        "SS.11.8",
+        "SS.11.9",
+        "SS.11.10",
+        "SS.11.11",
+        "SS.11.12",
+        "SS.11.13",
+        "SS.11.14"
+      ],
+      "description": "Sum of longitudes 180° or 360° with equal declinations; iterate to equality.",
+      "expression": "λ☉ + λ☾ = 180°/360°, |δ☉| = |δ☾ ± β|",
+      "inputs": "λ☉, λ☾, β",
+      "outputs": "instant",
+      "source_notes": ""
+    },
+    "F.orbit": {
+      "label": "Orbits from the sky orbit",
+      "verses": [
+        "SS.12.81",
+        "SS.12.82",
+        "SS.12.85",
+        "SS.12.86",
+        "SS.12.87",
+        "SS.12.88",
+        "SS.12.89",
+        "SS.12.90"
+      ],
+      "description": "Sky orbit ÷ kalpa revolutions.",
+      "expression": "O = 18712080864000000/(1000 N)",
+      "inputs": "N",
+      "outputs": "O (yojanas)",
+      "source_notes": "Equal linear speed 11,858.72 yojanas/day."
+    },
+    "F.height": {
+      "label": "Height of a planet",
+      "verses": [
+        "SS.12.84"
+      ],
+      "description": "Orbit × 1600 ÷ circumference, less 1600, halved.",
+      "expression": "h = (O·1600/C − 1600)/2",
+      "inputs": "O",
+      "outputs": "h (yojanas)",
+      "source_notes": ""
+    },
+    "F.overhead_sun": {
+      "label": "Latitude of the overhead Sun; polar circle",
+      "verses": [
+        "SS.12.59",
+        "SS.12.60",
+        "SS.12.63",
+        "SS.12.65"
+      ],
+      "description": "Circumference × declination ÷ 360; quarter circumference less that.",
+      "expression": "y = C·δ/360; polar = C/4 − C·ε/360",
+      "inputs": "δ",
+      "outputs": "yojanas",
+      "source_notes": ""
+    },
+    "F.punyakala": {
+      "label": "Holy period of a saṅkrānti",
+      "verses": [
+        "SS.14.11"
+      ],
+      "description": "Sun’s diameter′ × 60 ÷ motion; half before and after.",
+      "expression": "P = 60·D☉′/v☉ nāḍīs",
+      "inputs": "D☉, v☉",
+      "outputs": "nāḍīs",
+      "source_notes": ""
+    },
+    "F.sadasiti": {
+      "label": "Ṣaḍaśītimukha points",
+      "verses": [
+        "SS.14.4",
+        "SS.14.5"
+      ],
+      "description": "86° steps from Tulā.",
+      "expression": "λ_k = 180° + 86°k",
+      "inputs": "k",
+      "outputs": "λ",
+      "source_notes": ""
+    },
+    "F.yugas": {
+      "label": "Ages, manvantara, kalpa",
+      "verses": [
+        "SS.1.15",
+        "SS.1.16",
+        "SS.1.17",
+        "SS.1.18",
+        "SS.1.19",
+        "SS.1.20",
+        "SS.1.21",
+        "SS.1.22",
+        "SS.1.40",
+        "SS.14.21"
+      ],
+      "description": "Ages in the ratio 4:3:2:1 of a 4,320,000-year mahāyuga, each with twilights of 1/6; 71 mahāyugas a manvantara with a Kṛta-length twilight; 14 Manus + 15 twilights = 1000 mahāyugas = a kalpa.",
+      "expression": "Kṛta = 0.4·MY, Tretā 0.3, Dvāpara 0.2, Kali 0.1; kalpa = 14·71·MY + 15·0.4·MY = 1000·MY",
+      "inputs": "MY = 4,320,000",
+      "outputs": "age lengths",
+      "source_notes": "Asserts the kalpa identity."
+    },
+    "F.elapsed": {
+      "label": "Years elapsed since creation",
+      "verses": [
+        "SS.1.23",
+        "SS.1.24",
+        "SS.1.45",
+        "SS.1.46",
+        "SS.1.47",
+        "SS.1.56"
+      ],
+      "description": "Six Manus with seven twilights, 27 mahāyugas and this Kṛta, less the 47,400 divine years of creation; to Kali add Tretā + Dvāpara.",
+      "expression": "Y = 6·71·MY + 7·0.4·MY + 27·MY + 0.4·MY − 474·100·360 = 1,953,720,000; to Kali + 2,160,000",
+      "inputs": "yuga lengths",
+      "outputs": "years",
+      "source_notes": ""
+    },
+    "F.revolutions": {
+      "label": "Revolution counts → mean daily motions and periods",
+      "verses": [
+        "SS.1.29",
+        "SS.1.30",
+        "SS.1.31",
+        "SS.1.32",
+        "SS.1.33",
+        "SS.1.37",
+        "SS.1.38",
+        "SS.1.41",
+        "SS.1.42",
+        "SS.1.43",
+        "SS.1.44"
+      ],
+      "description": "Revolutions per mahāyuga (planets) or kalpa (apsides, nodes) over the civil days.",
+      "expression": "n = 360°·N/D per day; T = D/N",
+      "inputs": "N, D",
+      "outputs": "°/day, days",
+      "source_notes": ""
+    },
+    "F.angle_units": {
+      "label": "Origin and units of longitude",
+      "verses": [
+        "SS.1.27",
+        "SS.1.28"
+      ],
+      "description": "Revolutions end at the end of Revatī; 60″ = 1′, 60′ = 1°, 30° = 1 sign, 12 signs = 1 circle.",
+      "expression": "λ → (sign, °, ′, ″)",
+      "inputs": "λ",
+      "outputs": "sign, degree, minute, second",
+      "source_notes": ""
+    },
+    "F.epoch": {
+      "label": "Mean places at the end of Kṛta and at Kali",
+      "verses": [
+        "SS.1.57",
+        "SS.1.58"
+      ],
+      "description": "Years × revolutions ÷ 4,320,000: the fraction is the mean place; all planets come to Meṣa 0°, the Moon’s apogee to Makara 0°, its node to Tulā 0°.",
+      "expression": "λ̄ = 360°·frac(Y·N/4,320,000)",
+      "inputs": "Y, N",
+      "outputs": "λ̄",
+      "source_notes": "Exact with integer arithmetic."
+    },
+    "F.geo_longitude": {
+      "label": "Longitude of a place by a lunar eclipse",
+      "verses": [
+        "SS.1.62",
+        "SS.1.63",
+        "SS.1.64",
+        "SS.1.65"
+      ],
+      "description": "Eclipse seen later than computed → east; the nāḍīs of difference × local circumference ÷ 60 = yojanas.",
+      "expression": "d = |Δt|·C cos φ/60",
+      "inputs": "Δt (nāḍīs), φ",
+      "outputs": "d (yojanas), east/west",
+      "source_notes": "Prime meridian Laṅkā–Rohitaka–Avantī–Kurukṣetra–Meru (1.62)."
+    },
+    "F.weekday_start": {
+      "label": "Start of the weekday at a place",
+      "verses": [
+        "SS.1.66"
+      ],
+      "description": "East of the meridian the weekday begins before local midnight by the longitude in nāḍīs; west, after.",
+      "expression": "Δt = d·60/(C cos φ)",
+      "inputs": "d, φ",
+      "outputs": "nāḍīs",
+      "source_notes": ""
+    },
+    "F.equation_sign": {
+      "label": "Sign rule of the corrections (force picture)",
+      "verses": [
+        "SS.2.1",
+        "SS.2.2",
+        "SS.2.3",
+        "SS.2.4",
+        "SS.2.5",
+        "SS.2.9",
+        "SS.2.10",
+        "SS.2.11"
+      ],
+      "description": "The apex ahead of the planet (within 180°) draws it east (+, dhana); behind, west (−, ṛṇa); large bodies are drawn little, small ones much.",
+      "expression": "sign = sgn(R sin(ucca − λ))",
+      "inputs": "ucca, λ",
+      "outputs": "+1/−1",
+      "source_notes": "Qualitative model; the magnitudes come from the epicycles."
+    },
+    "F.latitude_direction": {
+      "label": "Direction of latitude",
+      "verses": [
+        "SS.2.6",
+        "SS.2.7",
+        "SS.2.8"
+      ],
+      "description": "Node behind the planet → north, ahead → south; for Mercury and Venus the śīghrocca replaces the planet.",
+      "expression": "north if 0 < λ − Ω < 180°",
+      "inputs": "λ (or śīghrocca), Ω",
+      "outputs": "north/south",
+      "source_notes": ""
+    },
+    "F.motion_class": {
+      "label": "Eight kinds of motion",
+      "verses": [
+        "SS.2.12",
+        "SS.2.13",
+        "SS.2.14"
+      ],
+      "description": "vakrā, ativakrā, vikalā, mandā, mandatarā, samā, śīghratarā, śīghrā.",
+      "expression": "class(v/v̄)",
+      "inputs": "v, v̄",
+      "outputs": "name",
+      "source_notes": "The text gives no boundaries; those in the function are an engine convention."
+    },
+    "F.versine": {
+      "label": "Versine table",
+      "verses": [
+        "SS.2.22",
+        "SS.2.23",
+        "SS.2.24",
+        "SS.2.25",
+        "SS.2.26",
+        "SS.2.27"
+      ],
+      "description": "Sines subtracted in reverse order from the radius give the 24 versines.",
+      "expression": "R vers θ = R − R sin(90° − θ), interpolated per 225′",
+      "inputs": "θ",
+      "outputs": "R vers θ",
+      "source_notes": "Two printed entries need emendation (see analyses 2.23–24)."
+    },
+    "F.panchanga_end": {
+      "label": "Time to the end of nakṣatra, tithi, yoga, karaṇa",
+      "verses": [
+        "SS.2.64",
+        "SS.2.65",
+        "SS.2.66",
+        "SS.2.67",
+        "SS.2.68",
+        "SS.2.69",
+        "SS.1.67"
+      ],
+      "description": "Remaining minutes × 60 ÷ the relevant motion (Moon; Moon − Sun; Moon + Sun).",
+      "expression": "n = (800′ − λ☾ mod 800′)·60/v☾; tithi (720′ − E mod 720′)·60/(v☾ − v☉); yoga (800′ − Σ mod 800′)·60/(v☾ + v☉)",
+      "inputs": "λ☉, λ☾, v☉, v☾",
+      "outputs": "nāḍīs",
+      "source_notes": ""
+    },
+    "F.directions": {
+      "label": "Finding the cardinal directions (Indian circle)",
+      "verses": [
+        "SS.3.1",
+        "SS.3.2",
+        "SS.3.3",
+        "SS.3.4"
+      ],
+      "description": "Level ground; a circle round a 12-aṅgula gnomon; the shadow tips on it forenoon and afternoon give west and east; fish figures give north–south and the intermediate directions.",
+      "expression": "P₁, P₂ = shadow tip at |S| = r; E–W ∥ P₁P₂; N–S = perpendicular bisector",
+      "inputs": "δ, φ, r",
+      "outputs": "points, directions",
+      "source_notes": "Declination held constant as in the text (no correction for its change between the two marks)."
+    },
+    "F.shadow_tip": {
+      "label": "Shadow tip, equinoctial line, madhyamāgrā",
+      "verses": [
+        "SS.3.5",
+        "SS.3.6",
+        "SS.3.7"
+      ],
+      "description": "Shadows laid off on a square grid; the equinoctial shadow-tip line runs east–west at palabhā north of the gnomon; distance from it is the agrā in digits.",
+      "expression": "tip = −12·(e, n)/u; agrā = palabhā − n_tip",
+      "inputs": "δ, φ, H",
+      "outputs": "aṅgulas",
+      "source_notes": "Agrā from the tip equals the agrā rule 3.28 exactly (internal check)."
+    },
+    "F.observed_ayanamsa": {
+      "label": "Ayanāṃśa from observation",
+      "verses": [
+        "SS.3.11",
+        "SS.3.12"
+      ],
+      "description": "Compare the Sun from the shadow with the computed Sun at the solstices and equinoxes: less → the circle moved east; more → it turned back and moved west.",
+      "expression": "Δ = λ_shadow − λ_computed",
+      "inputs": "λ_shadow, λ_computed",
+      "outputs": "Δ, direction",
+      "source_notes": ""
+    },
+    "F.mean_from_true": {
+      "label": "Mean place from the true",
+      "verses": [
+        "SS.3.20"
+      ],
+      "description": "Apply the manda correction in reverse, repeatedly.",
+      "expression": "λ̄ₖ₊₁ = λ − μ(λ̄ₖ)",
+      "inputs": "λ, apsis",
+      "outputs": "λ̄",
+      "source_notes": ""
+    },
+    "F.noon_shadow": {
+      "label": "Noon shadow from the Sun",
+      "verses": [
+        "SS.3.20",
+        "SS.3.21",
+        "SS.3.22"
+      ],
+      "description": "Zenith distance = latitude ∓ declination; its sine and cosine; shadow = 12·sin ÷ cos; hypotenuse = 12R ÷ cos.",
+      "expression": "z = φ − δ; S = 12 R sin z/R cos z; K = 12R/R cos z",
+      "inputs": "δ, φ",
+      "outputs": "S, K",
+      "source_notes": ""
+    },
+    "F.shadow_base": {
+      "label": "Agrā and the base of the shadow",
+      "verses": [
+        "SS.3.22",
+        "SS.3.23",
+        "SS.3.24",
+        "SS.3.25",
+        "SS.3.27",
+        "SS.3.28"
+      ],
+      "description": "Agrā = R sin δ × equinoctial hypotenuse ÷ 12; in digits × K ÷ R; base = palabhā ∓ agrā; at noon the base is the shadow.",
+      "expression": "a = R sin δ·K_e/12 = R sin δ·R/R cos φ; agrā″ = a·K/R; bhuja = P − agrā″",
+      "inputs": "δ, φ, K",
+      "outputs": "aṅgulas",
+      "source_notes": ""
+    },
+    "F.prime_vertical": {
+      "label": "Shadow on the prime vertical",
+      "verses": [
+        "SS.3.25",
+        "SS.3.26"
+      ],
+      "description": "R cos φ × palabhā ÷ R sin δ (and 12 R sin φ ÷ R sin δ) = the hypotenuse when the Sun is due east or west; only for 0 < δ < φ.",
+      "expression": "K = R cos φ·P/R sin δ",
+      "inputs": "δ, φ",
+      "outputs": "K",
+      "source_notes": ""
+    },
+    "F.shadow_from_altitude": {
+      "label": "Shadow from the altitude sine",
+      "verses": [
+        "SS.3.33"
+      ],
+      "description": "dṛgjyā = √(R² − śaṅku²); shadow = 12 dṛgjyā ÷ śaṅku; hypotenuse = 12R ÷ śaṅku.",
+      "expression": "S = 12√(R² − s²)/s; K = 12R/s",
+      "inputs": "s",
+      "outputs": "S, K",
+      "source_notes": ""
+    },
+    "F.decl_from_agra": {
+      "label": "Declination and Sun from the agrā",
+      "verses": [
+        "SS.3.40",
+        "SS.3.41"
+      ],
+      "description": "R sin δ = agrā × R cos φ ÷ K; sin λ = R sin δ ÷ 1397.",
+      "expression": "R sin δ = agrā·R cos φ/K",
+      "inputs": "agrā, K, φ",
+      "outputs": "δ, λ",
+      "source_notes": ""
+    },
+    "F.shadow_path": {
+      "label": "Path of the shadow by three tips",
+      "verses": [
+        "SS.3.41",
+        "SS.3.42"
+      ],
+      "description": "Mark three shadow tips on a day; the circle through them by two fish figures is the path.",
+      "expression": "circle through P₁, P₂, P₃",
+      "inputs": "three tips",
+      "outputs": "centre, radius",
+      "source_notes": "The true path is a conic; the departure from the circle is small near the middle of the day (internal check)."
+    },
+    "F.madhyalagna": {
+      "label": "Meridian ecliptic point",
+      "verses": [
+        "SS.3.49"
+      ],
+      "description": "From the Sun with the hour angle by the Laṅkā rising times.",
+      "expression": "RA_M = RA☉ + H; λ_M = λ(RA_M)",
+      "inputs": "λ☉, H",
+      "outputs": "λ_M",
+      "source_notes": "Used for parallax (5.4)."
+    },
+    "F.time_from_lagna": {
+      "label": "Time from the ascendant",
+      "verses": [
+        "SS.3.50",
+        "SS.3.51"
+      ],
+      "description": "Prāṇas of the remaining part of the lesser, of the passed part of the greater, and the whole signs between; lagna < Sun → night, < Sun + 180° → day.",
+      "expression": "t = OA(lagna) − OA(Sun)",
+      "inputs": "λ☉, λ_L, rising times",
+      "outputs": "prāṇas, day/night",
+      "source_notes": ""
+    },
+    "F.eclipse_condition": {
+      "label": "When an eclipse can happen",
+      "verses": [
+        "SS.4.6",
+        "SS.4.7",
+        "SS.4.8",
+        "SS.4.9"
+      ],
+      "description": "The shadow is six signs from the Sun; at new moon the Moon covers the Sun from below, at full moon it enters the shadow; the node must be near.",
+      "expression": "new: λ☾ = λ☉, node ≈ λ☉; full: λ☾ = λ☉ + 180°, node ≈ λ☉ + 180°",
+      "inputs": "λ☉, λ☾, Ω",
+      "outputs": "kind, node distance",
+      "source_notes": "Instant brought to the syzygy by 4.8 (syzygy())."
+    },
+    "F.lunar_eclipse": {
+      "label": "Full lunar eclipse computation",
+      "verses": [
+        "SS.4.1",
+        "SS.4.2",
+        "SS.4.3",
+        "SS.4.4",
+        "SS.4.5",
+        "SS.4.8",
+        "SS.4.10",
+        "SS.4.11",
+        "SS.4.12",
+        "SS.4.13",
+        "SS.4.14",
+        "SS.4.15",
+        "SS.4.16",
+        "SS.4.17"
+      ],
+      "description": "Syzygy instant; diameters; magnitude; half-durations iterated with the latitude at the contacts; contacts, immersion, emersion.",
+      "expression": "see F.diameters, F.eclipse_magnitude, F.half_duration, F.contacts",
+      "inputs": "A near full moon",
+      "outputs": "times, magnitude",
+      "source_notes": ""
+    },
+    "F.contacts": {
+      "label": "Contact times",
+      "verses": [
+        "SS.4.16",
+        "SS.4.17"
+      ],
+      "description": "Middle at the end of the true tithi; ∓ half-duration = first contact and release; ∓ half-totality = immersion and emersion.",
+      "expression": "t₁ = t_m − h; t₄ = t_m + h; t₂,₃ = t_m ∓ h_t",
+      "inputs": "t_m, h, h_t",
+      "outputs": "times",
+      "source_notes": ""
+    },
+    "F.grasa_at": {
+      "label": "Amount eclipsed at a given time",
+      "verses": [
+        "SS.4.18",
+        "SS.4.19",
+        "SS.4.20",
+        "SS.4.21"
+      ],
+      "description": "koṭi = (half-duration − t) × relative motion ÷ 60 (scaled for the Sun); separation = √(β² + koṭi²); eclipsed = half-sum − separation.",
+      "expression": "g(t) = (D₁ + D₂)/2 − √(β² + k²)",
+      "inputs": "t, h, β, D₁, D₂, v",
+      "outputs": "g",
+      "source_notes": ""
+    },
+    "F.time_for_grasa": {
+      "label": "Time for a given amount eclipsed",
+      "verses": [
+        "SS.4.22",
+        "SS.4.23"
+      ],
+      "description": "Inverse of F.grasa_at.",
+      "expression": "k = √((½ΣD − g)² − β²); t = k·60/v",
+      "inputs": "g, β, D₁, D₂, v",
+      "outputs": "nāḍīs",
+      "source_notes": ""
+    },
+    "F.digits": {
+      "label": "Minutes to digits for the diagram",
+      "verses": [
+        "SS.4.26"
+      ],
+      "description": "Half the half-day with the unnata, ÷ half-day, divides the measures.",
+      "expression": "aṅgula = minutes / ((unnata + ½·half-day)/half-day)",
+      "inputs": "minutes, unnata, half-day",
+      "outputs": "aṅgulas",
+      "source_notes": "Reconstructed reading of a compressed verse."
+    },
+    "F.parallax_full": {
+      "label": "Parallax: udayajyā, madhyajyā, dṛkkṣepa, lambana, nati",
+      "verses": [
+        "SS.5.1",
+        "SS.5.2",
+        "SS.5.3",
+        "SS.5.4",
+        "SS.5.5",
+        "SS.5.6",
+        "SS.5.7",
+        "SS.5.8",
+        "SS.5.9",
+        "SS.5.10",
+        "SS.5.11",
+        "SS.5.12"
+      ],
+      "description": "Lagna and its sine × sin ε ÷ R cos φ; meridian point and its zenith distance; dṛkkṣepa and dṛggati; divisor = (R sin 30°)² ÷ dṛggati; lambana = R sin(λ☉ − λ_M) ÷ divisor; nati = dṛkkṣepa × (v̄☾ − v̄☉) ÷ 15R.",
+      "expression": "u = R sin λ_L·1397/R cos φ; m = R sin(φ − δ_M); dk = √(m² − (m u/R)²); dg = √(R² − dk²); L = R sin(λ☉ − λ_M)·dg/1719²; n = dk·Δv̄/(15R)",
+      "inputs": "λ☉, time, φ",
+      "outputs": "lambana (ghaṭikās), nati (′)",
+      "source_notes": ""
+    },
+    "F.solar_eclipse": {
+      "label": "Full solar eclipse computation",
+      "verses": [
+        "SS.5.9",
+        "SS.5.12",
+        "SS.5.13",
+        "SS.5.14",
+        "SS.5.15",
+        "SS.5.16",
+        "SS.5.17"
+      ],
+      "description": "Middle by iterating the lambana; apparent latitude = β ∓ nati; magnitude and half-durations; lambana again at the contacts and the halves lengthened or shortened by the difference.",
+      "expression": "h₁ = h + (L₁ − L_m); h₂ = h + (L_m − L₂)",
+      "inputs": "A near new moon, φ",
+      "outputs": "times, magnitude",
+      "source_notes": "Flags eclipses with the Sun below the horizon."
+    },
+    "F.projection": {
+      "label": "Eclipse projection (chedyaka) as coordinates",
+      "verses": [
+        "SS.6.1",
+        "SS.6.2",
+        "SS.6.3",
+        "SS.6.4",
+        "SS.6.5",
+        "SS.6.6",
+        "SS.6.7",
+        "SS.6.8",
+        "SS.6.9",
+        "SS.6.10",
+        "SS.6.11",
+        "SS.6.12",
+        "SS.6.14",
+        "SS.6.15",
+        "SS.6.16"
+      ],
+      "description": "Valana circle of 49 aṅgulas, sum circle, eclipsed disc; contact and release points and the middle by valana and latitude; the path as the circle through the three centres.",
+      "expression": "C_k = rot(valana_k)·(±koṭi_k, ±β_k); contact = r₁·C_k/|C_k|",
+      "inputs": "diameters, latitudes, koṭis, valanas",
+      "outputs": "coordinates",
+      "source_notes": ""
+    },
+    "F.phase_on_path": {
+      "label": "Phase, immersion and emersion on the drawn path",
+      "verses": [
+        "SS.6.17",
+        "SS.6.18",
+        "SS.6.19",
+        "SS.6.20",
+        "SS.6.21",
+        "SS.6.22"
+      ],
+      "description": "A rod of (half-sum − eclipsed) or (half-difference) from the centre meets the path at the eclipser’s centre for that phase.",
+      "expression": "|C| = ½ΣD − g on the path circle",
+      "inputs": "projection, g",
+      "outputs": "point",
+      "source_notes": "immersion_emersion_points for 6.20–22."
+    },
+    "F.perceptible": {
+      "label": "Least visible eclipse",
+      "verses": [
+        "SS.6.13"
+      ],
+      "description": "A twelfth of the Moon is seen; three minutes of the Sun are not.",
+      "expression": "lunar: g ≥ D/12; solar: g > 3′",
+      "inputs": "g, D",
+      "outputs": "yes/no",
+      "source_notes": ""
+    },
+    "F.eclipse_colour": {
+      "label": "Colour of the eclipsed Moon",
+      "verses": [
+        "SS.6.23"
+      ],
+      "description": "Less than half smoky, more than half black, releasing black-copper, total tawny.",
+      "expression": "by fraction covered",
+      "inputs": "fraction",
+      "outputs": "colour",
+      "source_notes": ""
+    },
+    "F.meeting_kind": {
+      "label": "Kinds of planetary meeting",
+      "verses": [
+        "SS.7.1"
+      ],
+      "description": "Planets with each other: war or meeting; with the Moon: meeting; with the Sun: setting.",
+      "expression": "by bodies",
+      "inputs": "bodies",
+      "outputs": "kind",
+      "source_notes": ""
+    },
+    "F.conj_status": {
+      "label": "Conjunction past or to come",
+      "verses": [
+        "SS.7.2",
+        "SS.7.3"
+      ],
+      "description": "Swift one ahead → past for direct planets; reversed for retrograde; direct one ahead → past when one is retrograde.",
+      "expression": "by sign of λ_fast − λ_slow and directions",
+      "inputs": "λ, motions",
+      "outputs": "past/to come",
+      "source_notes": "conjunction_place gives the common longitude (7.5–6)."
+    },
+    "F.separation": {
+      "label": "Distance between planets at conjunction",
+      "verses": [
+        "SS.7.12"
+      ],
+      "description": "Latitudes in the same direction: difference; different: sum.",
+      "expression": "Δβ = |β₁ − β₂| (signed)",
+      "inputs": "β₁, β₂",
+      "outputs": "minutes",
+      "source_notes": ""
+    },
+    "F.planet_diameters": {
+      "label": "Apparent diameters of the planets",
+      "verses": [
+        "SS.7.13",
+        "SS.7.14"
+      ],
+      "description": "Mars 30, Saturn 37½, Mercury 45, Jupiter 52½, Venus 60 yojanas on the Moon’s orbit; × 2R ÷ (manda + śīghra hypotenuses); ÷ 15 → minutes.",
+      "expression": "d′ = 2DR/(K_m + K_ś)/15",
+      "inputs": "D, K_m, K_ś",
+      "outputs": "minutes",
+      "source_notes": "planet_diameter_at computes the hypotenuses."
+    },
+    "F.gnomon_demo": {
+      "label": "Showing a conjunction with two gnomons",
+      "verses": [
+        "SS.7.15",
+        "SS.7.16",
+        "SS.7.17"
+      ],
+      "description": "Gnomons of 5 hastas, 1 buried, set by direction; shadows and hypotenuses laid off; the planets are seen at the gnomon tops.",
+      "expression": "S = 4·cot a hastas; K = √(S² + 16)",
+      "inputs": "altitude",
+      "outputs": "S, K",
+      "source_notes": ""
+    },
+    "F.yuddha": {
+      "label": "Classes of planetary war",
+      "verses": [
+        "SS.7.18",
+        "SS.7.19",
+        "SS.7.24"
+      ],
+      "description": "Touching = ullekha, passing through = bheda, rays mingling = aṃśuvimarda, under a degree with one faint = apasavya; the war is an imagination for omens — the planets are far apart in their own spheres.",
+      "expression": "by separation vs semi-diameters",
+      "inputs": "separation, diameters",
+      "outputs": "class",
+      "source_notes": "Thresholds for \"touch\" and \"rays\" are an engine convention."
+    },
+    "F.star_catalogue": {
+      "label": "Junction stars and other stars",
+      "verses": [
+        "SS.8.2",
+        "SS.8.3",
+        "SS.8.4",
+        "SS.8.5",
+        "SS.8.6",
+        "SS.8.7",
+        "SS.8.8",
+        "SS.8.9",
+        "SS.8.10",
+        "SS.8.11",
+        "SS.8.12",
+        "SS.8.16",
+        "SS.8.17",
+        "SS.8.18",
+        "SS.8.19",
+        "SS.8.20",
+        "SS.8.21"
+      ],
+      "description": "Polar longitudes and latitudes of the 28 junction stars and of Agastya, Mṛgavyādha, Agni, Brahmahṛdaya, Prajāpati, Apāṃvatsa, Āpas; which star of each group is the junction star; examine on the armillary sphere.",
+      "expression": "δ★ = δ(λ_p) + β_p; λ_ecl = λ_p − āyana dṛkkarma",
+      "inputs": "λ_p, β_p",
+      "outputs": "δ★, λ_ecl",
+      "source_notes": "STARS, OTHER_STARS and JUNCTION_RULE hold the data."
+    },
+    "F.rohini_cart": {
+      "label": "Breaking Rohiṇī’s cart",
+      "verses": [
+        "SS.8.13"
+      ],
+      "description": "A planet in the 17th degree of Vṛṣabha with south latitude over 2°.",
+      "expression": "46° ≤ λ < 47° and β < −2°",
+      "inputs": "λ, β",
+      "outputs": "yes/no",
+      "source_notes": ""
+    },
+    "F.star_conjunction": {
+      "label": "Planet–star conjunction",
+      "verses": [
+        "SS.8.14",
+        "SS.8.15"
+      ],
+      "description": "As for planets, with the star’s motion zero; planet below the polar longitude → to come (reversed if retrograde).",
+      "expression": "t = (λ★ − λ)/v",
+      "inputs": "λ, v, λ★",
+      "outputs": "status, days",
+      "source_notes": ""
+    },
+    "F.heliacal_rule": {
+      "label": "Which bodies rise and set where",
+      "verses": [
+        "SS.9.1",
+        "SS.9.2",
+        "SS.9.3",
+        "SS.9.4"
+      ],
+      "description": "Jupiter, Mars, Saturn (and Mercury, Venus when retrograde) set in the west when ahead of the Sun and rise in the east when behind; the Moon and the direct Mercury and Venus the reverse; use the Sun at sunset or sunrise and dṛkkarma.",
+      "expression": "by λ − λ☉ and speed",
+      "inputs": "λ, λ☉, retrograde",
+      "outputs": "event",
+      "source_notes": ""
+    },
+    "F.heliacal_kalamsa": {
+      "label": "Time-degrees and visibility arcs",
+      "verses": [
+        "SS.9.4",
+        "SS.9.5",
+        "SS.9.6",
+        "SS.9.7",
+        "SS.9.8",
+        "SS.9.9",
+        "SS.10.1"
+      ],
+      "description": "Prāṇas between the ascendants of planet (after dṛkkarma) and Sun ÷ 60; visible above Jupiter 11°, Saturn 15°, Mars 17°, Venus 8°/10°, Mercury 12°/14°, Moon 12°.",
+      "expression": "k = [OA(λ☉) − OA(λ + dṛk)]/60 (east); with +180° (west)",
+      "inputs": "λ, β, λ☉, palabhā",
+      "outputs": "kālāṃśa",
+      "source_notes": "kalamsa_threshold, visible."
+    },
+    "F.heliacal_days": {
+      "label": "Days to rising or setting",
+      "verses": [
+        "SS.9.10",
+        "SS.9.11"
+      ],
+      "description": "Difference of time-degrees ÷ difference (or sum, if retrograde) of the time-motions; time-motion = motion × rising prāṇas ÷ 1800.",
+      "expression": "t = Δk′/(v_k,p ∓ v_k,☉); v_k = v·ρ/1800",
+      "inputs": "Δk, v, ρ",
+      "outputs": "days",
+      "source_notes": ""
+    },
+    "F.ksetramsa": {
+      "label": "Arc-degrees from time-degrees",
+      "verses": [
+        "SS.9.16"
+      ],
+      "description": "Time-degrees × 1800 ÷ rising prāṇas.",
+      "expression": "kṣ = k·1800/ρ",
+      "inputs": "k, ρ",
+      "outputs": "degrees",
+      "source_notes": ""
+    },
+    "F.star_visibility": {
+      "label": "Heliacal visibility of the stars",
+      "verses": [
+        "SS.9.12",
+        "SS.9.13",
+        "SS.9.14",
+        "SS.9.15",
+        "SS.9.17",
+        "SS.9.18"
+      ],
+      "description": "Arcs 13°, 14°, 15°, 21°, rest 17°; only the Sun moves; Abhijit, Brahmahṛdaya, Svāti, Śravaṇa, Śraviṣṭhā and U.Bhādrapadā are never lost.",
+      "expression": "k = OA difference from the ākṣa dṛkkarma at the horizon",
+      "inputs": "star, palabhā",
+      "outputs": "east/west kālāṃśa, never lost",
+      "source_notes": "At palabhā 5 the text’s own rules confirm only Abhijit and Śraviṣṭhā (internal checks)."
+    },
+    "F.moon_rise_set": {
+      "label": "Moonset and moonrise after sunset",
+      "verses": [
+        "SS.10.1",
+        "SS.10.2",
+        "SS.10.3",
+        "SS.10.4",
+        "SS.10.5"
+      ],
+      "description": "Bright half: prāṇas between Sun + 180° and Moon + 180°; dark half: between Sun + 180° and the Moon; advance both by the interval and repeat until fixed.",
+      "expression": "t = OA(λ☾ + 180°) − OA(λ☉ + 180°), iterated",
+      "inputs": "A at sunset, palabhā",
+      "outputs": "nāḍīs",
+      "source_notes": ""
+    },
+    "F.horn": {
+      "label": "Elevation of the Moon’s horns (triangle)",
+      "verses": [
+        "SS.10.6",
+        "SS.10.7",
+        "SS.10.8"
+      ],
+      "description": "Sine of the declination difference × the Moon’s noon hypotenuse, taken from (12 × sine of latitude), ÷ sine of colatitude = base; gnomon 12 = perpendicular; hypotenuse.",
+      "expression": "b = (12 R sin φ ∓ R sin(δ☾ − δ☉)·K☾)/R cos φ; k = 12; h = √(b² + 144)",
+      "inputs": "δ☾, δ☉, K☾, φ",
+      "outputs": "b, k, h, tilt",
+      "source_notes": "Literal reading."
+    },
+    "F.crescent": {
+      "label": "Drawing the crescent",
+      "verses": [
+        "SS.10.10",
+        "SS.10.11",
+        "SS.10.12",
+        "SS.10.13",
+        "SS.10.14",
+        "SS.10.15"
+      ],
+      "description": "Sun point, base, westward perpendicular, Moon at its tip, bright part along the hypotenuse, inner edge by fish figures through three points; raised horn; dark part in the dark half.",
+      "expression": "coordinates",
+      "inputs": "b, bright part",
+      "outputs": "figure",
+      "source_notes": ""
+    },
+    "F.pata": {
+      "label": "Time and duration of vyatīpāta / vaidhṛta",
+      "verses": [
+        "SS.11.6",
+        "SS.11.7",
+        "SS.11.8",
+        "SS.11.9",
+        "SS.11.10",
+        "SS.11.11",
+        "SS.11.12",
+        "SS.11.13",
+        "SS.11.14",
+        "SS.11.15",
+        "SS.11.19"
+      ],
+      "description": "At Sun + Moon = 180° or 360°, shift the Moon by half the declination difference (quadrant rule), the Sun and node in proportion, until the declinations are equal; time from the Moon’s shift; half-duration = half-sum of diameters × 60 ÷ difference of motions; may occur twice or not at all near an equinox.",
+      "expression": "|δ☾ + β| = |δ☉|; h = ½(D☉ + D☾)·60/(v☾ − v☉)",
+      "inputs": "A",
+      "outputs": "A, half-duration, occurs",
+      "source_notes": "pata_span (11.15), declination_equalities (11.19)."
+    },
+    "F.third_vyatipata": {
+      "label": "The yoga Vyatīpāta",
+      "verses": [
+        "SS.11.20"
+      ],
+      "description": "Sun + Moon at the end of the 17th yoga.",
+      "expression": "yoga index = 16",
+      "inputs": "λ☉, λ☾",
+      "outputs": "yes/no",
+      "source_notes": ""
+    },
+    "F.gandanta": {
+      "label": "Gaṇḍānta and bha-sandhi",
+      "verses": [
+        "SS.11.21"
+      ],
+      "description": "Last quarter of Āśleṣā, Jyeṣṭhā, Revatī (bha-sandhi); first quarter of Maghā, Mūla, Aśvinī (gaṇḍānta).",
+      "expression": "120°, 240°, 360° ∓ 3°20′",
+      "inputs": "λ",
+      "outputs": "label",
+      "source_notes": ""
+    },
+    "F.cities": {
+      "label": "The four cities and time differences",
+      "verses": [
+        "SS.12.34",
+        "SS.12.35",
+        "SS.12.36",
+        "SS.12.37",
+        "SS.12.38",
+        "SS.12.39",
+        "SS.12.40",
+        "SS.12.41",
+        "SS.12.52",
+        "SS.12.70",
+        "SS.12.71"
+      ],
+      "description": "Meru through the earth; cities on the equator a quarter circumference apart; noon at one = sunrise 90° west, midnight opposite, sunset 90° east.",
+      "expression": "event = f((λ_city_under_Sun − λ_city) mod 360°)",
+      "inputs": "city",
+      "outputs": "event at each city",
+      "source_notes": "city_spacing_yojanas."
+    },
+    "F.pole": {
+      "label": "Pole altitude",
+      "verses": [
+        "SS.12.42",
+        "SS.12.43",
+        "SS.12.44",
+        "SS.12.72",
+        "SS.12.73"
+      ],
+      "description": "On the equator both poles are on the horizon; the pole rises as one goes north; latitude = pole altitude.",
+      "expression": "h_pole = φ",
+      "inputs": "φ",
+      "outputs": "altitude",
+      "source_notes": ""
+    },
+    "F.polar_day": {
+      "label": "Day length by latitude; polar day and night",
+      "verses": [
+        "SS.12.45",
+        "SS.12.46",
+        "SS.12.47",
+        "SS.12.48",
+        "SS.12.49",
+        "SS.12.50",
+        "SS.12.51",
+        "SS.12.55",
+        "SS.12.56",
+        "SS.12.57",
+        "SS.12.58",
+        "SS.12.61",
+        "SS.12.62",
+        "SS.12.64",
+        "SS.12.66",
+        "SS.12.67"
+      ],
+      "description": "Day from cara; 30 nāḍīs on the equator; continuous day or night where |δ| ≥ colatitude; at the poles six months each.",
+      "expression": "day = 2(15 + cara) nāḍīs; 60 if δφ > 0 and |δ| ≥ 90° − |φ|",
+      "inputs": "φ, λ☉",
+      "outputs": "nāḍīs",
+      "source_notes": ""
+    },
+    "F.tropics": {
+      "label": "The tropics",
+      "verses": [
+        "SS.12.68"
+      ],
+      "description": "One fifteenth of the circumference from the equator.",
+      "expression": "d = C/15",
+      "inputs": "C",
+      "outputs": "yojanas",
+      "source_notes": ""
+    },
+    "F.noon_shadow_dir": {
+      "label": "Direction of the noon shadow",
+      "verses": [
+        "SS.12.69"
+      ],
+      "description": "Between the tropics both ways; beyond, toward the pole.",
+      "expression": "north if φ > δ",
+      "inputs": "φ, δ",
+      "outputs": "direction",
+      "source_notes": ""
+    },
+    "F.pitr_day": {
+      "label": "Day of the ancestors",
+      "verses": [
+        "SS.12.74",
+        "SS.14.14"
+      ],
+      "description": "Gods see the Sun half a year, ancestors on the Moon half a month, men their own day.",
+      "expression": "half synodic month",
+      "inputs": "none",
+      "outputs": "days",
+      "source_notes": ""
+    },
+    "F.angular_motion": {
+      "label": "Equal linear speed and angular motion",
+      "verses": [
+        "SS.1.25",
+        "SS.1.26",
+        "SS.12.75",
+        "SS.12.76",
+        "SS.12.77",
+        "SS.12.82",
+        "SS.12.83"
+      ],
+      "description": "All planets move the same yojanas per day; angular motion = that × 21,600 ÷ orbit (or via the Moon’s orbit ÷ 15).",
+      "expression": "v′ = 11,858.72·21,600/O",
+      "inputs": "O",
+      "outputs": "minutes/day",
+      "source_notes": ""
+    },
+    "F.star_orbit": {
+      "label": "Orbit of the stars",
+      "verses": [
+        "SS.12.80",
+        "SS.12.89"
+      ],
+      "description": "Sun’s orbit × 60.",
+      "expression": "O★ = 60·4,331,500",
+      "inputs": "O☉",
+      "outputs": "yojanas",
+      "source_notes": "259,890,000 vs stated 259,890,012 (internal inconsistency)."
+    },
+    "F.lords": {
+      "label": "Lords of day, year, month and hour from the sphere order",
+      "verses": [
+        "SS.12.78",
+        "SS.12.79"
+      ],
+      "description": "From Saturn downward every 4th = day lords, every 3rd = year lords; upward from the Moon = month lords; downward in order = hour lords.",
+      "expression": "day: order[3k]; year: order[2k]; month: reverse order[k]; hour: order[k]",
+      "inputs": "sphere order",
+      "outputs": "sequences",
+      "source_notes": "Consistent with 1.51–52."
+    },
+    "F.armillary": {
+      "label": "Armillary sphere",
+      "verses": [
+        "SS.13.3",
+        "SS.13.4",
+        "SS.13.5",
+        "SS.13.6",
+        "SS.13.7",
+        "SS.13.8",
+        "SS.13.9",
+        "SS.13.10",
+        "SS.13.11",
+        "SS.13.12",
+        "SS.13.13",
+        "SS.13.14",
+        "SS.13.15"
+      ],
+      "description": "Wooden earth, axis, two supports and the equator of 180 aṅgulas; day circles for the sign boundaries; circles for the junction stars, Abhijit, the Seven Sages, Agastya, Brahmā; ecliptic and planetary circles at their latitudes; horizon.",
+      "expression": "r_day = r·R cos δ/R",
+      "inputs": "scale",
+      "outputs": "rings",
+      "source_notes": ""
+    },
+    "F.clocks": {
+      "label": "Time-keeping instruments",
+      "verses": [
+        "SS.13.16",
+        "SS.13.17",
+        "SS.13.19",
+        "SS.13.20",
+        "SS.13.21",
+        "SS.13.22",
+        "SS.13.23",
+        "SS.13.24"
+      ],
+      "description": "Self-moving sphere (method withheld); gnomon, staff, arc, wheel, shadow devices; water bowl sinking 60 times a day; automata; sand.",
+      "expression": "bowl: 1 sinking = 1 nāḍī = 24 min",
+      "inputs": "none",
+      "outputs": "specification",
+      "source_notes": ""
+    },
+    "F.measures": {
+      "label": "The nine measures of time",
+      "verses": [
+        "SS.14.1",
+        "SS.14.2",
+        "SS.14.3",
+        "SS.14.18",
+        "SS.14.19",
+        "SS.14.20"
+      ],
+      "description": "Brāhma, divine, ancestral, prājāpatya, Jupiter, solar, civil, lunar, sidereal; four in daily use; Jupiter for the 60-year cycle.",
+      "expression": "lengths from the revolution counts",
+      "inputs": "counts",
+      "outputs": "days",
+      "source_notes": ""
+    },
+    "F.pitr_paksa": {
+      "label": "Ancestors’ period in Kanyā",
+      "verses": [
+        "SS.14.6"
+      ],
+      "description": "The 16 degrees of Kanyā after its ṣaḍaśītimukha.",
+      "expression": "164° ≤ λ☉ < 180°",
+      "inputs": "λ☉",
+      "outputs": "yes/no",
+      "source_notes": ""
+    },
+    "F.ayana_season": {
+      "label": "Ayanas, equinoxes, viṣṇupadī, seasons",
+      "verses": [
+        "SS.14.7",
+        "SS.14.8",
+        "SS.14.9",
+        "SS.14.10"
+      ],
+      "description": "Uttarāyaṇa from the Makara saṅkrānti, dakṣiṇāyana from Karka; seasons of two signs from Makara; viṣṇupadī at the fixed signs.",
+      "expression": "by sign of λ☉ (sidereal)",
+      "inputs": "λ☉",
+      "outputs": "ayana, season, kind",
+      "source_notes": ""
+    },
+    "F.month_names": {
+      "label": "Months named by the full-moon asterism",
+      "verses": [
+        "SS.14.15",
+        "SS.14.16"
+      ],
+      "description": "From Kārttika, two asterisms each; Phālguna, Bhādrapada and Āśvina three each.",
+      "expression": "group lookup",
+      "inputs": "nakṣatra",
+      "outputs": "month",
+      "source_notes": ""
+    },
+    "F.jupiter_year": {
+      "label": "Jupiter years by heliacal rising",
+      "verses": [
+        "SS.14.17"
+      ],
+      "description": "Years Kārttika etc. from the asterism of Jupiter’s rising.",
+      "expression": "group lookup",
+      "inputs": "nakṣatra",
+      "outputs": "year name",
+      "source_notes": ""
+    }
+  },
+  "chapters": [
+    {
+      "ch": 1,
+      "name_skt": "Madhyamādhikāra",
+      "name_en": "Mean motions of the planets",
+      "verse_count": 70,
+      "summary": "Time units and the cosmic time-scale (yuga, manvantara, kalpa); revolutions of planets, apsides and nodes; day counts; ahargaṇa; mean longitudes; epoch; earth size; longitude correction; maximum latitudes."
+    },
+    {
+      "ch": 2,
+      "name_skt": "Spaṣṭādhikāra",
+      "name_en": "True places of the planets",
+      "verse_count": 69,
+      "summary": "Physical cause of anomalies (beings at apsis, śīghrocca and node pulling with cords of air); eight kinds of motion; sine and versine tables; manda and śīghra epicycles; the four-step correction sequence; true daily motion; retrogression; latitude; declination; day length; nakṣatra, tithi, yoga, karaṇa."
+    },
+    {
+      "ch": 3,
+      "name_skt": "Tripraśnādhikāra",
+      "name_en": "Direction, place and time",
+      "verse_count": 51,
+      "summary": "Gnomon and cardinal directions; shadow geometry; trepidation of the equinox (ayanāṃśa); latitude from the noon shadow; the Sun’s place from the shadow; amplitude; altitude, zenith distance and shadow at any time; rising times of signs; the ascendant (lagna) and time from it."
+    },
+    {
+      "ch": 4,
+      "name_skt": "Candragrahaṇādhikāra",
+      "name_en": "Lunar eclipses",
+      "verse_count": 26,
+      "summary": "Diameters of Sun and Moon; angular sizes; earth’s shadow; conditions for an eclipse; magnitude; half-durations of the eclipse and of totality (iterated); contacts; eclipsed amount at a given time; valana (deflection)."
+    },
+    {
+      "ch": 5,
+      "name_skt": "Sūryagrahaṇādhikāra",
+      "name_en": "Solar eclipses (parallax)",
+      "verse_count": 17,
+      "summary": "Parallax in longitude (lambana) and latitude (avanati/nati) through the meridian ecliptic point, dṛkkṣepa and dṛggati; iteration of the parallax-corrected conjunction; differences for contacts."
+    },
+    {
+      "ch": 6,
+      "name_skt": "Parilekhādhikāra",
+      "name_en": "Projection of eclipses",
+      "verse_count": 24,
+      "summary": "Graphical construction (chedyaka) of an eclipse: circles, valana, latitude, path of the eclipsing body, contacts, phases, colours."
+    },
+    {
+      "ch": 7,
+      "name_skt": "Grahayutyadhikāra",
+      "name_en": "Planetary conjunctions",
+      "verse_count": 24,
+      "summary": "Time of conjunction of two planets; parallax-like corrections for latitude (ākṣa and āyana dṛkkarma); apparent diameters; showing a conjunction with gnomons; planetary war and its outcomes."
+    },
+    {
+      "ch": 8,
+      "name_skt": "Nakṣatragrahayutyadhikāra",
+      "name_en": "Conjunctions of planets with asterisms",
+      "verse_count": 21,
+      "summary": "Polar longitudes and latitudes of the junction stars of the 28 asterisms; special stars (Agastya, Mṛgavyādha, Agni, Brahmahṛdaya, Prajāpati, Apāṃvatsa, Āpas); breaking Rohiṇī’s cart; which star of each group is the junction star."
+    },
+    {
+      "ch": 9,
+      "name_skt": "Udayāstādhikāra",
+      "name_en": "Heliacal risings and settings",
+      "verse_count": 18,
+      "summary": "When planets and stars become visible or invisible near the Sun; time-degrees (kālāṃśa) for each planet and asterism; stars never lost in the Sun’s rays."
+    },
+    {
+      "ch": 10,
+      "name_skt": "Candraśṛṅgonnatyadhikāra",
+      "name_en": "Moon’s rising, setting and the elevation of its cusps",
+      "verse_count": 15,
+      "summary": "Moon’s heliacal visibility; time of moonset/moonrise relative to the Sun; illuminated part; graphical construction of the crescent and the tilt of its horns."
+    },
+    {
+      "ch": 11,
+      "name_skt": "Pātādhikāra",
+      "name_en": "The malevolent aspects (vyatīpāta, vaidhṛta)",
+      "verse_count": 23,
+      "summary": "Equal declinations of Sun and Moon in the same or opposite ayana; calculation of the instant and duration; gaṇḍānta; ritual consequences."
+    },
+    {
+      "ch": 12,
+      "name_skt": "Bhūgolādhyāya",
+      "name_en": "Cosmogony, geography and the dimensions of the universe",
+      "verse_count": 90,
+      "summary": "Creation account; the cosmic egg; order of the planetary spheres; spherical earth unsupported in space; Meru and the four equatorial cities; day and night at different latitudes and at the poles; the lords of time; orbits in yojanas and the sky orbit."
+    },
+    {
+      "ch": 13,
+      "name_skt": "Jyotiṣopaniṣadadhyāya",
+      "name_en": "The armillary sphere and instruments",
+      "verse_count": 25,
+      "summary": "Construction of the armillary sphere (gola-yantra) with its circles; self-rotating sphere; time-measuring instruments: gnomon, staff, arc, wheel, water-clock, clepsydra bowl."
+    },
+    {
+      "ch": 14,
+      "name_skt": "Mānādhyāya",
+      "name_en": "Kinds of time measure",
+      "verse_count": 27,
+      "summary": "The nine measures of time and their uses; solar measure (saṅkrānti, ṣaḍaśītimukha, ayana, puṇyakāla); lunar measure (tithi); sidereal measure; civil measure; divine, prājāpatya and brāhma measures; closing narrative."
+    }
+  ],
+  "rule_execution": "ICRE Astro only; this file contains DATA, not executable snippets.",
+  "epoch": {
+    "convention": "ahargana days elapsed from Kali epoch; source midnight at Lanka, JD TT mapping is an approximate external date convention",
+    "kali_epoch_jd_tt_approx": 588465.5,
+    "kali_year_zero": "3102 BCE (astronomical year -3101); epoch identification must be selected explicitly",
+    "confidence": "MODEL_SPECIFIC"
+  }
+}

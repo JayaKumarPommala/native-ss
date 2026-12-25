@@ -1,0 +1,337 @@
+{
+  "verse_ids": [
+    "SS.2.15",
+    "SS.2.16"
+  ],
+  "computed_table": [
+    0,
+    225,
+    449,
+    671,
+    890,
+    1105,
+    1315,
+    1520,
+    1719,
+    1910,
+    2093,
+    2267,
+    2431,
+    2585,
+    2728,
+    2859,
+    2978,
+    3084,
+    3177,
+    3256,
+    3321,
+    3372,
+    3409,
+    3431,
+    3438
+  ],
+  "exception_indices": [
+    6,
+    7,
+    12,
+    15,
+    17,
+    20,
+    21
+  ],
+  "steps": [
+    {
+      "one_based_jya_index": 1,
+      "jya": 225,
+      "quotient": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "rounded_quotient": 1,
+      "exception": false,
+      "next_difference": 224,
+      "next_jya": 449
+    },
+    {
+      "one_based_jya_index": 2,
+      "jya": 449,
+      "quotient": {
+        "numerator": 449,
+        "denominator": 225
+      },
+      "rounded_quotient": 2,
+      "exception": false,
+      "next_difference": 222,
+      "next_jya": 671
+    },
+    {
+      "one_based_jya_index": 3,
+      "jya": 671,
+      "quotient": {
+        "numerator": 671,
+        "denominator": 225
+      },
+      "rounded_quotient": 3,
+      "exception": false,
+      "next_difference": 219,
+      "next_jya": 890
+    },
+    {
+      "one_based_jya_index": 4,
+      "jya": 890,
+      "quotient": {
+        "numerator": 178,
+        "denominator": 45
+      },
+      "rounded_quotient": 4,
+      "exception": false,
+      "next_difference": 215,
+      "next_jya": 1105
+    },
+    {
+      "one_based_jya_index": 5,
+      "jya": 1105,
+      "quotient": {
+        "numerator": 221,
+        "denominator": 45
+      },
+      "rounded_quotient": 5,
+      "exception": false,
+      "next_difference": 210,
+      "next_jya": 1315
+    },
+    {
+      "one_based_jya_index": 6,
+      "jya": 1315,
+      "quotient": {
+        "numerator": 263,
+        "denominator": 45
+      },
+      "rounded_quotient": 5,
+      "exception": true,
+      "next_difference": 205,
+      "next_jya": 1520
+    },
+    {
+      "one_based_jya_index": 7,
+      "jya": 1520,
+      "quotient": {
+        "numerator": 304,
+        "denominator": 45
+      },
+      "rounded_quotient": 6,
+      "exception": true,
+      "next_difference": 199,
+      "next_jya": 1719
+    },
+    {
+      "one_based_jya_index": 8,
+      "jya": 1719,
+      "quotient": {
+        "numerator": 191,
+        "denominator": 25
+      },
+      "rounded_quotient": 8,
+      "exception": false,
+      "next_difference": 191,
+      "next_jya": 1910
+    },
+    {
+      "one_based_jya_index": 9,
+      "jya": 1910,
+      "quotient": {
+        "numerator": 382,
+        "denominator": 45
+      },
+      "rounded_quotient": 8,
+      "exception": false,
+      "next_difference": 183,
+      "next_jya": 2093
+    },
+    {
+      "one_based_jya_index": 10,
+      "jya": 2093,
+      "quotient": {
+        "numerator": 2093,
+        "denominator": 225
+      },
+      "rounded_quotient": 9,
+      "exception": false,
+      "next_difference": 174,
+      "next_jya": 2267
+    },
+    {
+      "one_based_jya_index": 11,
+      "jya": 2267,
+      "quotient": {
+        "numerator": 2267,
+        "denominator": 225
+      },
+      "rounded_quotient": 10,
+      "exception": false,
+      "next_difference": 164,
+      "next_jya": 2431
+    },
+    {
+      "one_based_jya_index": 12,
+      "jya": 2431,
+      "quotient": {
+        "numerator": 2431,
+        "denominator": 225
+      },
+      "rounded_quotient": 10,
+      "exception": true,
+      "next_difference": 154,
+      "next_jya": 2585
+    },
+    {
+      "one_based_jya_index": 13,
+      "jya": 2585,
+      "quotient": {
+        "numerator": 517,
+        "denominator": 45
+      },
+      "rounded_quotient": 11,
+      "exception": false,
+      "next_difference": 143,
+      "next_jya": 2728
+    },
+    {
+      "one_based_jya_index": 14,
+      "jya": 2728,
+      "quotient": {
+        "numerator": 2728,
+        "denominator": 225
+      },
+      "rounded_quotient": 12,
+      "exception": false,
+      "next_difference": 131,
+      "next_jya": 2859
+    },
+    {
+      "one_based_jya_index": 15,
+      "jya": 2859,
+      "quotient": {
+        "numerator": 953,
+        "denominator": 75
+      },
+      "rounded_quotient": 12,
+      "exception": true,
+      "next_difference": 119,
+      "next_jya": 2978
+    },
+    {
+      "one_based_jya_index": 16,
+      "jya": 2978,
+      "quotient": {
+        "numerator": 2978,
+        "denominator": 225
+      },
+      "rounded_quotient": 13,
+      "exception": false,
+      "next_difference": 106,
+      "next_jya": 3084
+    },
+    {
+      "one_based_jya_index": 17,
+      "jya": 3084,
+      "quotient": {
+        "numerator": 1028,
+        "denominator": 75
+      },
+      "rounded_quotient": 13,
+      "exception": true,
+      "next_difference": 93,
+      "next_jya": 3177
+    },
+    {
+      "one_based_jya_index": 18,
+      "jya": 3177,
+      "quotient": {
+        "numerator": 353,
+        "denominator": 25
+      },
+      "rounded_quotient": 14,
+      "exception": false,
+      "next_difference": 79,
+      "next_jya": 3256
+    },
+    {
+      "one_based_jya_index": 19,
+      "jya": 3256,
+      "quotient": {
+        "numerator": 3256,
+        "denominator": 225
+      },
+      "rounded_quotient": 14,
+      "exception": false,
+      "next_difference": 65,
+      "next_jya": 3321
+    },
+    {
+      "one_based_jya_index": 20,
+      "jya": 3321,
+      "quotient": {
+        "numerator": 369,
+        "denominator": 25
+      },
+      "rounded_quotient": 14,
+      "exception": true,
+      "next_difference": 51,
+      "next_jya": 3372
+    },
+    {
+      "one_based_jya_index": 21,
+      "jya": 3372,
+      "quotient": {
+        "numerator": 1124,
+        "denominator": 75
+      },
+      "rounded_quotient": 14,
+      "exception": true,
+      "next_difference": 37,
+      "next_jya": 3409
+    },
+    {
+      "one_based_jya_index": 22,
+      "jya": 3409,
+      "quotient": {
+        "numerator": 3409,
+        "denominator": 225
+      },
+      "rounded_quotient": 15,
+      "exception": false,
+      "next_difference": 22,
+      "next_jya": 3431
+    },
+    {
+      "one_based_jya_index": 23,
+      "jya": 3431,
+      "quotient": {
+        "numerator": 3431,
+        "denominator": 225
+      },
+      "rounded_quotient": 15,
+      "exception": false,
+      "next_difference": 7,
+      "next_jya": 3438
+    }
+  ],
+  "differences_by_witness": {
+    "V4_DECLARED": [
+      {
+        "index": 18,
+        "computed": 3177,
+        "declared": 3179
+      },
+      {
+        "index": 22,
+        "computed": 3409,
+        "declared": 3401
+      }
+    ],
+    "ICRE_DECLARED": [],
+    "UNVE_R94_DECLARED": []
+  },
+  "qualification": "explicit Ranganatha-commentary recurrence, not a replacement for a printed source table or default V4"
+}

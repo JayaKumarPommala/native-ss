@@ -48,7 +48,7 @@ pitryaṃ māsena bhavati nāḍīṣaṣṭhayā tu mānuṣam | tadeva kila sa
 
 dinābdamāsahorāṇām adhipā na samāḥ kutaḥ | kathaṃ paryeti bhagaṇaḥ sagraho'yaṃ kimāśrayaḥ
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** none registered
 
 ## SS.12.7
 
@@ -64,7 +64,7 @@ bhūmeruparyuparyurdhvāḥ kimutsedhāḥ kimantarāḥ | graharttakakṣāḥ 
 
 grīṣme tīvrakaro bhānurna hemante tathāvidhaḥ | kiyatī tatkaraprāptirmānāni kati kiñca taiḥ
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** none registered
 
 ## SS.12.9
 
@@ -80,7 +80,7 @@ etaṃ me saṃśayaṃ chindhi bhagavan bhūtabhāvana | anyo na tvāmṛte che
 
 iti bhaktyoditaṃ śrutvā mayoktaṃ vākyamasya hi | rahasyamparamadhyāyaṃ tataḥ prāha punaḥ sa tam ||10||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** none registered
 
 ## SS.12.11
 
@@ -96,7 +96,7 @@ iti bhaktyoditaṃ śrutvā mayoktaṃ vākyamasya hi | rahasyamparamadhyāyaṃ
 
 vāsudevaḥ paraṃ brahma tanmūrtiḥ puruṣaḥ paraḥ | avyakto nirguṇaḥ śāntaḥ pañcaviṃśātparo'vyayaḥ
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** none registered
 
 ## SS.12.13
 
@@ -104,7 +104,7 @@ vāsudevaḥ paraṃ brahma tanmūrtiḥ puruṣaḥ paraḥ | avyakto nirguṇa
 
 prakṛtyantargato devo bahirantaśca sarvagaḥ | saṅkarṣaṇo'paḥ sṛṣṭvādau tāsu vīryamavāsṛjat 13
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** none registered
 
 ## SS.12.14
 
@@ -160,7 +160,7 @@ rathe viśvamaye cakraṃ kṛtvā saṃvatsarātmakam | chandāṃsy-aśvaḥ s
 
 tripādam amṛtaṃ guhyaṃ pādo 'yaṃ prakaṭo 'bhavat | so 'haṅkāraṃ jagat-sṛṣṭyai brahmāṇam asṛjat prabhuḥ ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** none registered
 
 ## SS.12.21
 
@@ -176,7 +176,7 @@ tasmai vedān varān datvā sarvalokapitāmaham | pratiṣṭhāpyāṇḍamadhy
 
 atha sṛṣṭyāṃ manaścakre brahmā'haṅkāramūrtibhṛt | manasaścandramā jajñe sūryo'kṣṇostejasāṃ nidhiḥ
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** none registered
 
 ## SS.12.23
 
@@ -394,7 +394,7 @@ devasurā viṣuvati kṣitijasthaṃ divākaram | paśyantyanyonyameteṣāṃ 
 
 meṣādāvuditaḥ sūryastrīn rāśīn udaguttaram | sañcaran prāgaharmadhyam pūrayen meruvāsinām ||48||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.polar_day
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** F.polar_day
 
 ## SS.12.49
 
@@ -428,7 +428,7 @@ dinakṣapārdham eteṣām ayanānte viparyayāt | upary ātmānam anyonyam kal
 
 anye'pi samasūtrasthā manyante'dhaḥ parasparam | bhadrāśvaketumālasthā laṅkāsiddhapurāśritāḥ ||52||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.cities
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.cities
 
 ## SS.12.53
 
@@ -512,7 +512,7 @@ Ayanānte vilomena devāsuravibhāgayoḥ | nāḍīṣaṣṭyā sakṛdaharni�
 
 tadantare'pi ṣaṣṭyante kṣayavṛddhī aharniśoḥ | parato viparīto'yaṃ bhagolaḥ parivartate || 62 ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.polar_day
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.polar_day
 
 ## SS.12.63
 
@@ -544,7 +544,7 @@ ekajyāpakramānītairyojanaiḥ parivarjite | bhūmikakṣācaturthāṃśe vya
 
 Dhanur-mṛgāli-kumbheṣu saṃsthito'rko na dṛśyate | Devabhāge'surāṇāṃ tu vṛṣādye bhacatuṣṭaye || 66 ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.polar_day
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.polar_day
 
 ## SS.12.67
 
@@ -648,7 +648,7 @@ Mandād adhaḥ krameṇa syuś caturthā divasādhipāḥ | Varṣādhipatayas 
 
 ūrdhvakrameṇa śaśino māsānāmadhipāḥ smṛtāḥ | horeśāḥ sūryatanayād adho'dhaḥ kramaśastathā
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.lords
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.lords
 
 ## SS.12.80
 

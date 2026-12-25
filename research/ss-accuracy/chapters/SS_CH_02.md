@@ -34,7 +34,7 @@ pravahākhyo marut tāṃstu svoccābhimukhamīrayet | pūrvāparāpakṛṣṭ�
 
 Grahāt prāgbhagaṇārdhasthaḥ prāṅmukhaṃ karṣati graham | Uccasaṃjño'parārdhasthastadvat paścānmukhaṃ graham || 4 ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.equation_sign
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.equation_sign
 
 ## SS.2.5
 
@@ -144,7 +144,7 @@ rāśiliptāṣṭamo bhāgaḥ prathamaṃ jyārdhamucyate | tattadvibhaktalabd
 
 tattvāśvino'ṅkābdhikṛtā rūpabhūmidharartavaḥ | khāṅkāṣṭau pañcaśūnyeśā bāṇarūpaguṇendavaḥ 17
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.sine_interp
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.sine_interp
 
 **Reading note:** Raw "rūpabhūmidharartavaḥ" (rūpa 1, bhūmidhara 7, ṛtu 6) = 671.
 
@@ -566,7 +566,7 @@ yāmyakrāntau viparyaste dviguṇe tu dinakṣape | vikṣepayuktonitayā krān
 
 bhabhogo'ṣṭaśatīliptāḥ khāśviśailāstathā titheḥ | grahaliptā bhabhogāptā bhāni bhuktyā dinādikam 64
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.panchanga;F.panchanga_end
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.panchanga;F.panchanga_end
 
 ## SS.2.65
 
@@ -598,7 +598,7 @@ dhruvāṇi śakunir nāgaṃ tṛtīyaṃ tu catuṣpadam | kiṃstughnaṃ tu 
 
 bavādīni tataḥ sapta carākhyakaraṇāni ca | māse'ṣṭakṛtva ekaikaṁ karaṇānāṁ pravartate 68
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.panchanga;F.panchanga_end
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.panchanga;F.panchanga_end
 
 ## SS.2.69
 

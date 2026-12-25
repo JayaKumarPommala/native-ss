@@ -32,7 +32,7 @@ tulyāṃśujālasamparkāt tayos tu pravahāhataḥ | taddṛkkrodhabhavo vahni
 
 vināśayati pāto'smin lokānāmasakṛdyataḥ | vyatīpātaḥ prasiddho'yaṃ saṃjñābhedena vaidhṛtaḥ ||4||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** none registered
 
 ## SS.11.5
 
@@ -98,7 +98,7 @@ tadvacchaśāṅkapātasya phalaṃ deyaṃ viparyayāt | karmetadasakṛt tāva
 
 krāntyoḥ samatve pāto'tha prakṣiptāṃśo'nite vidhau | hīne'rdharātrikād yāto bhāvī tātkālike'dhike 12
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.pata;F.vyatipata
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.pata;F.vyatipata
 
 ## SS.11.13
 
@@ -130,7 +130,7 @@ pātakālaḥ sphuṭo madhyaḥ so'pi sthityardhavarjitaḥ | tasya sambhavakā
 
 ādyantakālayormadhyaḥ kālo jñeyo'tidāruṇaḥ | prajvalajjvalanākāraḥ sarvakarmasu garhitaḥ
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** none registered
 
 ## SS.11.17
 

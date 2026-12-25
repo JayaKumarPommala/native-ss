@@ -5,7 +5,7 @@ from dataclasses import is_dataclass, asdict
 from importlib import import_module
 import math
 import numpy as np
-from . import exact
+from . import exact, source_rules
 from ss_recovered.api import ICRE, UNVE, _icre
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -73,6 +73,8 @@ def run_accuracy_request(req):
     _finite_inputs(args)
     if profile==EXACT_PROFILE and op in exact.OPERATORS:
         ret=exact.OPERATORS[op](**args)
+    elif profile==source_rules.PROFILE and op in source_rules.OPERATORS:
+        ret=source_rules.OPERATORS[op](**args)
     elif profile==ICRE and op in ICRE_METHODS:
         ret=getattr(_partial(),op)(**args)
     elif profile==ICRE and op in ICRE_FUNCTIONS:

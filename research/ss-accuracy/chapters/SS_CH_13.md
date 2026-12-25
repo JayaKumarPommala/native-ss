@@ -184,7 +184,7 @@ toyayantrakapālādyairmayūranaravānaraiḥ | sasūtrareṇugarbhaiśca samyak
 
 pāradārāmbusūtrāṇi śulvatailajalāni ca | bījāni pāṃsavasteṣu prayogāste'pi durlabhāḥ ||22||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.clocks
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.clocks
 
 **Reading note:** Raw "pāradārāmbu" = pārada-āra-ambu.
 

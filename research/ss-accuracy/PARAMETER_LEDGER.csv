@@ -27,17 +27,17 @@ gnomon.conj_height,SS.7.16,,height of the two gnomons for showing a conjunction,
 gnomon.divisor,SS.2.61,,gnomon length used with the equinoctial shadow,dvādaśoddhṛtā,,12.0,aṅgula,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 gnomon.length,SS.3.2,,gnomon height,dvādaśāṅgulam,,12.0,aṅgula,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 jupiter.cycle,SS.1.55,JUPITER,years in Jupiter cycle,ṣaṣṭyā syur vijayādayaḥ,,60.0,year,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-kala.JUPITER,SS.9.6,JUPITER,kālāṃśa (visibility arc),ekādaśa,,11.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-kala.MARS,SS.9.6,MARS,kālāṃśa,daśa saptādhikāḥ,,17.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+kala.JUPITER,SS.9.6,JUPITER,kālāṃśa (visibility arc),ekādaśa,,11.0,degree,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+kala.MARS,SS.9.6,MARS,kālāṃśa,daśa saptādhikāḥ,,17.0,degree,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 kala.MERCURY.fast,SS.9.8,MERCURY,kālāṃśa when fast,caturdaśabhiḥ,,14.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 kala.MERCURY.retro,SS.9.8,MERCURY,kālāṃśa when retrograde,dvādaśabhiḥ,,12.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 kala.MOON,SS.10.1,MOON,kālāṃśa of the Moon,bhāgair dvādaśabhiḥ,,12.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-kala.SATURN,SS.9.6,SATURN,kālāṃśa,tithisaṃkhyā,,15.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+kala.SATURN,SS.9.6,SATURN,kālāṃśa,tithisaṃkhyā,,15.0,degree,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 kala.VENUS.east,SS.9.7,VENUS,kālāṃśa: setting in the east / rising in the west,daśabhiḥ,,10.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 kala.VENUS.west,SS.9.7,VENUS,kālāṃśa: setting in the west / rising in the east (retrograde phase),aṣṭābhiḥ,,8.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 kala.time_divisor,SS.9.11,,divisor for converting motion to time-degrees,aṣṭādaśaśatoddhṛte,,1800.0,kalā,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 kalpa.factor,SS.1.40,,kalpa counts = mahāyuga counts × 1000,ete sahasraguṇitāḥ kalpe,,1000.0,factor,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-karana.per_month,SS.2.68,,times each movable karaṇa recurs in a month,māse ’ṣṭakṛtvaḥ,,8.0,count,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+karana.per_month,SS.2.68,,times each movable karaṇa recurs in a month,māse ’ṣṭakṛtvaḥ,,8.0,count,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 lagna.divisor,SS.3.46,,degrees in a sign used for proportion,khavahnibhiḥ,"0,3",30.0,degree,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 lat.JUPITER,SS.1.69,JUPITER,maximum latitude,tan-navāṃśaṃ dviguṇitaṃ jīvaḥ,,60.0,arcminute,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 lat.MARS,SS.1.69,MARS,maximum latitude,triguṇitaṃ kujaḥ,,90.0,arcminute,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
@@ -61,8 +61,8 @@ manda.VENUS.even,SS.2.35,VENUS,"manda epicycle, even",sūryāḥ,12,12.0,degree,
 manda.VENUS.odd,SS.2.35,VENUS,"manda epicycle, odd",rudrāḥ,11,11.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 measures.count,SS.14.1,,number of time-measures (mānas),mānāni vai nava,,9.0,count,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 months.adhika,SS.1.38,,intercalary (adhika) months,ṣaḍvahnitrihutāśāṅkatithayaḥ (raw: …hutāśāṅga…),"6,3,3,3,9,15",1593336.0,month,mahāyuga,reconstructed,"Raw text has aṅga (6), giving 1,563,336. Lunar months − solar months (1.35) = 53,433,336 − 51,840,000 = 1,593,336 requires aṅka (9). Reading corrected.",CORRECTED_READING_MATCH_NORMALIZED_ORTHOGRAPHY,SOURCE_RECONSTRUCTED_REVIEW,NOT_CERTIFIED
-months.solar,SS.1.39,,solar months,khacatuṣkasamudrāṣṭakupañca,"0,4,8,1,5",51840000.0,month,mahāyuga,decoded+arith,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-nak.extent,SS.2.64,,extent of one nakṣatra (bhabhoga),bhabhogo ’ṣṭaśatīliptāḥ,,800.0,arcminute,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+months.solar,SS.1.39,,solar months,khacatuṣkasamudrāṣṭakupañca,"0,4,8,1,5",51840000.0,month,mahāyuga,decoded+arith,,RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+nak.extent,SS.2.64,,extent of one nakṣatra (bhabhoga),bhabhogo ’ṣṭaśatīliptāḥ,,800.0,arcminute,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 nati.alt_factor,SS.5.11,,alternative: dṛkkṣepa × 49 / R,trijyayā bhaktāt saptasaptakasaṅguṇāt,,49.0,factor,,decoded,"3438 / 49 = 70.16, so the two rules agree.",DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 nati.divisor,SS.5.11,,dṛkkṣepa ÷ 70 = parallax in latitude (avanati),dṛkkṣepāt saptatihṛtāt,,70.0,factor,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 orbit.JUPITER,SS.12.88,JUPITER,orbit,kṛtartumunipañcādriguṇenduviṣayāḥ,"4,6,7,5,7,3,1,5",51375764.0,yojana,,decoded+arith,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
@@ -87,7 +87,7 @@ retro.MERCURY,SS.2.53,MERCURY,śīghra-kendra at which retrogression begins,vede
 retro.SATURN,SS.2.53,SATURN,śīghra-kendra at which retrogression begins,śararudraiḥ,"5,11",115.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 retro.VENUS,SS.2.53,VENUS,śīghra-kendra at which retrogression begins,guṇāṣṭibhiḥ,"3,16",163.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.JUPITER,SS.1.31,JUPITER,revolutions,khadasrākṣivedaṣaḍvahnayaḥ,"0,2,2,4,6,3",364220.0,revolution,mahāyuga,decoded,,CORRECTED_READING_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-rev.JUPITER_APSIS,SS.1.42,JUPITER_APSIS,mandocca revolutions (direct),khakharandhrāṇi,"0,0,9",900.0,revolution,kalpa,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+rev.JUPITER_APSIS,SS.1.42,JUPITER_APSIS,mandocca revolutions (direct),khakharandhrāṇi,"0,0,9",900.0,revolution,kalpa,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.JUPITER_NODE,SS.1.43,JUPITER_NODE,node revolutions (retrograde),kṛtādricandrāḥ,"4,7,1",174.0,revolution,kalpa,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.MARS,SS.1.30,MARS,revolutions,dasratryaṣṭarasāṅkākṣilocanāni,"2,3,8,6,9,2,2",2296832.0,revolution,mahāyuga,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.MARS_APSIS,SS.1.41,MARS_APSIS,mandocca revolutions (direct),vedakhayamāḥ,"4,0,2",204.0,revolution,kalpa,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
@@ -101,17 +101,17 @@ rev.MOON,SS.1.30,MOON,revolutions,rasāgnitritrīṣu saptabhūdharamārgaṇā�
 rev.MOON_APOGEE,SS.1.33,MOON_APOGEE,revolutions (direct),agniśūnyāśvivasusarpārṇavāḥ,"3,0,2,8,8,4",488203.0,revolution,mahāyuga,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.MOON_NODE,SS.1.33,MOON_NODE,"revolutions (retrograde, vāma)",vasvagniyamāśviśikhidasrakāḥ,"8,3,2,2,3,2",232238.0,revolution,mahāyuga,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.SATURN,SS.1.32,SATURN,revolutions,bhujaṅgaṣaṭpañcarasavedaniśākarāḥ,"8,6,5,6,4,1",146568.0,revolution,mahāyuga,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-rev.SATURN_APSIS,SS.1.42,SATURN_APSIS,mandocca revolutions (direct),go'gnayaḥ,"9,3",39.0,revolution,kalpa,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+rev.SATURN_APSIS,SS.1.42,SATURN_APSIS,mandocca revolutions (direct),go'gnayaḥ,"9,3",39.0,revolution,kalpa,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.SATURN_NODE,SS.1.44,SATURN_NODE,node revolutions (retrograde),yamarasartavaḥ,"2,6,6",662.0,revolution,kalpa,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.SUN,SS.1.29,SUN,revolutions,khacatuṣkaradārṇavāḥ,"0,32,4",4320000.0,revolution,mahāyuga,decoded,"Same count for the Sun, Mercury and Venus (their mean longitudes equal the Sun’s).",DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.SUN_APSIS,SS.1.41,SUN_APSIS,mandocca revolutions (direct),saptāṣṭavahnayaḥ,"7,8,3",387.0,revolution,kalpa,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-rev.VENUS_APSIS,SS.1.42,VENUS_APSIS,mandocca revolutions (direct),arthaguṇeṣavaḥ,"5,3,5",535.0,revolution,kalpa,decoded,535; an online translation is reported to give 635 (project doc verification-ss-source-recovery-report-v0.1 §D).,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+rev.VENUS_APSIS,SS.1.42,VENUS_APSIS,mandocca revolutions (direct),arthaguṇeṣavaḥ,"5,3,5",535.0,revolution,kalpa,decoded,535; an online translation is reported to give 635 (project doc verification-ss-source-recovery-report-v0.1 §D).,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.VENUS_NODE,SS.1.43,VENUS_NODE,node revolutions (retrograde),trikhāṅkāḥ,"3,0,9",903.0,revolution,kalpa,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.VENUS_mean,SS.1.29,VENUS,revolutions (mean = Sun),sūryajñaśukrāṇāṃ khacatuṣkaradārṇavāḥ,"0,32,4",4320000.0,revolution,mahāyuga,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rev.VENUS_sighra,SS.1.32,VENUS,śīghrocca revolutions,ṣaṭsaptatriyamāśvikhabhūdharāḥ,"6,7,3,2,2,0,7",7022376.0,revolution,mahāyuga,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-rising.ARIES,SS.3.44,,right ascension of Meṣa (Laṅkā rising time),khāgāṣṭayaḥ,"0,7,16",1670.0,prāṇa,,decoded+arith,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-rising.GEMINI,SS.3.44,,right ascension of Mithuna (Laṅkā rising time),śaratryaṅkahimāṃśavaḥ,"5,3,9,1",1935.0,prāṇa,,decoded+arith,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-rising.TAURUS,SS.3.44,,right ascension of Vṛṣabha (Laṅkā rising time),arthago'gaikāḥ,"5,9,7,1",1795.0,prāṇa,,decoded+arith,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+rising.ARIES,SS.3.44,,right ascension of Meṣa (Laṅkā rising time),khāgāṣṭayaḥ,"0,7,16",1670.0,prāṇa,,decoded+arith,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+rising.GEMINI,SS.3.44,,right ascension of Mithuna (Laṅkā rising time),śaratryaṅkahimāṃśavaḥ,"5,3,9,1",1935.0,prāṇa,,decoded+arith,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+rising.TAURUS,SS.3.44,,right ascension of Vṛṣabha (Laṅkā rising time),arthago'gaikāḥ,"5,9,7,1",1795.0,prāṇa,,decoded+arith,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rohini.cart_lat,SS.8.13,STARS,southern latitude above which a planet breaks the cart,yāmyo ’ṃśakadvayāt … abhyadhikaḥ,,-2.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 rohini.cart_lon,SS.8.13,STARS,longitude of Rohiṇī’s cart test,vṛṣe saptadaśe bhāge,,47.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 sadasiti.GEMINI,SS.14.5,SUN,ṣaḍaśītimukha point in Mithuna,mithunāṣṭādaśe bhāge,,78.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
@@ -139,12 +139,12 @@ star.BRAHMAHRDAYA.lat,SS.8.12,STARS,Brahmahṛdaya polar latitude (north),triṃ
 star.BRAHMAHRDAYA.lon,SS.8.11,STARS,Brahmahṛdaya (Capella) polar longitude,vṛṣe dvāviṃśabhāgagau,,52.0,degree,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 star.MRGAVYADHA.lat,SS.8.11,STARS,Mṛgavyādha polar latitude (south),khārṇavaiḥ,"0,4",-40.0,degree,,decoded,,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 star.MRGAVYADHA.lon,SS.8.10,STARS,Mṛgavyādha (Sirius) polar longitude,viṃśe ca mithunasyāṃśe,,80.0,degree,,decoded,,RAW_MATCH_NORMALIZED_TRANSLITERATION_VARIANTS,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-star.PRAJAPATI.lat,SS.8.20,STARS,Prajāpati polar latitude (north),saumye ’ṣṭatriṃśadaṃśakaiḥ,,38.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-star.PRAJAPATI.lon,SS.8.20,STARS,Prajāpati polar longitude (5° east of Brahmahṛdaya),brahmahṛdayād aṃśakaiḥ pañcabhiḥ … vṛṣānte,,57.0,degree,,decoded,52° + 5° = 57°; the same verse also says “at the end of Vṛṣabha” (60°). The two statements differ by 3°.,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+star.PRAJAPATI.lat,SS.8.20,STARS,Prajāpati polar latitude (north),saumye ’ṣṭatriṃśadaṃśakaiḥ,,38.0,degree,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+star.PRAJAPATI.lon,SS.8.20,STARS,Prajāpati polar longitude (5° east of Brahmahṛdaya),brahmahṛdayād aṃśakaiḥ pañcabhiḥ … vṛṣānte,,57.0,degree,,decoded,52° + 5° = 57°; the same verse also says “at the end of Vṛṣabha” (60°). The two statements differ by 3°.,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 star_sphere.factor,SS.12.80,STARS,star-sphere orbit = Sun’s orbit × 60,ṣaṣṭitāḍitam,,60.0,factor,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.brahma_life,SS.1.21,,Brahmā life in his years,paramāyuḥ śataṃ,,100.0,Brahmā year,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-time.caturyuga_divine,SS.1.15,,divine years per caturyuga,tad dvādaśa-sahasrāṇi caturyugam,,12000.0,divine year,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-time.caturyuga_years,SS.1.15,,solar years per caturyuga (mahāyuga),dvi-tri-sāgarair ayutāhataiḥ,"2,3,4",4320000.0,solar year,,decoded+arith,"432 × 10,000; equals 12,000 × 360 (1.14–15).",DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+time.caturyuga_divine,SS.1.15,,divine years per caturyuga,tad dvādaśa-sahasrāṇi caturyugam,,12000.0,divine year,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+time.caturyuga_years,SS.1.15,,solar years per caturyuga (mahāyuga),dvi-tri-sāgarair ayutāhataiḥ,"2,3,4",4320000.0,solar year,,decoded+arith,"432 × 10,000; equals 12,000 × 360 (1.14–15).",RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.creation_divine_years,SS.1.24,,divine years spent in creation,kṛtādrivedā divyābdāḥ śataghnāḥ,"4,7,4",47400.0,divine year,,decoded,"474 × 100 = 47,400 divine years = 17,064,000 solar years.",DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.day_nadis,SS.1.12,,nāḍīs per sidereal day,nāḍīṣaṣṭyā tu nākṣatram ahorātram,,60.0,nāḍī,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.divine_year_years,SS.1.14,,human years per divine year,tat ṣaṣṭiḥ ṣaḍguṇā divyaṃ varṣam,,360.0,year,,decoded,60 × 6 = 360; a human year is one divine day (1.13).,RAW_MATCH_NORMALIZED_TRANSLITERATION_VARIANTS,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
@@ -154,14 +154,14 @@ time.manus_elapsed,SS.1.22,,Manus elapsed in this kalpa,manavaḥ ṣaḍ vyatī
 time.manus_per_kalpa,SS.1.19,,Manus per kalpa,manavaḥ kalpe jñeyāś caturdaśa,,14.0,manvantara,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.manvantara_yugas,SS.1.18,,caturyugas per manvantara,yugānāṃ saptatiḥ saikā,,71.0,caturyuga,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.month_days,SS.1.12,,days per month (sāvana: 30 sunrises),tat-triṃśatā bhaven māsaḥ,,30.0,day,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-time.nadi_vinadis,SS.1.11,,vināḍīs per nāḍī (ghaṭikā),tat-ṣaṣṭyā nāḍikā,,60.0,vināḍī,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+time.nadi_vinadis,SS.1.11,,vināḍīs per nāḍī (ghaṭikā),tat-ṣaṣṭyā nāḍikā,,60.0,vināḍī,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.sandhis_per_kalpa,SS.1.19,,sandhis per kalpa,sandhiḥ pañcadaśaḥ,,15.0,sandhi,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-time.vinadi_pranas,SS.1.11,,prāṇas per vināḍī (pala),ṣaḍbhiḥ prāṇair vināḍī,,6.0,prāṇa,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+time.vinadi_pranas,SS.1.11,,prāṇas per vināḍī (pala),ṣaḍbhiḥ prāṇair vināḍī,,6.0,prāṇa,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.year_months,SS.1.13,,months per year,māsair dvādaśabhir varṣam,,12.0,month,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.years_to_end_krta,SS.1.47,,solar years from creation to the end of the current Kṛta,khacatuṣkayamādryagniśararandhraniśākarāḥ,"0,2,7,3,5,9,1",1953720000.0,solar year,,decoded+arith,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 time.yugas_elapsed_7th_manu,SS.1.22,,caturyugas elapsed of the 7th Manu,yugānāṃ trighano gataḥ,,27.0,caturyuga,,decoded,trighana = 3³ = 27.,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 tithi.degrees,SS.14.12,,elongation per tithi,aṃśais tu … dvādaśabhis tithiḥ,,12.0,degree,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
-tithi.extent,SS.2.64,,extent of one tithi (elongation),khāśviśailāḥ titheḥ,"0,2,7",720.0,arcminute,,decoded,,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
+tithi.extent,SS.2.64,,extent of one tithi (elongation),khāśviśailāḥ titheḥ,"0,2,7",720.0,arcminute,,decoded,,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 trep.factor,SS.3.10,EQUINOX,bhuja of the libration × 3/10 = ayanāṃśa (degrees),taddostrighnā daśāptāṃśāḥ,,0.30000000000000004,factor,,decoded,Maximum bhuja 90° → maximum ayanāṃśa 27°.,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 trep.revs,SS.3.9,EQUINOX,librations of the asterism circle per mahāyuga,triṃśatkṛtyo yuge,,600.0,cycle,,decoded,"""thirty twenties"" = 600 per mahāyuga → period 7,200 years.",RAW_MATCH_NORMALIZED_ORTHOGRAPHY,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED
 trig.R,SS.2.22,,radius (trijyā) = last (24th) sine of the table,vasvagnikṛtavahnayaḥ,"8,3,4,3",3438.0,arcminute,,decoded+arith,3438′ ≈ 21600/(2π) = 3437.75′.,DIFFERENCE_REVIEW_REQUIRED,DECLARED_ARCHIVE_VALUE_REVIEW,NOT_CERTIFIED

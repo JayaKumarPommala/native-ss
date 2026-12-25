@@ -14,3 +14,7 @@ Compare the raw recovered IAST and the edition-identified GRETIL witness (Hall 1
 | II.34, III.34 | Independent witness half-label anomaly | Missing b / duplicate b respectively; keep all recovered raw readings, flag numbering conflict. |
 
 The full ledger includes every verse, including these examples. Agreement or an arithmetic identity is not sufficient for critical textual authentication. Read the [edition-identified witness](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm) in context. The public-domain [Burgess English translation (1860)](https://archive.org/search?query=title%3A%28Surya+Siddhanta%29+AND+creator%3A%28Burgess%29) is an interpretive cross-check, not a replacement for Sanskrit.
+
+## Accuracy-02 update
+
+The partly digitized Raṅganātha commentary on II.16 now supplies a reproducible rounding convention. The exact recurrence using seven cited exceptions produces 3177 and 3409, not the two V4 readings. The table discrepancy is therefore not evidence of a simple typo. Both source profiles stay isolated. See [Accuracy-02 report](ACCURACY02_REPORT.md), [exact trace](SINE_RECURRENCE_02.json), and [decision register](SOURCE_RULE_DECISION_LEDGER.csv). Commentary text was consulted through its attributed 1871 digitization; no image-level check of the Hall facsimile was possible.

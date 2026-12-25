@@ -16,7 +16,7 @@ brāhyaṃ divyaṃ tathā pitryaṃ prājāpatyaṃ gurostathā | saurañca sā
 
 caturbhir vyavahāro'tra sauracāndrārkṣasāvanaiḥ | bārhaspatyena ṣaṣṭyabdaṃ jñeyaṃ nānyais tu nityaśaḥ ||2||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.measures
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.measures
 
 ## SS.14.3
 
@@ -88,7 +88,7 @@ dvirāśināthā ṛtavastato'pi śiśirādayaḥ | meṣādayo dvādaśaite mā
 
 arkamānakalāḥ ṣaṣṭyā guṇitā bhuktibhājitāḥ | tadardhanāḍyaḥ saṃkrānterarvāk puṇyaṃ tathā pare
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.punyakala
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** F.punyakala
 
 ## SS.14.12
 

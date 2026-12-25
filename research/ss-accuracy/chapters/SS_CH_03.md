@@ -8,7 +8,7 @@
 
 śilātale'mbusaṃśuddhe vajralepē'pi vā same | tatra śaṅkvaṅgulairiṣṭaiḥ samaṃ maṇḍalamālikhet
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.directions
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.directions
 
 ## SS.3.2
 
@@ -350,7 +350,7 @@ iṣṭāgrāghnī tu lambajyā svakarnāṅgulabhājitā | krāntijyā sā trij
 
 Taccāpaṃ bhādikaṃ kṣetraṃ padai-s-tatra bhavo raviḥ | Iṣṭe'hni madhye prāk paścād dhṛte bāhutrayāntare ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.decl_from_agra;F.shadow_path
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.decl_from_agra;F.shadow_path
 
 ## SS.3.42
 
@@ -374,7 +374,7 @@ kramād ekadvitribhajyās taccāpāni pṛthak pṛthak | svādho'dhaḥ pariśo
 
 khāgāṣṭayo'rthago'gaikāḥ śaratryaṅkahimāṃśavaḥ | svadeśacarakhaṇḍonā bhavantīṣṭodayāsavaḥ ||44||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.rising_times
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.rising_times
 
 ## SS.3.45
 

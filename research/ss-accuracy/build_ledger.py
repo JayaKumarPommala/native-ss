@@ -8,7 +8,7 @@ from pathlib import Path
 from collections import defaultdict,Counter
 from difflib import SequenceMatcher
 import csv,hashlib,json,re,sqlite3,sys,unicodedata
-from bindings import EXACT,ACTIVE,CANDIDATES,NEW_TESTED
+from bindings import EXACT,ACTIVE,CANDIDATES,NEW_TESTED,SOURCE_V2_EXACT,SOURCE_V2_PARTIAL
 
 ROOT=Path(__file__).resolve().parent
 db_path,gretil_path,reports=map(Path,sys.argv[1:4])
@@ -32,6 +32,20 @@ def norm(s,external=False):
         s=s.replace('H','ḥ').replace('M','ṃ').replace('+','')
     s=s.lower()
     return ''.join(q for q in s if q.isalpha() or unicodedata.category(q).startswith('M'))
+# The GRETIL transliteration repeatedly prints e/o +a where the archive
+# writes an apostrophe and omits the explicitly marked elided initial a.
+# Restrict this to the e/o avagraha context; no free vowel deletions.
+def norm_avagraha(s,external=False):
+    if external:s=re.sub(r'([eo])\s*\+a',r'\1',s)
+    return norm(s,external).translate(str.maketrans('ṁēō','ṃeo'))
+
+def norm_nasal(s):
+    # Only anusvāra and its corresponding place-of-articulation stop nasal.
+    # Do not normalize vowels, sibilants, dental/retroflex stops or arbitrary m.
+    for chars,n in [('kg','ṅ'),('cj','ñ'),('ṭḍ','ṇ'),('td','n'),('pb','m')]:
+        s=re.sub('ṃ(?=['+chars+'])',n,s)
+    return s
+
 lines=[]
 for line in gretil_path.read_text(encoding='utf-8').splitlines():
     if re.match(r'^L\d+:',line):
@@ -96,27 +110,41 @@ for v in verses:
     elif normalized.translate(str.maketrans('ṁēō','ṃeo'))==ext.translate(str.maketrans('ṁēō','ṃeo')):
         status='CORRECTED_READING_MATCH_NORMALIZED_TRANSLITERATION_VARIANTS'
     else:status='DIFFERENCE_REVIEW_REQUIRED'
+    prior_status=status
+    ra=norm_avagraha(v['text_raw']); ca=norm_avagraha(v['text_norm'] or v['text_raw']); wa=norm_avagraha(' '.join(x[1] for x in g),True)
+    if status=='DIFFERENCE_REVIEW_REQUIRED':
+        if ra==wa:status='RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION'
+        elif ca==wa:status='CORRECTED_MATCH_NORMALIZED_AVAGRAHA_NOTATION'
+        elif norm_nasal(ra)==norm_nasal(wa):status='RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL'
+        elif norm_nasal(ca)==norm_nasal(wa):status='CORRECTED_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL'
+    nd=SequenceMatcher(None,norm_nasal(ca),norm_nasal(wa),autojunk=False)
+    edits=[(op,j-i,l-k) for op,i,j,k,l in nd.get_opcodes() if op!='equal']
     row={'verse_id':vid,'chapter':v['ch'],'verse':v['v'],'kind':v['kind'],'topic':v['topic'],
          'sanskrit_iast_raw':v['text_raw'],'sanskrit_iast_corpus_correction':v['text_norm'] or '',
          'devanagari_display_from_raw_iast':devanagari(v['text_raw']),'corpus_reading_note':v['reading_note'] or '',
          'archived_source_id':v['source_id'],'formula_ids':';'.join(link_by[vid]),
          'corpus_issue_ids':';'.join(str(x['id']) for x in issues_by[vid]),
          'independent_witness_location':'GRETIL 2020-07-31 lines '+','.join(str(x[2]) for x in g) if g else '',
-         'witness_half_labels':','.join(labels),'collation_status':status,
+         'witness_half_labels':','.join(labels),'collation_status':status,'collation_status_v1':prior_status,
+         'refined_normalized_similarity':f'{nd.ratio():.6f}' if g else '',
+         'remaining_edit_blocks':len(edits) if g else '',
+         'remaining_edit_shape':';'.join(f'{op}:{a}>{b}' for op,a,b in edits) if g else '',
          'normalized_character_similarity':f'{SequenceMatcher(None,normalized,ext,autojunk=False).ratio():.6f}' if g else '',
          'witness_normalized_sha256':digest(ext) if g else '',
          'critical_authentication':'OPEN — edition/commentary adjudication, even where normalized text agrees',
          'verse_formula_scope':'FORMULA_LINKED' if link_by[vid] else 'CONTEXT_OR_DESCRIPTIVE_REVIEW_REQUIRED'}
     vm.append(row);by_v[vid]=row
 csvout('MASTER_VERSE_LEDGER.csv',vm)
+csvout('TEXT_REVIEW_QUEUE.csv',[{k:v[k] for k in ('verse_id','chapter','verse','formula_ids','independent_witness_location','collation_status_v1','collation_status','refined_normalized_similarity','remaining_edit_blocks','remaining_edit_shape','critical_authentication')} for v in vm if 'MATCH_NORMALIZED' not in v['collation_status']])
 fm=[]
 for f in formulas:
     short=f['id'].removeprefix('F.'); vids=sorted(links[f['id']],key=lambda s:tuple(map(int,s.split('.')[1:])))
     assert set(vids)==set(f['verse_ids'].split(','))
     coll=Counter(by_v[v]['collation_status'] for v in vids)
-    scope=('EXACT_DECLARED_ARITHMETIC' if short in EXACT else 'PARTIAL_EXECUTABLE_BINDING' if short in ACTIVE else
+    scope=('EXACT_DECLARED_ARITHMETIC' if short in EXACT or short in SOURCE_V2_EXACT else 'PARTIAL_EXECUTABLE_BINDING' if short in ACTIVE or short in SOURCE_V2_PARTIAL else
            'RECOVERED_CANDIDATE_NOT_PROMOTED' if short in CANDIDATES else 'OPEN_NO_VERIFIED_BINDING')
-    binding='EXACT:'+EXACT[short] if short in EXACT else ACTIVE.get(short,'')
+    binding=('SOURCE_V2:'+SOURCE_V2_EXACT[short] if short in SOURCE_V2_EXACT else 'SOURCE_V2:'+SOURCE_V2_PARTIAL[short] if short in SOURCE_V2_PARTIAL else 'EXACT:'+EXACT[short] if short in EXACT else ACTIVE.get(short,''))
+    if short=='sine_recursion':binding+='; SOURCE_V2:sine_recursion_commentary'
     fm.append({'formula_id':f['id'],'name':f['name'],'verse_ids':';'.join(vids),'chapters':';'.join(map(str,sorted({int(v.split('.')[1]) for v in vids}))),
                'source_statement_archived':f['statement'],'source_expression_archived':f['expression'],'inputs':f['inputs'],'outputs':f['outputs'],
                'archived_notes':f['notes'] or '','historical_ledger_status':old[f['id']]['status'],
@@ -186,9 +214,12 @@ manifest={'database_sha256':hashlib.sha256(db_path.read_bytes()).hexdigest(),
              'normalized_numbered_text_sha256':digest(raw_lines),'numbered_verse_ids':len(groups),'half_markers':len(markers)},
           'chapters':len(chapters),'verses':len(vm),'formula_groups':len(fm),'atomic_rules':len(atoms),'parameters':len(params),'archived_issues':len(issues),
           'collation':dict(Counter(v['collation_status'] for v in vm)),
+          'collation_v1':dict(Counter(v['collation_status_v1'] for v in vm)),
+          'source_v2_operations':len(SOURCE_V2_EXACT)+len(SOURCE_V2_PARTIAL)+1,
+          'source_v2_previously_unbound_groups':len(SOURCE_V2_EXACT)+len(SOURCE_V2_PARTIAL),
           'formula_scope':dict(Counter(f['present_scope'] for f in fm)),
           'verses_without_formula_link':sum(not v['formula_ids'] for v in vm),'fully_certified_chapters':0,
-          'normalization_policy':'NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. No other spelling substitutions.',
+          'normalization_policy':'NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. Revision 2 separately reconciles GRETIL e/o +a (explicit elision) with omitted archive avagraha, and anusvāra versus the homorganic nasal immediately before a stop. Prior classification retained. No other spelling substitutions.',
           'note':'500 verse-level comparisons not critical textual authentication; all 125 formula groups remain open for source and applicable accuracy certification.'}
 (ROOT/'LEDGER_SUMMARY.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
 print(json.dumps(manifest,indent=2,ensure_ascii=False))

@@ -17,4 +17,5 @@ python tests/telemetry_smoke.py
 python tests/witness_output_smoke.py
 PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_recovered_*.py'
 PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_accuracy.py'
+PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_source_rules.py'
 python tests/recovered_profile_regression.py

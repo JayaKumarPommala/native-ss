@@ -1,4 +1,6 @@
-# SS-ACCURACY-01 — Master source, formula and accuracy ledger
+# Master source, formula and accuracy ledger
+
+**Current iteration: [SS-ACCURACY-02](ACCURACY02_REPORT.md).** 50 exact declared groups, 75 partial groups, 0 groups without executable binding; 189 normalized text agreements and 311 unresolved readings. No full certification. Below is the archived Accuracy-01 narrative; linked live machine ledgers reflect Accuracy-02.
 
 **Precision and source fidelity phase (25 December 2026).** Additive to OPT-04. Frozen `baseline/` and `data/`, default V4 computation, constants and previous benchmarks are not modified. No observational fit or performance tuning is performed in this phase.
 

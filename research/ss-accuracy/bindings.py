@@ -119,3 +119,19 @@ NEW_TESTED = set(EXACT) | {
  'earth_circumference','shadow_from_altitude','separation','altitude','panchanga',
  'latitude_from_shadow','kalamsa','star_visibility',
 }
+
+# Accuracy-02: all previously unbound/candidate groups have at least a
+# source-scoped executable component, not necessarily full verse closure.
+# Exact scope includes discrete classification, not modern model accuracy.
+SOURCE_V2_EXACT = {k:k for k in (
+    'bhujantara','amplitude','shadow_base','prime_vertical','corner_altitude',
+    'decl_from_agra','hour_angle_from_shadow','shadow_path','observed_ayanamsa',
+    'time_from_lagna','planet_diameters','ksetramsa','third_vyatipata','gandanta',
+    'pole','tropics','noon_shadow_dir','lords','star_orbit','sadasiti',
+    'pitr_paksa','punyakala','month_names')}
+SOURCE_V2_PARTIAL = {k:k for k in (
+    'sun_from_shadow','meeting_kind','gnomon_demo','yuddha','heliacal_rule',
+    'crescent','cities','overhead_sun','ayana_season','jupiter_year')}
+SOURCE_V2_PARTIAL.update({'mean_from_true':'mean_from_true_icre','clocks':'water_clock'})
+assert len(SOURCE_V2_EXACT)==23 and len(SOURCE_V2_PARTIAL)==12
+NEW_TESTED |= set(SOURCE_V2_EXACT)|set(SOURCE_V2_PARTIAL)

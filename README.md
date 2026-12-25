@@ -4,7 +4,7 @@ An isolated copy of the existing V4 engine and its latest shared birth-trajector
 
 ## Current phase: precision and accuracy
 
-[SS-ACCURACY-01: Master ledger of all 14 chapters](research/ss-accuracy/README.md) includes all 500 Sanskrit verses in IAST and generated Devanagari, all 125 recovered formula groups, rule bindings, source reading differences, and numerical validation evidence. No chapter is certified complete; the baseline and previous benchmark evidence remain unchanged. Run `bash run_accuracy_checks.sh` for correctness without performance benchmarking.
+[SS-ACCURACY-02: Master ledger of all 14 chapters](research/ss-accuracy/ACCURACY02_REPORT.md) includes all 500 Sanskrit verses in IAST and generated Devanagari, all 125 recovered formula groups, rule bindings, source reading differences, and numerical validation evidence. No chapter is certified complete; the baseline and previous benchmark evidence remain unchanged. Run `bash run_accuracy_checks.sh` for correctness without performance benchmarking.
 
 ## Layout
 

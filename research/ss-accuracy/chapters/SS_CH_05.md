@@ -74,7 +74,7 @@ madhyalagnārkaviśleṣajyā chedena vibhājitā | ravīndvorlambanaṃ jñeya�
 
 madhyalagnādhike bhānau tithyantāt praviśodhayet | dhanamūne'sakṛt karma yāvat sarvaṁ sthirībhavet ||6||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.lambana;F.parallax_full;F.solar_eclipse
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.lambana;F.parallax_full;F.solar_eclipse
 
 **Source issues:** 14
 
@@ -124,7 +124,7 @@ Sthityarthonādhikāt prāgvat tithyantāllambanaṃ punaḥ | grāsamokṣodbha
 
 prākkapāle'dhikaṃ madhyād bhavet prāgrahaṇaṃ yadi | maukṣikaṃ lambanaṃ hīnaṃ paścārdhe tu viparyayaḥ || 15
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.solar_eclipse
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.solar_eclipse
 
 ## SS.5.16
 

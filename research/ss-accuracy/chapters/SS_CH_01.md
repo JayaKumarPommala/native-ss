@@ -58,7 +58,7 @@ na me tejaḥ sahaḥ kaścidākhyātuṃ nāsti me kṣaṇaḥ | madaṃśaḥ
 
 ityuktvāntardadhe devaḥ samādiśyāṃśamātmanaḥ | sa pumān mayamāhedam praṇataṃ prāñjalisthitam
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** none registered
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** none registered
 
 ## SS.1.8
 
@@ -84,7 +84,7 @@ ityuktvāntardadhe devaḥ samādiśyāṃśamātmanaḥ | sa pumān mayamāheda
 
 lokānāmantakṛt kālaḥ kālo’nyaḥ kalanātmakaḥ | sa dvidhā sthūlasūkṣmatvānmūrtaścāmūrta ucyate
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.time_chain
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.time_chain
 
 ## SS.1.11
 
@@ -92,7 +92,7 @@ lokānāmantakṛt kālaḥ kālo’nyaḥ kalanātmakaḥ | sa dvidhā sthūlas
 
 prāṇādiḥ kathito mūrtas-truṭyādyo-'mūrtasaṃjñakaḥ | ṣaḍbhiḥ prāṇair-vināḍī syāt tat-ṣaṣṭyā nāḍikā smṛtā || 11 ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.time_chain
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.time_chain
 
 ## SS.1.12
 
@@ -128,7 +128,7 @@ surāsurāṇām anyonyam ahorātraṁ viparyayāt | tat ṣaṣṭiḥ ṣaḍg
 
 tad dvādaśa-sahasrāṇi caturyugam udāhṛtam | sūryābda-saṅkhyayā dvitri-sāgarair ayutāhataiḥ || 15
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.yugas
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** F.yugas
 
 **Reading note:** Words read units-first: dvi 2, tri 3, sāgara 4 → 432.
 
@@ -194,7 +194,7 @@ kalpād asmāc ca manavaḥ ṣaḍ vyatītāḥ sasandhayaḥ | vaivasvatasya c
 
 aṣṭāviṁśādyugād asmād yātam etat kṛtaṁ yugam | ataḥ kālaṁ prasaṅkhyāya saṅkhyām ekatra piṇḍayet || 23 ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.elapsed
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** F.elapsed
 
 ## SS.1.24
 
@@ -210,7 +210,7 @@ graharttadevadaiṣṭyādi sṛjato'sya carācaram | kṛtādrivedā divyābdā
 
 paścād vrajanto'tijavān nakṣatraiḥ satataṃ grahāḥ | jīyamānāstu lambante tulyameva svamārgagāḥ || 25
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.angular_motion
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.angular_motion
 
 ## SS.1.26
 
@@ -350,7 +350,7 @@ vasudvayāṣṭādrirūpāṅkasaptādritithayo yuge | cāndrāḥ khāṣṭak
 
 khacatuṣkasamudrāṣṭa kupaṃca ravimāsakāḥ | bhavanti bhodayā bhānubhagaṇairūnitāḥ kvahāḥ || 39 ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.day_counts
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** F.day_counts
 
 **Reading note:** Raw "kupaṃca" read as kupañca.
 
@@ -378,7 +378,7 @@ prāggateḥ sūryamandasya kalpe saptāṣṭavahnayaḥ | kaujasya vedakhayam�
 
 Khakharandhrāṇi jaivasya śaukrasyārthaguṇeṣavaḥ | Go'gnayaḥ śanimandasya pātānām atha vāmataḥ ||42||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.revolutions
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.revolutions
 
 ## SS.1.43
 
@@ -428,7 +428,7 @@ sūryābdasaṅkhyayā jñeyāḥ kṛtasyānte gatā amī | khacatuṣkayamādr
 
 ata ūrdhvam amī yuktā gatakālābda-saṅkhyayā | māsīkṛtā yutā māsair madhuśuklādibhir gataiḥ ||48||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.ahargana
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** F.ahargana
 
 ## SS.1.49
 

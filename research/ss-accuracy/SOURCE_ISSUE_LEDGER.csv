@@ -12,12 +12,12 @@
 11,SS.3.39,numbering,Retrieved text prints 36 at the end of verse 39.,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,OPEN — retain raw reading and proposed correction separately
 12,SS.4.9,numbering,Retrieved text prints 6 at the end of verse 9.,RAW_MATCH_NORMALIZED_ORTHOGRAPHY,OPEN — retain raw reading and proposed correction separately
 13,SS.4.26,interpretation,The digit-scale rule in 4.26 is compressed; exact reading uncertain in the retrieved text.,DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
-14,SS.5.9,numbering,Retrieved text prints 6 at the end of verse 9.,DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
+14,SS.5.9,numbering,Retrieved text prints 6 at the end of verse 9.,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,OPEN — retain raw reading and proposed correction separately
 15,SS.6.9,numbering,Retrieved text prints 6 at the end of verse 9.,DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
 16,SS.7.19,numbering,Retrieved text prints 16 at the end of verse 19.,DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
 17,SS.8.6,text_corruption,"Latitude word for Bharaṇī printed ""gāsa""; read māsa (12).",CORRECTED_READING_MATCH_NORMALIZED_ORTHOGRAPHY,OPEN — retain raw reading and proposed correction separately
-18,SS.8.20,internal_inconsistency,"Prajāpati: 5° east of Brahmahṛdaya (52°) gives 57°, but the verse also places it at the end of Vṛṣabha (60°).",DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
-19,SS.9.9,numbering,Retrieved text prints 6 at the end of verse 9.,DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
+18,SS.8.20,internal_inconsistency,"Prajāpati: 5° east of Brahmahṛdaya (52°) gives 57°, but the verse also places it at the end of Vṛṣabha (60°).",RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,OPEN — retain raw reading and proposed correction separately
+19,SS.9.9,numbering,Retrieved text prints 6 at the end of verse 9.,RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION,OPEN — retain raw reading and proposed correction separately
 20,SS.11.9,numbering,Retrieved text prints 6 at the end of verse 9.,DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
 21,SS.12.29,numbering,Retrieved text prints 26 at the end of verse 29.,DIFFERENCE_REVIEW_REQUIRED,OPEN — retain raw reading and proposed correction separately
 22,SS.12.46,interpretation,"Whether ""atyāsannatayā"" means closeness to the zenith or physical distance is not stated.",RAW_MATCH_NORMALIZED_ORTHOGRAPHY,OPEN — retain raw reading and proposed correction separately

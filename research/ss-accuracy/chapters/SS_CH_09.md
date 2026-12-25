@@ -48,7 +48,7 @@ tato lagnāntaraprāṇāḥ kālāṃśāḥ ṣaṣṭibhājitāḥ | pratīcy
 
 ekādaśāmarejyasya tithisaṃkhyā'rkajasya ca | astāṃśā bhūmiputrasya daśa saptā'dhikāstataḥ ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.heliacal_kalamsa
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL · **Formula groups:** F.heliacal_kalamsa
 
 ## SS.9.7
 
@@ -72,7 +72,7 @@ evaṃ budho dvādaśabhiścaturdaśabhiraṃśakaiḥ | vakrī śīghragatiśc�
 
 ebhyo'dhikaiḥ kālabhāgair dṛśyā nyūnairadarśanāḥ | bhavanti loke khacarā bhānubhāgrastamūrtayaḥ 6
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.heliacal_kalamsa
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.heliacal_kalamsa
 
 **Source issues:** 19
 

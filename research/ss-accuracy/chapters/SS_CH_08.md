@@ -16,7 +16,7 @@ procyante liptikā bhānāṃ svabhogo'tha daśāhataḥ | bhavantyatītadhiṣ�
 
 aṣṭārṇavāḥ śūnyakṛtāḥ pañcaṣaṣṭirnageṣavaḥ | aṣṭārthā abdhayo'ṣṭāgā aṅgāgā manavastathā 2
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.star_catalogue
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.star_catalogue
 
 **Reading note:** Words units-first: aṣṭa-arṇava 48, śūnya-kṛta 40, pañcaṣaṣṭi 65, naga-iṣu 57, aṣṭa-artha 58, abdhi 4, aṣṭa-aga 78, aṅga-aga 76, manu 14.
 
@@ -36,7 +36,7 @@ kṛteṣavo yugarasāḥ śūnyabāṇā viyadrasāḥ | khavedāḥ sāgaranag
 
 manavo'tha rasā vedā vaiśvamāpyārdhabhogagam | āpyasyaivābhijit prānte vaiśvānte śravaṇasthitiḥ
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.star_catalogue
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.star_catalogue
 
 **Reading note:** Raw "vaiśvamāpyārdhabhogagam" = vaiśvam āpyārdhabhogagam.
 
@@ -70,7 +70,7 @@ randhrādrayah kramādeṣāṁ vikṣepāḥ svādapakramāt | diṅgāsaviṣa
 
 Saumye rasāḥ khaṃ yāmye'gāḥ saumye khārkāstrayodaśa | Dakṣiṇe rudrayamalāḥ saptatriṁśadathottare || 7 ||
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.star_catalogue
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.star_catalogue
 
 ## SS.8.8
 
@@ -174,7 +174,7 @@ Rohiṇyādityamūlānāṃ prācī sārpasya caiva hi | Yathā pratyavaśeṣā
 
 Pūrvasyāṁ brahmahṛdayādaṁśakaiḥ pañcabhiḥ sthitaḥ | Prajāpatirvṛṣānte'sau saumye'ṣṭatriṁśadaṁśakaiḥ
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.star_catalogue
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.star_catalogue
 
 **Source issues:** 18
 

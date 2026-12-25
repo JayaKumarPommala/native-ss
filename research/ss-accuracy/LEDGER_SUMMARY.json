@@ -16,19 +16,28 @@
   "archived_issues": 26,
   "collation": {
     "RAW_MATCH_NORMALIZED_ORTHOGRAPHY": 122,
+    "DIFFERENCE_REVIEW_REQUIRED": 309,
+    "RAW_MATCH_NORMALIZED_TRANSLITERATION_VARIANTS": 20,
+    "RAW_MATCH_NORMALIZED_AVAGRAHA_OR_HOMORGANIC_NASAL": 11,
+    "RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION": 33,
+    "CORRECTED_READING_MATCH_NORMALIZED_ORTHOGRAPHY": 3,
+    "WITNESS_NUMBERING_CONFLICT": 2
+  },
+  "collation_v1": {
+    "RAW_MATCH_NORMALIZED_ORTHOGRAPHY": 122,
     "DIFFERENCE_REVIEW_REQUIRED": 353,
     "RAW_MATCH_NORMALIZED_TRANSLITERATION_VARIANTS": 20,
     "CORRECTED_READING_MATCH_NORMALIZED_ORTHOGRAPHY": 3,
     "WITNESS_NUMBERING_CONFLICT": 2
   },
+  "source_v2_operations": 36,
+  "source_v2_previously_unbound_groups": 35,
   "formula_scope": {
-    "EXACT_DECLARED_ARITHMETIC": 27,
-    "PARTIAL_EXECUTABLE_BINDING": 63,
-    "OPEN_NO_VERIFIED_BINDING": 22,
-    "RECOVERED_CANDIDATE_NOT_PROMOTED": 13
+    "EXACT_DECLARED_ARITHMETIC": 50,
+    "PARTIAL_EXECUTABLE_BINDING": 75
   },
   "verses_without_formula_link": 67,
   "fully_certified_chapters": 0,
-  "normalization_policy": "NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. No other spelling substitutions.",
+  "normalization_policy": "NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. Revision 2 separately reconciles GRETIL e/o +a (explicit elision) with omitted archive avagraha, and anusvāra versus the homorganic nasal immediately before a stop. Prior classification retained. No other spelling substitutions.",
   "note": "500 verse-level comparisons not critical textual authentication; all 125 formula groups remain open for source and applicable accuracy certification."
 }

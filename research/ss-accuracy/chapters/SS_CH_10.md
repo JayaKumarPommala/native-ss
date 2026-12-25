@@ -34,7 +34,7 @@ tannāḍikāhate bhuktī ravīndroḥ ṣaṣṭibhājite | tatphalānvitayorbh
 
 evaṃ yāvat sthirībhūtā ravīndvorantarāsavaḥ | taiḥ prāṇairastametīnduḥ śukle'rkāstamayāt param || 4
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.moon_rise_set
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.moon_rise_set
 
 ## SS.10.5
 

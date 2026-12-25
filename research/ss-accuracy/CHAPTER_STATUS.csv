@@ -1,15 +1,15 @@
 ﻿chapter,name_sanskrit,name_english,verses,formula_groups_linked,normalized_text_matches,verse_review_required,formula_groups_exact_declared_arithmetic,formula_groups_partial_binding,formula_groups_open_or_candidate,chapter_certified
-1,Madhyamādhikāra,Mean motions of the planets,70,19,23,47,18,1,0,NO
-2,Spaṣṭādhikāra,True places of the planets,69,22,15,54,7,14,1,NO
-3,Tripraśnādhikāra,"Direction, place and time",51,22,16,35,0,11,11,NO
+1,Madhyamādhikāra,Mean motions of the planets,70,19,32,38,18,1,0,NO
+2,Spaṣṭādhikāra,True places of the planets,69,22,19,50,8,14,0,NO
+3,Tripraśnādhikāra,"Direction, place and time",51,22,19,32,9,13,0,NO
 4,Candragrahaṇādhikāra,Lunar eclipses,26,10,6,20,0,10,0,NO
-5,Sūryagrahaṇādhikāra,Solar eclipses (parallax),17,4,3,14,0,4,0,NO
-6,Parilekhādhikāra,Projection of eclipses,24,4,9,15,0,4,0,NO
-7,Grahayutyadhikāra,Planetary conjunctions,24,8,6,18,0,4,4,NO
-8,Nakṣatragrahayutyadhikāra,Conjunctions of planets with asterisms,21,4,9,12,0,4,0,NO
-9,Udayāstādhikāra,Heliacal risings and settings,18,6,6,12,0,4,2,NO
-10,Candraśṛṅgonnatyadhikāra,"Moon’s rising, setting and the elevation of its cusps",15,5,1,14,0,4,1,NO
-11,Pātādhikāra,"The malevolent aspects (vyatīpāta, vaidhṛta)",23,4,7,16,0,2,2,NO
-12,Bhūgolādhyāya,"Cosmogony, geography and the dimensions of the universe",90,12,25,65,4,1,7,NO
-13,Jyotiṣopaniṣadadhyāya,The armillary sphere and instruments,25,2,9,16,0,1,1,NO
-14,Mānādhyāya,Kinds of time measure,27,10,10,17,3,1,6,NO
+5,Sūryagrahaṇādhikāra,Solar eclipses (parallax),17,4,5,12,0,4,0,NO
+6,Parilekhādhikāra,Projection of eclipses,24,4,10,14,0,4,0,NO
+7,Grahayutyadhikāra,Planetary conjunctions,24,8,6,18,1,7,0,NO
+8,Nakṣatragrahayutyadhikāra,Conjunctions of planets with asterisms,21,4,13,8,0,4,0,NO
+9,Udayāstādhikāra,Heliacal risings and settings,18,6,8,10,1,5,0,NO
+10,Candraśṛṅgonnatyadhikāra,"Moon’s rising, setting and the elevation of its cusps",15,5,2,13,0,5,0,NO
+11,Pātādhikāra,"The malevolent aspects (vyatīpāta, vaidhṛta)",23,4,10,13,2,2,0,NO
+12,Bhūgolādhyāya,"Cosmogony, geography and the dimensions of the universe",90,12,37,53,9,3,0,NO
+13,Jyotiṣopaniṣadadhyāya,The armillary sphere and instruments,25,2,10,15,0,2,0,NO
+14,Mānādhyāya,Kinds of time measure,27,10,12,15,7,3,0,NO

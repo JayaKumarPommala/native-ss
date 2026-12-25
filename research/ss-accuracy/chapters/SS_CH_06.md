@@ -66,7 +66,7 @@ vikṣepāgrāt punaḥ sūtraṃ madhyabinduṃ praveśayet | tadgrāhyabindusa
 
 nityaśo'rkasya vikṣepāḥ parilekhe yathādiśam | viparītāḥ śaśāṅkasya tadvaśādatha madhyamam
 
-**Collation:** DIFFERENCE_REVIEW_REQUIRED · **Formula groups:** F.projection
+**Collation:** RAW_MATCH_NORMALIZED_AVAGRAHA_NOTATION · **Formula groups:** F.projection
 
 ## SS.6.9
 

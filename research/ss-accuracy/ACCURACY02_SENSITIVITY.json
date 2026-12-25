@@ -1,0 +1,201 @@
+{
+  "dates": 82890,
+  "archive_sha256": "24e2221725201a82474dd3093d213f28c16ba565a5aaf4b7e056b9dc4e632752",
+  "declared_origins_jd": {
+    "V4": 588465.2895,
+    "ICRE_approx_TT": 588465.5
+  },
+  "epoch_shift_days": 0.21050000004470348,
+  "bodies": {
+    "Sun": {
+      "table_change_only": {
+        "rms_deg": 0.0008490727475100099,
+        "mae_deg": 0.0002575736398010063,
+        "max_abs_deg": 0.004939952508038914
+      },
+      "epoch_shift_only": {
+        "rms_deg": 0.2075423885028082,
+        "mae_deg": 0.20746711874192703,
+        "max_abs_deg": 0.21553726309281274
+      },
+      "archived_reference_residual_existing": {
+        "rms_deg": 0.26344484845531946,
+        "mae_deg": 0.21530609612837978,
+        "max_abs_deg": 0.6467134055664019
+      },
+      "archived_reference_residual_table_change_only": {
+        "rms_deg": 0.26359588607862644,
+        "mae_deg": 0.21543125585420808,
+        "max_abs_deg": 0.6466648503513568
+      },
+      "archived_reference_residual_epoch_shift_only": {
+        "rms_deg": 0.3893346775589266,
+        "mae_deg": 0.3247870135079994,
+        "max_abs_deg": 0.8516769522030927
+      }
+    },
+    "Moon": {
+      "table_change_only": {
+        "rms_deg": 0.0020032688009129942,
+        "mae_deg": 0.0006074318561452084,
+        "max_abs_deg": 0.01165601740689226
+      },
+      "epoch_shift_only": {
+        "rms_deg": 2.778899678056745,
+        "mae_deg": 2.7736095128533926,
+        "max_abs_deg": 3.018021108478081
+      },
+      "archived_reference_residual_existing": {
+        "rms_deg": 1.4167606324912114,
+        "mae_deg": 1.1282493674804117,
+        "max_abs_deg": 3.835856454518705
+      },
+      "archived_reference_residual_table_change_only": {
+        "rms_deg": 1.416444485778833,
+        "mae_deg": 1.1279795554738614,
+        "max_abs_deg": 3.835856454518705
+      },
+      "archived_reference_residual_epoch_shift_only": {
+        "rms_deg": 3.0732143980773485,
+        "mae_deg": 2.6991828477531503,
+        "max_abs_deg": 6.796006207131029
+      }
+    },
+    "Mercury": {
+      "table_change_only": {
+        "rms_deg": 0.00767872053283664,
+        "mae_deg": 0.002925422205034812,
+        "max_abs_deg": 0.05169263173453942
+      },
+      "epoch_shift_only": {
+        "rms_deg": 0.27668282985014747,
+        "mae_deg": 0.2489524439968449,
+        "max_abs_deg": 0.40263886542854266
+      },
+      "archived_reference_residual_existing": {
+        "rms_deg": 2.7584547938042707,
+        "mae_deg": 2.08906706937545,
+        "max_abs_deg": 8.708567801097843
+      },
+      "archived_reference_residual_table_change_only": {
+        "rms_deg": 2.758058460697925,
+        "mae_deg": 2.088768994200676,
+        "max_abs_deg": 8.707236142535407
+      },
+      "archived_reference_residual_epoch_shift_only": {
+        "rms_deg": 2.643223896858729,
+        "mae_deg": 2.010742561134214,
+        "max_abs_deg": 8.547169959842222
+      }
+    },
+    "Venus": {
+      "table_change_only": {
+        "rms_deg": 0.01707952856933792,
+        "mae_deg": 0.006479828004375694,
+        "max_abs_deg": 0.11579517208051016
+      },
+      "epoch_shift_only": {
+        "rms_deg": 0.2289818294187985,
+        "mae_deg": 0.21963922037863,
+        "max_abs_deg": 0.26682151865173864
+      },
+      "archived_reference_residual_existing": {
+        "rms_deg": 5.882898149840003,
+        "mae_deg": 4.025503859525412,
+        "max_abs_deg": 25.49123279497502
+      },
+      "archived_reference_residual_table_change_only": {
+        "rms_deg": 5.883744517600836,
+        "mae_deg": 4.0255043508974016,
+        "max_abs_deg": 25.51004184420745
+      },
+      "archived_reference_residual_epoch_shift_only": {
+        "rms_deg": 5.795940679866774,
+        "mae_deg": 3.855225366292401,
+        "max_abs_deg": 25.386318113973743
+      }
+    },
+    "Mars": {
+      "table_change_only": {
+        "rms_deg": 0.01381810627814617,
+        "mae_deg": 0.006264960972163889,
+        "max_abs_deg": 0.1128274001626437
+      },
+      "epoch_shift_only": {
+        "rms_deg": 0.12571618314324418,
+        "mae_deg": 0.11865052189447443,
+        "max_abs_deg": 0.1667004159580756
+      },
+      "archived_reference_residual_existing": {
+        "rms_deg": 1.9368135468983598,
+        "mae_deg": 1.340697829907983,
+        "max_abs_deg": 11.65074607339227
+      },
+      "archived_reference_residual_table_change_only": {
+        "rms_deg": 1.9363085021004862,
+        "mae_deg": 1.3401224816156538,
+        "max_abs_deg": 11.654011868313773
+      },
+      "archived_reference_residual_epoch_shift_only": {
+        "rms_deg": 1.9944548061466314,
+        "mae_deg": 1.4396170973062563,
+        "max_abs_deg": 11.592900866453874
+      }
+    },
+    "Jupiter": {
+      "table_change_only": {
+        "rms_deg": 0.005013693815220837,
+        "mae_deg": 0.0019818940007388488,
+        "max_abs_deg": 0.03742313017653487
+      },
+      "epoch_shift_only": {
+        "rms_deg": 0.03242205665777957,
+        "mae_deg": 0.02881948943561368,
+        "max_abs_deg": 0.051233001504101594
+      },
+      "archived_reference_residual_existing": {
+        "rms_deg": 4.334352075671133,
+        "mae_deg": 4.2612473140041764,
+        "max_abs_deg": 6.535653703646801
+      },
+      "archived_reference_residual_table_change_only": {
+        "rms_deg": 4.334419326628854,
+        "mae_deg": 4.261269476364338,
+        "max_abs_deg": 6.535574618601117
+      },
+      "archived_reference_residual_epoch_shift_only": {
+        "rms_deg": 4.3209997138824265,
+        "mae_deg": 4.243724591869011,
+        "max_abs_deg": 6.560932991027926
+      }
+    },
+    "Saturn": {
+      "table_change_only": {
+        "rms_deg": 0.004059755881211871,
+        "mae_deg": 0.0017039793742450317,
+        "max_abs_deg": 0.031778632797227147
+      },
+      "epoch_shift_only": {
+        "rms_deg": 0.01725216440702565,
+        "mae_deg": 0.01532922734242326,
+        "max_abs_deg": 0.028917322109634824
+      },
+      "archived_reference_residual_existing": {
+        "rms_deg": 5.258789085447209,
+        "mae_deg": 5.016615277628819,
+        "max_abs_deg": 8.924399948045618
+      },
+      "archived_reference_residual_table_change_only": {
+        "rms_deg": 5.258952364665177,
+        "mae_deg": 5.016548298275303,
+        "max_abs_deg": 8.920595135593942
+      },
+      "archived_reference_residual_epoch_shift_only": {
+        "rms_deg": 5.264315588228602,
+        "mae_deg": 5.023598900953267,
+        "max_abs_deg": 8.909061929943562
+      }
+    }
+  },
+  "qualification": "Controlled V4 longitude calculation only. Alter sine/inverse interpolation in isolated subclass or change date origin separately. Same V07 archived fixed-origin IAU1976 comparator; not new observations or full native profiles, no physical validation or fit, no default promotion."
+}

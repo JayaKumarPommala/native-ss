@@ -1,0 +1,35 @@
+baseline numeric values 1572064 inverse cases 22
+optimized numeric values 1572064 inverse cases 22
+baseline seed [391, -1, 42692305] witnesses 2219 ms 7679.57837
+baseline seed [482, -1, 1337559802] witnesses 0 ms 29.986195
+baseline seed [524, 1, 170613231] witnesses 0 ms 16.070486
+baseline weekday seeds 285393 envelope 231 candidates 84 screen median ms 167.099005
+optimized seed [391, -1, 42692305] witnesses 2219 ms 816.276648
+optimized seed [482, -1, 1337559802] witnesses 0 ms 24.108145
+optimized seed [524, 1, 170613231] witnesses 0 ms 15.021614
+optimized weekday seeds 285393 envelope 231 candidates 84 screen median ms 136.52797
+baseline 167680 chart values 160 daylight days 32 cell cases
+optimized 167680 chart values 160 daylight days 32 cell cases
+PASS: 167,680 additional batched chart values, 160 daylight days, 32 exact cell probes.
+PASS: exact output parity; baseline source hash; unchanged Lagadha and solver constraint files.
+1,572,064 numeric values, 22 inverse cases, 2,000,000 generated seeds, 84 identical geometric candidates, 2,219 identical downstream witnesses.
+PASS: telemetry lifecycle, empty-directory guard, pickle restoration, stage partition, and exact forward chart.
+PASS: ordered multi-member gzip, empty task, exact JSONL bytes, group order/extrema/ties and shard cleanup
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 0.059s
+
+OK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.132s
+
+OK
+{
+  "operator_cases": 38,
+  "state_dates_per_profile": 256,
+  "state_body_records": 6144,
+  "invalid_request_cases": 9,
+  "independent_original_archive_comparisons": 11302,
+  "result_sha256": "99c7ed29d96e8a3696218415768af883925dd6c2f9ac8f47d1a3c901d404361f"
+}

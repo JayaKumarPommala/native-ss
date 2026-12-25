@@ -2,6 +2,10 @@
 
 An isolated copy of the existing V4 engine and its latest shared birth-trajectory solver, not a replacement astronomical theory. Work began 2026-12-25. OPT-02 batches deterministic planetary witness charts and daylight roots. OPT-03 moves witness JSONL and gzip writing to workers and merges compact manifests without altering constraints or astronomical constants. OPT-04 adds recovered source profiles alongside the unchanged inverse and trajectory kernels.
 
+## Current phase: precision and accuracy
+
+[SS-ACCURACY-01: Master ledger of all 14 chapters](research/ss-accuracy/README.md) includes all 500 Sanskrit verses in IAST and generated Devanagari, all 125 recovered formula groups, rule bindings, source reading differences, and numerical validation evidence. No chapter is certified complete; the baseline and previous benchmark evidence remain unchanged. Run `bash run_accuracy_checks.sh` for correctness without performance benchmarking.
+
 ## Layout
 
 - `baseline/`: exact source from the prior V4 repair and birth-trajectory archives; archived verification fixtures. Do not edit this reference.

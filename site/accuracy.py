@@ -1,0 +1,33 @@
+"""Static, accessible, mobile-friendly source reader from the committed ledger."""
+import csv
+from html import escape
+import json
+from pathlib import Path
+import shutil
+
+ROOT=Path(__file__).resolve().parents[1]/'research'/'ss-accuracy'
+
+def rows(name):
+    with (ROOT/name).open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
+
+def build_accuracy(out):
+    summary=json.loads((ROOT/'LEDGER_SUMMARY.json').read_text())
+    chapters=rows('CHAPTER_STATUS.csv'); verses=rows('MASTER_VERSE_LEDGER.csv'); formulas=rows('MASTER_FORMULA_LEDGER.csv')
+    assert len(chapters)==14 and len(verses)==500 and len(formulas)==125
+    downloads=[('MASTER_VERSE_LEDGER.csv','Master verse ledger'),('MASTER_FORMULA_LEDGER.csv','Master formula ledger'),('MASTER_ATOMIC_RULE_LEDGER.csv','Atomic rules'),('PARAMETER_LEDGER.csv','Source parameters'),('SOURCE_ISSUE_LEDGER.csv','Source issues'),('CHAPTER_STATUS.csv','Chapter status'),('LEDGER_SUMMARY.json','Summary JSON'),('ARCHIVE_PARITY.json','Archive parity'),('REFERENCE_DIAGNOSTICS.json','Accuracy diagnostics'),('README.md','Research report'),('SOURCE_READING_ADJUDICATION.md','Selected reading adjudications'),('VALIDATION.log','Correctness log')]
+    for name,_ in downloads:shutil.copyfile(ROOT/name,out/'data'/('accuracy-'+name))
+    links=[]
+    for ch in chapters:
+        n=int(ch['chapter']); fname=f'ss-chapter-{n:02d}.html'
+        sname,ename=map(escape,(ch['name_sanskrit'],ch['name_english']))
+        links.append(f'<a class="chapter-link" href="{fname}"><b>{n}. {sname}</b><span>{ename}</span><small>{ch["verses"]} verses · {ch["normalized_text_matches"]} normalized matches · {ch["verse_review_required"]} to review</small></a>')
+        content=[]
+        for v in (v for v in verses if int(v['chapter'])==n):
+            vid=escape(v['verse_id']); deva=escape(v['devanagari_display_from_raw_iast']); iast=escape(v['sanskrit_iast_raw']); fs=escape(v['formula_ids'] or 'Not explicitly linked in recovered corpus'); status=escape(v['collation_status'].replace('_',' ').title()); topic=escape(v['topic']); note=escape(v['corpus_reading_note']); correction=escape(v['sanskrit_iast_corpus_correction']); loc=escape(v['independent_witness_location'])
+            content.append(f'<article class="verse" id="{vid}"><h2>{vid} · {topic}</h2><p class="sanskrit" lang="sa-Deva">{deva}</p><p class="iast" lang="sa-Latn">{iast}</p><p class="footnote">{status} · {loc}</p><p class="footnote">Formula register: {fs}</p>'+ (f'<p>Archive correction: <span lang="sa-Latn">{correction}</span></p>' if correction else '')+(f'<p class="footnote">{note}</p>' if note else '')+'</article>')
+        prev=f'<a href="ss-chapter-{n-1:02d}.html">Previous chapter</a>' if n>1 else ''
+        nxt=f'<a href="ss-chapter-{n+1:02d}.html">Next chapter</a>' if n<14 else ''
+        doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{n}. {sname} · Native SS</title><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap"><nav><a href="index.html#accuracy">Source ledger</a><div>{prev}{nxt}</div></nav><div class="hero"><h1>{n}. {sname}</h1><p>{ename} · {ch['verses']} verses</p></div></div></header><main class="wrap reader"><p class="panel">Sanskrit IAST is the recovered corpus; Devanagari is mechanically transliterated. No chapter is critically certified. Differences are retained rather than silently corrected. <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm">Independent witness (GRETIL, Yano 2020)</a>.</p>{''.join(content)}<div class="chapter-nav">{prev}<a href="index.html#accuracy">All 14 chapters</a>{nxt}</div></main><footer><div class="wrap">Native SS · Precision and accuracy ledger</div></footer></body></html>'''
+        (out/fname).write_text(doc,encoding='utf-8')
+    dls=' · '.join(f'<a href="data/accuracy-{name}">{escape(label)}</a>' for name,label in downloads)
+    return f'''<section id="accuracy" class="section"><h2>Precision and accuracy · All 14 chapters</h2><p>500 Sanskrit verses with source-level comparisons, 125 formula groups, 40 atomic rules and 171 parameters. 145 normalized text agreements; 355 readings require review. No chapter is fully certified. The baseline and prior benchmark evidence remain unchanged.</p><div class="grid"><div class="panel"><h3>Formula implementation scope</h3><ul><li>27 exact declared arithmetic</li><li>63 partial executable bindings</li><li>13 recovered candidates</li><li>22 without verified implementation</li></ul><p class="footnote">All 125 await full textual and numerical certification.</p></div><div class="panel"><h3>Evidence and downloads</h3><p class="accuracy-downloads">{dls}</p></div></div><h3 class="reader-heading">Sanskrit chapter reader</h3><div class="chapter-list">{''.join(links)}</div></section>'''

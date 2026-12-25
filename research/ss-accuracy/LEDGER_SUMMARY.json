@@ -1,0 +1,34 @@
+{
+  "database_sha256": "5fbe452d8ee97c27738bd4e91762a2c1439161adc7400f49866274035654bdf0",
+  "independent_witness": {
+    "name": "GRETIL Sūryasiddhānta, Michio Yano, version 2020-07-31",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm",
+    "basis": "Hall 1854 plus C/D 1987. No claim of independent manuscript collation; GRETIL editorial annotations are not redistributed.",
+    "normalized_numbered_text_sha256": "bae698b063756d860838e7486c186bb145cdc5dbcb045ad56c056fc71605ff0c",
+    "numbered_verse_ids": 500,
+    "half_markers": 1001
+  },
+  "chapters": 14,
+  "verses": 500,
+  "formula_groups": 125,
+  "atomic_rules": 40,
+  "parameters": 171,
+  "archived_issues": 26,
+  "collation": {
+    "RAW_MATCH_NORMALIZED_ORTHOGRAPHY": 122,
+    "DIFFERENCE_REVIEW_REQUIRED": 353,
+    "RAW_MATCH_NORMALIZED_TRANSLITERATION_VARIANTS": 20,
+    "CORRECTED_READING_MATCH_NORMALIZED_ORTHOGRAPHY": 3,
+    "WITNESS_NUMBERING_CONFLICT": 2
+  },
+  "formula_scope": {
+    "EXACT_DECLARED_ARITHMETIC": 27,
+    "PARTIAL_EXECUTABLE_BINDING": 63,
+    "OPEN_NO_VERIFIED_BINDING": 22,
+    "RECOVERED_CANDIDATE_NOT_PROMOTED": 13
+  },
+  "verses_without_formula_link": 67,
+  "fully_certified_chapters": 0,
+  "normalization_policy": "NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. No other spelling substitutions.",
+  "note": "500 verse-level comparisons not critical textual authentication; all 125 formula groups remain open for source and applicable accuracy certification."
+}

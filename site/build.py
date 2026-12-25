@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import shutil
 import statistics
+from accuracy import build_accuracy
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/"site"
 BRANCH="https://github.com/JayaKumarPommala/native-ss/tree/feature/native-ss-engine-optimization"
@@ -106,13 +107,16 @@ def build(out):
 <section id="validation" class="section"><h2>Exact output validation</h2><div class="grid"><div class="panel"><h3 class="pass">PASS · byte-for-byte content parity</h3>{table(["Invariant","Value"],[("Independent draws",f"{result['independent_seeds']:,}"),("Tasks",result["tasks"]),("Witnesses",f"{result['witness_count']:,}"),("Groups",result["group_count"]),("DBM solver closures",f"{result['counts']['DBM_calls']:,}")])}</div><div class="panel"><h3>SHA-256</h3><p class="sub">Result JSON</p><code class="hash">{hashes["result_sha256"]}</code><p class="sub">Decompressed witness JSONL</p><code class="hash">{hashes["witness_jsonl_sha256"]}</code><p class="footnote">The gzip container is multi-member; raw compressed bytes differ. Legacy single-member mode remains available.</p></div></div><p class="footnote">Bounded search, not an exhaustive Mahāyuga scan. No constants, constraints or baseline data changed. Benchmark environment: {escape(full['platform'])}, Python {escape(full['python'])}, NumPy {escape(full['numpy'])}, SciPy {escape(full['scipy'])}.</p></section>
 <section id="evidence" class="section"><h2>Research evidence</h2><div class="panel">{downloads}<div class="download"><a href="{BRANCH}/benchmarks/opt04">Full benchmark directory</a><small>Raw logs and all regression outputs on the dedicated branch</small></div></div></section>
 </main><footer><div class="wrap">Planetory Software · Native SS · <a href="{BRANCH}">Dedicated optimization branch</a></div></footer></body></html>"""
+    accuracy=build_accuracy(out)
+    content=content.replace('<a href="#benchmark">Benchmarks</a>', '<a href="#accuracy">Source ledger</a><a href="#benchmark">Benchmarks</a>').replace('<section id="benchmark"', accuracy+'<section id="benchmark"',1)
     (out/"index.html").write_text(content,encoding="utf-8")
     class Links(HTMLParser):
         def handle_starttag(self,tag,attrs):
             for key,value in attrs:
                 if key in ("href","src") and value and not value.startswith(("https:","#")):
-                    assert (out/value).is_file(),value
+                    assert (out/value.split("#",1)[0]).is_file(),value
     Links().feed(content)
+    for reader in out.glob("ss-chapter-*.html"):Links().feed(reader.read_text(encoding="utf-8"))
     print(f"Built {out}; all local links verified; benchmark parity SHA-256: {hashes['result_sha256']}")
 
 if __name__=="__main__":

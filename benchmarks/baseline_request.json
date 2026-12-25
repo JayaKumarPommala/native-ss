@@ -1,0 +1,47 @@
+{
+  "status": "REJECTED",
+  "frame": "tropical",
+  "numeric_bodies": [
+    "Sun",
+    "Moon",
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Jupiter",
+    "Saturn"
+  ],
+  "ignored_bodies": [
+    "Uranus",
+    "Neptune",
+    "Pluto"
+  ],
+  "window": [
+    "0499-12-31T23:59:59.999+05:30",
+    "2026-12-26T00:00:00.000+05:30"
+  ],
+  "root_count": 20413,
+  "initial_band_count": 0,
+  "refinement_nodes": 0,
+  "accepted_intervals": [],
+  "unresolved_boundary_intervals": [],
+  "best_exact_moon_diagnostic": {
+    "native_day": 1828927.095171086,
+    "ist": "1906-07-01T02:43:55.581+05:30",
+    "rms_deg": 3.3869895913251047,
+    "residuals": {
+      "Sun": -1.6016101977113522,
+      "Moon": 9.445955129194772e-10,
+      "Mercury": -2.801347762504747,
+      "Venus": 1.0329964682438515,
+      "Mars": -1.9633685865469488,
+      "Jupiter": 1.7560181416350815,
+      "Saturn": -7.866618543345908
+    }
+  },
+  "tol": 0.02,
+  "rms_gate": 0.05,
+  "boundary_seconds": 0.02,
+  "constraint_scope": "Supported numeric longitudes only. Houses, star references and motion flags are separately reported, never silently treated as validated.",
+  "native_time_basis": "Fixed IST (UTC+05:30); SS 2.46 apparent-time routine is not added to a mean civil-time input.",
+  "tolerance_defaulted": true
+}

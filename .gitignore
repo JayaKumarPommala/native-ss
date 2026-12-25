@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+baseline/angular_seeds_table.npy
+optimized/angular_seeds_table.npy
+optimized/inverse_result.json

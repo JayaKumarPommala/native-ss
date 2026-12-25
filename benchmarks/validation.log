@@ -1,0 +1,2 @@
+PASS: exact output parity; baseline source hash; unchanged Lagadha and solver constraint files.
+1,572,064 numeric values, 22 inverse cases, 2,000,000 generated seeds, 84 identical geometric candidates, 2,219 identical downstream witnesses.

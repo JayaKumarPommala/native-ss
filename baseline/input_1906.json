@@ -1,0 +1,21 @@
+{
+  "mode":"reverse_datetime_blind",
+  "blind_search":true,
+  "no_epoch_hint":true,
+  "zodiac":"tropical",
+  "location":{"lat":17.3850,"lon":78.4867,"timezone":"Asia/Kolkata"},
+  "search_window":{"start":"0500-01-01","end":"2026-12-25"},
+  "constraints":[
+    {"body":"Sun","lon":98.1833,"retrograde":false},
+    {"body":"Moon","lon":205.75,"retrograde":false},
+    {"body":"Mercury","lon":120.0833,"retrograde":false},
+    {"body":"Venus","lon":132.2167,"retrograde":false},
+    {"body":"Mars","lon":102.6667,"retrograde":false},
+    {"body":"Jupiter","lon":83.4833,"retrograde":false},
+    {"body":"Saturn","lon":345.0167,"retrograde":true},
+    {"body":"Uranus","lon":276.4333,"retrograde":true},
+    {"body":"Neptune","lon":100.05,"retrograde":false},
+    {"body":"Pluto","lon":82.6167,"retrograde":false}
+  ],
+  "solver":{"allow_partial_input":true,"allow_constant_calibration":false,"allow_modern_ephemeris_substitution":false}
+}

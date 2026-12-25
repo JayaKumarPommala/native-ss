@@ -1,0 +1,73 @@
+{
+  "variant": "baseline",
+  "independent_draws": 2000000,
+  "weekday_seeds": 285393,
+  "angular_envelope": 231,
+  "geometric_candidates": 84,
+  "candidate_hash": "0fdc006a122b9203a483bddc3c4b021c6146fd18c7b1a24cbfe0d9f6dc012d23",
+  "known_hash": "890f7a781311fd670410acada2ecb1c5935a5a971a71fb0a621f3cd93519da6b",
+  "screen_median_ms": 172.158334,
+  "screen_samples_ms": [
+    214.584398,
+    219.954444,
+    189.589838,
+    164.928142,
+    172.158334,
+    166.487334,
+    163.430875
+  ],
+  "full_tasks": [
+    {
+      "seed": [
+        391,
+        -1,
+        42692305
+      ],
+      "counters": {
+        "K_month": 1,
+        "B_time_points": 7,
+        "H_noon": 1,
+        "BK_vj": 28,
+        "DBM_calls": 15050,
+        "DBM_negative_cycle": 11809,
+        "pre": 420,
+        "monotonic_roots": 47,
+        "max_angular_nano_deg": 1,
+        "cells": 2037,
+        "order_and_ages": 2037,
+        "nominal_years": 182
+      },
+      "witness_count": 2219,
+      "sha256": "9b9af89315433fab5f97bc2014838bd29f8b9ba5c8b5cdd0f29ea580a1519ccf",
+      "elapsed_ms": 7522.602499
+    },
+    {
+      "seed": [
+        482,
+        -1,
+        1337559802
+      ],
+      "counters": {
+        "K_month": 1,
+        "B_time_points": 8
+      },
+      "witness_count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "elapsed_ms": 25.576134
+    },
+    {
+      "seed": [
+        524,
+        1,
+        170613231
+      ],
+      "counters": {
+        "K_month": 1,
+        "B_time_points": 0
+      },
+      "witness_count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "elapsed_ms": 17.251506
+    }
+  ]
+}

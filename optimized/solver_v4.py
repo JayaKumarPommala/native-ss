@@ -1,0 +1,197 @@
+"""Partial-input native inverse solver. No observed epoch hint or calibration.
+Candidate-dependent input conversion; analytic interval pruning; positive-path
+and endpoint coverage. A boundary undecided at requested time resolution is
+never misreported as accepted. Mean civil time only.
+"""
+import datetime as dt, json, logging
+from pathlib import Path
+import numpy as np
+import blind_reverse as b
+from native_model import Native, wrap, mod
+from audit_fit import bound, AYA_LIP
+
+LOG=logging.getLogger('solver_v4')
+SUPPORTED=('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Rahu','Ketu')
+def vec(m,t,names,obs,frame):
+    p=m.positions(t,names)
+    supplied=mod(obs-np.asarray(m.ayana(t))[...,None]) if frame=='tropical' else obs
+    return wrap(p-supplied)
+def ist_label(t):return b.native_to_datetime(t).isoformat(timespec='milliseconds')+'+05:30'
+def speed(k,frame):
+    if k in ('Rahu','Ketu'):
+        from native_model import RATE
+        return abs(RATE['Rahu'])+(AYA_LIP if frame=='tropical' else 0.)
+    # Bound() includes ayana even when nirayana; conservative in that case.
+    return bound(k)[0]
+def merge(segs):
+    out=[]
+    for lo,hi in sorted(segs):
+        if out and lo<=out[-1][1]+1e-12:out[-1][1]=max(out[-1][1],hi)
+        else:out.append([float(lo),float(hi)])
+    return out
+
+def moon_brackets(g,moon,upper_speed):
+    # Bound of 120 degrees gives ample headroom from the wrap ambiguity.
+    # Retain V4's exact grid values, including the final partial span.
+    if len(g)<2:return g[:0],g[:0]
+    step=max(1,min(8,int(120/(upper_speed*np.max(np.diff(g))))))
+    idx=np.arange(0,len(g)-1,step)
+    idx=np.r_[idx,len(g)-1]
+    rr=moon(g[idx])
+    inc=wrap(np.diff(rr))
+    # Fall back to the original screen if a future mode violates the bound.
+    if not np.all((inc>0)&(inc<180)):
+        rr=moon(g)
+        increments=wrap(np.diff(rr))
+        assert np.all((increments>0)&(increments<20))
+        ix=np.flatnonzero((rr[:-1]<=0)&(rr[1:]>0))
+        return g[ix].copy(),g[ix+1].copy()
+    found=np.flatnonzero((rr[:-1]<=0)&(rr[1:]>0))
+    l=idx[found].copy();h=idx[found+1].copy()
+    while np.any(h-l>1):
+        i=(l+h)//2
+        # Do not move a bracket that has already reached adjacent indices.
+        active=h-l>1; x=moon(g[i])
+        right=active&(x<=0);left=active&~right
+        l=np.where(right,i,l);h=np.where(left,i,h)
+    return g[l].copy(),g[h].copy()
+
+def solve(targets,start,end,frame='tropical',m=Native('table',-1),tol=.02,rms_gate=.05,
+          boundary_seconds=.02):
+    if frame not in ('tropical','nirayana'):raise ValueError('invalid frame')
+    names=[k for k,x in targets.items() if x is not None and k in SUPPORTED]
+    if not names:return {'status':'UNDERDETERMINED','reason':'no supported numeric observations'}
+    if 'Moon' not in names:return {'status':'INSUFFICIENT_TIME_ANCHOR','reason':'this exact inverse path requires Moon longitude'}
+    obs=np.array([targets[k] for k in names],dtype=float)
+    if not np.all(np.isfinite(obs)) or np.any((obs<0)|(obs>=360)):raise ValueError('longitude must be [0,360)')
+    if tol<=0 or rms_gate<=0 or boundary_seconds<=0:raise ValueError('positive tolerance required')
+    start,end=float(start),float(end)
+    if not start<end:raise ValueError('nonempty window required')
+    j=names.index('Moon')
+    # Padding guarantees inclusion of any lunar tolerance band clipped at an
+    # input endpoint, even when its exact lunar root falls outside the window.
+    min_speed=bound('Moon')[1]
+    radius=tol/min_speed+1e-8
+    g=np.linspace(start-radius,end+radius,int(np.ceil(end-start+2*radius))+1)
+    moon=lambda t:vec(m,t,['Moon'],np.array([obs[j]]),frame)[...,0]
+    # Analytic rate bounds already used by V4. On a <180-degree monotone
+    # segment a negative-to-positive wrapped residual crosses exactly one
+    # target. Recover the original daily brackets, not a new root lattice.
+    if type(m) is Native:
+        lo,hi=moon_brackets(g,moon,bound('Moon')[0])
+    else:
+        # No coarse bound is asserted for independently overridden models.
+        rr=moon(g);increments=wrap(np.diff(rr))
+        assert np.all((increments>0)&(increments<20))
+        ix=np.flatnonzero((rr[:-1]<=0)&(rr[1:]>0))
+        lo,hi=g[ix].copy(),g[ix+1].copy()
+    for _ in range(40):
+        mid=(lo+hi)/2
+        left=moon(mid)<0
+        lo=np.where(left,mid,lo);hi=np.where(left,hi,mid)
+        if np.all(np.nextafter(lo,hi)>=hi):
+            break
+    roots=(lo+hi)/2
+    assert np.max(np.abs(moon(roots)),initial=0)<1e-7
+    lo=np.maximum(start,roots-radius);hi=np.minimum(end,roots+radius)
+    ok=(hi>=lo);roots,lo,hi=roots[ok],lo[ok],hi[ok]
+    v=np.array([speed(k,frame) for k in names])
+    rv=vec(m,np.clip(roots,start,end),names,obs,frame)
+    mid=(lo+hi)/2;pm=np.abs(vec(m,mid,names,obs,frame))
+    low=np.maximum(0,pm-(hi-lo)[:,None]*v/2)
+    gate=np.all(low<=tol,axis=1)&(np.sqrt(np.mean(low*low,axis=1))<=rms_gate)
+    # Within each surviving root envelope, bracket all passing segments and
+    # report any unresolved boundary pieces at a finite time resolution.
+    lo,hi=lo[gate],hi[gate];accepted=[];uncertain=[];excluded=0;nodes=0
+    while len(lo):
+        mid=(lo+hi)/2
+        x=np.abs(vec(m,mid,names,obs,frame));rad=(hi-lo)[:,None]*v/2
+        lower=np.maximum(0,x-rad);upper=np.minimum(180,x+rad)
+        reject=np.any(lower>tol,axis=1)|(np.sqrt(np.mean(lower*lower,axis=1))>rms_gate)
+        accept=np.all(upper<=tol,axis=1)&(np.sqrt(np.mean(upper*upper,axis=1))<=rms_gate)&~reject
+        boundary=((hi-lo)*86400<=boundary_seconds)&~accept&~reject
+        nodes+=len(lo);excluded+=int(reject.sum())
+        accepted+=list(zip(lo[accept],hi[accept]));uncertain+=list(zip(lo[boundary],hi[boundary]))
+        keep=~(reject|accept|boundary)
+        l,h,c=lo[keep],hi[keep],mid[keep]
+        if np.any((c<=l)|(c>=h)):raise ArithmeticError('time resolution exceeded')
+        lo,hi=np.concatenate([l,c]),np.concatenate([c,h])
+    a=merge(accepted);u=merge(uncertain)
+    sr=np.sqrt(np.mean(rv*rv,axis=1));i=int(np.argmin(sr)) if len(sr) else None
+    best=None if i is None else {'native_day':float(np.clip(roots[i],start,end)),'ist':ist_label(np.clip(roots[i],start,end)),
+          'rms_deg':float(sr[i]),'residuals':dict(zip(names,map(float,rv[i])))}
+    out=dict(status='FEASIBLE' if a else 'BOUNDARY_UNRESOLVED' if u else 'REJECTED',frame=frame,
+             numeric_bodies=names,ignored_bodies=[k for k in targets if k not in SUPPORTED],window=[ist_label(start),ist_label(end)],
+             root_count=len(roots),initial_band_count=int(gate.sum()),refinement_nodes=nodes,
+             accepted_intervals=[{'native_days':j,'time_ist':list(map(ist_label,j))} for j in a],
+             unresolved_boundary_intervals=[{'native_days':j,'time_ist':list(map(ist_label,j))} for j in u],
+             best_exact_moon_diagnostic=best,tol=tol,rms_gate=rms_gate,boundary_seconds=boundary_seconds)
+    LOG.info('solve %s %s %d roots %d potential bands %d accepted intervals %d boundary intervals best %s',m.numerics,frame,len(roots),gate.sum(),len(a),len(u),best)
+    return out
+
+def tests():
+    # Same fixed 500–2026 search for each synthetic source vector; reference
+    # dates enter only generation and post-search verification.
+    start=b.datetime_to_native(dt.datetime(500,1,1));end=b.datetime_to_native(dt.datetime(2026,12,26))
+    m=Native('table',-1);out=[]
+    fixtures=[(dt.datetime(1759,10,24,3,46,7),'nirayana'),(dt.datetime(863,4,16,17,28,31),'nirayana'),
+              (dt.datetime(2011,7,9,6,12,43),'nirayana'),(dt.datetime(1703,9,13,1,55,19),'tropical')]
+    names=['Sun','Moon','Saturn']
+    for d,frame in fixtures:
+        t=b.datetime_to_native(d);offset=m.ayana(t) if frame=='tropical' else 0
+        x={k:round(float(mod(m.graha(t,k)+offset)),4)%360 for k in names}
+        s=solve(x,start,end,frame,m)
+        assert s['status']=='FEASIBLE'
+        assert len(s['accepted_intervals'])==1
+        assert s['accepted_intervals'][0]['native_days'][0]<=t<=s['accepted_intervals'][0]['native_days'][1]
+        assert abs(s['best_exact_moon_diagnostic']['native_day']-t)*86400<1
+        out.append({'reference':d.isoformat(),'target':x,**s})
+    # Positive cases where lunar center is outside the requested time window.
+    t=b.datetime_to_native(dt.datetime(1703,9,13,1,55,19));x={k:float(m.graha(t,k)) for k in names}
+    clipped=solve(x,t+1/86400,t+60/86400,'nirayana',m)
+    assert clipped['status']=='FEASIBLE' and len(clipped['accepted_intervals'])==1
+    out.append({'reference':'clipped lunar tolerance interval, center outside search window',**clipped})
+    return out
+
+def parse_time(value,ending=False):
+    # Dates are whole civil dates, ISO timestamps are exact instants.
+    d=dt.datetime.fromisoformat(value)
+    if d.tzinfo is not None:
+        d=d.astimezone(dt.timezone(dt.timedelta(hours=5.5))).replace(tzinfo=None)
+    if ending and len(value)==10:d+=dt.timedelta(days=1)
+    return b.datetime_to_native(d)
+
+def run_request(req):
+    cfg=req.get('solver',{})
+    if cfg.get('allow_constant_calibration') or cfg.get('allow_modern_ephemeris_substitution'):
+        raise ValueError('V4 is strictly native and uncalibrated')
+    frame=req.get('zodiac','nirayana').lower()
+    if frame=='sidereal':frame='nirayana'
+    if frame not in ('nirayana','tropical'):raise ValueError('unsupported zodiac frame')
+    sw=req['search_window'];start=parse_time(sw['start']);end=parse_time(sw['end'],True)
+    targets={x['body']:x.get('lon') for x in req.get('constraints',[])}
+    tol=req.get('tolerances',{}).get('planet_longitude_error_deg',.02)
+    rms=req.get('fit_gate',{}).get('max_rms_deg',.05)
+    m=Native('table',-1)
+    if abs(end-start)<1e-14:
+        a=m.ayana(start) if frame=='tropical' else 0.
+        return {'status':'FORWARD_ONLY','time_ist':ist_label(start),'zodiac':frame,
+                'grahas':{k:float(mod(m.graha(start,k)+a)) for k in SUPPORTED},
+                'note':'A fixed timestamp is not a blind search.'}
+    result=solve(targets,start,end,frame,m,tol,rms)
+    result['constraint_scope']='Supported numeric longitudes only. Houses, star references and motion flags are separately reported, never silently treated as validated.'
+    result['native_time_basis']='Fixed IST (UTC+05:30); SS 2.46 apparent-time routine is not added to a mean civil-time input.'
+    result['tolerance_defaulted']=('planet_longitude_error_deg' not in req.get('tolerances',{}) or 'max_rms_deg' not in req.get('fit_gate',{}))
+    return result
+
+if __name__=='__main__':
+    import argparse,itertools
+    parser=argparse.ArgumentParser();parser.add_argument('--input');parser.add_argument('--output',default='solver_v4_results.json')
+    args=parser.parse_args()
+    logging.basicConfig(level=logging.INFO,format='%(asctime)s %(message)s',handlers=[logging.StreamHandler(),logging.FileHandler('solver_v4.log','w')])
+    if args.input:
+        results=run_request(json.loads(Path(args.input).read_text()))
+    else:
+        start=b.datetime_to_native(b.START);end=b.datetime_to_native(b.END)
+        results={'synthetic_tests':tests(),'1906_blind':[solve(b.TARGETS,start,end,'tropical',Native(n,s)) for n,s in itertools.product(['table','smooth'],[-1,1])]}
+    Path(args.output).write_text(json.dumps(results,indent=2)+'\n')

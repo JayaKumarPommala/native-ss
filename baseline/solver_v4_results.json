@@ -1,0 +1,490 @@
+{
+  "synthetic_tests": [
+    {
+      "reference": "1759-10-24T03:46:07",
+      "target": {
+        "Sun": 189.7966,
+        "Moon": 222.3457,
+        "Saturn": 313.5568
+      },
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 59,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1775352.1367171127,
+            1775352.1399953878
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.158+05:30",
+            "1759-10-24T03:48:28.401+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1775352.1367169092,
+            1775352.1367171127
+          ],
+          "time_ist": [
+            "1759-10-24T03:43:45.140+05:30",
+            "1759-10-24T03:43:45.158+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1775352.1399953878,
+            1775352.1399955912
+          ],
+          "time_ist": [
+            "1759-10-24T03:48:28.401+05:30",
+            "1759-10-24T03:48:28.419+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1775352.1383562502,
+        "ist": "1759-10-24T03:46:06.780+05:30",
+        "rms_deg": 1.7534599709181985e-05,
+        "residuals": {
+          "Sun": -8.989984507934423e-07,
+          "Moon": -4.770299710799009e-10,
+          "Saturn": -3.0357509160694462e-05
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "0863-04-16T17:28:31",
+      "target": {
+        "Sun": 20.5867,
+        "Moon": 262.3698,
+        "Saturn": 181.5718
+      },
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 55,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1447904.7080761404,
+            1447904.7108658282
+          ],
+          "time_ist": [
+            "0863-04-16T17:26:30.578+05:30",
+            "0863-04-16T17:30:31.607+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1447904.708075937,
+            1447904.7080761404
+          ],
+          "time_ist": [
+            "0863-04-16T17:26:30.560+05:30",
+            "0863-04-16T17:26:30.578+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1447904.7108658282,
+            1447904.7108660317
+          ],
+          "time_ist": [
+            "0863-04-16T17:30:31.607+05:30",
+            "0863-04-16T17:30:31.625+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1447904.7094708825,
+        "ist": "0863-04-16T17:28:31.084+05:30",
+        "rms_deg": 2.077814139580858e-05,
+        "residuals": {
+          "Sun": -2.2601092524610067e-05,
+          "Moon": -1.054957010637736e-09,
+          "Saturn": -2.8006858002527224e-05
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "2011-07-09T06:12:43",
+      "target": {
+        "Sun": 82.0821,
+        "Moon": 181.7039,
+        "Saturn": 161.894
+      },
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 55,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1867286.2387707839,
+            1867286.2415618962
+          ],
+          "time_ist": [
+            "2011-07-09T06:10:42.595+05:30",
+            "2011-07-09T06:14:43.747+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1867286.2387705804,
+            1867286.2387707839
+          ],
+          "time_ist": [
+            "2011-07-09T06:10:42.578+05:30",
+            "2011-07-09T06:10:42.595+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1867286.2415618962,
+            1867286.2415620997
+          ],
+          "time_ist": [
+            "2011-07-09T06:14:43.747+05:30",
+            "2011-07-09T06:14:43.765+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1867286.24016634,
+        "ist": "2011-07-09T06:12:43.171+05:30",
+        "rms_deg": 1.1426168901722038e-05,
+        "residuals": {
+          "Sun": 1.8949346440422232e-05,
+          "Moon": 1.8550281311036088e-09,
+          "Saturn": -5.709139458076606e-06
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "1703-09-13T01:55:19",
+      "target": {
+        "Sun": 167.7469,
+        "Moon": 187.7695,
+        "Saturn": 15.5644
+      },
+      "status": "FEASIBLE",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 1,
+      "refinement_nodes": 55,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1754857.0599252689,
+            1754857.0629023737
+          ],
+          "time_ist": [
+            "1703-09-13T01:53:10.343+05:30",
+            "1703-09-13T01:57:27.565+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [
+        {
+          "native_days": [
+            1754857.0599250654,
+            1754857.0599252689
+          ],
+          "time_ist": [
+            "1703-09-13T01:53:10.325+05:30",
+            "1703-09-13T01:53:10.343+05:30"
+          ]
+        },
+        {
+          "native_days": [
+            1754857.0629023737,
+            1754857.0629025772
+          ],
+          "time_ist": [
+            "1703-09-13T01:57:27.565+05:30",
+            "1703-09-13T01:57:27.582+05:30"
+          ]
+        }
+      ],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1754857.0614138213,
+        "ist": "1703-09-13T01:55:18.954+05:30",
+        "rms_deg": 1.9498784701237662e-05,
+        "residuals": {
+          "Sun": 1.557932139917284e-05,
+          "Moon": -2.0679635781561956e-10,
+          "Saturn": 2.996485540052163e-05
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "reference": "clipped lunar tolerance interval, center outside search window",
+      "status": "FEASIBLE",
+      "frame": "nirayana",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "1703-09-13T01:55:19.999+05:30",
+        "1703-09-13T01:56:18.999+05:30"
+      ],
+      "root_count": 1,
+      "initial_band_count": 1,
+      "refinement_nodes": 1,
+      "accepted_intervals": [
+        {
+          "native_days": [
+            1754857.0614259257,
+            1754857.062108796
+          ],
+          "time_ist": [
+            "1703-09-13T01:55:19.999+05:30",
+            "1703-09-13T01:56:18.999+05:30"
+          ]
+        }
+      ],
+      "unresolved_boundary_intervals": [],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1754857.0614259257,
+        "ist": "1703-09-13T01:55:19.999+05:30",
+        "rms_deg": 9.001626950950807e-05,
+        "residuals": {
+          "Sun": 1.128509876480166e-05,
+          "Moon": 0.0001555015747953803,
+          "Saturn": -8.325330327352276e-07
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    }
+  ],
+  "1906_blind": [
+    {
+      "status": "REJECTED",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 0,
+      "refinement_nodes": 0,
+      "accepted_intervals": [],
+      "unresolved_boundary_intervals": [],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1828927.095171086,
+        "ist": "1906-07-01T02:43:55.581+05:30",
+        "rms_deg": 3.3869895913251047,
+        "residuals": {
+          "Sun": -1.6016101977113522,
+          "Moon": 9.445955129194772e-10,
+          "Mercury": -2.801347762504747,
+          "Venus": 1.0329964682438515,
+          "Mars": -1.9633685865469488,
+          "Jupiter": 1.7560181416350815,
+          "Saturn": -7.866618543345908
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "REJECTED",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 0,
+      "refinement_nodes": 0,
+      "accepted_intervals": [],
+      "unresolved_boundary_intervals": [],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1668988.45852566,
+        "ist": "1468-08-06T11:27:09.417+05:30",
+        "rms_deg": 11.036337496215047,
+        "residuals": {
+          "Sun": 5.260173626820972,
+          "Moon": -1.3608598692371743e-09,
+          "Mercury": -14.069779047873908,
+          "Venus": 16.636845983854016,
+          "Mars": 15.252114869218758,
+          "Jupiter": -1.735245825504478,
+          "Saturn": 10.703007891382072
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "REJECTED",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 0,
+      "refinement_nodes": 0,
+      "accepted_intervals": [],
+      "unresolved_boundary_intervals": [],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1828927.0952436621,
+        "ist": "1906-07-01T02:44:01.852+05:30",
+        "rms_deg": 3.3917247657715603,
+        "residuals": {
+          "Sun": -1.6015547616444792,
+          "Moon": -2.6957707177643897e-09,
+          "Mercury": -2.801968695350922,
+          "Venus": 1.0319370453286183,
+          "Mars": -1.9597930469484481,
+          "Jupiter": 1.7575726595371748,
+          "Saturn": -7.881359494213086
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    },
+    {
+      "status": "REJECTED",
+      "frame": "tropical",
+      "numeric_bodies": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "ignored_bodies": [],
+      "window": [
+        "0499-12-31T23:59:59.999+05:30",
+        "2026-12-26T00:00:00.000+05:30"
+      ],
+      "root_count": 20413,
+      "initial_band_count": 0,
+      "refinement_nodes": 0,
+      "accepted_intervals": [],
+      "unresolved_boundary_intervals": [],
+      "best_exact_moon_diagnostic": {
+        "native_day": 1668988.458549507,
+        "ist": "1468-08-06T11:27:11.477+05:30",
+        "rms_deg": 11.035071344012339,
+        "residuals": {
+          "Sun": 5.259633018263401,
+          "Moon": 3.8701841731381137e-10,
+          "Mercury": -14.066523213188475,
+          "Venus": 16.642851136435837,
+          "Mars": 15.244508920397038,
+          "Jupiter": -1.7281059212787682,
+          "Saturn": 10.701069382511832
+        }
+      },
+      "tol": 0.02,
+      "rms_gate": 0.05,
+      "boundary_seconds": 0.02
+    }
+  ]
+}

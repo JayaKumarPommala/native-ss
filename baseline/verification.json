@@ -1,0 +1,109 @@
+{
+  "unchanged_constants": true,
+  "phase_test_days": 1000,
+  "mean_phase_checks": 11000,
+  "additional_apsis_node_phase_checks": 11000,
+  "max_rational_mean_phase_error_deg": 1.1368683772161603e-13,
+  "old_new_grid_points": 10001,
+  "old_new_longitude_max_delta": {
+    "Sun": 1.8638957044458948e-10,
+    "Moon": 2.395040610281285e-09,
+    "Mercury": 4.944524789607385e-10,
+    "Venus": 8.486722435918637e-10,
+    "Mars": 3.7408653952297755e-10,
+    "Jupiter": 6.88089585310081e-11,
+    "Saturn": 2.1827872842550278e-11,
+    "Rahu": 9.43600753089413e-12,
+    "Ketu": 9.43600753089413e-12
+  },
+  "motion_and_apparent_time_1906": {
+    "Sun": {
+      "native_rule_deg_day": 0.9473037865797966,
+      "continuous_nirayana_derivative_deg_day": 0.947334069394401,
+      "bhujantara_deg_apparent_time_only": 0.00019340230146242072
+    },
+    "Moon": {
+      "native_rule_deg_day": 14.115432600930783,
+      "continuous_nirayana_derivative_deg_day": 14.109966481157699,
+      "bhujantara_deg_apparent_time_only": 0.002881818050167518
+    },
+    "Mercury": {
+      "native_rule_deg_day": 1.466873014788251,
+      "continuous_nirayana_derivative_deg_day": 1.5887183296854346,
+      "bhujantara_deg_apparent_time_only": 0.0002994779721481351
+    },
+    "Venus": {
+      "native_rule_deg_day": 1.0585761559794595,
+      "continuous_nirayana_derivative_deg_day": 1.143627741328146,
+      "bhujantara_deg_apparent_time_only": 0.00021611975771662802
+    },
+    "Mars": {
+      "native_rule_deg_day": 0.664634746122679,
+      "continuous_nirayana_derivative_deg_day": 0.6620235230343496,
+      "bhujantara_deg_apparent_time_only": 0.00013569236326618444
+    },
+    "Jupiter": {
+      "native_rule_deg_day": 0.23004594578971596,
+      "continuous_nirayana_derivative_deg_day": 0.2332721696518547,
+      "bhujantara_deg_apparent_time_only": 4.696636494874031e-05
+    },
+    "Saturn": {
+      "native_rule_deg_day": -0.026717584329544818,
+      "continuous_nirayana_derivative_deg_day": -0.02426841757596776,
+      "bhujantara_deg_apparent_time_only": -5.454683462742612e-06
+    }
+  },
+  "fixed_reference_comparisons": [
+    {
+      "label": "1759 supplied chart",
+      "reference_time": "1759-10-24T03:46:07",
+      "before": {
+        "rms_deg": 8.019155822409267,
+        "residual": {
+          "Sun": -1.7287075001735275,
+          "Moon": -11.279578084850584,
+          "Saturn": -7.918539569822428
+        }
+      },
+      "after": {
+        "rms_deg": 8.019155821879968,
+        "residual": {
+          "Sun": -1.7287075001436563,
+          "Moon": -11.27957808372446,
+          "Saturn": -7.918539569824986
+        }
+      }
+    },
+    {
+      "label": "1906 closest candidate, timestamp not confirmed",
+      "reference_time": "1906-07-01T02:43:55.581825",
+      "before": {
+        "rms_deg": 3.3869895913359067,
+        "residual": {
+          "Sun": -1.601610197742076,
+          "Moon": 2.8836666388087906e-10,
+          "Mercury": -2.801347762560397,
+          "Venus": 1.0329964682179025,
+          "Mars": -1.9633685865769053,
+          "Jupiter": 1.7560181416362184,
+          "Saturn": -7.866618543348068
+        }
+      },
+      "after": {
+        "rms_deg": 3.3869895913251047,
+        "residual": {
+          "Sun": -1.6016101977113522,
+          "Moon": 9.445955129194772e-10,
+          "Mercury": -2.801347762504747,
+          "Venus": 1.0329964682438515,
+          "Mars": -1.9633685865469488,
+          "Jupiter": 1.7560181416350815,
+          "Saturn": -7.866618543345908
+        }
+      }
+    }
+  ],
+  "input_negatives_and_forward_passed": 3,
+  "kernel_hash_before": "bde84249ad5ade7f609de958522942b4a0afc86a38b5f721ee5ba02c933b26c6",
+  "kernel_hash_after": "15d6b80027a5f5c0de2b6ba830eb7350899dea329e2fbf1c4955508eccfbb637"
+}

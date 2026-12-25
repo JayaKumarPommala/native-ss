@@ -2,14 +2,15 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
-## SS-ACCURACY-05
+## SS-ACCURACY-06
 
 - 14 chapters, 500 Sanskrit verse records, 125 formula groups, 40 atomic rules and 171 parameters.
-- 53 formerly partial formula groups reviewed and tested under explicitly declared source inputs.
-- 78 exact declared arithmetic groups, 34 declared procedures (including bounded numerical and reconstructed workflows), 13 textual/partially specified constructions. Critical textual and observational certification remain open.
-- Source witness collation and commentary-linked quotations; unresolved differences are retained, not silently edited.
+- All 13 remaining textual groups reviewed in one pass: 10 new declared procedures; 3 retain unspecified source details.
+- 78 exact declared arithmetic groups, 44 declared procedures, 3 textually underdetermined constructions; all 125 mapped to 135 SS-only operators.
+- 311 readings adjudicated at edition level: 107 corroborated, 2 numbering corrections, 204 reading records remain open (including the two numbering records). No manuscript-critical or observational certification.
+- Baseline and data unchanged. V5 profile remains available.
 
-[Accuracy report](research/ss-accuracy/ACCURACY05_REPORT.md) · [Formula ledger](research/ss-accuracy/MASTER_FORMULA_LEDGER.csv) · [Verse ledger](research/ss-accuracy/MASTER_VERSE_LEDGER.csv) · [Verse authentication audit](research/ss-accuracy/VERSE_AUTHENTICATION_05.csv) · [SS-only binding audit](research/ss-accuracy/SS_ONLY_BINDING_AUDIT_05.csv) · [Static source reader](https://jayakumarpommala.github.io/native-ss/)
+[Accuracy-06 report](research/ss-accuracy/ACCURACY06_REPORT.md) · [Formula ledger](research/ss-accuracy/MASTER_FORMULA_LEDGER.csv) · [Verse ledger](research/ss-accuracy/MASTER_VERSE_LEDGER.csv) · [Reading adjudication](research/ss-accuracy/VERSE_ADJUDICATION_06.csv) · [Remaining readings](research/ss-accuracy/TEXT_REVIEW_QUEUE_06.csv) · [13 group audit](research/ss-accuracy/SOURCE_GAP_RESOLUTION_06.csv) · [Static source reader](https://jayakumarpommala.github.io/native-ss/)
 
 ## Run
 
@@ -23,7 +24,7 @@ bash run_ss_only_checks.sh
 Source-only JSON request through optimized/solver_v4.py:
 
 ```json
-{"mode":"source_accuracy","profile":"SS_SOURCE_RULES_V5","operation":"eclipse_magnitude","arguments":{"eclipsed_arcmin":"32","occulter_arcmin":"80","latitude_arcmin":"24"}}
+{"mode":"source_accuracy","profile":"SS_SOURCE_RULES_V6","operation":"eclipse_magnitude","arguments":{"eclipsed_arcmin":"32","occulter_arcmin":"80","latitude_arcmin":"24"}}
 ```
 
 Specify a named SS jyā witness when requested. RANGANATHA_RECURRENCE and GRETIL_NUMBER_WORDS remain separate. No automatic choice of a contested text reading or absolute epoch axis.

@@ -1,0 +1,24 @@
+{
+  "issues_reviewed": 311,
+  "decisions": {
+    "GRETIL_READING_CORROBORATED": 67,
+    "GRETIL_EDITION_READING_SELECTED_VARIANT_OPEN": 199,
+    "ARCHIVE_READING_CORROBORATED": 40,
+    "PRINTED_VARIANTS_RETAINED": 3,
+    "NUMBERING_CORRECTED_EDITION_SCOPED": 2
+  },
+  "total_verse_records": 500,
+  "numbering_labels_corrected": 2,
+  "source_alignment": {
+    "MUM_TEXT": 293,
+    "RANGANATHA_PRINT": 195
+  },
+  "open_editional_variants": 204,
+  "critical_authentication_completed": 0,
+  "witness_extract_sha256": {
+    "GRETIL": "0f1c376ecc025d6296f7470c003560669b200ed25979441ba7328e5999c8a175",
+    "MUM_TEXT": "93d53e380e76e0eb392a4e1fcf32f8234f93c5d3a15c44c4c9eacdee70604fe2",
+    "RANGANATHA_PRINT": "b5d7154904345de9ee980d0767ada3d7c70cc3023d3dc6e294d2d97d17e47677"
+  },
+  "qualification": "Edition-scoped reading selection, numbered printed-PDF OCR collation and exact contextual phrases in commentary prose. Same normalized reading is not independent manuscript agreement; OCR approximation never called exact."
+}

@@ -1,0 +1,163 @@
+﻿formula_id,operation,verse_ids,result_path,expected,actual,status,qualification
+F.ahargana,ahargana_calendar,SS.1.48;SS.1.49;SS.1.50,kali_ahargana,1811945,1811945,PASS,SOURCE_FIXTURE
+F.altitude,altitude,SS.3.34;SS.3.35;SS.3.36,altitude_deg,90,"{""numerator"": 90, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.amplitude,amplitude,SS.3.22;SS.3.27,signed_amplitude_jya,100,"{""numerator"": 100, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.angle_units,angle_units,SS.1.27;SS.1.28,kala,30,30,PASS,SOURCE_FIXTURE
+F.angular_motion,angular_motion,SS.1.25;SS.1.26;SS.12.75;SS.12.76;SS.12.77;SS.12.82;SS.12.83,motion_arcminutes_day,"{""numerator"": 311868014400, ""denominator"": 394479457}","{""numerator"": 311868014400, ""denominator"": 394479457}",PASS,SOURCE_FIXTURE
+F.arc_from_sine,inverse_sine_jya,SS.2.33,principal_arc_degrees,"{""numerator"": 15, ""denominator"": 4}","{""numerator"": 15, ""denominator"": 4}",PASS,SOURCE_FIXTURE
+F.armillary,armillary_assembly,SS.13.3;SS.13.4;SS.13.5;SS.13.6;SS.13.7;SS.13.8;SS.13.9;SS.13.10;SS.13.11;SS.13.12;SS.13.13;SS.13.14;SS.13.15,drive.westward_rotation_deg,270,"{""numerator"": 270, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.ayana_season,ayana_season,SS.14.7;SS.14.8;SS.14.9;SS.14.10,ayana,"""UTTARAYANA""","""UTTARAYANA""",PASS,SOURCE_FIXTURE
+F.ayanamsa,ayanamsa,SS.3.9;SS.3.10,ayanamsa_deg,27,"{""numerator"": 27, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.bhujantara,bhujantara,SS.2.46,signed_correction_arcmin,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.cara,cara,SS.2.60;SS.2.61;SS.2.62;SS.2.63,day_prana,10800,"{""numerator"": 10800, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.cities,cities,SS.12.34;SS.12.35;SS.12.36;SS.12.37;SS.12.38;SS.12.39;SS.12.40;SS.12.41;SS.12.52;SS.12.70;SS.12.71,city_events.LANKA,"""SUNRISE""","""SUNRISE""",PASS,SOURCE_FIXTURE
+F.clocks,clock_instrument_model,SS.13.16;SS.13.17;SS.13.19;SS.13.20;SS.13.21;SS.13.22;SS.13.23;SS.13.24,elapsed_prana,21600,"{""numerator"": 21600, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.conj_status,conjunction,SS.7.2;SS.7.3,event,"""FUTURE""","""FUTURE""",PASS,SOURCE_FIXTURE
+F.conjunction,conjunction,SS.7.3;SS.7.4;SS.7.5;SS.7.6,signed_days,2,"{""numerator"": 2, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.contacts,tabular_lunar_eclipse,SS.4.16;SS.4.17,contacts.external_first.status,"""BRACKETED""","""BRACKETED""",PASS,SOURCE_FIXTURE
+F.corner_altitude,corner_altitude,SS.3.28;SS.3.29;SS.3.30;SS.3.31;SS.3.32,altitude_jya.radicand,11819844,"{""numerator"": 11819844, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.correction_sequence,planet_state,SS.2.43;SS.2.44,stages.first_sighra.kind,"""SIGHRA""","""SIGHRA""",PASS,SOURCE_FIXTURE
+F.crescent,crescent,SS.10.10;SS.10.11;SS.10.12;SS.10.13;SS.10.14;SS.10.15,internal_edge.kind,"""STRAIGHT_LINE""","""STRAIGHT_LINE""",PASS,SOURCE_FIXTURE
+F.day_counts,day_counts,SS.1.34;SS.1.35;SS.1.36;SS.1.39,civil_days,1577917828,1577917828,PASS,SOURCE_FIXTURE
+F.decl_from_agra,decl_from_agra,SS.3.40;SS.3.41,longitude_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.declination,declination,SS.2.28,source_true_declination_deg,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.desantara,desantara,SS.1.60;SS.1.61,signed_longitude_correction_deg,"{""numerator"": -1, ""denominator"": 5}","{""numerator"": -1, ""denominator"": 5}",PASS,SOURCE_FIXTURE
+F.diameters,diameters,SS.4.1;SS.4.2;SS.4.3;SS.4.4;SS.4.5,moon_arcmin,32,"{""numerator"": 32, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.digits,projection_digits,SS.4.26,measures_angula.0,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.directions,directions,SS.3.1;SS.3.2;SS.3.3;SS.3.4,east_vector,"[6, 0]","[{""numerator"": 6, ""denominator"": 1}, {""numerator"": 0, ""denominator"": 1}]",PASS,SOURCE_FIXTURE
+F.drkkarma,drkkarma,SS.7.7;SS.7.8;SS.7.9;SS.7.10;SS.7.11,aksa_arcmin,-20,"{""numerator"": -20, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.earth_circumference,earth_circumference_symbolic,SS.1.59,radicand,10,10,PASS,SOURCE_FIXTURE
+F.eclipse_colour,colour_rule,SS.6.23,source_colour,"""DARK_COPPER""","""DARK_COPPER""",PASS,SOURCE_FIXTURE
+F.eclipse_condition,tabular_lunar_eclipse,SS.4.6;SS.4.7;SS.4.8;SS.4.9,magnitude.classification,"""TOTAL""","""TOTAL""",PASS,SOURCE_FIXTURE
+F.eclipse_magnitude,eclipse_magnitude,SS.4.10;SS.4.11,covered_arcmin,32,"{""numerator"": 32, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.elapsed,elapsed_creation,SS.1.23;SS.1.24;SS.1.45;SS.1.46;SS.1.47;SS.1.56,creation_years,17064000,17064000,PASS,SOURCE_FIXTURE
+F.epoch,epoch_anchors,SS.1.57;SS.1.58,kali_elapsed_civil_days,714402296627,714402296627,PASS,SOURCE_FIXTURE
+F.equation_sign,correction,SS.2.1;SS.2.2;SS.2.3;SS.2.4;SS.2.5;SS.2.9;SS.2.10;SS.2.11,sign,"""ZERO""","""ZERO""",PASS,SOURCE_FIXTURE
+F.gandanta,gandanta,SS.11.21,source_class,"""GANDANTA_FIRST_PADA""","""GANDANTA_FIRST_PADA""",PASS,SOURCE_FIXTURE
+F.geo_longitude,geo_longitude,SS.1.62;SS.1.63;SS.1.64;SS.1.65,eastward_distance_yojana,1000,"{""numerator"": 1000, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.gnomon,gnomon,SS.3.8,hypotenuse_squared_angula,169,"{""numerator"": 169, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.gnomon_demo,gnomon_construction,SS.7.15;SS.7.16;SS.7.17,staff_exposed_angula,96,"{""numerator"": 96, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.grasa_at,eclipse_at_offset,SS.4.18;SS.4.19;SS.4.20;SS.4.21,separation_arcmin.lower,5,"{""numerator"": 5, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.half_duration,eclipse_half_duration,SS.4.12;SS.4.13;SS.4.14;SS.4.15,external.half_ghatika.lower,4,"{""numerator"": 4, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.height,orbit_height,SS.12.84,height_yojana,80,"{""numerator"": 80, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.heliacal_days,heliacal,SS.9.10;SS.9.11,source_linear_days,"{""numerator"": 560, ""denominator"": 167}","{""numerator"": 560, ""denominator"": 167}",PASS,SOURCE_FIXTURE
+F.heliacal_kalamsa,heliacal,SS.9.4;SS.9.5;SS.9.6;SS.9.7;SS.9.8;SS.9.9;SS.10.1,time_degrees,"{""numerator"": 167, ""denominator"": 9}","{""numerator"": 167, ""denominator"": 9}",PASS,SOURCE_FIXTURE
+F.heliacal_rule,heliacal_class,SS.9.1;SS.9.2;SS.9.3;SS.9.4,event,"""SETTING""","""SETTING""",PASS,SOURCE_FIXTURE
+F.horn,horn,SS.10.6;SS.10.7;SS.10.8,hypotenuse_squared_angula,144,"{""numerator"": 144, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.hour_angle_from_shadow,hour_angle_from_shadow,SS.3.37;SS.3.38;SS.3.39,signed_hour_angle_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.jupiter_cycle,jupiter_year,SS.1.55,cycle_index_zero_based_from_vijaya,15,15,PASS,SOURCE_FIXTURE
+F.jupiter_year,jupiter_heliacal_year,SS.14.17,year_name,"""KARTTIKA""","""KARTTIKA""",PASS,SOURCE_FIXTURE
+F.kalamsa,heliacal,SS.9.5;SS.9.11;SS.9.16,threshold_time_degrees,17,17,PASS,SOURCE_FIXTURE
+F.ksetramsa,ksetramsa,SS.9.16,visibility_arc_degrees,12,"{""numerator"": 12, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.lagna,lagna,SS.3.46;SS.3.47;SS.3.48,longitude_deg,30,"{""numerator"": 30, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.lambana,parallax_tabular,SS.5.3;SS.5.4;SS.5.5;SS.5.6;SS.5.7;SS.5.8;SS.5.9,lambana_ghatika_lower,4,"{""numerator"": 4, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.latitude,latitude_from_stage,SS.1.68;SS.1.69;SS.1.70;SS.2.56;SS.2.57,latitude_arcmin,270,"{""numerator"": 270, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.latitude_direction,latitude_from_stage,SS.2.6;SS.2.7;SS.2.8,direction,"""NORTH""","""NORTH""",PASS,SOURCE_FIXTURE
+F.latitude_from_shadow,latitude_from_shadow,SS.3.13;SS.3.14,latitude_deg_approx,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.lords,lords,SS.12.78;SS.12.79,day_order_from_saturn.1,"""SUN""","""SUN""",PASS,SOURCE_FIXTURE
+F.lunar_eclipse,tabular_lunar_eclipse,SS.4.1;SS.4.2;SS.4.3;SS.4.4;SS.4.5;SS.4.8;SS.4.10;SS.4.11;SS.4.12;SS.4.13;SS.4.14;SS.4.15;SS.4.16;SS.4.17,status,"""SOURCE_CONTACT_BRACKETS""","""SOURCE_CONTACT_BRACKETS""",PASS,SOURCE_FIXTURE
+F.madhyalagna,madhyalagna,SS.3.49,longitude_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.manda,correction,SS.2.29;SS.2.39;SS.2.45,equation_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.mean_from_true,mean_from_true,SS.3.20,mean_longitude_deg_approx,78,"{""numerator"": 78, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.mean_longitude,mean_longitude,SS.1.53;SS.1.54,mean_longitude_degrees,42,"{""numerator"": 42, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.measures,measures,SS.14.1;SS.14.2;SS.14.3;SS.14.18;SS.14.19;SS.14.20,mean_civil_days.SIDEREAL_DAY,"{""numerator"": 394479457, ""denominator"": 395559457}","{""numerator"": 394479457, ""denominator"": 395559457}",PASS,SOURCE_FIXTURE
+F.meeting_kind,meeting_kind,SS.7.1,source_kind,"""MEETING""","""MEETING""",PASS,SOURCE_FIXTURE
+F.month_names,month_names,SS.14.15;SS.14.16,month_name,"""KARTTIKA""","""KARTTIKA""",PASS,SOURCE_FIXTURE
+F.moon_bright,moon_bright,SS.10.9,portion_width_digits,6,"{""numerator"": 6, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.moon_rise_set,moon_rise_set,SS.10.1;SS.10.2;SS.10.3;SS.10.4;SS.10.5,event,"""MOONSET""","""MOONSET""",PASS,SOURCE_FIXTURE
+F.motion_class,motion_classification,SS.2.12;SS.2.13;SS.2.14,source_class,"""VAKRĀ""","""VAKRĀ""",PASS,SOURCE_FIXTURE
+F.nati,parallax_tabular,SS.5.10;SS.5.11;SS.5.12,avanati_arcmin,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.noon_shadow,noon_shadow,SS.3.20;SS.3.21;SS.3.22,shadow_direction,"""NONE""","""NONE""",PASS,SOURCE_FIXTURE
+F.noon_shadow_dir,noon_shadow_dir,SS.12.69,source_direction,"""SOUTH""","""SOUTH""",PASS,SOURCE_FIXTURE
+F.observed_ayanamsa,observed_ayanamsa,SS.3.11;SS.3.12,observed_minus_computed_deg,2,"{""numerator"": 2, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.orbit,orbit_length,SS.12.81;SS.12.82;SS.12.85;SS.12.86;SS.12.87;SS.12.88;SS.12.89;SS.12.90,source_orbit_yojana,324000,"{""numerator"": 324000, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.overhead_sun,overhead_sun,SS.12.59;SS.12.60;SS.12.63;SS.12.65,polar_circle_distance_yojana,990,"{""numerator"": 990, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.panchanga,panchanga_angles,SS.2.64;SS.2.65;SS.2.66;SS.2.67;SS.2.68;SS.2.69;SS.14.12;SS.14.13,tithi_index_zero_based,1,1,PASS,SOURCE_FIXTURE
+F.panchanga_end,panchanga_linear_end,SS.1.67;SS.2.64;SS.2.65;SS.2.66;SS.2.67;SS.2.68;SS.2.69,next_boundary_nadi.tithi,60,"{""numerator"": 60, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.parallax_full,parallax_tabular,SS.5.1;SS.5.2;SS.5.3;SS.5.4;SS.5.5;SS.5.6;SS.5.7;SS.5.8;SS.5.9;SS.5.10;SS.5.11;SS.5.12,avanati_arcmin,48,"{""numerator"": 48, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.pata,pata_linear,SS.11.6;SS.11.7;SS.11.8;SS.11.9;SS.11.10;SS.11.11;SS.11.12;SS.11.13;SS.11.14;SS.11.15;SS.11.19,events.0.residual_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.perceptible,perceptibility_rule,SS.6.13,source_assertion,"""NOT_VISIBLE_AT_THRESHOLD""","""NOT_VISIBLE_AT_THRESHOLD""",PASS,SOURCE_FIXTURE
+F.phase_on_path,projection_path,SS.6.17;SS.6.18;SS.6.19;SS.6.20;SS.6.21;SS.6.22,intersection_status,"""CONCENTRIC_UNDERDETERMINED""","""CONCENTRIC_UNDERDETERMINED""",PASS,SOURCE_FIXTURE
+F.pitr_day,pitr_day,SS.12.74;SS.14.14,synodic_month_mean_civil_days,"{""numerator"": 394479457, ""denominator"": 13358334}","{""numerator"": 394479457, ""denominator"": 13358334}",PASS,SOURCE_FIXTURE
+F.pitr_paksa,pitr_paksa,SS.14.6,in_remaining_virgo_arc,true,true,PASS,SOURCE_FIXTURE
+F.planet_day,planet_day,SS.2.59,planet_day_prana,21700,"{""numerator"": 21700, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.planet_diameters,planet_diameters,SS.7.13;SS.7.14,corrected_arcmin,2,"{""numerator"": 2, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.polar_day,polar_day,SS.12.45;SS.12.46;SS.12.47;SS.12.48;SS.12.49;SS.12.50;SS.12.51;SS.12.55;SS.12.56;SS.12.57;SS.12.58;SS.12.61;SS.12.62;SS.12.64;SS.12.66;SS.12.67,day_prana,21600,21600,PASS,SOURCE_FIXTURE
+F.pole,pole,SS.12.42;SS.12.43;SS.12.44;SS.12.72;SS.12.73,north_pole_altitude_deg,-20,"{""numerator"": -20, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.prime_vertical,prime_vertical,SS.3.25;SS.3.26,hypotenuse_from_latitude_jya_angula,24,"{""numerator"": 24, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.projection,projection_path,SS.6.1;SS.6.2;SS.6.3;SS.6.4;SS.6.5;SS.6.6;SS.6.7;SS.6.8;SS.6.9;SS.6.10;SS.6.11;SS.6.12;SS.6.14;SS.6.15;SS.6.16,radius.lower,5,"{""numerator"": 5, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.punyakala,punyakala,SS.14.11,before_ingress_nadi,15,"{""numerator"": 15, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.retrogression,station_rule,SS.2.52;SS.2.53;SS.2.54;SS.2.55,state,"""RETROGRADE""","""RETROGRADE""",PASS,SOURCE_FIXTURE
+F.revolutions,mean_motion,SS.1.29;SS.1.30;SS.1.31;SS.1.32;SS.1.33;SS.1.37;SS.1.38;SS.1.41;SS.1.42;SS.1.43;SS.1.44,revolutions,57753336,57753336,PASS,SOURCE_FIXTURE
+F.rising_times,rising_times,SS.3.42;SS.3.43;SS.3.44;SS.3.45,rising_prana,"[1670, 1795, 1935, 1935, 1795, 1670, 1670, 1795, 1935, 1935, 1795, 1670]","[{""numerator"": 1670, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1670, ""denominator"": 1}, {""numerator"": 1670, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1935, ""denominator"": 1}, {""numerator"": 1795, ""denominator"": 1}, {""numerator"": 1670, ""denominator"": 1}]",PASS,SOURCE_FIXTURE
+F.rohini_cart,rohini_cart_rule,SS.8.13,source_numeric_predicate,true,true,PASS,SOURCE_FIXTURE
+F.sadasiti,sadasiti,SS.14.4;SS.14.5,four_named_boundary_degrees,"[266, 352, 78, 164]","[266, 352, 78, 164]",PASS,SOURCE_FIXTURE
+F.separation,separation,SS.7.12,separation_arcmin,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.shadow_base,shadow_base,SS.3.22;SS.3.23;SS.3.24;SS.3.25;SS.3.27;SS.3.28,signed_north_shadow_base_angula,5,"{""numerator"": 5, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.shadow_from_altitude,shadow_from_altitude,SS.3.33,shadow_squared_angula,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.shadow_path,shadow_path,SS.3.41;SS.3.42,radius_squared,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.shadow_tip,shadow_tip,SS.3.5;SS.3.6;SS.3.7,east_squared_angula,16,"{""numerator"": 16, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.sighra,correction,SS.2.40;SS.2.41;SS.2.42,equation_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.sine_interp,sine_sample,SS.2.17;SS.2.18;SS.2.19;SS.2.20;SS.2.21;SS.2.22;SS.2.30;SS.2.31;SS.2.32,jya,"{""numerator"": 225, ""denominator"": 2}","{""numerator"": 225, ""denominator"": 2}",PASS,SOURCE_FIXTURE
+F.sine_recursion,sine_recursion,SS.2.15;SS.2.16,computed_table.1,225,225,PASS,SOURCE_FIXTURE
+F.solar_eclipse,tabular_solar_eclipse,SS.5.9;SS.5.12;SS.5.13;SS.5.14;SS.5.15;SS.5.16;SS.5.17,status,"""SOURCE_LOCAL_CONTACTS""","""SOURCE_LOCAL_CONTACTS""",PASS,SOURCE_FIXTURE
+F.star_catalogue,star_catalogue,SS.8.2;SS.8.3;SS.8.4;SS.8.5;SS.8.6;SS.8.7;SS.8.8;SS.8.9;SS.8.10;SS.8.11;SS.8.12;SS.8.16;SS.8.17;SS.8.18;SS.8.19;SS.8.20;SS.8.21,junction_stars.0.polar_longitude_deg,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.star_conjunction,star_conjunction,SS.8.14;SS.8.15,signed_days,-1,"{""numerator"": -1, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.star_dhruvaka,star_dhruvaka,SS.8.1,polar_longitude_deg,8,"{""numerator"": 8, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.star_orbit,star_orbit,SS.12.80;SS.12.89,printed_star_orbit_yojana,259890000,259890000,PASS,SOURCE_FIXTURE
+F.star_visibility,star_visibility_rule,SS.9.12;SS.9.13;SS.9.14;SS.9.15;SS.9.17;SS.9.18,threshold_class,"""AT""","""AT""",PASS,SOURCE_FIXTURE
+F.sun_from_shadow,sun_from_shadow,SS.3.15;SS.3.16;SS.3.17;SS.3.18;SS.3.19,longitude_deg,180,"{""numerator"": 180, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.sun_moon_true,planet_state,SS.2.43,latitude_arcmin,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.tatkalika,tatkalika,SS.1.67,longitude_degrees,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.third_vyatipata,third_vyatipata,SS.11.20,within_seventeenth_yoga,true,true,PASS,SOURCE_FIXTURE
+F.time_chain,time_chain,SS.1.10;SS.1.11;SS.1.12;SS.1.13;SS.1.14,nadi,60,"{""numerator"": 60, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.time_for_grasa,time_for_grasa,SS.4.22;SS.4.23,offset_ghatika.lower,4,"{""numerator"": 4, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.time_from_lagna,time_from_lagna,SS.3.50;SS.3.51,elapsed_since_sunrise_prana,1670,"{""numerator"": 1670, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.tropics,tropics,SS.12.68,distance_from_equator_yojana,360,"{""numerator"": 360, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.true_declination,declination,SS.2.58,source_true_declination_deg,1,"{""numerator"": 1, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.true_motion,planet_state,SS.2.47;SS.2.48;SS.2.49;SS.2.50;SS.2.51,motion_direction,"""DIRECT""","""DIRECT""",PASS,SOURCE_FIXTURE
+F.valana,valana_tabular,SS.4.24;SS.4.25,valana_signed_angula,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.variable_epicycle,correction,SS.2.34;SS.2.35;SS.2.36;SS.2.37;SS.2.38,epicycle_deg,72,"{""numerator"": 72, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.versine,sine_sample,SS.2.22;SS.2.23;SS.2.24;SS.2.25;SS.2.26;SS.2.27,versine,3438,"{""numerator"": 3438, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.vyatipata,pata_linear,SS.11.1;SS.11.2;SS.11.6;SS.11.7;SS.11.8;SS.11.9;SS.11.10;SS.11.11;SS.11.12;SS.11.13;SS.11.14,events.0.residual_deg,0,"{""numerator"": 0, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.weekday,weekday_remainders,SS.1.51;SS.1.52,day_remainder_from_sunday,1,1,PASS,SOURCE_FIXTURE
+F.weekday_start,weekday_start,SS.1.66,signed_offset_from_local_midnight_nadi,-10,"{""numerator"": -10, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.yuddha,yuddha_geometry,SS.7.18;SS.7.19;SS.7.24,half_sum_arcmin,3,"{""numerator"": 3, ""denominator"": 1}",PASS,SOURCE_FIXTURE
+F.yugas,yuga_structure,SS.1.15;SS.1.16;SS.1.17;SS.1.18;SS.1.19;SS.1.20;SS.1.21;SS.1.22;SS.1.40;SS.14.21,kalpa_years,4320000000,4320000000,PASS,SOURCE_FIXTURE
+F.mean_longitude,phase_state,SS.1.57–58,grahas.MOON.apsis_deg,90,"{""numerator"": 90, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,motion_classes,SS.2.12–14,direction,"""STATIONARY""","""STATIONARY""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,rohini,SS.8.13,source_numeric_predicate,true,true,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.pata;F.vyatipata,pata_duration,SS.11.12–13,half_nadi,3,"{""numerator"": 3, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.pata;F.vyatipata,mahapata,SS.11.1–13,events.0.kind,"""SS.MAHAPATA.VAIDHRITI""","""SS.MAHAPATA.VAIDHRITI""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,ahargana,SS.1.48–50,civil_days,1577917828,1577917828,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,epoch_phase,SS.1.29–34,phase_degrees,0,"{""numerator"": 0, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.weekday,weekday_lords,SS.1.51–52,day_current,"""Venus""","""Venus""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.jupiter_cycle,jupiter_cycle_from_days,SS.1.55,current_cycle_ordinal_one_based_from_vijaya,1,1,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,yuddha,SS.7.18–21,candidate_source_classifications,"[""APASAVYA""]","[""APASAVYA""]",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.gnomon_demo,gnomon_demo,SS.7.15–17,shadow_hasta,3,"{""numerator"": 3, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,heliacal_rule,SS.9.2–4,source_class,"""WEST_SETTING""","""WEST_SETTING""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.clocks,water_clock,SS.13.23,elapsed_day_night,1,"{""numerator"": 1, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,conjunction_appearance,SS.7.18–24,resolved_winner,"""UNKNOWN""","""UNKNOWN""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.angle_units;F.lords,source_sphere_order,"SS.12.25,30,31",rasi_count,12,12,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,armillary,SS.13.9–15,day_circles.0.circle_radius_angula,12,"{""numerator"": 12, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.eclipse_condition,r94_syzygies,SS.4.7,status,"""COMPUTED""","""COMPUTED""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.contacts;F.lunar_eclipse;F.solar_eclipse,r94_eclipse_pipeline,SS.4–6,source_result.events.0.actual_visibility_status,"""UNKNOWN""","""UNKNOWN""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.lambana;F.parallax_full,r94_parallax_rule,SS.5.8–9,source_result.status,"""UNKNOWN""","""UNKNOWN""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.time_for_grasa,r94_duration_rule,SS.4.12–13,status,"""COMPUTED""","""COMPUTED""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.conjunction,conjunction_scan,SS.7.6,completeness,"""SAMPLED_NOT_CERTIFIED""","""SAMPLED_NOT_CERTIFIED""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.phase_on_path;F.projection,r94_atomic_rule,SS.4.1,,6500,6500,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,historical_perceptibility,SS.6.13,source_assertion,"""VISIBLE_AT_THRESHOLD""","""VISIBLE_AT_THRESHOLD""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,eclipse_colour,SS.6.23,source_colour,"""DARK_COPPER""","""DARK_COPPER""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,clocks,SS.13.23,elapsed_day_night,1,"{""numerator"": 1, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.armillary,armillary_layout,SS.13.3–15,zodiac_divisions_deg.11,0,0,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.armillary,armillary_construction,SS.13.3–15,equator.radius_angula.lower,60,"{""numerator"": 60, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.clocks,clock_register,SS.13.23,elapsed_prana,360,"{""numerator"": 360, ""denominator"": 1}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.motion_class,motion_taxonomy,SS.2.12–14,exact_ratio,"{""numerator"": -1, ""denominator"": 2}","{""numerator"": -1, ""denominator"": 2}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.star_catalogue,star_identification,SS.8.11–13,candidate_ids,"[""b""]","[""b""]",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.pata;F.vyatipata,pata_iterate,SS.11.6–11,status,"""CONVERGED""","""CONVERGED""",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.motion_class,motion_from_samples,SS.2.12–14,signed_motion_trend_arcmin_day2,"{""numerator"": 8, ""denominator"": 3}","{""numerator"": 8, ""denominator"": 3}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.motion_class,paramesvara_motion_context,SS.2.13 + Parameśvara,anuvakra,true,true,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+F.clocks,kapalaka_calibration,SS.13.23 + Raṅganātha,elapsed_mean_civil_days,"{""numerator"": 394479457, ""denominator"": 395559457}","{""numerator"": 394479457, ""denominator"": 395559457}",PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,chapter_manifest,CHAPTER_REGISTRY,chapters.0.chapter,14,14,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,chapter_execute,CHAPTER_REGISTRY,all_requested_chapters_executed,true,true,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE
+,engine_execute,CHAPTER_REGISTRY,all_requested_chapters_executed,true,true,PASS,EXPLICIT_ALGORITHM_OR_GUARD_FIXTURE

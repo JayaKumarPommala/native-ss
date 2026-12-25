@@ -1,0 +1,16 @@
+{
+  "profile": "SS_SOURCE_RULES_V9",
+  "chapters": 14,
+  "formula_groups": 125,
+  "api_operators": 145,
+  "operator_fixture_assertions": 162,
+  "chapter_operation_links": 170,
+  "chapter_operation_link_passes": 170,
+  "resolved_operation_links": 170,
+  "atomic_rules": 40,
+  "atomic_rule_fixture_passes": 40,
+  "all_group_fixtures_pass": true,
+  "critical_certified": 0,
+  "observational_certified": 0,
+  "qualification": "Declared-input fixtures with explicit expected results plus retained source-rule assertions. Not exhaustive input-domain proof, independent observation, or critical textual authentication."
+}

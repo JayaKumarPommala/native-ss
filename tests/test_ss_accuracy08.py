@@ -231,7 +231,7 @@ class Accuracy08(unittest.TestCase):
         fs=read('MASTER_FORMULA_LEDGER.csv')
         self.assertEqual(len(fs),125)
         for f in fs:
-            self.assertEqual(f['executable_binding'].split(';'),[v.PROFILE+':'+op for op in v.GROUPS[f['formula_id']]['operations']])
+            self.assertEqual(f.get('accuracy09_prior_binding',f['executable_binding']).split(';'),[v.PROFILE+':'+op for op in v.GROUPS[f['formula_id']]['operations']])
             self.assertEqual(f['astronomical_validation'],'NOT_CERTIFIED')
         self.assertTrue(all(c['chapter_certified']=='NO' for c in read('CHAPTER_STATUS.csv')))
 

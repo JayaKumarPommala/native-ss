@@ -39,7 +39,7 @@
   "verses_without_formula_link": 67,
   "fully_certified_chapters": 0,
   "normalization_policy": "NFC, spacing, punctuation, verse numerals, GRETIL editorial parentheses and avagraha notation; separate additional equivalences ṁ→ṃ, ē→e, ō→o. Revision 2 separately reconciles GRETIL e/o +a (explicit elision) with omitted archive avagraha, and anusvāra versus the homorganic nasal immediately before a stop. Prior classification retained. No other spelling substitutions.",
-  "note": "All 125 formula groups executable through 14 chapter routes; source-defined fixtures passed. 89 open V7 readings reviewed, 12 edition-scoped resolutions, 77 open. No critical textual or independent observational certification.",
+  "note": "125 executable groups, 145 operators, all 170 chapter/group/operator links pass declared fixtures; 40 atomic rules pass source-rule and route checks. 77 V8 open readings reviewed, one edition-level resolution, 76 open; critical and observational certification remain open.",
   "source_v3_operations": 15,
   "source_v3_formula_groups_refined": 38,
   "source_v3_promoted_exact_declared_groups": 8,
@@ -423,5 +423,73 @@
     "astronomical_observation_certified": 0,
     "critical_text_certified": 0,
     "qualification": "One explicit expected result per formula group per linked chapter, not exhaustive domain correctness or independent astronomical observations."
+  },
+  "source_v9_profile": "SS_SOURCE_RULES_V9",
+  "source_v9_operations": 145,
+  "source_v9_text": {
+    "reviewed": 77,
+    "resolved": 1,
+    "open": 76,
+    "decisions": {
+      "ALL_SITES_ATTESTED_MIXED_EDITION": 26,
+      "OPEN_INCOMPLETE_EVIDENCE": 20,
+      "COMPETING_READINGS_ATTESTED": 27,
+      "COMPETING_READINGS_INCOMPLETE": 3,
+      "GRETIL_CORROBORATED_ALL_SITES": 1
+    },
+    "all_sites_attested": 54,
+    "newly_attested_sites": 1,
+    "kapilesvara_aligned": 52,
+    "kapilesvara_whole_exact": 0,
+    "wiki_numbered_derivative": 76,
+    "gretil_apparatus_records": 10,
+    "sources": {
+      "KAPILESVARA_TATTVAMRTA_OCR": {
+        "url": "https://archive.org/details/WaEz_surya-siddhanta-of-pt.-shri-kapileshwar-shastri-144-kashi-sanskrit-series",
+        "sha256": "03ab040efa8a22127f72936fd83cee4f5c8f72b7ef67302096bcf718945e66c1",
+        "indexed_lines": 18270
+      },
+      "WIKISOURCE_YANO_DERIVATIVE": {
+        "url": "https://sa.wikisource.org/wiki/सूर्यसिद्धान्तः",
+        "sha256_by_chapter": {
+          "1": "881df890c08e70d6df0a6f350354054f867e8ad7ed8f195019b2656e7c60ef94",
+          "2": "ddcbcf38f7a558e5b092360f5836c9cad5103085cc40026065830349ffe077c4",
+          "3": "20bd99ff624ae8956f874aec2500cd74a0e0062edb22d1de78ce739068023576",
+          "4": "46654f48a6a6314129278253a933ff7828ce15c6cfc81819affd9182088ab1f1",
+          "5": "86a8c893c219a3e2e22cd155c5aebfe28f78e8f381bfaa6fc793fd90460bad86",
+          "6": "f992bd08ebad1492dda938895a7e39e70693ab6a293d11a5c7242effc7a94553",
+          "7": "e8815726e0fe18521b7289ddacca75a396ac9bf1f0eba0135c093226985acba7",
+          "8": "f59b2d587ae0a610fef1b6bb50059084dbdc2632808938b4c8c1679b2c27f551",
+          "9": "273808d93b7ccfa752a1583ae8fda7c15922cc6830dd8b0e3444d4008a07f54d",
+          "10": "5e15fe4ec8da008ced185a1bd8fe3ebe69fe11577492755982923fe1ee4d5383",
+          "11": "c89100c362de1f7ed02c3f3026846629096ad1a6b831c07e0776d98d186c0759",
+          "12": "1c31a859b20b3333ff4498f13101d69b0b402e7fd015a619ba700762e6ad6af2",
+          "13": "a8bcfe5fc4cadb410afda91aba370da61e5102a5a482b1219e7ddb52daa53548",
+          "14": "7b7c9c677c82f0768f362d70d29004f7ac3e7de86b298591b12dd8bf9f42355e"
+        }
+      },
+      "GRETIL_APPARATUS": {
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm",
+        "sha256": "0f1c376ecc025d6296f7470c003560669b200ed25979441ba7328e5999c8a175"
+      }
+    },
+    "critical_certified": 0,
+    "qualification": "Only edition-level evidence, not authenticated authorial/manuscript text. Apparatus locators and derivative transcription are non-voting. A prior attested competing variant cannot be erased."
+  },
+  "source_v9_validation": {
+    "profile": "SS_SOURCE_RULES_V9",
+    "chapters": 14,
+    "formula_groups": 125,
+    "api_operators": 145,
+    "operator_fixture_assertions": 162,
+    "chapter_operation_links": 170,
+    "chapter_operation_link_passes": 170,
+    "resolved_operation_links": 170,
+    "atomic_rules": 40,
+    "atomic_rule_fixture_passes": 40,
+    "all_group_fixtures_pass": true,
+    "critical_certified": 0,
+    "observational_certified": 0,
+    "qualification": "Declared-input fixtures with explicit expected results plus retained source-rule assertions. Not exhaustive input-domain proof, independent observation, or critical textual authentication."
   }
 }

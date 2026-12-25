@@ -19,4 +19,5 @@ PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_recovered_*.p
 PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_accuracy.py'
 PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_source_rules.py'
 PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_accuracy03.py'
-python tests/recovered_profile_regression.py
+PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_accuracy04.py'
+PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_accuracy05.py'

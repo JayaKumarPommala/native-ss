@@ -5,22 +5,11 @@ profiles. The API dispatches directly in-process; there is no IPC or JSON round
 trip between operators. Only the outer CLI serializes the response.
 """
 from dataclasses import asdict, is_dataclass
-from functools import lru_cache
-from pathlib import Path
-import json
 import math
 import numpy as np
 
-ICRE = 'ICRE_SS_NATIVE_CHAPTER_CLOSURE_20261026'
 UNVE = 'UNVE_CORE_R94'
 MAX_DATES = 100_000
-
-
-@lru_cache(maxsize=1)
-def _icre():
-    from .icre_astro.surya_siddhanta import SuryaSiddhanta
-    profile = json.loads(Path(__file__).with_name('icre_profile.json').read_text())
-    return SuryaSiddhanta(profile, use_text_sine=True)
 
 
 def _plain(value):
@@ -68,28 +57,6 @@ def _dates(args, key):
     return dates, bodies, velocity
 
 
-def _icre_state(args):
-    from .icre_astro.surya_siddhanta import BODIES
-    dates, bodies, velocity = _dates(args, 'ahargana')
-    bodies = list(BODIES) if bodies is None else bodies
-    if not set(bodies) <= set(BODIES):
-        raise ValueError('ICRE state supports seven named uppercase bodies; no fabricated node state')
-    ss = _icre()
-    def state(b, t):
-        item = ss.position(b, t, with_velocity=velocity).json()
-        if not velocity:
-            # Archived kernel uses NaN and a misleading STATIONARY label when
-            # velocity is skipped; do not serialize either as a real result.
-            item['true_motion_deg_day'] = None
-            item['motion'] = None
-        return item
-    return {'time_basis': 'ICRE signed civil ahargana from declared Kali epoch',
-            'frame': 'archived source nirayana', 'sine': 'ICRE declared tabular profile',
-            'ahargana': dates,
-            'states': [{b: state(b, t) for b in bodies}
-                       for t in dates]}
-
-
 def _unve_state(args):
     from . import unve_native as u
     dates, bodies, velocity = _dates(args, 'julian_day')
@@ -112,30 +79,6 @@ def _unve_state(args):
 
 # Deliberate allow-list: no dynamic arbitrary function calls. Operations requiring
 # Python callbacks or mixed modern/source data are not exposed through JSON.
-ICRE_OPERATORS = {
-    'verse_daily_motion': ('ss_native_end_to_end', 'native_verse_daily_motion', True),
-    'local_rising_table': ('ss_native_chapter_closure', 'native_local_rising_table', True),
-    'local_ascendant': ('ss_native_chapter_closure', 'native_local_ascendant', True),
-    'meridian_lagna': ('ss_native_chapter_closure', 'native_meridian_lagna', True),
-    'eclipse_projection': ('ss_native_chapter_closure', 'native_eclipse_projection', True),
-    'heliacal_time_degrees': ('ss_native_chapter_closure', 'native_heliacal_time_degrees', True),
-    'armillary_day_circles': ('ss_native_chapter_closure', 'native_armillary_day_circles', True),
-    'time_unit_chain': ('ss_native_chapter_closure', 'native_time_unit_chain', False),
-    'heliacal_days': ('ss_native_chapter_closure', 'native_heliacal_days', False),
-    'lunar_horn_triangle': ('ss_native_chapter_closure', 'native_lunar_horn_triangle', False),
-    'shadow_circle_directions': ('ss_native_chapter_closure', 'native_shadow_circle_directions', False),
-    'declared_stellar_catalog': ('ss_native_chapter_closure', 'native_declared_stellar_catalog', True),
-    'observer_parallax': ('ss_native_workflows', 'native_observer_parallax', True),
-    'lanka_lagna': ('ss_native_workflows', 'native_lanka_lagna_from_prana', True),
-    'shadow_and_discs': ('ss_native_procedures', 'shadow_and_discs', False),
-    'gnomon_hypotenuse': ('ss_native_procedures', 'gnomon_hypotenuse', False),
-    'heliacal_visibility': ('ss_native_procedures', 'heliacal_visibility', False),
-    'pata_source_predicate': ('ss_native_procedures', 'pata_source_predicate', False),
-    'traditional_star_dhruvaka': ('ss_native_procedures', 'traditional_star_dhruvaka', False),
-    'source_orbit_dimension': ('ss_native_procedures', 'source_orbit_dimension', False),
-    'source_time_conversion': ('ss_native_procedures', 'source_time_conversion', False),
-    'verse_true_daily_motion': ('ss_ch2_verse_motion', 'verse_true_daily_motion', False),
-}
 UNVE_OPERATORS = {
     'solar_diameter': ('ss_source_eclipse_rules', 'solar_diameter'),
     'lunar_diameter': ('ss_source_eclipse_rules', 'lunar_diameter'),
@@ -163,15 +106,11 @@ def run_source_request(req):
     if req['mode'] != 'source_procedure':
         raise ValueError('invalid source mode')
     profile, operation, args = req['profile'], req['operation'], req['arguments']
-    if profile not in (ICRE, UNVE) or not isinstance(operation, str) or not isinstance(args, dict):
+    if profile != UNVE or not isinstance(operation, str) or not isinstance(args, dict):
         raise ValueError('explicit supported profile, operation and argument object required')
     _finite_tree(args)
     if operation == 'state':
-        result = _icre_state(args) if profile == ICRE else _unve_state(args)
-    elif profile == ICRE and operation in ICRE_OPERATORS:
-        module, func, inject = ICRE_OPERATORS[operation]
-        fn = getattr(import_module('.icre_astro.' + module, __package__), func)
-        result = fn(*([_icre()] if inject else []), **args)
+        result = _unve_state(args)
     elif profile == UNVE and operation in UNVE_OPERATORS:
         module, func = UNVE_OPERATORS[operation]
         result = getattr(import_module('.' + module, __package__), func)(**args)

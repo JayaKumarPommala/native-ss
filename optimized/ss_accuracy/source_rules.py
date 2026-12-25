@@ -300,23 +300,6 @@ def month_names(full_moon_nakshatra):
             return _result('14.15 14.16',month_name=name,source_group=group,qualification='full-moon asterism naming scheme, not modern lunisolar month ownership')
     raise AssertionError('unreachable')
 
-def mean_from_true_icre(true_sun_deg,apsis_deg):
-    # Reuse exactly the adopted ICRE native manda path, keeping its floating
-    # precision and tabular convention explicit, not a hybrid source profile.
-    from ss_recovered.api import _icre,ICRE
-    model=_icre();target=float(q(true_sun_deg)%360);apsis=float(q(apsis_deg)%360)
-    mean=target
-    for i in range(64):
-        nxt=(target-model.manda('SUN',mean,apsis))%360
-        change=(nxt-mean+180)%360-180;mean=nxt
-        if abs(change)<=1e-12:break
-    else:raise ValueError('inverse manda failed to converge')
-    computed=(mean+model.manda('SUN',mean,apsis))%360
-    res=(computed-target+180)%360-180
-    if abs(res)>1e-10:raise ValueError('inverse manda residual exceeds declared tolerance')
-    return _result('3.20',explicit_reused_profile=ICRE,mean_sun_deg=mean,forward_true_sun_deg=computed,
-      residual_deg=res,iterations=i+1,qualification='source fixed-point inverse with recovered float64 manda and explicit apsis; not historical date inference')
-
 def yuddha(separation_deg,touching,division,mingling_rays,one_faint):
     d=q(separation_deg)
     if not 0<=d<=180 or any(type(b) is not bool for b in (touching,division,mingling_rays,one_faint)):
@@ -356,7 +339,7 @@ def sine_recursion_commentary():
     # Raṅganātha on II.15–16: nearest integer quotient, normally; cited
     # Brahmasiddhānta exceptions omit the excess-half increment at 6,7,12,
     # 15,17,20,21. The resulting 24 nonzero entries exactly reproduce the
-    # separate ICRE/R94 tables, including the two disputed printed entries.
+    # separate R94 table, including the two disputed printed entries.
     exceptions={6,7,12,15,17,20,21};v=[0,225];d=225;trace=[]
     for i in range(1,24):
         quotient=Q(v[i],225);subtract=int(quotient) if i in exceptions else int(quotient+Q(1,2));d-=subtract;v.append(v[-1]+d)
@@ -366,4 +349,4 @@ def sine_recursion_commentary():
       differences_by_witness={k:[{'index':i,'computed':a,'declared':b} for i,(a,b) in enumerate(zip(v,t)) if a!=b] for k,t in TABLES.items()},
       qualification='explicit Ranganatha-commentary recurrence, not a replacement for a printed source table or default V4')
 
-OPERATORS={f.__name__:f for f in (sine_recursion_commentary,mean_from_true_icre,yuddha,crescent,jupiter_year,bhujantara,amplitude,shadow_base,prime_vertical,corner_altitude,decl_from_agra,sun_from_shadow,hour_angle_from_shadow,shadow_path,observed_ayanamsa,time_from_lagna,meeting_kind,planet_diameters,gnomon_demo,heliacal_rule,ksetramsa,third_vyatipata,gandanta,cities,overhead_sun,pole,tropics,noon_shadow_dir,lords,star_orbit,water_clock,sadasiti,pitr_paksa,ayana_season,punyakala,month_names)}
+OPERATORS={f.__name__:f for f in (sine_recursion_commentary,yuddha,crescent,jupiter_year,bhujantara,amplitude,shadow_base,prime_vertical,corner_altitude,decl_from_agra,sun_from_shadow,hour_angle_from_shadow,shadow_path,observed_ayanamsa,time_from_lagna,meeting_kind,planet_diameters,gnomon_demo,heliacal_rule,ksetramsa,third_vyatipata,gandanta,cities,overhead_sun,pole,tropics,noon_shadow_dir,lords,star_orbit,water_clock,sadasiti,pitr_paksa,ayana_season,punyakala,month_names)}

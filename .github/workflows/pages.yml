@@ -1,4 +1,4 @@
-name: Deploy Native SS benchmark dashboard
+name: Deploy Native SS source accuracy dashboard
 
 on:
   push:

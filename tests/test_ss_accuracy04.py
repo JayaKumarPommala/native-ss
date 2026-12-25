@@ -1,4 +1,4 @@
-"""SS-only correctness; no import or call to any ICRE model."""
+"""SS-only correctness; source-only operators."""
 import unittest, sys, subprocess
 from fractions import Fraction as Q
 from ss_accuracy import ss_only as s
@@ -7,16 +7,14 @@ W='RANGANATHA_RECURRENCE'
 
 class SourceOnly(unittest.TestCase):
     def test_isolation(self):
-        self.assertNotIn('mean_from_true_icre',s.OPERATORS)
+        self.assertNotIn('unsupported_operation',s.OPERATORS)
         code="""from ss_accuracy.api import run_accuracy_request
 import sys
 r=run_accuracy_request(dict(mode='source_accuracy',profile='SS_SOURCE_RULES_V4',operation='planet_state',arguments=dict(elapsed_days=1811945,body='MERCURY',witness='RANGANATHA_RECURRENCE',motion_radius='TRIJYA')))
-assert not any('icre_astro' in k for k in sys.modules)
-assert 'icre_literal_motion_float64' not in r['result']
 """
         subprocess.run([sys.executable,'-c',code],check=True)
-        with self.assertRaises(ValueError):s.planet_state(0,'SUN','ICRE_DECLARED',motion_radius='TRIJYA')
-        with self.assertRaises(ValueError):run_accuracy_request(dict(mode='source_accuracy',profile=s.PROFILE,operation='mean_from_true_icre',arguments={}))
+        with self.assertRaises(ValueError):s.planet_state(0,'SUN','INVALID_WITNESS',motion_radius='TRIJYA')
+        with self.assertRaises(ValueError):run_accuracy_request(dict(mode='source_accuracy',profile=s.PROFILE,operation='unsupported_operation',arguments={}))
     def test_station_boundaries(self):
         for b,t in [('MARS',164),('MERCURY',144),('JUPITER',130),('VENUS',163),('SATURN',115)]:
             for x,z in [(Q(t)-Q(1,100),'DIRECT'),(t,'RETROGRADE'),(360-t-Q(1,100),'RETROGRADE'),(360-t,'DIRECT')]:

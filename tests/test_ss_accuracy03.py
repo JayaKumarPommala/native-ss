@@ -4,10 +4,9 @@ from fractions import Fraction as Q
 from ss_accuracy import exact as e,epoch_rules as a,planet_rules as p,r94_workflows as r,context_rules as c
 from ss_accuracy.api import run_accuracy_request
 from ss_recovered import unve_native as u, ss_source_eclipse_rules as iv
-from ss_recovered.api import _icre
 from native_model import Native,MEAN0,AP0,NODE0,REV,D
 
-W='ICRE_DECLARED'
+W='UNVE_R94_DECLARED'
 AX='KALI_CIVIL_AHARGANA'
 OBS={'latitude':0,'longitude':0,'model':'SS_NOMINAL'}
 NEW_WINDOW=('2460762.5','2460766.5')
@@ -35,7 +34,6 @@ class Accuracy03(unittest.TestCase):
             self.assertEqual(float(ph[b]['mean_longitude_deg']),MEAN0[b.title()])
             self.assertEqual(float(ph[b]['apsis_deg']),AP0[b.title()])
             if b in a.PLANETS:self.assertEqual(float(ph[b]['node_deg']),NODE0[b.title()])
-        self.assertEqual(x['nominal_icre_minus_r94_day'],Q(2273,10800))
     def test_historical_ahargana(self):
         z=a.ahargana_calendar(4960,9,7,year_origin='KALI_START',intercalation_adjustment=0)
         self.assertEqual([z[k] for k in ('solar_months','adhika_months_used','lunar_tithis','omitted_tithis','creation_ahargana','kali_ahargana')],
@@ -47,17 +45,15 @@ class Accuracy03(unittest.TestCase):
         self.assertEqual(q['lunar_tithis']-z['lunar_tithis'],30)
         self.assertIn(q['creation_ahargana']-z['creation_ahargana'],(29,30))
     def test_exact_phase_axes(self):
-        n=Native();ss=_icre();rng=random.Random(510)
+        n=Native();rng=random.Random(510)
         for t in [0, Q(-1,10), Q(1,10),-e.CIVIL, e.CIVIL, Q(10**18,3)]+[Q(rng.randrange(-2000000,2000000),7) for _ in range(150)]:
             s=a.phase_state(t,AX)
             self.assertEqual(s['phases_deg'],a.phase_state(t+a.AXES[r.AXIS],r.AXIS)['phases_deg'])
-            self.assertEqual(s['phases_deg'],a.phase_state(t+a.AXES['ICRE_DECLARED_JD_TT_APPROX'],'ICRE_DECLARED_JD_TT_APPROX')['phases_deg'])
             self.assertEqual((s['ketu_deg']-s['rahu_deg'])%360,180)
             if abs(t)>10**9:continue
             for b in a.BODIES:
                 z=s['grahas'][b]
                 self.assertLess(abs(wrap(float(z['mean_longitude_deg'])-n.mean(float(t),b.title()))),1e-7)
-                self.assertLess(abs(wrap(float(z['apsis_deg'])-ss.apsis(b,float(t)))),1e-7)
     def test_tabular_stages(self):
         from native_model import Native
         n=Native();rng=random.Random(194)
@@ -65,13 +61,11 @@ class Accuracy03(unittest.TestCase):
             for b in a.BODIES:
                 z=p.planet_trace(t,AX,b,'V4_DECLARED',motion_radius='TRIJYA')
                 self.assertLess(abs(wrap(float(z['true_longitude_deg'])-n.graha(t,b.title()))),1e-8)
-                self.assertAlmostEqual(float(z['traditional_motion_arcmin_day']),z['icre_literal_motion_float64'].true_motion_arcmin_day,places=9)
                 if b in a.PLANETS:
                     o=n.planet_stages(t,b.title());st=z['stages']
                     for k,expected in [('first_sighra',2*o['half_shighra']),('first_manda',2*o['half_manda']),('third_manda',o['full_manda']),('fourth_sighra',o['full_shighra'])]:
                         self.assertLess(abs(float(st[k]['equation_deg'])-expected),1e-8)
                     q=p.planet_trace(t,AX,b,'UNVE_R94_DECLARED',motion_radius='COSINE_FINAL_SIGHRA')
-                    self.assertAlmostEqual(float(q['traditional_motion_arcmin_day']),q['icre_literal_motion_float64'].true_motion_arcmin_day,places=9)
                     # R94 standalone source with exactly the SAME mean inputs.
                     t0=q['mean_state'];L,C,A=(float(t0[k]) for k in ('mean_longitude_deg','sighrocca_deg','apsis_deg'))
                     lon,_=u.stages(L,C,A,u.P[b.title()],True)

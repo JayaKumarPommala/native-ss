@@ -1,0 +1,223 @@
+{
+  "verse_count": 500,
+  "edition_assessment": {
+    "NORMALIZED_AGREEMENT": 189,
+    "VARIANT_REQUIRES_ADJUDICATION": 309,
+    "NUMBERING_OPEN": 2
+  },
+  "verses_with_exact_commentary_quote": 367,
+  "exact_commentary_by_witness": {
+    "RANGANATHA": 306,
+    "PARAMESVARA": 104,
+    "KAMALAKARA": 91
+  },
+  "rejected_quote_occurrences": 0,
+  "commentary_extracts": [
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 1,
+      "extract_sha256": "5dcda58a636abecbf1029a5f82eee35d38f28fdd4f9d17da9aaa5e3cf1ba4cf0"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 2,
+      "extract_sha256": "69ade1106a4d2483992c69f9439747ebe4d797a9e42991bcf429714bbb40cdf8"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 3,
+      "extract_sha256": "0ac0dc0c340522148dfc3daa472308dfdecade28f49ace761e9d64d8164e8d98"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 4,
+      "extract_sha256": "a871ae38c2fccda7dbd23ece8a48d26e1a3b3ee591612d14c5303a40858d1510"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 5,
+      "extract_sha256": "e7c2f93f0f2fd9a15247876f422180ffd5ee17b063ea21d38087db448361c562"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 6,
+      "extract_sha256": "ae81941003ca883e4b772027b13beac2f9c567cac812a07c91907be18ecc0313"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 7,
+      "extract_sha256": "a1167c0c0578afac64077c479e000087a4a170ee6916b959ce0bdcd1a39fccca"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 8,
+      "extract_sha256": "c3dbb8e884f207a8a723a9dd8e0eba8e5fe4003ff729fa690012b3416ff8a7bb"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 9,
+      "extract_sha256": "324c5fe9842597171cba58294886ede8cdb0f952a481e476470c8232ddbd2d97"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 10,
+      "extract_sha256": "96091b44b07091e817cdf6e29fab44b56e39d060d9ef8f2f6c1dcd7d067cb05a"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 11,
+      "extract_sha256": "e575f765ec553c1b726088f50b7fc3707b6fd253acf5ba9fffe1939a53dceb6f"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 12,
+      "extract_sha256": "0b18c06125f26bf67fd3f3157ea96aa2bb4a88a5d4a198423a33abbdba3f5b9d"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 13,
+      "extract_sha256": "8389209a83ef44d73256b5c38484e2d670270002017425fec993501a1e98910a"
+    },
+    {
+      "witness": "RANGANATHA",
+      "portal_chapter": 14,
+      "extract_sha256": "65b54f9743d220f4a468d941f8aae284c015b6682e9d32dca642767a1be19484"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 1,
+      "extract_sha256": "f4a1f2d00a205b47a6f7f1631e1c12568bdcdd0582dd6325083bcf5838ce171b"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 2,
+      "extract_sha256": "8ebbbe6db4e21b9ec43e9c95e475997defae1f3f11c1df5e6d5942c060eeb34d"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 3,
+      "extract_sha256": "4e7407e2a888dbd6a7c72e56ae4333e96c1901d4d5a27807f8f98be3b9b28a8d"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 4,
+      "extract_sha256": "f293ccffed21e4cd2e4ebd0b855756270ab1792c155fe9ef8dfb019b0525ca9e"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 5,
+      "extract_sha256": "bdfbc327c4ebcb6a02ff35cc1f6ea65ff52b7fd50d81d089276de8bc515d4688"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 6,
+      "extract_sha256": "0e1741ca8369915cbec4ca30982a3749d8418545ebb98f7241b1b17dfd38bc33"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 7,
+      "extract_sha256": "f7cab4f5ef0336d88051c57819a7d9fdb01e9a8c8b1b295cc97953322f14dd2a"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 8,
+      "extract_sha256": "d0567dd719fe3b85a179e4737916f719cf3bad2c0c7d27e507c80058505a8209"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 9,
+      "extract_sha256": "38623b1c4a3d9ba905e92f6960e7e711fb7a669ab00c5e39888b6fc219e87fe6"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 10,
+      "extract_sha256": "948dc4b9a8bce665dcd5a1fd180c0feefde1e55452feda40aa4194107b8cd9bd"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 11,
+      "extract_sha256": "84dc5bc22dcd72deba59e0ae3e20e991b496b0f079c0ccff86fc0644bcedabd9"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 12,
+      "extract_sha256": "a6c7f9b67989c4e74fcaa6bad00362568ee922c199edcd36e910875f443bfa44"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 13,
+      "extract_sha256": "950841305d6e7158d25aef4d27b8163f6b42cedb4a5fccab90b141612ae0c8aa"
+    },
+    {
+      "witness": "PARAMESVARA",
+      "portal_chapter": 14,
+      "extract_sha256": "5a994ccaef8649545d547c67589603fa7ac33db05d50e1849b2a5873c2e65554"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 2,
+      "extract_sha256": "d542d603c4e208468e0749cd0f47ba0731f9f67c88727c110b8292b5f547af18"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 3,
+      "extract_sha256": "df98076048a00e4465aac3fc6ca527d01264d5cbed71e755cd4ff8a8a4ce4c67"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 4,
+      "extract_sha256": "95f2021bf348bb3bfbdbb1b530e5163cd18ebda1b0109173cea5a364fc08b735"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 5,
+      "extract_sha256": "2dd9d7ec19daea64b991588f6324c88da18f0167970d0e9da3c9dd254b1b94e0"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 6,
+      "extract_sha256": "be19c17d11d43f1462ed3924e21c9f1813e601845e5369eb515299eb794e3e64"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 7,
+      "extract_sha256": "96535ce37df967673178bc42e1082b20c9b1450f29b77fb005a7164951d2cdcf"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 8,
+      "extract_sha256": "886e6b7eaf0fd154025680883d215122a9369dc9e2713db03c8dbc5d592ef1c9"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 9,
+      "extract_sha256": "6a41790d94dafcfba39520542bdac5e34ee30ae76eeefcd61bdddd3f57cd9ad9"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 10,
+      "extract_sha256": "c3f8f7e5c02a95d3fec4110533b660cec840e9b1fa050d2dced8794f2e1e2358"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 11,
+      "extract_sha256": "8f1e3f4313488686a1510bd377fe8e3112f85271983318e361101421e4ed1dd3"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 12,
+      "extract_sha256": "49d5432cd26bef61d4edda134d8005ee076d126808e947e746a267313db0afb6"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 13,
+      "extract_sha256": "b58e02441ca2f230566a2d4210c659bee4984013483fbe5cd00cd1de570c2869"
+    },
+    {
+      "witness": "KAMALAKARA",
+      "portal_chapter": 14,
+      "extract_sha256": "6619cd198b190a12e4f4ce41e660afdb8f90e21f0804ab5efd6f1f5f29f22568"
+    }
+  ],
+  "qualification": "Normalized edition-level cross-check; portal text links can be inaccurate; variant and manuscript-level adjudication are not inferred."
+}

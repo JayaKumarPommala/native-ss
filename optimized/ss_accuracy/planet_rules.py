@@ -85,7 +85,7 @@ def declination(longitude_deg,ayanamsa_deg,latitude_arcmin,witness):
             'verse_ids':['SS.2.28','SS.2.58'],
             'qualification':'Signed addition of vikṣepa is the source approximation, not a full 3D rotation.'}
 
-def planet_trace(value,axis,body,witness,*,motion_radius,_legacy_diagnostic=True):
+def planet_trace(value,axis,body,witness,*,motion_radius):
     if body not in BODIES:raise ValueError('seven source bodies only; nodes are phase_state outputs')
     if motion_radius not in ('TRIJYA','COSINE_FINAL_SIGHRA'):raise ValueError('explicit II.50–51 radius branch required')
     phase=phase_state(value,axis)['grahas'][body]
@@ -108,21 +108,12 @@ def planet_trace(value,axis,body,witness,*,motion_radius,_legacy_diagnostic=True
         rect=lat['corrected_node_deg'];arg=lat['latitude_argument_deg'];beta=lat['latitude_arcmin']
         stages={'single_manda':m2};vref=None
     # II.47: subtract apsis daily rate for Moon only; slow apsides otherwise
-    # neglected in the source method. Existing ICRE literal operator reused.
+    # neglected in the source method. Literal source rule.
     an=m2['argument_deg'];s=e.sine_sample(an,witness)
     i=s['segment_index'];table=e.TABLES[witness]
     v=e.mean_motion(body+'_MEAN' if body in INNER else body)['daily_motion_degrees']*60
     va=e.mean_motion('MOON_APOGEE')['daily_motion_degrees']*60 if body=='MOON' else Q(0)
     radius=e.RADIUS if h is None or motion_radius=='TRIJYA' else sine(90+s2['equation_deg'],witness)
-    kwargs={'mean_motion_arcmin_day':float(v),'mandocca_motion_arcmin_day':float(va),
-            'gata_sine':table[i],'gamya_sine':table[i+1],
-            'manda_epicycle_degrees':float(m2['epicycle_deg']),'manda_anomaly_degrees':float(an)}
-    if h is not None:
-        kwargs.update(sighrocca_motion_arcmin_day=float(vref),final_sighra_hypotenuse=float(h),
-                      effective_second_radius=float(radius) if motion_radius=='COSINE_FINAL_SIGHRA' else None)
-    if _legacy_diagnostic:
-        from ss_recovered.icre_astro.ss_ch2_verse_motion import verse_true_daily_motion
-        motion=verse_true_daily_motion(**kwargs)
     # Independent rational replay of the same declared radius choice.
     delta=Q(table[i+1]-table[i],225)*(v-va)*m2['epicycle_deg']/360
     manda_v=v+(delta if 90<=an<270 else -delta)
@@ -135,7 +126,7 @@ def planet_trace(value,axis,body,witness,*,motion_radius,_legacy_diagnostic=True
             'latitude_direction':'NORTH' if beta>0 else 'SOUTH' if beta<0 else 'ZERO',
             'motion_radius':motion_radius,'motion_radius_jya':None if h is None else radius,
             'traditional_motion_arcmin_day':true_v,'traditional_manda_motion_arcmin_day':manda_v,
-            **({'icre_literal_motion_float64':motion} if _legacy_diagnostic else {}),'motion_direction':'DIRECT' if true_v>0 else 'RETROGRADE' if true_v<0 else 'STATIONARY',
+            'motion_direction':'DIRECT' if true_v>0 else 'RETROGRADE' if true_v<0 else 'STATIONARY',
             'commutation_threshold_deg':threshold,'threshold_retrograde':retro,
             'verse_ids':['SS.2.29–45','SS.2.47–58'],
             'qualification':'Explicit pure-tabular reconstruction; sqrt approximated to 60 digits; traditional bhukti and literal commutation separate from numerical derivative and observation.'}

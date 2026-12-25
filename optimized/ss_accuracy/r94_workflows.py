@@ -1,7 +1,7 @@
 """Activate the recovered R94 luminary-only eclipse dependency graph.
 
 Uses the R94 continuous luminary manda, nominal meridian and phase laws,
-not the V4 or ICRE corrected states. The original IV/V/VI stages are reused.
+not the V4 corrected states. The original IV/V/VI stages are reused.
 The root provider is bounded and requires an explicit nominal JD axis.
 """
 from dataclasses import dataclass

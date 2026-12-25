@@ -5,8 +5,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'optimized'))
 from ss_accuracy import exact as e
-from ss_accuracy.api import run_accuracy_request,EXACT_PROFILE,ICRE,UNVE,ICRE_METHODS,ICRE_FUNCTIONS,R94_BLOCKED,r94_registry
-from ss_recovered.api import _icre
+from ss_accuracy.api import run_accuracy_request,EXACT_PROFILE,UNVE,R94_BLOCKED,r94_registry
 from ss_recovered import ss_source_eclipse_rules as eclipse,ss_source_projection_rules as projection
 from solver_v4 import run_request
 
@@ -17,44 +16,6 @@ def invoke(p,op,a):
     return r['result']
 
 # Complete argument coverage of the newly exposed APIs; no callback fiction.
-ICRE_FIXTURES={
- 'source_declination':dict(longitude=45,latitude=1),
- 'retrograde_commutation':dict(days=365258,body='MARS'),
- 'source_latitude':dict(days=365258,body='MOON'),
- 'ascensional_difference':dict(observer_lat_deg=23,source_declination_deg=15),
- 'trepidation_branches':dict(days=365258),
- 'illuminated_width':dict(days=123,lunar_disc_diameter_angula=24),
- 'orbit_from_revolutions':dict(body='MERCURY'),
- 'star_catalogue_28':{},
- 'conjunction_roots':dict(first='SUN',second='MOON',start=0,end=70,step=0.25),
- 'eclipse_screens':dict(start=0,end=70,node_limit_deg=12,step=.5),
- 'source_motion':dict(days=365258,body='SATURN'),
- 'mean_period':dict(body='MOON'),
- 'day_count_identity':{},
- 'earth_circumference':{},
- 'shadow_from_altitude':dict(altitude_deg=45),
- 'source_planetary_conjunction':dict(days=123,first='MARS',second='JUPITER'),
- 'source_planet_separation':dict(days=123,first='MARS',second='JUPITER'),
- 'orbit_yojanas':dict(body='SUN'),
- 'pitr_day':{},
- 'altitude':dict(latitude=20,declination=10,hour_angle=30),
- 'degrees_to_sign':dict(longitude=43.5),
- 'rohini_numerical_bheda':dict(days=365258,planet='SATURN'),
- 'calendar_angular_primitives':dict(days=123),
- 'native_moon_rise_set_iteration':dict(sunset_ahargana=123.5,target_kind='WAXING_MOONSET'),
- 'native_pata_ayana_candidates':dict(sun_longitude_deg=30,moon_longitude_deg=150,ahargana=123),
- 'native_pata_midpoint_scan':dict(start_ahargana=0,end_ahargana=70),
- 'native_asterism_conjunction_step':dict(star_dhruvaka_deg=50,corrected_star_longitude_deg=48,planet_true_longitude_deg=47,planet_native_speed_arcmin_day=15),
- 'native_pata_duration':dict(true_middle_ahargana=123,sun_true_motion_arcmin_day=60,sun_mean_motion_arcmin_day=59,moon_true_motion_arcmin_day=790,moon_mean_motion_arcmin_day=790),
- 'native_drikkarma':dict(true_longitude_deg=40,latitude_arcmin=30,equinoctial_shadow_angula=3,meridian_distance_nadi=4,day_half_nadi=15,declination_of_lon_plus_90_deg=10,hemisphere='EAST_OF_MERIDIAN'),
- 'native_asterism_heliacal_limit':dict(star_key='ROHINI',kala_degrees=20),
- 'latitude_from_equinoctial_shadow':dict(palabha=3),
- 'eclipsed_linear_arcmin':dict(diameter_one_arcmin=32,diameter_two_arcmin=80,latitude_arcmin=2,koti_arcmin=4),
- 'time_for_eclipse_grasa':dict(diameter_one_arcmin=32,diameter_two_arcmin=80,latitude_arcmin=2,grasa_arcmin=10,relative_motion_arcmin_per_day=720),
- 'eclipse_perceptible':dict(kind='LUNAR',grasa_arcmin=3,moon_diameter_arcmin=32),
- 'nati':dict(drikksepa=70),
- 'lambana':dict(sun_longitude_deg=20,meridian_longitude_deg=15,drggati=3000),
-}
 def r94_fixtures():
     durations=eclipse.refine_durations(32,80,720,lambda t:3.)
     path=projection.path((-37.,5.),(0.,3.),(37.,5.))
@@ -97,8 +58,8 @@ EXACT_FIXTURES={
  'mean_motion':dict(body='MOON_NODE'),'mean_longitude':dict(body='SATURN',elapsed_civil_days='1000000000000000000001/7',origin_deg='1/3'),
  'tatkalika':dict(longitude_deg='359.9',daily_motion_deg='1',nadi='12'),
  'jupiter_year':dict(revolutions=6,sign_zero_based=11),'pitr_day':{},
- 'sine_sample':dict(angle_deg='17/3',witness='ICRE_DECLARED'),
- 'inverse_sine_jya':dict(jya='123.4',witness='ICRE_DECLARED'),
+ 'sine_sample':dict(angle_deg='17/3',witness='UNVE_R94_DECLARED'),
+ 'inverse_sine_jya':dict(jya='123.4',witness='UNVE_R94_DECLARED'),
  'weekday_remainders':dict(civil_days=365),
  'desantara':dict(daily_motion_deg='1',eastward_distance_yojana='100',local_circumference_yojana='5000'),
  'geo_longitude':dict(observed_minus_computed_nadi='1/3',local_circumference_yojana='5000'),
@@ -140,11 +101,6 @@ class AccuracyTests(unittest.TestCase):
         self.assertEqual(p['remaining_arcmin_to_next_tithi'],720)
         self.assertEqual(e.panchanga_linear_end(10,22,60,780)['next_boundary_nadi']['tithi'],60)
     def test_exact_profile_parameters(self):
-        ss=_icre();profile=ss.profile['parameters']
-        for k,v in [('rev.SUN',e.SUN),('rev.MOON',e.MOON),('days.sidereal',e.SIDEREAL),
-                    ('days.civil',e.CIVIL),('months.adhika',e.ADHIKA),('days.ksaya',e.KSAYA),('days.lunar',e.LUNAR_DAYS)]:
-            self.assertEqual(Q(str(profile[k]['value'])),v)
-        self.assertEqual(tuple(int(n) for n in ss.sines),e.JYA_ICRE)
         from ss_recovered import unve_native
         self.assertEqual(tuple(map(int,unve_native.J)),e.JYA_R94)
         from native_model import JYA
@@ -153,13 +109,6 @@ class AccuracyTests(unittest.TestCase):
         for i in (1,2,1000,10**22):
             self.assertEqual(e.ahargana(i*e.MY,0,0)['civil_days'],i*e.CIVIL)
         rng=random.Random(42)
-        from ss_recovered.icre_astro.ss_partial_completion import SSPartialCompletions
-        old=SSPartialCompletions(_icre())
-        for i in range(256):
-            y=rng.randrange(0,50000);m=rng.randrange(12);t=rng.randrange(30)
-            got=e.ahargana(y,m,t)
-            exp=old.source_ahargana(y,m,t).values
-            for k,v in exp.items():self.assertEqual(got[k],v)
         for body in list(e.REV)+list(e.KALPA_REV):
             period=e.mean_motion(body)['cycle_civil_days']
             for x in (Q(-17,3),Q(17,3),Q(10**25,7)):
@@ -180,11 +129,10 @@ class AccuracyTests(unittest.TestCase):
                 self.assertEqual(e.sine_sample(a,w)['jya'],Q(table[i]+table[i+1],2))
                 j=e.sine_sample(a,w)['jya']
                 self.assertEqual(e.inverse_sine_jya(j,w)['principal_arc_degrees'],a)
-        self.assertEqual(e.sine_sample(180,'ICRE_DECLARED')['versine'],6876)
+        self.assertEqual(e.sine_sample(180,'UNVE_R94_DECLARED')['versine'],6876)
     def test_every_new_endpoint(self):
         self.assertEqual(set(EXACT_FIXTURES),set(e.OPERATORS))
-        self.assertEqual(set(ICRE_FIXTURES),set(ICRE_METHODS)|set(ICRE_FUNCTIONS))
-        for p,fixtures in ((EXACT_PROFILE,EXACT_FIXTURES),(ICRE,ICRE_FIXTURES),(UNVE,r94_fixtures())):
+        for p,fixtures in ((EXACT_PROFILE,EXACT_FIXTURES),(UNVE,r94_fixtures())):
             for op,a in fixtures.items():
                 with self.subTest(profile=p,operation=op):
                     invoke(p,op,a)
@@ -193,7 +141,7 @@ class AccuracyTests(unittest.TestCase):
     def test_guard_and_ledger(self):
         for profile,op,a in [(EXACT_PROFILE,'ahargana',dict(years=True,months=1,tithis=1)),
                              (EXACT_PROFILE,'sine_sample',dict(angle_deg=20,witness='auto')),
-                             (UNVE,'SS-P08',{}),(ICRE,'panchanga_inputs',dict(days=100))]:
+                             (UNVE,'SS-P08',{}),('unsupported','panchanga_inputs',dict(days=100))]:
             with self.assertRaises(ValueError):invoke(profile,op,a)
         import csv
         ledger=ROOT/'research/ss-accuracy'

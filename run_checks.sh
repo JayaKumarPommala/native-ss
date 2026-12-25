@@ -16,7 +16,6 @@ python tests/compare.py --benchmark-dir "$out"
 python tests/telemetry_smoke.py
 python tests/witness_output_smoke.py
 PYTHONPATH=optimized python -m unittest discover -s tests -p "test_recovered_*.py"
-python tests/recovered_profile_regression.py
 python benchmarks/benchmark.py baseline --output "$out/timing_baseline.json"
 python benchmarks/benchmark.py optimized --output "$out/timing_optimized.json"
 python benchmarks/inverse_cli.py --output "$out/inverse_cli.json"

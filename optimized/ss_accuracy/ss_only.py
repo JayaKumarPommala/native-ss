@@ -1,4 +1,4 @@
-"""SS-ACCURACY-04: isolated, source-scoped computations. No ICRE dependency.
+"""SS-ACCURACY-04: isolated, source-scoped computations.
 
 Exact fractions for linear/source-table operations; explicitly bounded numerical
 searches are diagnostics, not proof of all events or observed accuracy.
@@ -38,7 +38,7 @@ def phase_state(elapsed_days):
     return ep.phase_state(q(elapsed_days),AXIS)
 
 def planet_state(elapsed_days,body,witness,*,motion_radius):
-    out=p.planet_trace(q(elapsed_days),AXIS,body,wkey(witness),motion_radius=motion_radius,_legacy_diagnostic=False)
+    out=p.planet_trace(q(elapsed_days),AXIS,body,wkey(witness),motion_radius=motion_radius)
     out['witness']=witness
     for stage in out['stages'].values():
         if isinstance(stage,dict):stage['witness']=witness
@@ -290,7 +290,7 @@ def mahapata(start_day,end_day,witness,*,first_correction,motion_radius,branch_w
     out['axis']=AXIS;out['witness']=witness;out['qualification']='SS XI; tabular additive declinations; caller-declared screening windows; sampled, not exhaustive; no physical observations.'
     return out
 
-# No operation here routes to the old ICRE profile. Use source names only.
+# Source operations.
 OPERATORS={f.__name__:f for f in (ayanamsa,phase_state,planet_state,station_rule,motion_classes,cara,rising_times,lagna,madhyalagna,
     altitude,shadow_from_altitude,noon_shadow,latitude_from_shadow,gnomon,conjunction,drkkarma,separation,star_dhruvaka,
     star_conjunction,rohini,heliacal,mean_from_true,diameters,pata_duration,mahapata)}
@@ -361,12 +361,12 @@ def latitude_from_stage(body,longitude_deg,node_deg,witness,**kwargs):
     return p.latitude_from_stage(body,longitude_deg,node_deg,wkey(witness),**kwargs)
 
 OPERATORS.update({f.__name__:f for f in (star_catalogue,moon_bright,horn,moon_rise_set,sine_sample,inverse_sine_jya,declination,correction,latitude_from_stage)})
-# Unmodified source-only operators with no imported or inferred ICRE computation.
+# Unmodified source-only operators.
 OPERATORS.update({k:v for k,v in e.OPERATORS.items() if k not in ('sine_sample','inverse_sine_jya','sine_recursion')})
 OPERATORS.update({k:v for k,v in ep.OPERATORS.items() if k in ('ahargana_calendar','weekday_lords','jupiter_cycle_from_days')})
 # Names that would overwrite a different source formula are excluded.
 OPERATORS.update({k:v for k,v in sr.OPERATORS.items() if k not in (
-    'mean_from_true_icre','sine_recursion_commentary','decl_from_agra','sun_from_shadow','hour_angle_from_shadow','jupiter_year'
+    'sine_recursion_commentary','decl_from_agra','sun_from_shadow','hour_angle_from_shadow','jupiter_year'
 )})
 def _adapt(fn):
     def adapt(**args):
@@ -415,7 +415,7 @@ def sine_recursion():
     return z
 
 def epoch_anchors():
-    z=ep.epoch_anchors();return {k:v for k,v in z.items() if k not in ('epoch_axis_origins','nominal_icre_minus_r94_day')}
+    z=ep.epoch_anchors();return {k:v for k,v in z.items() if k not in ('epoch_axis_origins')}
 
 from . import context_rules
 OPERATORS.update(context_rules.OPERATORS)

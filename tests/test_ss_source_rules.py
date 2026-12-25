@@ -5,7 +5,6 @@ from decimal import Decimal
 from ss_accuracy import source_rules as s
 from ss_accuracy.api import run_accuracy_request
 from ss_accuracy.exact import RADIUS
-from ss_recovered.api import _icre
 
 W='V4_DECLARED'
 FIXTURES={
@@ -20,7 +19,6 @@ FIXTURES={
  'shadow_path':dict(points=[[0,1],[1,0],[0,-1]]),
  'observed_ayanamsa':dict(observed_solar_longitude_deg=1,computed_solar_longitude_deg=359),
  'time_from_lagna':dict(sun_longitude_deg=355,lagna_deg=5,rising_prana=[1800]*12),
- 'mean_from_true_icre':dict(true_sun_deg=359,apsis_deg=90),
  'meeting_kind':dict(first='MARS',second='JUPITER'),
  'planet_diameters':dict(body='MARS',fourth_hypotenuse=3438,reading='RADIUS_PLUS_FOURTH'),
  'gnomon_demo':dict(altitude_jya=Q(4*3438,5),zenith_distance_jya=Q(3*3438,5)),
@@ -53,9 +51,9 @@ class SourceRules(unittest.TestCase):
         for op,args in FIXTURES.items():
             with self.subTest(op=op):self.assertTrue(invoke(op,args)['verse_ids'])
     def test_commentarial_recursion(self):
-        from ss_accuracy.exact import JYA_V4,JYA_ICRE,JYA_R94
+        from ss_accuracy.exact import JYA_V4,JYA_R94
         a=s.sine_recursion_commentary()
-        self.assertEqual(tuple(a['computed_table']),JYA_ICRE);self.assertEqual(tuple(a['computed_table']),JYA_R94)
+        self.assertEqual(tuple(a['computed_table']),JYA_R94)
         self.assertEqual(a['computed_table'][:6],[0,225,449,671,890,1105])
         self.assertEqual(a['computed_table'][-1],3438)
         self.assertEqual(a['differences_by_witness']['V4_DECLARED'],[{'index':18,'computed':3177,'declared':3179},{'index':22,'computed':3409,'declared':3401}])
@@ -99,15 +97,6 @@ class SourceRules(unittest.TestCase):
         self.assertEqual(s.crescent(4,30,15,'WAXING')['internal_edge']['kind'],'STRAIGHT_LINE')
         self.assertEqual(s.crescent(4,30,30,'WANING')['internal_edge']['radius_squared'],225)
         self.assertEqual(s.crescent(4,30,5,'WANING')['base_tip'],[0,-4])
-    def test_inverse_manda_against_recovered_forward(self):
-        m=_icre(); worst=0
-        for ap in (0,30,90,180,270,359.95):
-            for i in range(360):
-                true=(i+m.manda('SUN',i,ap))%360
-                result=s.mean_from_true_icre(true,ap)
-                err=abs((result['mean_sun_deg']-i+180)%360-180);worst=max(err,worst)
-                self.assertLess(err,1e-10)
-        print('2160 native ICRE inverse/forward round trips; max degrees residual',worst)
     def test_calendar_boundaries(self):
         self.assertEqual(s.time_from_lagna(355,5,[1800]*12)['elapsed_since_sunrise_prana'],600)
         self.assertEqual(s.time_from_lagna(0,180,[1800]*12)['source_phase'],'SUNSET')

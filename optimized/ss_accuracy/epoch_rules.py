@@ -7,7 +7,6 @@ from . import exact as e
 PROFILE = 'SS_SOURCE_RULES_V3'
 AXES = {
     'KALI_CIVIL_AHARGANA': Q(0),
-    'ICRE_DECLARED_JD_TT_APPROX': Q('588465.5'),
     'R94_NOMINAL_JD': Q('588465.5') - Q(75*60+46,60*360),
 }
 # Offsets describe separate coordinates, not a physical historical time conversion.
@@ -39,7 +38,6 @@ def epoch_anchors():
             'krta_phases_deg':krta,'kali_phases_deg':kali,
             'krta_to_kali_elapsed_days':KALI_DAYS-KRTA_DAYS,
             'epoch_axis_origins':AXES,
-            'nominal_icre_minus_r94_day':AXES['ICRE_DECLARED_JD_TT_APPROX']-AXES['R94_NOMINAL_JD'],
             'verse_ids':['SS.1.29–44','SS.1.45–54','SS.1.56–58'],
             'qualification':'Exact mean phases at text-defined epochs, not independently observed conjunctions or reconstructed absolute historical time.'}
 

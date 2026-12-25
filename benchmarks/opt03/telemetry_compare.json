@@ -1,0 +1,2359 @@
+{
+  "trials": {
+    "legacy": [
+      {
+        "round": 1,
+        "wall_seconds": 8.521420303000923,
+        "parity": {
+          "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+          "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+        },
+        "analysis": {
+          "parent": {
+            "event": "parent_run",
+            "pid": 23,
+            "role": "parent",
+            "output_mode": "legacy",
+            "raw_witness_bytes": null,
+            "tasks": 335,
+            "witnesses": 40588,
+            "groups": 240,
+            "compressed_bytes": 13345833,
+            "summary_bytes": 1591809,
+            "start_ns": 13967714598451,
+            "end_ns": 13975600952426,
+            "wall_ns": 7886353975,
+            "cpu_ns": 6713313846,
+            "stages_ns": {
+              "seed_generation": 51411467,
+              "weekday_filter": 23930589,
+              "independent_geometry_screen": 114325978,
+              "archive_load_filter_shuffle": 50082818,
+              "archive_geometry_screen": 93306130,
+              "task_construction": 9475056,
+              "output_staging": 330289,
+              "pool_startup_submit": 37244183,
+              "ordered_result_wait": 1522289387,
+              "progress_logging": 3073743,
+              "witness_json_encode": 3825320377,
+              "gzip_text_write": 1749748282,
+              "group_aggregation": 341437536,
+              "pool_shutdown": 9274860,
+              "output_finalize": 140643,
+              "output_publish": 161062,
+              "summary_build": 161993,
+              "summary_json_encode": 53985587,
+              "summary_file_write": 653995
+            },
+            "stages_cpu_ns": {
+              "seed_generation": 51413365,
+              "weekday_filter": 23929736,
+              "independent_geometry_screen": 114273594,
+              "archive_load_filter_shuffle": 50082961,
+              "archive_geometry_screen": 93294377,
+              "task_construction": 9475417,
+              "output_staging": 329144,
+              "pool_startup_submit": 39971432,
+              "ordered_result_wait": 296221723,
+              "progress_logging": 3041644,
+              "witness_json_encode": 3842340954,
+              "gzip_text_write": 1781394661,
+              "group_aggregation": 351501792,
+              "pool_shutdown": 940054,
+              "output_finalize": 140122,
+              "output_publish": 161301,
+              "summary_build": 162172,
+              "summary_json_encode": 53986488,
+              "summary_file_write": 652909
+            },
+            "stage_visits": {
+              "seed_generation": 1,
+              "weekday_filter": 1,
+              "independent_geometry_screen": 1,
+              "archive_load_filter_shuffle": 1,
+              "archive_geometry_screen": 1,
+              "task_construction": 1,
+              "output_staging": 1,
+              "pool_startup_submit": 1,
+              "ordered_result_wait": 336,
+              "progress_logging": 335,
+              "witness_json_encode": 40588,
+              "gzip_text_write": 40588,
+              "group_aggregation": 40588,
+              "pool_shutdown": 1,
+              "output_finalize": 1,
+              "output_publish": 1,
+              "summary_build": 1,
+              "summary_json_encode": 1,
+              "summary_file_write": 1
+            },
+            "detail_ns": {},
+            "detail_calls": {},
+            "detail_results": {},
+            "peak_process_rss_bytes": 308695040
+          },
+          "worker_totals": {
+            "tasks": 335,
+            "witnesses": 40588,
+            "wall_ns": 27615238350,
+            "cpu_ns": 27586977870,
+            "stages_ns": {
+              "initialization": 9627401,
+              "K_month_screen": 974025309,
+              "B_weekday_lunar_screen": 67672549,
+              "B_middle_day_state": 4849531550,
+              "H_noon_planet_screen": 363292289,
+              "Y_noon_lunar_screen": 71867590,
+              "preliminary_interval_enumeration": 1666464664,
+              "A_daylight_month_cells": 4476058227,
+              "final_interval_enumeration": 8978949884,
+              "witness_batch_prepare": 47458996,
+              "witness_native_chart": 777452867,
+              "witness_forward_validation": 3538512039,
+              "witness_record_build": 1794324985
+            },
+            "stages_cpu_ns": {
+              "initialization": 9472291,
+              "K_month_screen": 973913966,
+              "B_weekday_lunar_screen": 67389362,
+              "B_middle_day_state": 4844132566,
+              "H_noon_planet_screen": 362841873,
+              "Y_noon_lunar_screen": 71795870,
+              "preliminary_interval_enumeration": 1663211707,
+              "A_daylight_month_cells": 4472625446,
+              "final_interval_enumeration": 8973922195,
+              "witness_batch_prepare": 46895125,
+              "witness_native_chart": 777589262,
+              "witness_forward_validation": 3536497333,
+              "witness_record_build": 1786690874
+            },
+            "stage_visits": {
+              "initialization": 335,
+              "K_month_screen": 335,
+              "B_weekday_lunar_screen": 335,
+              "B_middle_day_state": 335,
+              "H_noon_planet_screen": 238,
+              "Y_noon_lunar_screen": 80,
+              "preliminary_interval_enumeration": 80,
+              "A_daylight_month_cells": 41,
+              "final_interval_enumeration": 376,
+              "witness_batch_prepare": 335,
+              "witness_native_chart": 335,
+              "witness_forward_validation": 40588,
+              "witness_record_build": 40588
+            },
+            "detail_ns": {
+              "dbm.__init__": 1317797901,
+              "dbm.native_close": 960205624,
+              "dbm.close": 2490311182,
+              "dbm.copy": 1427405047,
+              "nominal.enumeration": 1810251350,
+              "dbm.witness": 2120734336
+            },
+            "detail_calls": {
+              "dbm.__init__": 337091,
+              "dbm.native_close": 337091,
+              "dbm.close": 337091,
+              "dbm.copy": 286905,
+              "nominal.enumeration": 38018,
+              "dbm.witness": 40588
+            },
+            "detail_results": {
+              "dbm.close:0": 229061,
+              "dbm.close:1": 108030
+            },
+            "counters": {
+              "K_month": 335,
+              "B_time_points": 1282,
+              "H_noon": 80,
+              "BK_vj": 1815,
+              "DBM_calls": 296503,
+              "DBM_negative_cycle": 229061,
+              "pre": 8672,
+              "monotonic_roots": 1643,
+              "max_angular_nano_deg": 41,
+              "cells": 38018,
+              "order_and_ages": 38018,
+              "nominal_years": 2570
+            }
+          },
+          "per_worker": {
+            "41": {
+              "tasks": 63,
+              "witnesses": 7097,
+              "wall_ns": 4839401488,
+              "cpu_ns": 4830032376,
+              "peak_process_rss_bytes": 101486592
+            },
+            "42": {
+              "tasks": 78,
+              "witnesses": 5891,
+              "wall_ns": 4595589182,
+              "cpu_ns": 4594810599,
+              "peak_process_rss_bytes": 104570880
+            },
+            "43": {
+              "tasks": 54,
+              "witnesses": 7570,
+              "wall_ns": 4831821703,
+              "cpu_ns": 4830390576,
+              "peak_process_rss_bytes": 109527040
+            },
+            "44": {
+              "tasks": 36,
+              "witnesses": 7378,
+              "wall_ns": 4388649473,
+              "cpu_ns": 4377588076,
+              "peak_process_rss_bytes": 108040192
+            },
+            "45": {
+              "tasks": 48,
+              "witnesses": 6285,
+              "wall_ns": 4391915695,
+              "cpu_ns": 4390914840,
+              "peak_process_rss_bytes": 105943040
+            },
+            "46": {
+              "tasks": 56,
+              "witnesses": 6367,
+              "wall_ns": 4567860809,
+              "cpu_ns": 4563241403,
+              "peak_process_rss_bytes": 106225664
+            }
+          },
+          "ipc": {
+            "parent/pipe_send/all": {
+              "calls": 231,
+              "bytes": 65051,
+              "wall_ns": 10771617,
+              "max_bytes": 593
+            },
+            "parent/pipe_receive/all": {
+              "calls": 225,
+              "bytes": 67951165,
+              "wall_ns": 557071975,
+              "max_bytes": 4456646
+            },
+            "parent/pickle_dumps/_CallItem": {
+              "calls": 112,
+              "bytes": 65027,
+              "wall_ns": 11322428,
+              "max_bytes": 593
+            },
+            "parent/pickle_loads/_ResultItem": {
+              "calls": 112,
+              "bytes": 67951165,
+              "wall_ns": 1165392103,
+              "max_bytes": 4456646
+            },
+            "parent/pickle_dumps/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 41798,
+              "max_bytes": 4
+            },
+            "worker/pipe_receive/all": {
+              "calls": 118,
+              "bytes": 65051,
+              "wall_ns": 2806433065,
+              "max_bytes": 593
+            },
+            "worker/pickle_loads/_CallItem": {
+              "calls": 112,
+              "bytes": 65027,
+              "wall_ns": 8170542,
+              "max_bytes": 593
+            },
+            "worker/pickle_dumps/_ResultItem": {
+              "calls": 112,
+              "bytes": 67951165,
+              "wall_ns": 671829548,
+              "max_bytes": 4456646
+            },
+            "worker/pipe_send/all": {
+              "calls": 118,
+              "bytes": 67951195,
+              "wall_ns": 865011325,
+              "max_bytes": 4456646
+            },
+            "worker/pickle_loads/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 60184,
+              "max_bytes": 4
+            },
+            "worker/pickle_dumps/int": {
+              "calls": 6,
+              "bytes": 30,
+              "wall_ns": 120456,
+              "max_bytes": 5
+            }
+          },
+          "slowest_tasks": [
+            {
+              "source": "independent",
+              "seed": [
+                433,
+                -1,
+                163880050
+              ],
+              "pid": 44,
+              "wall_ns": 1199552178,
+              "cpu_ns": 1195758014,
+              "witnesses": 2450,
+              "stages_ns": {
+                "initialization": 152156,
+                "K_month_screen": 2984259,
+                "B_weekday_lunar_screen": 240861,
+                "B_middle_day_state": 20747627,
+                "H_noon_planet_screen": 2807489,
+                "Y_noon_lunar_screen": 1727745,
+                "preliminary_interval_enumeration": 58279831,
+                "A_daylight_month_cells": 162935247,
+                "final_interval_enumeration": 550842743,
+                "witness_batch_prepare": 3048450,
+                "witness_native_chart": 51358819,
+                "witness_forward_validation": 211257844,
+                "witness_record_build": 133169107
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                275,
+                -1,
+                70630
+              ],
+              "pid": 41,
+              "wall_ns": 1107366704,
+              "cpu_ns": 1102120604,
+              "witnesses": 2118,
+              "stages_ns": {
+                "initialization": 17483,
+                "K_month_screen": 2258760,
+                "B_weekday_lunar_screen": 150472,
+                "B_middle_day_state": 13007141,
+                "H_noon_planet_screen": 1248618,
+                "Y_noon_lunar_screen": 725589,
+                "preliminary_interval_enumeration": 36266863,
+                "A_daylight_month_cells": 226255607,
+                "final_interval_enumeration": 430374287,
+                "witness_batch_prepare": 2619027,
+                "witness_native_chart": 37896553,
+                "witness_forward_validation": 228700236,
+                "witness_record_build": 127846068
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                147,
+                -1,
+                166132968
+              ],
+              "pid": 42,
+              "wall_ns": 1060195533,
+              "cpu_ns": 1060124036,
+              "witnesses": 2466,
+              "stages_ns": {
+                "initialization": 16932,
+                "K_month_screen": 2698294,
+                "B_weekday_lunar_screen": 202539,
+                "B_middle_day_state": 12270241,
+                "H_noon_planet_screen": 1302800,
+                "Y_noon_lunar_screen": 772296,
+                "preliminary_interval_enumeration": 33498969,
+                "A_daylight_month_cells": 91876493,
+                "final_interval_enumeration": 541947016,
+                "witness_batch_prepare": 2874060,
+                "witness_native_chart": 48122128,
+                "witness_forward_validation": 232731578,
+                "witness_record_build": 91882187
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                726,
+                -1,
+                166527083
+              ],
+              "pid": 45,
+              "wall_ns": 1037115529,
+              "cpu_ns": 1037097649,
+              "witnesses": 2274,
+              "stages_ns": {
+                "initialization": 15990,
+                "K_month_screen": 2484894,
+                "B_weekday_lunar_screen": 152295,
+                "B_middle_day_state": 13589462,
+                "H_noon_planet_screen": 1656913,
+                "Y_noon_lunar_screen": 781033,
+                "preliminary_interval_enumeration": 35674153,
+                "A_daylight_month_cells": 112802945,
+                "final_interval_enumeration": 513695091,
+                "witness_batch_prepare": 2494554,
+                "witness_native_chart": 43012714,
+                "witness_forward_validation": 220769935,
+                "witness_record_build": 89985550
+              }
+            },
+            {
+              "source": "regression",
+              "seed": [
+                391,
+                -1,
+                42692305
+              ],
+              "pid": 46,
+              "wall_ns": 1036812221,
+              "cpu_ns": 1036057729,
+              "witnesses": 2219,
+              "stages_ns": {
+                "initialization": 29415,
+                "K_month_screen": 4332053,
+                "B_weekday_lunar_screen": 233999,
+                "B_middle_day_state": 21049212,
+                "H_noon_planet_screen": 2090445,
+                "Y_noon_lunar_screen": 1509397,
+                "preliminary_interval_enumeration": 44119756,
+                "A_daylight_month_cells": 97233797,
+                "final_interval_enumeration": 505120033,
+                "witness_batch_prepare": 2909288,
+                "witness_native_chart": 47160746,
+                "witness_forward_validation": 220067662,
+                "witness_record_build": 90956418
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                473,
+                -1,
+                606504996
+              ],
+              "pid": 42,
+              "wall_ns": 930883975,
+              "cpu_ns": 930820584,
+              "witnesses": 1967,
+              "stages_ns": {
+                "initialization": 15949,
+                "K_month_screen": 2299698,
+                "B_weekday_lunar_screen": 238436,
+                "B_middle_day_state": 12337066,
+                "H_noon_planet_screen": 1323539,
+                "Y_noon_lunar_screen": 893864,
+                "preliminary_interval_enumeration": 38457927,
+                "A_daylight_month_cells": 101040405,
+                "final_interval_enumeration": 438357931,
+                "witness_batch_prepare": 2256685,
+                "witness_native_chart": 39225985,
+                "witness_forward_validation": 162884020,
+                "witness_record_build": 131552470
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                574,
+                -1,
+                166132968
+              ],
+              "pid": 46,
+              "wall_ns": 926637493,
+              "cpu_ns": 926621617,
+              "witnesses": 2298,
+              "stages_ns": {
+                "initialization": 23584,
+                "K_month_screen": 2299237,
+                "B_weekday_lunar_screen": 152646,
+                "B_middle_day_state": 11827842,
+                "H_noon_planet_screen": 1269798,
+                "Y_noon_lunar_screen": 788296,
+                "preliminary_interval_enumeration": 33053575,
+                "A_daylight_month_cells": 92021775,
+                "final_interval_enumeration": 483404159,
+                "witness_batch_prepare": 2603605,
+                "witness_native_chart": 40310616,
+                "witness_forward_validation": 178582493,
+                "witness_record_build": 80299867
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                954,
+                -1,
+                374483137
+              ],
+              "pid": 43,
+              "wall_ns": 922829793,
+              "cpu_ns": 922112475,
+              "witnesses": 1866,
+              "stages_ns": {
+                "initialization": 14527,
+                "K_month_screen": 2371832,
+                "B_weekday_lunar_screen": 312917,
+                "B_middle_day_state": 11990345,
+                "H_noon_planet_screen": 1262865,
+                "Y_noon_lunar_screen": 734847,
+                "preliminary_interval_enumeration": 37713535,
+                "A_daylight_month_cells": 160922812,
+                "final_interval_enumeration": 423665885,
+                "witness_batch_prepare": 2105814,
+                "witness_native_chart": 34649194,
+                "witness_forward_validation": 154456796,
+                "witness_record_build": 92628424
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                467,
+                -1,
+                976935451
+              ],
+              "pid": 45,
+              "wall_ns": 917219930,
+              "cpu_ns": 917167466,
+              "witnesses": 2037,
+              "stages_ns": {
+                "initialization": 31409,
+                "K_month_screen": 2695810,
+                "B_weekday_lunar_screen": 170659,
+                "B_middle_day_state": 13046154,
+                "H_noon_planet_screen": 1527049,
+                "Y_noon_lunar_screen": 790711,
+                "preliminary_interval_enumeration": 37761032,
+                "A_daylight_month_cells": 92882878,
+                "final_interval_enumeration": 456519998,
+                "witness_batch_prepare": 2235446,
+                "witness_native_chart": 36395384,
+                "witness_forward_validation": 200220069,
+                "witness_record_build": 72943331
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                941,
+                1,
+                1087392253
+              ],
+              "pid": 43,
+              "wall_ns": 903732109,
+              "cpu_ns": 903216647,
+              "witnesses": 2079,
+              "stages_ns": {
+                "initialization": 19056,
+                "K_month_screen": 2311448,
+                "B_weekday_lunar_screen": 189164,
+                "B_middle_day_state": 12088681,
+                "H_noon_planet_screen": 1571554,
+                "Y_noon_lunar_screen": 774019,
+                "preliminary_interval_enumeration": 39036851,
+                "A_daylight_month_cells": 97091570,
+                "final_interval_enumeration": 440556170,
+                "witness_batch_prepare": 3226892,
+                "witness_native_chart": 38691449,
+                "witness_forward_validation": 164523843,
+                "witness_record_build": 103651412
+              }
+            }
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "wall_seconds": 8.430511661999844,
+        "parity": {
+          "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+          "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+        },
+        "analysis": {
+          "parent": {
+            "event": "parent_run",
+            "pid": 101,
+            "role": "parent",
+            "output_mode": "legacy",
+            "raw_witness_bytes": null,
+            "tasks": 335,
+            "witnesses": 40588,
+            "groups": 240,
+            "compressed_bytes": 13345833,
+            "summary_bytes": 1591809,
+            "start_ns": 13991049608858,
+            "end_ns": 13998916366013,
+            "wall_ns": 7866757155,
+            "cpu_ns": 6732617717,
+            "stages_ns": {
+              "seed_generation": 51556811,
+              "weekday_filter": 24204599,
+              "independent_geometry_screen": 112864844,
+              "archive_load_filter_shuffle": 53122873,
+              "archive_geometry_screen": 94375989,
+              "task_construction": 9307351,
+              "output_staging": 543377,
+              "pool_startup_submit": 47130562,
+              "ordered_result_wait": 1723928258,
+              "progress_logging": 3209184,
+              "witness_json_encode": 3592624026,
+              "gzip_text_write": 1778949294,
+              "group_aggregation": 310348186,
+              "pool_shutdown": 8963204,
+              "output_finalize": 155160,
+              "output_publish": 955313,
+              "summary_build": 157765,
+              "summary_json_encode": 53685549,
+              "summary_file_write": 674810
+            },
+            "stages_cpu_ns": {
+              "seed_generation": 51558997,
+              "weekday_filter": 24203637,
+              "independent_geometry_screen": 112862200,
+              "archive_load_filter_shuffle": 53114700,
+              "archive_geometry_screen": 94348354,
+              "task_construction": 9245146,
+              "output_staging": 542873,
+              "pool_startup_submit": 50174333,
+              "ordered_result_wait": 544071008,
+              "progress_logging": 3111676,
+              "witness_json_encode": 3609541234,
+              "gzip_text_write": 1807157434,
+              "group_aggregation": 315956448,
+              "pool_shutdown": 1111424,
+              "output_finalize": 154528,
+              "output_publish": 955604,
+              "summary_build": 157794,
+              "summary_json_encode": 53677672,
+              "summary_file_write": 672655
+            },
+            "stage_visits": {
+              "seed_generation": 1,
+              "weekday_filter": 1,
+              "independent_geometry_screen": 1,
+              "archive_load_filter_shuffle": 1,
+              "archive_geometry_screen": 1,
+              "task_construction": 1,
+              "output_staging": 1,
+              "pool_startup_submit": 1,
+              "ordered_result_wait": 336,
+              "progress_logging": 335,
+              "witness_json_encode": 40588,
+              "gzip_text_write": 40588,
+              "group_aggregation": 40588,
+              "pool_shutdown": 1,
+              "output_finalize": 1,
+              "output_publish": 1,
+              "summary_build": 1,
+              "summary_json_encode": 1,
+              "summary_file_write": 1
+            },
+            "detail_ns": {},
+            "detail_calls": {},
+            "detail_results": {},
+            "peak_process_rss_bytes": 308191232
+          },
+          "worker_totals": {
+            "tasks": 335,
+            "witnesses": 40588,
+            "wall_ns": 26172828548,
+            "cpu_ns": 26163111564,
+            "stages_ns": {
+              "initialization": 9033950,
+              "K_month_screen": 893351198,
+              "B_weekday_lunar_screen": 64274017,
+              "B_middle_day_state": 4385003587,
+              "H_noon_planet_screen": 347105336,
+              "Y_noon_lunar_screen": 68386640,
+              "preliminary_interval_enumeration": 1504817645,
+              "A_daylight_month_cells": 4313869292,
+              "final_interval_enumeration": 8565429952,
+              "witness_batch_prepare": 44868482,
+              "witness_native_chart": 705178525,
+              "witness_forward_validation": 3330458240,
+              "witness_record_build": 1941051684
+            },
+            "stages_cpu_ns": {
+              "initialization": 8931836,
+              "K_month_screen": 893031588,
+              "B_weekday_lunar_screen": 64017766,
+              "B_middle_day_state": 4380183839,
+              "H_noon_planet_screen": 346941616,
+              "Y_noon_lunar_screen": 68305708,
+              "preliminary_interval_enumeration": 1504448666,
+              "A_daylight_month_cells": 4313339545,
+              "final_interval_enumeration": 8564180878,
+              "witness_batch_prepare": 44326180,
+              "witness_native_chart": 705189403,
+              "witness_forward_validation": 3327751924,
+              "witness_record_build": 1942462615
+            },
+            "stage_visits": {
+              "initialization": 335,
+              "K_month_screen": 335,
+              "B_weekday_lunar_screen": 335,
+              "B_middle_day_state": 335,
+              "H_noon_planet_screen": 238,
+              "Y_noon_lunar_screen": 80,
+              "preliminary_interval_enumeration": 80,
+              "A_daylight_month_cells": 41,
+              "final_interval_enumeration": 376,
+              "witness_batch_prepare": 335,
+              "witness_native_chart": 335,
+              "witness_forward_validation": 40588,
+              "witness_record_build": 40588
+            },
+            "detail_ns": {
+              "dbm.__init__": 1270240673,
+              "dbm.native_close": 926979421,
+              "dbm.close": 2386084649,
+              "dbm.copy": 1361729196,
+              "nominal.enumeration": 1747871212,
+              "dbm.witness": 2080762155
+            },
+            "detail_calls": {
+              "dbm.__init__": 337091,
+              "dbm.native_close": 337091,
+              "dbm.close": 337091,
+              "dbm.copy": 286905,
+              "nominal.enumeration": 38018,
+              "dbm.witness": 40588
+            },
+            "detail_results": {
+              "dbm.close:0": 229061,
+              "dbm.close:1": 108030
+            },
+            "counters": {
+              "K_month": 335,
+              "B_time_points": 1282,
+              "H_noon": 80,
+              "BK_vj": 1815,
+              "pre": 8672,
+              "DBM_calls": 296503,
+              "DBM_negative_cycle": 229061,
+              "monotonic_roots": 1643,
+              "max_angular_nano_deg": 41,
+              "cells": 38018,
+              "order_and_ages": 38018,
+              "nominal_years": 2570
+            }
+          },
+          "per_worker": {
+            "119": {
+              "tasks": 84,
+              "witnesses": 5178,
+              "wall_ns": 4691901976,
+              "cpu_ns": 4691027446,
+              "peak_process_rss_bytes": 106266624
+            },
+            "120": {
+              "tasks": 48,
+              "witnesses": 6828,
+              "wall_ns": 4009078706,
+              "cpu_ns": 4008266811,
+              "peak_process_rss_bytes": 105086976
+            },
+            "121": {
+              "tasks": 39,
+              "witnesses": 7529,
+              "wall_ns": 4194244978,
+              "cpu_ns": 4193988443,
+              "peak_process_rss_bytes": 106074112
+            },
+            "122": {
+              "tasks": 42,
+              "witnesses": 7615,
+              "wall_ns": 4340714335,
+              "cpu_ns": 4340351443,
+              "peak_process_rss_bytes": 107839488
+            },
+            "123": {
+              "tasks": 68,
+              "witnesses": 6076,
+              "wall_ns": 4414075957,
+              "cpu_ns": 4413969581,
+              "peak_process_rss_bytes": 107630592
+            },
+            "124": {
+              "tasks": 54,
+              "witnesses": 7362,
+              "wall_ns": 4522812596,
+              "cpu_ns": 4515507840,
+              "peak_process_rss_bytes": 104345600
+            }
+          },
+          "ipc": {
+            "parent/pipe_send/all": {
+              "calls": 231,
+              "bytes": 65051,
+              "wall_ns": 8079909,
+              "max_bytes": 593
+            },
+            "parent/pickle_dumps/_CallItem": {
+              "calls": 112,
+              "bytes": 65027,
+              "wall_ns": 11050363,
+              "max_bytes": 593
+            },
+            "parent/pipe_receive/all": {
+              "calls": 225,
+              "bytes": 67951165,
+              "wall_ns": 533652879,
+              "max_bytes": 4456646
+            },
+            "parent/pickle_loads/_ResultItem": {
+              "calls": 112,
+              "bytes": 67951165,
+              "wall_ns": 1452941261,
+              "max_bytes": 4456646
+            },
+            "parent/pickle_dumps/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 50334,
+              "max_bytes": 4
+            },
+            "worker/pipe_receive/all": {
+              "calls": 118,
+              "bytes": 65051,
+              "wall_ns": 2754132358,
+              "max_bytes": 593
+            },
+            "worker/pickle_loads/_CallItem": {
+              "calls": 112,
+              "bytes": 65027,
+              "wall_ns": 7791893,
+              "max_bytes": 593
+            },
+            "worker/pickle_dumps/_ResultItem": {
+              "calls": 112,
+              "bytes": 67951165,
+              "wall_ns": 776096930,
+              "max_bytes": 4456646
+            },
+            "worker/pipe_send/all": {
+              "calls": 118,
+              "bytes": 67951195,
+              "wall_ns": 1115628634,
+              "max_bytes": 4456646
+            },
+            "worker/pickle_loads/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 31068,
+              "max_bytes": 4
+            },
+            "worker/pickle_dumps/int": {
+              "calls": 6,
+              "bytes": 30,
+              "wall_ns": 172602,
+              "max_bytes": 5
+            }
+          },
+          "slowest_tasks": [
+            {
+              "source": "independent",
+              "seed": [
+                433,
+                -1,
+                163880050
+              ],
+              "pid": 122,
+              "wall_ns": 1230217169,
+              "cpu_ns": 1230149689,
+              "witnesses": 2450,
+              "stages_ns": {
+                "initialization": 110266,
+                "K_month_screen": 3284050,
+                "B_weekday_lunar_screen": 225443,
+                "B_middle_day_state": 12917451,
+                "H_noon_planet_screen": 1420389,
+                "Y_noon_lunar_screen": 786092,
+                "preliminary_interval_enumeration": 34092806,
+                "A_daylight_month_cells": 176667427,
+                "final_interval_enumeration": 531734595,
+                "witness_batch_prepare": 3025455,
+                "witness_native_chart": 45859932,
+                "witness_forward_validation": 217273875,
+                "witness_record_build": 202819388
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                147,
+                -1,
+                166132968
+              ],
+              "pid": 124,
+              "wall_ns": 1009358398,
+              "cpu_ns": 1008857333,
+              "witnesses": 2466,
+              "stages_ns": {
+                "initialization": 30317,
+                "K_month_screen": 4318026,
+                "B_weekday_lunar_screen": 240140,
+                "B_middle_day_state": 22556552,
+                "H_noon_planet_screen": 2433427,
+                "Y_noon_lunar_screen": 1500029,
+                "preliminary_interval_enumeration": 59137978,
+                "A_daylight_month_cells": 91034702,
+                "final_interval_enumeration": 496879594,
+                "witness_batch_prepare": 2661886,
+                "witness_native_chart": 41401544,
+                "witness_forward_validation": 194446839,
+                "witness_record_build": 92717364
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                574,
+                -1,
+                166132968
+              ],
+              "pid": 121,
+              "wall_ns": 944454110,
+              "cpu_ns": 944418517,
+              "witnesses": 2298,
+              "stages_ns": {
+                "initialization": 20929,
+                "K_month_screen": 2287233,
+                "B_weekday_lunar_screen": 153147,
+                "B_middle_day_state": 11415468,
+                "H_noon_planet_screen": 1213052,
+                "Y_noon_lunar_screen": 800218,
+                "preliminary_interval_enumeration": 33033763,
+                "A_daylight_month_cells": 141863670,
+                "final_interval_enumeration": 455190873,
+                "witness_batch_prepare": 2398563,
+                "witness_native_chart": 37837801,
+                "witness_forward_validation": 163413857,
+                "witness_record_build": 94825536
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                275,
+                -1,
+                70630
+              ],
+              "pid": 124,
+              "wall_ns": 940390661,
+              "cpu_ns": 939998592,
+              "witnesses": 2118,
+              "stages_ns": {
+                "initialization": 17293,
+                "K_month_screen": 2242539,
+                "B_weekday_lunar_screen": 153999,
+                "B_middle_day_state": 11760994,
+                "H_noon_planet_screen": 1207461,
+                "Y_noon_lunar_screen": 819415,
+                "preliminary_interval_enumeration": 32775289,
+                "A_daylight_month_cells": 149809821,
+                "final_interval_enumeration": 419243045,
+                "witness_batch_prepare": 2336875,
+                "witness_native_chart": 36408102,
+                "witness_forward_validation": 170032906,
+                "witness_record_build": 113582922
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                954,
+                -1,
+                374483137
+              ],
+              "pid": 121,
+              "wall_ns": 935731764,
+              "cpu_ns": 935719256,
+              "witnesses": 1866,
+              "stages_ns": {
+                "initialization": 16701,
+                "K_month_screen": 2294798,
+                "B_weekday_lunar_screen": 150992,
+                "B_middle_day_state": 11598411,
+                "H_noon_planet_screen": 1406895,
+                "Y_noon_lunar_screen": 930933,
+                "preliminary_interval_enumeration": 35651636,
+                "A_daylight_month_cells": 98829328,
+                "final_interval_enumeration": 392699048,
+                "witness_batch_prepare": 2315617,
+                "witness_native_chart": 31923697,
+                "witness_forward_validation": 152748876,
+                "witness_record_build": 205164832
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                467,
+                -1,
+                976935451
+              ],
+              "pid": 121,
+              "wall_ns": 915381222,
+              "cpu_ns": 915301256,
+              "witnesses": 2037,
+              "stages_ns": {
+                "initialization": 104025,
+                "K_month_screen": 2484632,
+                "B_weekday_lunar_screen": 179506,
+                "B_middle_day_state": 16921429,
+                "H_noon_planet_screen": 2182897,
+                "Y_noon_lunar_screen": 824354,
+                "preliminary_interval_enumeration": 35496033,
+                "A_daylight_month_cells": 90835960,
+                "final_interval_enumeration": 484663305,
+                "witness_batch_prepare": 2586806,
+                "witness_native_chart": 38202751,
+                "witness_forward_validation": 166027773,
+                "witness_record_build": 74871751
+              }
+            },
+            {
+              "source": "regression",
+              "seed": [
+                391,
+                -1,
+                42692305
+              ],
+              "pid": 120,
+              "wall_ns": 913753908,
+              "cpu_ns": 913673810,
+              "witnesses": 2219,
+              "stages_ns": {
+                "initialization": 18645,
+                "K_month_screen": 2453935,
+                "B_weekday_lunar_screen": 152155,
+                "B_middle_day_state": 12018918,
+                "H_noon_planet_screen": 1236476,
+                "Y_noon_lunar_screen": 786283,
+                "preliminary_interval_enumeration": 38946405,
+                "A_daylight_month_cells": 92756977,
+                "final_interval_enumeration": 423760644,
+                "witness_batch_prepare": 2322940,
+                "witness_native_chart": 37720470,
+                "witness_forward_validation": 169245042,
+                "witness_record_build": 132335018
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                726,
+                -1,
+                166527083
+              ],
+              "pid": 122,
+              "wall_ns": 898137052,
+              "cpu_ns": 898105441,
+              "witnesses": 2274,
+              "stages_ns": {
+                "initialization": 17383,
+                "K_month_screen": 2482669,
+                "B_weekday_lunar_screen": 150421,
+                "B_middle_day_state": 11893383,
+                "H_noon_planet_screen": 1258678,
+                "Y_noon_lunar_screen": 786443,
+                "preliminary_interval_enumeration": 34260209,
+                "A_daylight_month_cells": 109170926,
+                "final_interval_enumeration": 461998048,
+                "witness_batch_prepare": 2108130,
+                "witness_native_chart": 37391754,
+                "witness_forward_validation": 162932805,
+                "witness_record_build": 73686203
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                473,
+                -1,
+                606504996
+              ],
+              "pid": 123,
+              "wall_ns": 856429424,
+              "cpu_ns": 856413599,
+              "witnesses": 1967,
+              "stages_ns": {
+                "initialization": 18264,
+                "K_month_screen": 2310547,
+                "B_weekday_lunar_screen": 147917,
+                "B_middle_day_state": 11994640,
+                "H_noon_planet_screen": 1313370,
+                "Y_noon_lunar_screen": 728704,
+                "preliminary_interval_enumeration": 38389754,
+                "A_daylight_month_cells": 90971693,
+                "final_interval_enumeration": 386849508,
+                "witness_batch_prepare": 2121963,
+                "witness_native_chart": 32137957,
+                "witness_forward_validation": 187330523,
+                "witness_record_build": 102114584
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                145,
+                1,
+                172852269
+              ],
+              "pid": 124,
+              "wall_ns": 839116574,
+              "cpu_ns": 838627316,
+              "witnesses": 1974,
+              "stages_ns": {
+                "initialization": 29866,
+                "K_month_screen": 4159660,
+                "B_weekday_lunar_screen": 290844,
+                "B_middle_day_state": 20084468,
+                "H_noon_planet_screen": 1406925,
+                "Y_noon_lunar_screen": 872885,
+                "preliminary_interval_enumeration": 34562034,
+                "A_daylight_month_cells": 101338277,
+                "final_interval_enumeration": 423644509,
+                "witness_batch_prepare": 2333819,
+                "witness_native_chart": 33471657,
+                "witness_forward_validation": 140677430,
+                "witness_record_build": 76244200
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "sharded": [
+      {
+        "round": 1,
+        "wall_seconds": 6.883850238000377,
+        "parity": {
+          "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+          "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+        },
+        "analysis": {
+          "parent": {
+            "event": "parent_run",
+            "pid": 49,
+            "role": "parent",
+            "output_mode": "sharded",
+            "raw_witness_bytes": 139481268,
+            "tasks": 335,
+            "witnesses": 40588,
+            "groups": 240,
+            "compressed_bytes": 13354674,
+            "summary_bytes": 1591809,
+            "start_ns": 13976677458247,
+            "end_ns": 13982835420651,
+            "wall_ns": 6157962404,
+            "cpu_ns": 656766028,
+            "stages_ns": {
+              "seed_generation": 54848794,
+              "weekday_filter": 28634660,
+              "independent_geometry_screen": 115697695,
+              "archive_load_filter_shuffle": 50942458,
+              "archive_geometry_screen": 99129818,
+              "task_construction": 9040640,
+              "output_staging": 513382,
+              "pool_startup_submit": 54913188,
+              "ordered_result_wait": 5644308667,
+              "ordered_shard_copy": 23368669,
+              "manifest_merge": 1456180,
+              "progress_logging": 3233602,
+              "pool_shutdown": 6608897,
+              "output_finalize": 20008,
+              "output_publish": 643425,
+              "summary_build": 147826,
+              "summary_json_encode": 63597500,
+              "summary_file_write": 856995
+            },
+            "stages_cpu_ns": {
+              "seed_generation": 54849438,
+              "weekday_filter": 28634965,
+              "independent_geometry_screen": 115695248,
+              "archive_load_filter_shuffle": 50943108,
+              "archive_geometry_screen": 99128085,
+              "task_construction": 9040605,
+              "output_staging": 512296,
+              "pool_startup_submit": 57264901,
+              "ordered_result_wait": 145485950,
+              "ordered_shard_copy": 24542384,
+              "manifest_merge": 1399470,
+              "progress_logging": 3270775,
+              "pool_shutdown": 785486,
+              "output_finalize": 19267,
+              "output_publish": 643721,
+              "summary_build": 148678,
+              "summary_json_encode": 63545944,
+              "summary_file_write": 855707
+            },
+            "stage_visits": {
+              "seed_generation": 1,
+              "weekday_filter": 1,
+              "independent_geometry_screen": 1,
+              "archive_load_filter_shuffle": 1,
+              "archive_geometry_screen": 1,
+              "task_construction": 1,
+              "output_staging": 1,
+              "pool_startup_submit": 1,
+              "ordered_result_wait": 336,
+              "ordered_shard_copy": 335,
+              "manifest_merge": 335,
+              "progress_logging": 335,
+              "pool_shutdown": 1,
+              "output_finalize": 1,
+              "output_publish": 1,
+              "summary_build": 1,
+              "summary_json_encode": 1,
+              "summary_file_write": 1
+            },
+            "detail_ns": {},
+            "detail_calls": {},
+            "detail_results": {},
+            "peak_process_rss_bytes": 179761152
+          },
+          "worker_totals": {
+            "tasks": 335,
+            "witnesses": 40588,
+            "wall_ns": 32638499761,
+            "cpu_ns": 32604216377,
+            "stages_ns": {
+              "initialization": 14416205,
+              "K_month_screen": 981457036,
+              "B_weekday_lunar_screen": 65719364,
+              "B_middle_day_state": 4720730890,
+              "H_noon_planet_screen": 358044929,
+              "Y_noon_lunar_screen": 73694748,
+              "preliminary_interval_enumeration": 1653910090,
+              "A_daylight_month_cells": 4372089759,
+              "final_interval_enumeration": 9123775617,
+              "witness_batch_prepare": 51286104,
+              "witness_native_chart": 772322943,
+              "witness_forward_validation": 3569494805,
+              "witness_record_build": 1369006745,
+              "worker_witness_json_encode": 4210603444,
+              "worker_gzip_write": 790517975,
+              "worker_group_aggregation": 497466022,
+              "worker_gzip_finalize": 13963085
+            },
+            "stages_cpu_ns": {
+              "initialization": 14150232,
+              "K_month_screen": 981638772,
+              "B_weekday_lunar_screen": 65054327,
+              "B_middle_day_state": 4718133764,
+              "H_noon_planet_screen": 357749782,
+              "Y_noon_lunar_screen": 73734085,
+              "preliminary_interval_enumeration": 1653632159,
+              "A_daylight_month_cells": 4368583740,
+              "final_interval_enumeration": 9115294836,
+              "witness_batch_prepare": 50636192,
+              "witness_native_chart": 772126602,
+              "witness_forward_validation": 3577509504,
+              "witness_record_build": 1359796140,
+              "worker_witness_json_encode": 4208095540,
+              "worker_gzip_write": 781654072,
+              "worker_group_aggregation": 492452372,
+              "worker_gzip_finalize": 13974258
+            },
+            "stage_visits": {
+              "initialization": 335,
+              "K_month_screen": 335,
+              "B_weekday_lunar_screen": 335,
+              "B_middle_day_state": 335,
+              "H_noon_planet_screen": 238,
+              "Y_noon_lunar_screen": 80,
+              "preliminary_interval_enumeration": 80,
+              "A_daylight_month_cells": 41,
+              "final_interval_enumeration": 376,
+              "witness_batch_prepare": 335,
+              "witness_native_chart": 335,
+              "witness_forward_validation": 40588,
+              "witness_record_build": 40588,
+              "worker_witness_json_encode": 40588,
+              "worker_gzip_write": 40588,
+              "worker_group_aggregation": 40588,
+              "worker_gzip_finalize": 41
+            },
+            "detail_ns": {
+              "dbm.__init__": 1365905473,
+              "dbm.native_close": 984006527,
+              "dbm.close": 2521268586,
+              "dbm.copy": 1479970269,
+              "nominal.enumeration": 1847935748,
+              "dbm.witness": 2148251978
+            },
+            "detail_calls": {
+              "dbm.__init__": 337091,
+              "dbm.native_close": 337091,
+              "dbm.close": 337091,
+              "dbm.copy": 286905,
+              "nominal.enumeration": 38018,
+              "dbm.witness": 40588
+            },
+            "detail_results": {
+              "dbm.close:0": 229061,
+              "dbm.close:1": 108030
+            },
+            "counters": {
+              "K_month": 335,
+              "B_time_points": 1282,
+              "H_noon": 80,
+              "BK_vj": 1815,
+              "DBM_calls": 296503,
+              "DBM_negative_cycle": 229061,
+              "pre": 8672,
+              "monotonic_roots": 1643,
+              "max_angular_nano_deg": 41,
+              "cells": 38018,
+              "order_and_ages": 38018,
+              "nominal_years": 2570
+            }
+          },
+          "per_worker": {
+            "67": {
+              "tasks": 72,
+              "witnesses": 6086,
+              "wall_ns": 5612625350,
+              "cpu_ns": 5611947554,
+              "peak_process_rss_bytes": 79949824
+            },
+            "68": {
+              "tasks": 60,
+              "witnesses": 5957,
+              "wall_ns": 5257920188,
+              "cpu_ns": 5257236972,
+              "peak_process_rss_bytes": 79949824
+            },
+            "69": {
+              "tasks": 50,
+              "witnesses": 6845,
+              "wall_ns": 5353937956,
+              "cpu_ns": 5353134414,
+              "peak_process_rss_bytes": 80080896
+            },
+            "70": {
+              "tasks": 36,
+              "witnesses": 7983,
+              "wall_ns": 5675247881,
+              "cpu_ns": 5673472523,
+              "peak_process_rss_bytes": 80080896
+            },
+            "71": {
+              "tasks": 51,
+              "witnesses": 6878,
+              "wall_ns": 5254449583,
+              "cpu_ns": 5252229047,
+              "peak_process_rss_bytes": 79949824
+            },
+            "72": {
+              "tasks": 66,
+              "witnesses": 6839,
+              "wall_ns": 5484318803,
+              "cpu_ns": 5456195867,
+              "peak_process_rss_bytes": 79949824
+            }
+          },
+          "ipc": {
+            "parent/pipe_send/all": {
+              "calls": 231,
+              "bytes": 74868,
+              "wall_ns": 8302725,
+              "max_bytes": 680
+            },
+            "parent/pickle_dumps/_CallItem": {
+              "calls": 112,
+              "bytes": 74844,
+              "wall_ns": 16798804,
+              "max_bytes": 680
+            },
+            "parent/pipe_receive/all": {
+              "calls": 225,
+              "bytes": 495088,
+              "wall_ns": 7097689,
+              "max_bytes": 30064
+            },
+            "parent/pickle_loads/_ResultItem": {
+              "calls": 112,
+              "bytes": 495088,
+              "wall_ns": 62189671,
+              "max_bytes": 30064
+            },
+            "parent/pickle_dumps/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 41197,
+              "max_bytes": 4
+            },
+            "worker/pipe_receive/all": {
+              "calls": 118,
+              "bytes": 74868,
+              "wall_ns": 447554348,
+              "max_bytes": 680
+            },
+            "worker/pickle_loads/_CallItem": {
+              "calls": 112,
+              "bytes": 74844,
+              "wall_ns": 7771443,
+              "max_bytes": 680
+            },
+            "worker/pickle_dumps/_ResultItem": {
+              "calls": 112,
+              "bytes": 495088,
+              "wall_ns": 15982326,
+              "max_bytes": 30064
+            },
+            "worker/pipe_send/all": {
+              "calls": 118,
+              "bytes": 495118,
+              "wall_ns": 4418629,
+              "max_bytes": 30064
+            },
+            "worker/pickle_loads/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 30817,
+              "max_bytes": 4
+            },
+            "worker/pickle_dumps/int": {
+              "calls": 6,
+              "bytes": 30,
+              "wall_ns": 174908,
+              "max_bytes": 5
+            }
+          },
+          "slowest_tasks": [
+            {
+              "source": "independent",
+              "seed": [
+                433,
+                -1,
+                163880050
+              ],
+              "pid": 70,
+              "wall_ns": 1704720541,
+              "cpu_ns": 1703657438,
+              "witnesses": 2450,
+              "stages_ns": {
+                "initialization": 200375,
+                "K_month_screen": 2968699,
+                "B_weekday_lunar_screen": 233578,
+                "B_middle_day_state": 12085271,
+                "H_noon_planet_screen": 1492465,
+                "Y_noon_lunar_screen": 925974,
+                "preliminary_interval_enumeration": 32843696,
+                "A_daylight_month_cells": 230018400,
+                "final_interval_enumeration": 627833279,
+                "witness_batch_prepare": 3792755,
+                "witness_native_chart": 54098677,
+                "witness_forward_validation": 255802087,
+                "witness_record_build": 96751388,
+                "worker_witness_json_encode": 292754091,
+                "worker_gzip_write": 54181283,
+                "worker_group_aggregation": 38313046,
+                "worker_gzip_finalize": 425477
+              }
+            },
+            {
+              "source": "regression",
+              "seed": [
+                391,
+                -1,
+                42692305
+              ],
+              "pid": 71,
+              "wall_ns": 1444673807,
+              "cpu_ns": 1444612294,
+              "witnesses": 2219,
+              "stages_ns": {
+                "initialization": 49673,
+                "K_month_screen": 4205285,
+                "B_weekday_lunar_screen": 259426,
+                "B_middle_day_state": 19061528,
+                "H_noon_planet_screen": 1607020,
+                "Y_noon_lunar_screen": 865511,
+                "preliminary_interval_enumeration": 68707949,
+                "A_daylight_month_cells": 99195091,
+                "final_interval_enumeration": 526615688,
+                "witness_batch_prepare": 4130654,
+                "witness_native_chart": 46157979,
+                "witness_forward_validation": 228222184,
+                "witness_record_build": 90070048,
+                "worker_witness_json_encode": 264173310,
+                "worker_gzip_write": 55396527,
+                "worker_group_aggregation": 35427955,
+                "worker_gzip_finalize": 527979
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                574,
+                -1,
+                166132968
+              ],
+              "pid": 67,
+              "wall_ns": 1398872160,
+              "cpu_ns": 1398758960,
+              "witnesses": 2298,
+              "stages_ns": {
+                "initialization": 30357,
+                "K_month_screen": 2724141,
+                "B_weekday_lunar_screen": 157124,
+                "B_middle_day_state": 12931948,
+                "H_noon_planet_screen": 1209324,
+                "Y_noon_lunar_screen": 795009,
+                "preliminary_interval_enumeration": 40252610,
+                "A_daylight_month_cells": 100748169,
+                "final_interval_enumeration": 551112646,
+                "witness_batch_prepare": 3135564,
+                "witness_native_chart": 46047743,
+                "witness_forward_validation": 223902853,
+                "witness_record_build": 83146337,
+                "worker_witness_json_encode": 257183457,
+                "worker_gzip_write": 46772210,
+                "worker_group_aggregation": 28502566,
+                "worker_gzip_finalize": 220102
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                473,
+                -1,
+                606504996
+              ],
+              "pid": 68,
+              "wall_ns": 1348499203,
+              "cpu_ns": 1348309460,
+              "witnesses": 1967,
+              "stages_ns": {
+                "initialization": 29616,
+                "K_month_screen": 2417006,
+                "B_weekday_lunar_screen": 192941,
+                "B_middle_day_state": 12177364,
+                "H_noon_planet_screen": 1234562,
+                "Y_noon_lunar_screen": 758761,
+                "preliminary_interval_enumeration": 37445184,
+                "A_daylight_month_cells": 92707230,
+                "final_interval_enumeration": 555818932,
+                "witness_batch_prepare": 3036234,
+                "witness_native_chart": 45343456,
+                "witness_forward_validation": 207730564,
+                "witness_record_build": 78652216,
+                "worker_witness_json_encode": 234581649,
+                "worker_gzip_write": 47111407,
+                "worker_group_aggregation": 28974352,
+                "worker_gzip_finalize": 287729
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                147,
+                -1,
+                166132968
+              ],
+              "pid": 72,
+              "wall_ns": 1292150095,
+              "cpu_ns": 1290905548,
+              "witnesses": 2466,
+              "stages_ns": {
+                "initialization": 24796,
+                "K_month_screen": 2223294,
+                "B_weekday_lunar_screen": 148067,
+                "B_middle_day_state": 14372656,
+                "H_noon_planet_screen": 1246865,
+                "Y_noon_lunar_screen": 707394,
+                "preliminary_interval_enumeration": 35125739,
+                "A_daylight_month_cells": 92398613,
+                "final_interval_enumeration": 500902179,
+                "witness_batch_prepare": 2475894,
+                "witness_native_chart": 44525011,
+                "witness_forward_validation": 201909577,
+                "witness_record_build": 78057072,
+                "worker_witness_json_encode": 241285708,
+                "worker_gzip_write": 45078362,
+                "worker_group_aggregation": 31228604,
+                "worker_gzip_finalize": 440264
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                275,
+                -1,
+                70630
+              ],
+              "pid": 72,
+              "wall_ns": 1267515602,
+              "cpu_ns": 1249418576,
+              "witnesses": 2118,
+              "stages_ns": {
+                "initialization": 48530,
+                "K_month_screen": 4386745,
+                "B_weekday_lunar_screen": 255228,
+                "B_middle_day_state": 23019158,
+                "H_noon_planet_screen": 2409061,
+                "Y_noon_lunar_screen": 1511070,
+                "preliminary_interval_enumeration": 43270551,
+                "A_daylight_month_cells": 152903039,
+                "final_interval_enumeration": 447161939,
+                "witness_batch_prepare": 3312329,
+                "witness_native_chart": 39536541,
+                "witness_forward_validation": 182646792,
+                "witness_record_build": 73595366,
+                "worker_witness_json_encode": 217237602,
+                "worker_gzip_write": 40237436,
+                "worker_group_aggregation": 35748554,
+                "worker_gzip_finalize": 235661
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                726,
+                -1,
+                166527083
+              ],
+              "pid": 68,
+              "wall_ns": 1198078815,
+              "cpu_ns": 1197908993,
+              "witnesses": 2274,
+              "stages_ns": {
+                "initialization": 34786,
+                "K_month_screen": 2315185,
+                "B_weekday_lunar_screen": 190437,
+                "B_middle_day_state": 12296196,
+                "H_noon_planet_screen": 1217400,
+                "Y_noon_lunar_screen": 763800,
+                "preliminary_interval_enumeration": 36239205,
+                "A_daylight_month_cells": 93169827,
+                "final_interval_enumeration": 465341237,
+                "witness_batch_prepare": 2271392,
+                "witness_native_chart": 37550379,
+                "witness_forward_validation": 183038961,
+                "witness_record_build": 69385168,
+                "worker_witness_json_encode": 217923366,
+                "worker_gzip_write": 51886485,
+                "worker_group_aggregation": 24263793,
+                "worker_gzip_finalize": 191198
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                467,
+                -1,
+                976935451
+              ],
+              "pid": 71,
+              "wall_ns": 1174215667,
+              "cpu_ns": 1173760768,
+              "witnesses": 2037,
+              "stages_ns": {
+                "initialization": 36829,
+                "K_month_screen": 2447373,
+                "B_weekday_lunar_screen": 184937,
+                "B_middle_day_state": 12516890,
+                "H_noon_planet_screen": 1204696,
+                "Y_noon_lunar_screen": 792083,
+                "preliminary_interval_enumeration": 34843972,
+                "A_daylight_month_cells": 93060141,
+                "final_interval_enumeration": 467262355,
+                "witness_batch_prepare": 2535910,
+                "witness_native_chart": 35931276,
+                "witness_forward_validation": 176807909,
+                "witness_record_build": 67130535,
+                "worker_witness_json_encode": 217224128,
+                "worker_gzip_write": 38651354,
+                "worker_group_aggregation": 23125709,
+                "worker_gzip_finalize": 459570
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                941,
+                1,
+                1087392253
+              ],
+              "pid": 69,
+              "wall_ns": 1158815478,
+              "cpu_ns": 1158288765,
+              "witnesses": 2079,
+              "stages_ns": {
+                "initialization": 31779,
+                "K_month_screen": 2506203,
+                "B_weekday_lunar_screen": 151965,
+                "B_middle_day_state": 12042231,
+                "H_noon_planet_screen": 1444936,
+                "Y_noon_lunar_screen": 816659,
+                "preliminary_interval_enumeration": 34429045,
+                "A_daylight_month_cells": 95563279,
+                "final_interval_enumeration": 453121189,
+                "witness_batch_prepare": 2407548,
+                "witness_native_chart": 40285050,
+                "witness_forward_validation": 176400544,
+                "witness_record_build": 66748316,
+                "worker_witness_json_encode": 209548700,
+                "worker_gzip_write": 38684844,
+                "worker_group_aggregation": 24332607,
+                "worker_gzip_finalize": 300583
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                346,
+                1,
+                1380339642
+              ],
+              "pid": 69,
+              "wall_ns": 1141571618,
+              "cpu_ns": 1141471603,
+              "witnesses": 1625,
+              "stages_ns": {
+                "initialization": 46737,
+                "K_month_screen": 4126538,
+                "B_weekday_lunar_screen": 236202,
+                "B_middle_day_state": 21816075,
+                "H_noon_planet_screen": 2730633,
+                "Y_noon_lunar_screen": 1769734,
+                "preliminary_interval_enumeration": 74376243,
+                "A_daylight_month_cells": 186749481,
+                "final_interval_enumeration": 382106644,
+                "witness_batch_prepare": 1821914,
+                "witness_native_chart": 29727579,
+                "witness_forward_validation": 150336787,
+                "witness_record_build": 56702997,
+                "worker_witness_json_encode": 176003889,
+                "worker_gzip_write": 32211341,
+                "worker_group_aggregation": 20405569,
+                "worker_gzip_finalize": 403255
+              }
+            }
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "wall_seconds": 6.87327116599954,
+        "parity": {
+          "result_sha256": "981ff31d4a6082cb680f1173b06572a69510293623aa13e15ff0b3858291ace3",
+          "witness_jsonl_sha256": "919d34452e29075ef9c574f0c2097537fc49aaa39a1fdddddd9307103afde81a"
+        },
+        "analysis": {
+          "parent": {
+            "event": "parent_run",
+            "pid": 75,
+            "role": "parent",
+            "output_mode": "sharded",
+            "raw_witness_bytes": 139481268,
+            "tasks": 335,
+            "witnesses": 40588,
+            "groups": 240,
+            "compressed_bytes": 13354674,
+            "summary_bytes": 1591809,
+            "start_ns": 13983915418522,
+            "end_ns": 13990202259866,
+            "wall_ns": 6286841344,
+            "cpu_ns": 618448062,
+            "stages_ns": {
+              "seed_generation": 57682547,
+              "weekday_filter": 24677225,
+              "independent_geometry_screen": 124870094,
+              "archive_load_filter_shuffle": 53947623,
+              "archive_geometry_screen": 94965149,
+              "task_construction": 9314884,
+              "output_staging": 482544,
+              "pool_startup_submit": 50263768,
+              "ordered_result_wait": 5778157870,
+              "ordered_shard_copy": 23757517,
+              "manifest_merge": 4360381,
+              "progress_logging": 3350591,
+              "pool_shutdown": 7061315,
+              "output_finalize": 21190,
+              "output_publish": 786763,
+              "summary_build": 120315,
+              "summary_json_encode": 52327338,
+              "summary_file_write": 694230
+            },
+            "stages_cpu_ns": {
+              "seed_generation": 57668670,
+              "weekday_filter": 24678463,
+              "independent_geometry_screen": 124866908,
+              "archive_load_filter_shuffle": 53947535,
+              "archive_geometry_screen": 94954497,
+              "task_construction": 9314525,
+              "output_staging": 481499,
+              "pool_startup_submit": 53530715,
+              "ordered_result_wait": 115579307,
+              "ordered_shard_copy": 23964113,
+              "manifest_merge": 1468535,
+              "progress_logging": 3346251,
+              "pool_shutdown": 767152,
+              "output_finalize": 20599,
+              "output_publish": 787029,
+              "summary_build": 120315,
+              "summary_json_encode": 52259607,
+              "summary_file_write": 692342
+            },
+            "stage_visits": {
+              "seed_generation": 1,
+              "weekday_filter": 1,
+              "independent_geometry_screen": 1,
+              "archive_load_filter_shuffle": 1,
+              "archive_geometry_screen": 1,
+              "task_construction": 1,
+              "output_staging": 1,
+              "pool_startup_submit": 1,
+              "ordered_result_wait": 336,
+              "ordered_shard_copy": 335,
+              "manifest_merge": 335,
+              "progress_logging": 335,
+              "pool_shutdown": 1,
+              "output_finalize": 1,
+              "output_publish": 1,
+              "summary_build": 1,
+              "summary_json_encode": 1,
+              "summary_file_write": 1
+            },
+            "detail_ns": {},
+            "detail_calls": {},
+            "detail_results": {},
+            "peak_process_rss_bytes": 179662848
+          },
+          "worker_totals": {
+            "tasks": 335,
+            "witnesses": 40588,
+            "wall_ns": 32546899892,
+            "cpu_ns": 32507273184,
+            "stages_ns": {
+              "initialization": 13012776,
+              "K_month_screen": 891883863,
+              "B_weekday_lunar_screen": 62465056,
+              "B_middle_day_state": 4409842628,
+              "H_noon_planet_screen": 340140758,
+              "Y_noon_lunar_screen": 70369649,
+              "preliminary_interval_enumeration": 1519918722,
+              "A_daylight_month_cells": 4518700408,
+              "final_interval_enumeration": 9318191892,
+              "witness_batch_prepare": 51482710,
+              "witness_native_chart": 781588811,
+              "witness_forward_validation": 3598521073,
+              "witness_record_build": 1401349718,
+              "worker_witness_json_encode": 4239927565,
+              "worker_gzip_write": 811727774,
+              "worker_group_aggregation": 502730288,
+              "worker_gzip_finalize": 15046201
+            },
+            "stages_cpu_ns": {
+              "initialization": 12849225,
+              "K_month_screen": 892032402,
+              "B_weekday_lunar_screen": 62239199,
+              "B_middle_day_state": 4404653826,
+              "H_noon_planet_screen": 340027709,
+              "Y_noon_lunar_screen": 70360804,
+              "preliminary_interval_enumeration": 1519928599,
+              "A_daylight_month_cells": 4510031317,
+              "final_interval_enumeration": 9311291987,
+              "witness_batch_prepare": 50963401,
+              "witness_native_chart": 781351266,
+              "witness_forward_validation": 3603500082,
+              "witness_record_build": 1391409558,
+              "worker_witness_json_encode": 4238958763,
+              "worker_gzip_write": 797806562,
+              "worker_group_aggregation": 504811099,
+              "worker_gzip_finalize": 15057385
+            },
+            "stage_visits": {
+              "initialization": 335,
+              "K_month_screen": 335,
+              "B_weekday_lunar_screen": 335,
+              "B_middle_day_state": 335,
+              "H_noon_planet_screen": 238,
+              "Y_noon_lunar_screen": 80,
+              "preliminary_interval_enumeration": 80,
+              "A_daylight_month_cells": 41,
+              "final_interval_enumeration": 376,
+              "witness_batch_prepare": 335,
+              "witness_native_chart": 335,
+              "witness_forward_validation": 40588,
+              "witness_record_build": 40588,
+              "worker_witness_json_encode": 40588,
+              "worker_gzip_write": 40588,
+              "worker_group_aggregation": 40588,
+              "worker_gzip_finalize": 41
+            },
+            "detail_ns": {
+              "dbm.__init__": 1373509374,
+              "dbm.native_close": 988013341,
+              "dbm.close": 2561440455,
+              "dbm.copy": 1492107989,
+              "nominal.enumeration": 1860453436,
+              "dbm.witness": 2223361496
+            },
+            "detail_calls": {
+              "dbm.__init__": 337091,
+              "dbm.native_close": 337091,
+              "dbm.close": 337091,
+              "dbm.copy": 286905,
+              "nominal.enumeration": 38018,
+              "dbm.witness": 40588
+            },
+            "detail_results": {
+              "dbm.close:0": 229061,
+              "dbm.close:1": 108030
+            },
+            "counters": {
+              "K_month": 335,
+              "B_time_points": 1282,
+              "H_noon": 80,
+              "BK_vj": 1815,
+              "pre": 8672,
+              "DBM_calls": 296503,
+              "DBM_negative_cycle": 229061,
+              "monotonic_roots": 1643,
+              "max_angular_nano_deg": 41,
+              "cells": 38018,
+              "order_and_ages": 38018,
+              "nominal_years": 2570
+            }
+          },
+          "per_worker": {
+            "93": {
+              "tasks": 66,
+              "witnesses": 5877,
+              "wall_ns": 5158712222,
+              "cpu_ns": 5158464745,
+              "peak_process_rss_bytes": 79949824
+            },
+            "94": {
+              "tasks": 65,
+              "witnesses": 5772,
+              "wall_ns": 5284269494,
+              "cpu_ns": 5283464719,
+              "peak_process_rss_bytes": 79949824
+            },
+            "95": {
+              "tasks": 45,
+              "witnesses": 7987,
+              "wall_ns": 5458325179,
+              "cpu_ns": 5453587939,
+              "peak_process_rss_bytes": 80080896
+            },
+            "96": {
+              "tasks": 18,
+              "witnesses": 8678,
+              "wall_ns": 5817319625,
+              "cpu_ns": 5801577578,
+              "peak_process_rss_bytes": 80080896
+            },
+            "97": {
+              "tasks": 63,
+              "witnesses": 6036,
+              "wall_ns": 5245233916,
+              "cpu_ns": 5229018774,
+              "peak_process_rss_bytes": 79818752
+            },
+            "98": {
+              "tasks": 78,
+              "witnesses": 6238,
+              "wall_ns": 5583039456,
+              "cpu_ns": 5581159429,
+              "peak_process_rss_bytes": 79949824
+            }
+          },
+          "ipc": {
+            "parent/pipe_send/all": {
+              "calls": 231,
+              "bytes": 74868,
+              "wall_ns": 5816426,
+              "max_bytes": 680
+            },
+            "parent/pickle_dumps/_CallItem": {
+              "calls": 112,
+              "bytes": 74844,
+              "wall_ns": 10945174,
+              "max_bytes": 680
+            },
+            "parent/pipe_receive/all": {
+              "calls": 225,
+              "bytes": 495088,
+              "wall_ns": 4196446,
+              "max_bytes": 30064
+            },
+            "parent/pickle_loads/_ResultItem": {
+              "calls": 112,
+              "bytes": 495088,
+              "wall_ns": 40021553,
+              "max_bytes": 30064
+            },
+            "parent/pickle_dumps/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 46918,
+              "max_bytes": 4
+            },
+            "worker/pipe_receive/all": {
+              "calls": 118,
+              "bytes": 74868,
+              "wall_ns": 668974328,
+              "max_bytes": 680
+            },
+            "worker/pickle_loads/_CallItem": {
+              "calls": 112,
+              "bytes": 74844,
+              "wall_ns": 7089478,
+              "max_bytes": 680
+            },
+            "worker/pickle_dumps/_ResultItem": {
+              "calls": 112,
+              "bytes": 495088,
+              "wall_ns": 13358382,
+              "max_bytes": 30064
+            },
+            "worker/pipe_send/all": {
+              "calls": 118,
+              "bytes": 495118,
+              "wall_ns": 4834149,
+              "max_bytes": 30064
+            },
+            "worker/pickle_loads/NoneType": {
+              "calls": 6,
+              "bytes": 24,
+              "wall_ns": 59913,
+              "max_bytes": 4
+            },
+            "worker/pickle_dumps/int": {
+              "calls": 6,
+              "bytes": 30,
+              "wall_ns": 104745,
+              "max_bytes": 5
+            }
+          },
+          "slowest_tasks": [
+            {
+              "source": "independent",
+              "seed": [
+                433,
+                -1,
+                163880050
+              ],
+              "pid": 96,
+              "wall_ns": 1471987173,
+              "cpu_ns": 1471730952,
+              "witnesses": 2450,
+              "stages_ns": {
+                "initialization": 321843,
+                "K_month_screen": 6265554,
+                "B_weekday_lunar_screen": 424315,
+                "B_middle_day_state": 22450514,
+                "H_noon_planet_screen": 1524005,
+                "Y_noon_lunar_screen": 1355227,
+                "preliminary_interval_enumeration": 66119298,
+                "A_daylight_month_cells": 159592251,
+                "final_interval_enumeration": 527995322,
+                "witness_batch_prepare": 2946768,
+                "witness_native_chart": 45730283,
+                "witness_forward_validation": 213896094,
+                "witness_record_build": 90108392,
+                "worker_witness_json_encode": 250624295,
+                "worker_gzip_write": 50568605,
+                "worker_group_aggregation": 31821042,
+                "worker_gzip_finalize": 243365
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                275,
+                -1,
+                70630
+              ],
+              "pid": 93,
+              "wall_ns": 1432530253,
+              "cpu_ns": 1432489060,
+              "witnesses": 2118,
+              "stages_ns": {
+                "initialization": 37551,
+                "K_month_screen": 2368044,
+                "B_weekday_lunar_screen": 156493,
+                "B_middle_day_state": 12060487,
+                "H_noon_planet_screen": 1584017,
+                "Y_noon_lunar_screen": 886289,
+                "preliminary_interval_enumeration": 34678816,
+                "A_daylight_month_cells": 196954161,
+                "final_interval_enumeration": 528721112,
+                "witness_batch_prepare": 2682721,
+                "witness_native_chart": 41987305,
+                "witness_forward_validation": 210949704,
+                "witness_record_build": 81200216,
+                "worker_witness_json_encode": 248689040,
+                "worker_gzip_write": 42549057,
+                "worker_group_aggregation": 26767988,
+                "worker_gzip_finalize": 257252
+              }
+            },
+            {
+              "source": "regression",
+              "seed": [
+                391,
+                -1,
+                42692305
+              ],
+              "pid": 95,
+              "wall_ns": 1402977850,
+              "cpu_ns": 1399071911,
+              "witnesses": 2219,
+              "stages_ns": {
+                "initialization": 25979,
+                "K_month_screen": 2219146,
+                "B_weekday_lunar_screen": 146785,
+                "B_middle_day_state": 11483807,
+                "H_noon_planet_screen": 1915668,
+                "Y_noon_lunar_screen": 1031702,
+                "preliminary_interval_enumeration": 40676397,
+                "A_daylight_month_cells": 102933040,
+                "final_interval_enumeration": 518724841,
+                "witness_batch_prepare": 3012422,
+                "witness_native_chart": 49953465,
+                "witness_forward_validation": 225780977,
+                "witness_record_build": 87967825,
+                "worker_witness_json_encode": 262404226,
+                "worker_gzip_write": 59106895,
+                "worker_group_aggregation": 35150824,
+                "worker_gzip_finalize": 443851
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                726,
+                -1,
+                166527083
+              ],
+              "pid": 97,
+              "wall_ns": 1384073021,
+              "cpu_ns": 1383425057,
+              "witnesses": 2274,
+              "stages_ns": {
+                "initialization": 24326,
+                "K_month_screen": 2296070,
+                "B_weekday_lunar_screen": 150682,
+                "B_middle_day_state": 11470441,
+                "H_noon_planet_screen": 1212541,
+                "Y_noon_lunar_screen": 827049,
+                "preliminary_interval_enumeration": 34840559,
+                "A_daylight_month_cells": 90638886,
+                "final_interval_enumeration": 578790531,
+                "witness_batch_prepare": 2717793,
+                "witness_native_chart": 45290679,
+                "witness_forward_validation": 210178893,
+                "witness_record_build": 83297038,
+                "worker_witness_json_encode": 246291703,
+                "worker_gzip_write": 47419831,
+                "worker_group_aggregation": 28417478,
+                "worker_gzip_finalize": 208521
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                574,
+                -1,
+                166132968
+              ],
+              "pid": 98,
+              "wall_ns": 1332007969,
+              "cpu_ns": 1331717699,
+              "witnesses": 2298,
+              "stages_ns": {
+                "initialization": 26510,
+                "K_month_screen": 2345041,
+                "B_weekday_lunar_screen": 150332,
+                "B_middle_day_state": 12083961,
+                "H_noon_planet_screen": 1227579,
+                "Y_noon_lunar_screen": 797534,
+                "preliminary_interval_enumeration": 35739842,
+                "A_daylight_month_cells": 91883027,
+                "final_interval_enumeration": 533257099,
+                "witness_batch_prepare": 3066693,
+                "witness_native_chart": 43541014,
+                "witness_forward_validation": 206523241,
+                "witness_record_build": 82142148,
+                "worker_witness_json_encode": 244569635,
+                "worker_gzip_write": 45951823,
+                "worker_group_aggregation": 28553050,
+                "worker_gzip_finalize": 149440
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                473,
+                -1,
+                606504996
+              ],
+              "pid": 97,
+              "wall_ns": 1309742802,
+              "cpu_ns": 1299395550,
+              "witnesses": 1967,
+              "stages_ns": {
+                "initialization": 26771,
+                "K_month_screen": 2235426,
+                "B_weekday_lunar_screen": 146284,
+                "B_middle_day_state": 12300497,
+                "H_noon_planet_screen": 1238820,
+                "Y_noon_lunar_screen": 896078,
+                "preliminary_interval_enumeration": 36476632,
+                "A_daylight_month_cells": 93142926,
+                "final_interval_enumeration": 505081331,
+                "witness_batch_prepare": 3469632,
+                "witness_native_chart": 42911373,
+                "witness_forward_validation": 209814312,
+                "witness_record_build": 84359732,
+                "worker_witness_json_encode": 236159493,
+                "worker_gzip_write": 50748262,
+                "worker_group_aggregation": 30343098,
+                "worker_gzip_finalize": 392135
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                147,
+                -1,
+                166132968
+              ],
+              "pid": 95,
+              "wall_ns": 1276598812,
+              "cpu_ns": 1276091022,
+              "witnesses": 2466,
+              "stages_ns": {
+                "initialization": 26059,
+                "K_month_screen": 2957519,
+                "B_weekday_lunar_screen": 173915,
+                "B_middle_day_state": 13143165,
+                "H_noon_planet_screen": 1376989,
+                "Y_noon_lunar_screen": 857556,
+                "preliminary_interval_enumeration": 37940444,
+                "A_daylight_month_cells": 95676431,
+                "final_interval_enumeration": 488816777,
+                "witness_batch_prepare": 3003714,
+                "witness_native_chart": 43537184,
+                "witness_forward_validation": 191365047,
+                "witness_record_build": 83644434,
+                "worker_witness_json_encode": 238177036,
+                "worker_gzip_write": 47549798,
+                "worker_group_aggregation": 27928229,
+                "worker_gzip_finalize": 424515
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                941,
+                1,
+                1087392253
+              ],
+              "pid": 96,
+              "wall_ns": 1262463624,
+              "cpu_ns": 1256967115,
+              "witnesses": 2079,
+              "stages_ns": {
+                "initialization": 38422,
+                "K_month_screen": 3548926,
+                "B_weekday_lunar_screen": 162444,
+                "B_middle_day_state": 12255833,
+                "H_noon_planet_screen": 1249841,
+                "Y_noon_lunar_screen": 1069773,
+                "preliminary_interval_enumeration": 39012883,
+                "A_daylight_month_cells": 105315112,
+                "final_interval_enumeration": 492295663,
+                "witness_batch_prepare": 2731057,
+                "witness_native_chart": 44347102,
+                "witness_forward_validation": 190621894,
+                "witness_record_build": 71649785,
+                "worker_witness_json_encode": 229972940,
+                "worker_gzip_write": 42856670,
+                "worker_group_aggregation": 25015770,
+                "worker_gzip_finalize": 319509
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                954,
+                -1,
+                374483137
+              ],
+              "pid": 94,
+              "wall_ns": 1250429748,
+              "cpu_ns": 1249882359,
+              "witnesses": 1866,
+              "stages_ns": {
+                "initialization": 27111,
+                "K_month_screen": 2229946,
+                "B_weekday_lunar_screen": 153848,
+                "B_middle_day_state": 12318140,
+                "H_noon_planet_screen": 1247396,
+                "Y_noon_lunar_screen": 748091,
+                "preliminary_interval_enumeration": 31803280,
+                "A_daylight_month_cells": 91127162,
+                "final_interval_enumeration": 514703192,
+                "witness_batch_prepare": 3134490,
+                "witness_native_chart": 42309877,
+                "witness_forward_validation": 189683649,
+                "witness_record_build": 69179247,
+                "worker_witness_json_encode": 216062155,
+                "worker_gzip_write": 41515723,
+                "worker_group_aggregation": 33913971,
+                "worker_gzip_finalize": 272470
+              }
+            },
+            {
+              "source": "archive_sample",
+              "seed": [
+                145,
+                1,
+                172852269
+              ],
+              "pid": 95,
+              "wall_ns": 1138188784,
+              "cpu_ns": 1137871545,
+              "witnesses": 1974,
+              "stages_ns": {
+                "initialization": 40255,
+                "K_month_screen": 2499130,
+                "B_weekday_lunar_screen": 184356,
+                "B_middle_day_state": 13078652,
+                "H_noon_planet_screen": 1594476,
+                "Y_noon_lunar_screen": 759322,
+                "preliminary_interval_enumeration": 35850501,
+                "A_daylight_month_cells": 96600021,
+                "final_interval_enumeration": 449884410,
+                "witness_batch_prepare": 2117448,
+                "witness_native_chart": 38174632,
+                "witness_forward_validation": 168556895,
+                "witness_record_build": 67395041,
+                "worker_witness_json_encode": 198605875,
+                "worker_gzip_write": 39889237,
+                "worker_group_aggregation": 22701592,
+                "worker_gzip_finalize": 256941
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "median_seconds": {
+    "legacy": 8.475965982500384,
+    "sharded": 6.878560701999959
+  },
+  "notes": "Instrumented runs only. Exclusive parent stages; worker cumulative stages overlap across processes. IPC sizes are result pickle payload, not total pipe traffic."
+}

@@ -1,0 +1,47 @@
+{
+  "timed": "fresh Python interpreter, input JSON parse, 1527-year inverse solver, logging and output JSON file write",
+  "results": {
+    "rejection": {
+      "input_sha256": "dd22734d7c05e4294a627139b9b14d077a223e202b354c5894530c67c452b0af",
+      "output_sha256": "bf2446a71242e2b5b86c8200d0d4d888ee573ce46dd13edae4cc13612edc32d4",
+      "status": "REJECTED",
+      "samples_seconds": {
+        "baseline": [
+          0.8755996590007271,
+          0.8469032869998045,
+          0.9709137549998559
+        ],
+        "optimized": [
+          0.9010780469998281,
+          0.8852795239999978,
+          0.7356521210003848
+        ]
+      },
+      "median_seconds": {
+        "baseline": 0.8755996590007271,
+        "optimized": 0.8852795239999978
+      }
+    },
+    "positive": {
+      "input_sha256": "fbbbe071ea9bd45eef4c97641274abaf3db6f08b576eba71052345d1eab2f0bc",
+      "output_sha256": "1e7957ab786d140f00c8324889e74b8435e03277b26fa4d0eea00956ccc1e457",
+      "status": "FEASIBLE",
+      "samples_seconds": {
+        "baseline": [
+          0.7604717469985189,
+          0.7735760609994031,
+          0.8437548099991545
+        ],
+        "optimized": [
+          0.6645980760004022,
+          0.6188133350005955,
+          0.6498193119987263
+        ]
+      },
+      "median_seconds": {
+        "baseline": 0.7735760609994031,
+        "optimized": 0.6498193119987263
+      }
+    }
+  }
+}

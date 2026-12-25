@@ -131,14 +131,14 @@ def worker_initializer(directory, parent_pid):
     install_dbm()
 
 
-def profile_task(task, finder):
+def profile_task(task, finder, count_witnesses=len):
     global _ACTIVE
     row, source = task
     clock = Clock("initialization")
     _ACTIVE = clock
     try:
         ct, rs = finder(task, telemetry=clock)
-        fields = dict(status="ok", witnesses=len(rs), counters=dict(ct))
+        fields = dict(status="ok", witnesses=count_witnesses(rs), counters=dict(ct))
         return ct, rs
     except BaseException as exc:
         fields = dict(status="error", error=type(exc).__name__)

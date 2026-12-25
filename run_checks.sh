@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-# Keep OPT-01 measurements at benchmarks/ intact by default.
-out="${1:-benchmarks/opt02}"
+# Keep earlier OPT-01 and OPT-02 measurements intact by default.
+out="${1:-benchmarks/opt03/regression}"
 mkdir -p "$out"
 sh baseline/build_dbm.sh
 sh optimized/build_dbm.sh
@@ -14,6 +14,7 @@ python tests/batched_regression.py baseline --output "$out/batched_baseline.json
 python tests/batched_regression.py optimized --output "$out/batched_optimized.json"
 python tests/compare.py --benchmark-dir "$out"
 python tests/telemetry_smoke.py
+python tests/witness_output_smoke.py
 python benchmarks/benchmark.py baseline --output "$out/timing_baseline.json"
 python benchmarks/benchmark.py optimized --output "$out/timing_optimized.json"
 python benchmarks/inverse_cli.py --output "$out/inverse_cli.json"

@@ -1,7 +1,7 @@
 """Constraint-only rerun of existing native kernel. No epoch/date conversion.
 Bounded independent sample + previously screened regression seeds; not exhaustive.
 """
-import json, logging, collections, time, gzip
+import json, logging, collections, time, gzip, tempfile, os
 from pathlib import Path
 import numpy as np
 from scipy.optimize import brentq
@@ -9,6 +9,7 @@ from chronology import VW, a_cells, daylight, nominal, close, DBM, V, FreePhase,
 from native_model import NAMES, RANGES, ROOT_DEG_TOL
 from family_vector import Family
 from concurrent.futures import ProcessPoolExecutor
+from witness_output import ShardWriter,add_group,merge_groups,append_shard
 P=Path(__file__).parent
 log=logging.getLogger('constraint_rerun')
 log.handlers=[];log.propagate=False;log.setLevel(logging.INFO)
@@ -34,7 +35,7 @@ def age(q,mode):
  for i,a in zip((1,4,5),ages):
   q.interval(i,7,a*366,(a+1)*SY) if mode=='completed' else q.interval(i,7,a*366,(a+1)*SY)
  for i in range(1,5):q.add(i+1,i,0,True)
-def find(task, telemetry=None):
+def find(task, telemetry=None, witness_sink=None):
  row,source=task;s,sg,d=map(int,row[:3]);k,mid,eps=map(float,row[3:6]);m=FreePhase('table',sg,d,s,eps);ct=C();out=[]
  limb_resid=None
  if telemetry:telemetry.mark('K_month_screen')
@@ -134,7 +135,9 @@ def find(task, telemetry=None):
    planets['Venus']=venus[j]
    planets['Ketu']=mod(ss['node']+180)
    r=dict(source=source,seed=[s,sg,d],weekday=m.weekday(),epsilon=eps,mode=mode,tier=tier,month=typ,paksha=p,svati=sv and bool(inside(vm[1],186+2/3,200)),gap_sunrises=gap,midnight_delta_min=(k-mid)*1440,limb_resid_deg=limb_resid,relative=(ts-ts[0]).tolist(),local=ts.tolist(),A_bounds_relative=[u-ts[0] for u in a_bounds],arrival_ages=((x[7]-ts[[0,3,4]])/366).tolist(),VJ_origin=float(x[6]),SS={kk:np.asarray(vv).tolist() for kk,vv in ss.items()},VJ=dict(Sun=vs.tolist(),Moon=vm.tolist(),elong=ve.tolist()),grahas={g:np.asarray(planets[g]).tolist() for g in ('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Rahu','Ketu')})
-   out.append(r);ct[tier]+=1
+   if witness_sink is None:out.append(r)
+   else:witness_sink(r)
+   ct[tier]+=1
   pending.clear()
   if telemetry:telemetry.mark('final_interval_enumeration')
  if telemetry:telemetry.mark('final_interval_enumeration')
@@ -162,18 +165,33 @@ def find_profiled(task):
  from engine_telemetry import profile_task
  return profile_task(task,find)
 
-def main(telemetry_dir=None):
+def find_shard(indexed):
+ index,task,directory=indexed
+ with ShardWriter(directory,index) as sink:
+  ct,_=find(task,witness_sink=sink.add)
+ return ct,sink.manifest()
+
+def find_shard_profiled(indexed):
+ from engine_telemetry import profile_task
+ index,task,directory=indexed
+ def run(task,telemetry=None):
+  with ShardWriter(directory,index,telemetry) as sink:
+   ct,_=find(task,telemetry=telemetry,witness_sink=sink.add)
+  return ct,sink.manifest()
+ return profile_task(task,run,count_witnesses=lambda manifest:manifest['count'])
+
+def main(telemetry_dir=None,output_mode='sharded'):
  try:
-  return _run(telemetry_dir)
+  return _run(telemetry_dir,output_mode)
  finally:
   if telemetry_dir is not None:
    from engine_telemetry import shutdown
    shutdown()
 
-def _run(telemetry_dir=None):
+def _run(telemetry_dir=None,output_mode="sharded"):
+ if output_mode not in ("sharded","legacy"):raise ValueError("invalid output mode")
  metrics=None;pool_options={};worker=find
  if telemetry_dir is not None:
-  import os
   import engine_telemetry as trace
   trace.configure(telemetry_dir,new=True)
   metrics=trace.Clock('seed_generation')
@@ -195,36 +213,57 @@ def _run(telemetry_dir=None):
  if metrics:metrics.mark('task_construction')
  known=np.array([[391,-1,42692305]],dtype=np.int64);kb,_=k_candidates(known)
  tasks=[(r,'independent') for r in k]+[(r,'regression') for r in kb]+[(r,'archive_sample') for r in ka[:250]]
- totals=C();reports={};nresults=0
- if metrics:metrics.mark('gzip_open')
- with gzip.open(P/'constraint_rerun_witnesses.jsonl.gz','wt',compresslevel=3) as stream:
-  if metrics:metrics.mark('pool_startup_submit')
-  with ProcessPoolExecutor(max_workers=6,**pool_options) as ex:
-   results=iter(ex.map(worker,tasks,chunksize=3))
-   i=0
-   while True:
-    if metrics:metrics.mark('ordered_result_wait')
-    try:ct,rs=next(results)
-    except StopIteration:break
-    i+=1
-    if metrics:metrics.mark('parent_result_accounting')
-    totals.update(ct);nresults+=len(rs)
-    for r in rs:
-     if metrics:metrics.mark('witness_json_encode')
-     line=json.dumps(r,separators=(',',':'))+'\n'
-     if metrics:metrics.mark('gzip_text_write')
-     stream.write(line)
-     if metrics:metrics.mark('group_aggregation')
-     key=(r['source'],tuple(r['seed']),r['tier'],r['mode'],r['month'],r['paksha'],r['gap_sunrises'],r['svati'])
-     if key not in reports:
-      reports[key]={'count':0,'min':r['relative'][:],'max':r['relative'][:],'example':r}
-     a=reports[key];a['count']+=1
-     a['min']=np.minimum(a['min'],r['relative']).tolist();a['max']=np.maximum(a['max'],r['relative']).tolist()
-     if abs(r['midnight_delta_min'])<abs(a['example']['midnight_delta_min']):a['example']=r
-    if metrics:metrics.mark('progress_logging')
-    if i%20==0 or i==len(tasks):log.info('processed %d/%d counters %s, witnesses %d, groups %d',i,len(tasks),dict(totals),nresults,len(reports))
-   if metrics:metrics.mark('pool_shutdown')
-  if metrics:metrics.mark('gzip_finalize')
+ totals=C();reports={};nresults=0;raw_bytes=0;compressed_bytes=0
+ # Final gzip and summary are staged on the destination filesystem. Each worker
+ # writes its own lazy shard. Ordered map delivery preserves the original witness
+ # order even if workers finish out of order. Legacy path is retained for users
+ # requiring a single-member gzip or direct control measurements.
+ if metrics:metrics.mark('output_staging')
+ with tempfile.TemporaryDirectory(prefix='.trajectory-',dir=P) as stage:
+  stage=Path(stage);witness_temp=stage/'witnesses.jsonl.gz'
+  if output_mode=='sharded':
+   worker=find_shard_profiled if metrics else find_shard
+   jobs=[(i,task,str(stage)) for i,task in enumerate(tasks)]
+   stream=witness_temp.open('wb')
+  else:
+   jobs=tasks
+   stream=gzip.open(witness_temp,'wt',compresslevel=3)
+  with stream:
+   if metrics:metrics.mark('pool_startup_submit')
+   with ProcessPoolExecutor(max_workers=6,**pool_options) as ex:
+    results=iter(ex.map(worker,jobs,chunksize=3))
+    i=0
+    while True:
+     if metrics:metrics.mark('ordered_result_wait')
+     try:ct,result=next(results)
+     except StopIteration:break
+     totals.update(ct)
+     if output_mode=='sharded':
+      if metrics:metrics.mark('ordered_shard_copy')
+      append_shard(stream,stage,i,result)
+      if metrics:metrics.mark('manifest_merge')
+      merge_groups(reports,result['groups'])
+      nresults+=result['count'];raw_bytes+=result['raw_bytes'];compressed_bytes+=result['compressed_bytes']
+     else:
+      nresults+=len(result)
+      for r in result:
+       if metrics:metrics.mark('witness_json_encode')
+       line=json.dumps(r,separators=(',',':'))+'\n'
+       if metrics:metrics.mark('gzip_text_write')
+       stream.write(line)
+       if metrics:metrics.mark('group_aggregation')
+       add_group(reports,r)
+     i+=1
+     if metrics:metrics.mark('progress_logging')
+     if i%20==0 or i==len(tasks):log.info('processed %d/%d counters %s, witnesses %d, groups %d',i,len(tasks),dict(totals),nresults,len(reports))
+    if metrics:metrics.mark('pool_shutdown')
+   if metrics:metrics.mark('output_finalize')
+   if output_mode=='sharded' and not nresults:
+    stream.write(gzip.compress(b'',compresslevel=3,mtime=0))
+  if output_mode=='sharded' and nresults:
+   assert witness_temp.stat().st_size==compressed_bytes
+  if metrics:metrics.mark('output_publish')
+  os.replace(witness_temp,P/'constraint_rerun_witnesses.jsonl.gz')
  if metrics:metrics.mark('summary_build')
  log.info('complete; %s',dict(totals))
  out={'scope':'sample, not exhaustive; fixed native epsilon; no dated calendar', 'counts':dict(totals),'tasks':len(tasks),'independent_seeds':N,'reference_wednesday':len(seeds),'independent_K_candidates':len(k),'archive_K_candidates':len(ka),'witness_count':nresults,'groups':list(reports.values())}
@@ -234,7 +273,7 @@ def _run(telemetry_dir=None):
  (P/'constraint_rerun_results.json').write_text(summary)
  if metrics:
   result=metrics.finish()
-  trace.event('parent_run',tasks=len(tasks),witnesses=nresults,groups=len(reports),
+  trace.event('parent_run',output_mode=output_mode,raw_witness_bytes=raw_bytes if output_mode=='sharded' else None,tasks=len(tasks),witnesses=nresults,groups=len(reports),
               compressed_bytes=(P/'constraint_rerun_witnesses.jsonl.gz').stat().st_size,
               summary_bytes=(P/'constraint_rerun_results.json').stat().st_size,**result)
   log.info('telemetry saved to %s; parent major stages (seconds): %s',telemetry_dir,
@@ -244,4 +283,6 @@ if __name__=='__main__':
  import argparse
  parser=argparse.ArgumentParser(description=__doc__)
  parser.add_argument('--telemetry-dir',help='Write opt-in stage and multiprocessing event JSONL to an empty directory')
- main(parser.parse_args().telemetry_dir)
+ parser.add_argument('--output-mode',choices=('sharded','legacy'),default='sharded',help='Worker-written ordered gzip members (default) or original single-member path')
+ args=parser.parse_args()
+ main(args.telemetry_dir,args.output_mode)

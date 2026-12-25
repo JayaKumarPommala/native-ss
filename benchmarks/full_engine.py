@@ -24,6 +24,7 @@ import scipy
 
 ROOT = Path(__file__).resolve().parents[1]
 OPT01 = "70be435a8c6a3d2dae7c80c7237fefe6e49dd400"
+OPT02 = "fe850c2b2aff3e040c2927b651f1e80f4232ab8c"
 FROZEN_BASELINE_TREE = "e22aa23b910a6e72c6b6ebe70f673619aebc8807"
 FROZEN_DATA_TREE = "29b04d2b7715f3b015c598d2f387d9ecdaae6e53"
 
@@ -57,12 +58,12 @@ def run(args):
         ignore = shutil.ignore_patterns("__pycache__", "*.so", "*.log", "angular_seeds_table.npy",
                                         "constraint_rerun_results.json", "*.jsonl.gz")
         shutil.copytree(ROOT / "baseline", work / "baseline", ignore=ignore)
-        shutil.copytree(ROOT / "optimized", work / "opt02", ignore=ignore)
-        # Trusted pinned archive from this repository; extract only the optimized directory.
-        archive = git("archive", "--format=tar", OPT01, "optimized")
-        with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
-            tar.extractall(work, filter="data")
-        (work / "optimized").rename(work / "opt01")
+        # Keep historical comparisons reproducible after later optimizations.
+        for commit, variant in ((OPT01, "opt01"), (OPT02, "opt02")):
+            archive = git("archive", "--format=tar", commit, "optimized")
+            with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
+                tar.extractall(work, filter="data")
+            (work / "optimized").rename(work / variant)
         for v in variants:
             path = work / v
             shutil.copy2(ROOT / "data/angular_seeds_table.npy", path)
@@ -98,6 +99,7 @@ def run(args):
         "scope": "complete bounded common-trajectory run, not an exhaustive Mahayuga search",
         "timed": "fresh Python process, imports, seed generation/loading/screen, six worker processes, all interval closures, witness JSONL/gzip and summary writes; build/data staging excluded",
         "opt01_commit": OPT01,
+        "opt02_commit": OPT02,
         "baseline_tree": FROZEN_BASELINE_TREE,
         "data_tree": FROZEN_DATA_TREE,
         "platform": platform.platform(), "python": platform.python_version(),

@@ -1,6 +1,6 @@
-# Native Sūrya Siddhānta engine optimization — iteration OPT-02
+# Native Sūrya Siddhānta engine optimization — iteration OPT-03
 
-An isolated copy of the existing V4 engine and its latest shared birth-trajectory solver, not a replacement astronomical theory. Work began 2026-12-25. OPT-02 batches deterministic planetary witness charts and daylight roots without altering constraints or astronomical constants.
+An isolated copy of the existing V4 engine and its latest shared birth-trajectory solver, not a replacement astronomical theory. Work began 2026-12-25. OPT-02 batches deterministic planetary witness charts and daylight roots. OPT-03 moves witness JSONL and gzip writing to workers and merges compact manifests without altering constraints or astronomical constants.
 
 ## Layout
 
@@ -10,8 +10,11 @@ An isolated copy of the existing V4 engine and its latest shared birth-trajector
 - `benchmarks/`: raw timings, profiler output, comparison JSON and validation log.
 - `data/`: unchanged archived phase seeds for the existing full bounded research rerun.
 - `ENGINE_OPTIMIZATION_REPORT.md`: archived OPT-01 results and provenance.
-- `OPT02_ENGINE_OPTIMIZATION_REPORT.md`: current end-to-end results, bottleneck profile, numerical validation and limitations.
+- `OPT02_ENGINE_OPTIMIZATION_REPORT.md`: archived OPT-02 end-to-end results, bottleneck profile, numerical validation and limitations.
 - `benchmarks/opt02/`: raw OPT-02 timing, profiling and parity evidence.
+- [OPT03_ENGINE_OPTIMIZATION_REPORT.md](OPT03_ENGINE_OPTIMIZATION_REPORT.md): current benchmark results, output architecture and remaining bottlenecks.
+- `benchmarks/opt03/`: raw full-engine trials, paired instrumentation, regression evidence.
+- `site/`: static benchmark dashboard generator; GitHub Actions builds and deploys the HTML from this branch.
 
 ## Run
 
@@ -22,7 +25,7 @@ python -m pip install -r requirements.txt
 bash run_checks.sh
 ```
 
-The regression suite builds the DBM from source, runs both kernels, compares output hashes (including batched state and daylight-cell tests), and benchmarks both. A timing is not a correctness gate. Test and benchmark outputs are regenerated in `benchmarks/opt02/`; the OPT-01 evidence at the root of `benchmarks/` remains archived. On machines without bash, run the commands individually.
+The regression suite builds the DBM from source, runs both kernels, compares output hashes (including batched state and daylight-cell tests), and benchmarks both. A timing is not a correctness gate. Test and benchmark outputs are regenerated in `benchmarks/opt03/regression/`; OPT-01 and OPT-02 evidence remains archived. On machines without bash, run the commands individually.
 
 Existing inverse API and JSON format:
 
@@ -40,10 +43,12 @@ bash run_full_trajectory.sh optimized
 The full-engine benchmark stages all three versions in temporary directories, runs
 the original six-worker bounded trajectory search from a fresh process, compares
 the complete JSON and decompressed JSONL hashes, and reports rotating-order medians.
-Run from a Git checkout containing the pinned OPT-01 commit:
+Run from a Git checkout containing the pinned OPT-02 commit:
 
 ```sh
-python benchmarks/full_engine.py --repeat 3 --output benchmarks/opt02/full_engine.json
+python benchmarks/opt03_benchmark.py --repeat 3 --output /tmp/opt03-full-engine.json
+# Archived comparison: baseline vs pinned OPT-01 and OPT-02
+python benchmarks/full_engine.py --repeat 3 --output /tmp/opt02-full-engine.json
 ```
 
 For a focused worker profile:
@@ -75,6 +80,18 @@ python benchmarks/telemetry_run.py --repeat 3 --output telemetry-benchmark
 cd optimized
 python solver_v4.py --input input_1906.json --output inverse_result.json --telemetry-dir ../trace-inverse
 ```
+
+For direct legacy-versus-sharded telemetry and parity:
+
+```sh
+python benchmarks/opt03_telemetry.py --repeat 2 --output /tmp/opt03-telemetry
+# Explicit single gzip member; useful for legacy consumers
+bash run_full_trajectory.sh optimized --output-mode legacy
+# Build the static evidence dashboard from committed results
+python site/build.py --output /tmp/native-ss-site
+```
+
+The default sharded path uses standard concatenated gzip members. The decompressed JSONL and final result JSON remain byte-identical; compressed container bytes may differ. Temporary files are cleaned on exit.
 
 See [Telemetry and Bottleneck Report](TELEMETRY_BOTTLENECK_REPORT.md) and
 [measured raw logs](benchmarks/telemetry/) for the current diagnostic results.

@@ -1,0 +1,22 @@
+{
+  "sample": "January 1, 1500\u20132030, nominal repository Gregorian day axis, SUBTRACT",
+  "witnesses": [
+    "GRETIL_NUMBER_WORDS",
+    "RANGANATHA_RECURRENCE"
+  ],
+  "counts": {
+    "body_traces": 14868,
+    "paired_checks": 7434,
+    "different_rates": 5310,
+    "year_labels": 531,
+    "direction_disagreements": 171,
+    "different_direction_MARS": 54,
+    "centred_day_agrees_COSINE_FINAL_SIGHRA": 150,
+    "different_direction_JUPITER": 31,
+    "different_direction_SATURN": 22,
+    "centred_day_agrees_TRIJYA": 21,
+    "different_direction_MERCURY": 40,
+    "different_direction_VENUS": 24
+  },
+  "qualification": "Paired motion-radius choices. Internal diagnostics only, no observed positions or force measurements."
+}

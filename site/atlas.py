@@ -240,6 +240,7 @@ def build_atlas(out, accuracy_html):
         ('birth_workflow_source_geometry.json','Source geometry 24-constraint request'),('birth_workflow_all_timezones.json','All requested clock representations'),
         ('time_conversion_historical.json','Standalone historical conversion'),('birth_workflow_geometry.json','Birth request with geometry'),
         ('sky_geometry_observations.json','Date-free sky geometry'),('ss_geometry_trace.json','Standalone geometry trace'),
+        ('ss_attraction.json','Earth attraction, planetary motion and multi-epoch tilt tests'),
         ('ss_obliquity_history.json','Independent solstice shadow and native epoch audit'),('ss_obliquity_inverse.json','SS-only maximum-declination and ayana inverse'),('physical_obliquity_research.json','External physical obliquity research (TT)'),('ss_accuracy09_all_operations.json','All registered V9 operations')]:
         source=ROOT/'examples'/name; assert source.is_file(),name
         validated=json.loads(source.read_text(encoding='utf-8'))

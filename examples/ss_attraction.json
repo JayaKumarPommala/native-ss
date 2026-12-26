@@ -1,0 +1,130 @@
+{
+  "mode": "ss_attraction",
+  "profile": "SS_ATTRACTION_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "first_correction": "SUBTRACT",
+  "motion_radius": "TRIJYA",
+  "position_xyz": [
+    3,
+    -4,
+    12
+  ],
+  "evidence_kind": "SYNTHETIC",
+  "provenance": "Artificial four-epoch test. Solar and lunar declination from native tables at 24 degrees minus 1 arcminute per SS century. No observed data.",
+  "independent_inputs": true,
+  "constant_tilt_per_campaign": true,
+  "epochs": [
+    {
+      "id": "trial-0",
+      "kali_day": "80",
+      "observations": [
+        {
+          "id": "sun",
+          "body": "SUN",
+          "kind": "DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "78.781440978",
+          "declination_deg": "23.511036152",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000"
+        },
+        {
+          "id": "moon",
+          "body": "MOON",
+          "kind": "GRAHA_DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "338.255271658",
+          "declination_deg": "-7.29950253",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000",
+          "viksepa_deg": "1.352976552",
+          "viksepa_error_deg": "1/1000000"
+        }
+      ]
+    },
+    {
+      "id": "trial-1",
+      "kali_day": "396261457/10800",
+      "observations": [
+        {
+          "id": "sun",
+          "body": "SUN",
+          "kind": "DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "160.457229152",
+          "declination_deg": "8.378468924",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000"
+        },
+        {
+          "id": "moon",
+          "body": "MOON",
+          "kind": "GRAHA_DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "327.32818118",
+          "declination_deg": "-17.377491103",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000",
+          "viksepa_deg": "-4.190898665",
+          "viksepa_error_deg": "1/1000000"
+        }
+      ]
+    },
+    {
+      "id": "trial-2",
+      "kali_day": "396099457/5400",
+      "observations": [
+        {
+          "id": "sun",
+          "body": "SUN",
+          "kind": "DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "297.048193033",
+          "declination_deg": "-21.772823977",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000"
+        },
+        {
+          "id": "moon",
+          "body": "MOON",
+          "kind": "GRAHA_DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "273.295845816",
+          "declination_deg": "-22.437534247",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000",
+          "viksepa_deg": "1.525103246",
+          "viksepa_error_deg": "1/1000000"
+        }
+      ]
+    },
+    {
+      "id": "trial-3",
+      "kali_day": "394767457/3600",
+      "observations": [
+        {
+          "id": "sun",
+          "body": "SUN",
+          "kind": "DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "78.781816692",
+          "declination_deg": "22.989260943",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000"
+        },
+        {
+          "id": "moon",
+          "body": "MOON",
+          "kind": "GRAHA_DECLINATION",
+          "elapsed_days": 0,
+          "longitude_deg": "204.500093685",
+          "declination_deg": "-3.623779371",
+          "declination_error_deg": "1/3600",
+          "longitude_error_deg": "1/1000000",
+          "viksepa_deg": "4.33980004",
+          "viksepa_error_deg": "1/1000000"
+        }
+      ]
+    }
+  ]
+}

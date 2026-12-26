@@ -27,6 +27,15 @@ def main():
     historical = Path(__file__).resolve().parents[1]/'research'/'siddhantic-obliquity'
     for name in ('REPORT.md','EVIDENCE.json','SUMMARY.json','ANNUAL_COMPARISON.csv'):
         shutil.copyfile(historical/name,out/'data'/('SIDDHANTIC_'+name))
+    from ss_accuracy.attraction import run as attraction_run
+    import json
+    root = historical.parents[1]
+    request = json.loads((root/'examples/ss_attraction.json').read_text(encoding='utf-8'))
+    result = attraction_run(request)
+    (out/'data/attraction.json').write_text(json.dumps(result, indent=2, allow_nan=False)+'\n', encoding='utf-8')
+    shutil.copyfile(historical/'ATTRACTION.md', out/'data/ATTRACTION.md')
+    for name in ('summary.json', 'disagreements.csv'):
+        shutil.copyfile(root/'benchmarks/ss-attraction'/name, out/'data'/('attraction-'+name))
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

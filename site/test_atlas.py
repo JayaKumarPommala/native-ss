@@ -122,7 +122,21 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==14
+    assert len(examples)==15
+    assert 'obliquity-attraction' in p.pages
+    trace=json.loads((out/'data/attraction.json').read_text())
+    assert trace['evidence_kind']=='SYNTHETIC' and trace['physical_time_law'] is None
+    assert not trace['authenticated'] and trace['force_distance_law'] is None
+    assert len(trace['epochs'])==4 and all(len(r['bodies'])==7 for r in trace['epochs'])
+    test_results=trace['obliquity_tests']['tests']
+    assert [round(v,2) for v in test_results['ss_centuries']['slope']['approx']]==[-60.69,-59.31]
+    assert all(t['status']=='INCONSISTENT' for k,t in test_results.items() if k!='ss_centuries')
+    audit=json.loads((out/'data/attraction-summary.json').read_text())['counts']
+    with (out/'data/attraction-disagreements.csv').open() as f:
+        records=list(csv.DictReader(f))
+    assert len(records)==audit['direction_disagreements']==171
+    for branch in ('TRIJYA','COSINE_FINAL_SIGHRA'):
+        assert sum(r['direction_agrees']==branch for r in records)==audit['centred_day_agrees_'+branch]
     with (out/'data'/'OBLIQUITY_EPOCHS_V1.csv').open(encoding='utf-8') as f:
         epochs=list(csv.DictReader(f))
     assert len(epochs)==11945 and sum(r['status']=='PRE_CREATION_NO_SKY_INFERENCE' for r in epochs)==42

@@ -33,6 +33,8 @@ jobs:
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_siddhantic_obliquity.py'
       - name: Verify SS-only observational inverse
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_obliquity_inverse.py'
+      - name: Verify terrestrial direction, planetary motion and dated tilt diagnostics
+        run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_attraction.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, fourteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, fifteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Earth’s attraction and planetary motion
+
+[Obliquity atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-attraction) · [Research and references](research/siddhantic-obliquity/ATTRACTION.md) · [Example](examples/ss_attraction.json) · [Motion disagreements](benchmarks/ss-attraction/disagreements.csv)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.attraction examples/ss_attraction.json` or send the same request to the solver. This opt-in diagnostic combines central direction, seven native motion traces, plumb-line or inverse observations, and interval tests for four candidate relationships. The example is synthetic. Force magnitude, external torque and physical tilt evolution remain undetermined.
 
 ## Chapter-wise Sanskrit and source references
 

@@ -24,10 +24,16 @@ PROFILES = (
      ["ε = (z_S − z_N) / 2"], [("Bṛhat Saṃhitā III.1 (Sanskrit)", "https://www.wisdomlib.org/hinduism/book/brihat-samhita-sanskrit/d/doc1218193.html"),
         ("Bṛhat Saṃhitā III, course of the Sun (translation)", "https://sourcelibrary.org/book/brihat-samhita-the-great-compilation-varahamihira/chapter/4-chapter-3-the-transit-of-the-sun"),
         ("Pañcasiddhāntikā XIII.1–4, Thibaut edition", "https://www.wilbourhall.org/pdfs/pancha_dli.pdf")]),
+    ("brahmagupta", "Brahmagupta", "628 CE · globe and instruments", None,
+     "Brāhmasphuṭasiddhānta XXI describes the globe and the inclined circles. Al-Bīrūnī separately attributes terrestrial attraction and retention to Brahmagupta. The reported wording remains an indirect witness.",
+     "The plumb line on a graduated arc gives a local vertical. With signed solar zenith distances at the two solstices, the common angular zero error cancels.",
+     ["ε = (z_S − z_N) / 2"], [("Chapter XXI, OCR transcription", "https://ganita.souravkulkarni.com/brahmasphutasiddhanta/content/chapter_21.html"),
+     ("Al-Bīrūnī, India I, chapter XXVI", "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5949073_001/pages/ldpd_5949073_001_00000328.html"),
+     ("SaKHYa on Brahmagupta’s instruments, pp. 3–4", "https://sciamvs.org/files/SCIAMVS_15_003-055_SaKHYa.pdf")]),
     ("bhaskara", "Bhāskara II", "12th century CE", None,
      "Siddhāntaśiromaṇi, Golādhyāya, Bhuvanakośa 6, describes Earth's attractive power (ākṛṣṭi śakti) acting on heavy objects. This is relevant to terrestrial attraction, distinct from a quantified torque on Earth's spin axis.",
      "Earth's tilt is the angle between the spin and orbital-pole vectors. A physical time derivative also requires the evolution of those vectors, including coupling parameters not supplied by this passage.",
-     ["ε = acos(s · n)", "dε/dt = −(ṡ · n + s · ṅ) / sin ε"], [("Bhuvanakośa 6, Sanskrit/translation reproduction", "https://iish.org/ebooks/indian_scientific_heritage_3.pdf#page=89")]),
+     ["ε = acos(s · n)", "dε/dt = −(ṡ · n + s · ṅ) / sin ε"], [("Bhuvanakośa 6, Sanskrit", "https://indike.org/pramana/in.astro.siddhanta.early.siddhantasiromani*caturvedi1981.26.6")]),
     ("mahendra", "Mahendra Sūri", "1370 CE · Śaka 1292", "MAHENDRA",
      "Yantrarāja presents astronomical tables and astrolabe construction in Sanskrit. The 23°35′ table value belongs to the transmitted instrument tradition, not a securely dated fresh measurement by its author.",
      "The table parameter equals 84,900 arcseconds. Compare it with Swiss mean obliquity at the text's nominal epoch only; do not use it as an observation anchor.",
@@ -68,6 +74,10 @@ PROFILES = (
      "His commentary on SS III explains signed shadow directions, solstitial turning points and the search for latitude or declination; on XII.68 it explains the circumference fraction that produces a 24° angular arc.",
      "The native geometrical check 360°/15 = 24° is independent of the jyā-table interpolation, but is not an independent dated observation. His discussion of differences in planetary motion with time does not specify an obliquity drift coefficient.",
      ["360° / 15 = 24°", "z = atan2(s, g)"], [("SS I and commentaries", SS+"01/"),("SS III and commentaries", SS+"03/"),("SS XII and commentaries", SS+"12/")]),
+    ("sankara-variya", "Śaṅkara Vāriyar", "Kerala · Yukti-dīpikā", None,
+     "The commentary on Tantrasaṅgraha describes objects on all sides of the globe as held toward its centre. It relates spherical shape to weight distributed equally in every direction.",
+     "A centre-directed pull has zero moment about that centre for any positive magnitude. The passage leaves the strength and the effect of external bodies undetermined.",
+     ["r × (−k r) = 0"], [("Yukti-dīpikā excerpt, printed pp. 39–40", "https://www.ms.uky.edu/~sohum/ma330/files/chennai_talks/Tantrasangraha%20%20-%20Ramasubramanian_Sriram%20%282011%29.pdf#page=87")]),
     ("kamalakara", "Kamalākara", "17th century CE · SS commentary", None,
      "Sauravāsanā discusses the maximum declination observationally and treats ayana corrections and their signs. His remarks on fixed revolution counts within a kalpa differ from a general claim of time-varying counts.",
      "Retain the distinction: ayana shifts solar longitude/seasonal reference, whereas ε specifies the angular separation of the poles. Signed meridian shadows can estimate ε if actual recorded measurements exist.",
@@ -86,7 +96,8 @@ PROFILES = (
      ["ε_adopted = 23°28′ = 84,480″"], []),
 )
 
-ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms")]
+ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-attraction", "Earth’s pull & planetary motion")]
 ITEMS += [("obliquity-"+p[0], p[1]) for p in PROFILES]
 ITEMS += [("obliquity-derived", "Derived historical law & Swiss"), ("obliquity-laskar", "Jacques Laskar — external models"),
           ("obliquity-evidence", "Evidence & outstanding work")]
@@ -109,6 +120,44 @@ def table(headers, values, *, raw_first=False):
         body.append("<tr>"+"".join(f'<td data-label="{esc(h)}">{v if i==0 and raw_first else esc(v)}</td>'
                                    for i,(h,v) in enumerate(zip(headers,row)))+"</tr>")
     return '<div class="table-wrap"><table><thead><tr>'+''.join(f'<th scope="col">{esc(h)}</th>' for h in headers)+'</tr></thead><tbody>'+''.join(body)+'</tbody></table></div>'
+
+
+def attraction_page(root, page, panel, link, equation, callout, report_block):
+    counts = json.loads((root/"benchmarks/ss-attraction/summary.json").read_text())["counts"]
+    body = panel("From the plumb line to the solstice",
+        "<p>A hanging weight establishes the local vertical. Measure the Sun’s signed meridian angle at both solstices from the same site. Subtracting them removes the latitude and any common angular zero error.</p>"+
+        equation("z_N = φ − ε + b") + equation("z_S = φ + ε + b") + equation("ε = (z_S − z_N) / 2") +
+        "<p>For example, −4° and +44° with a possible 1′ error in each reading give 23°59′ to 24°01′. These are synthetic readings.</p>"+
+        "<p>"+link("#obliquity-brahmagupta","Brahmagupta’s instrument")+" · "+link("#SS.3.15","SS III.15")+"</p>")
+    body += panel("What a central pull determines",
+        table(["Source","What it explains"], [
+            ("SS XII.32, 53","Earth’s support in space and each observer’s local vertical."),
+            ("Bhāskara II, Bhuvanakośa 6","Heavy objects are drawn toward Earth."),
+            ("Śaṅkara Vāriyar, Yukti-dīpikā","Objects on all sides are held toward the centre."),
+            ("SS II.1–11","Corrections toward ucca and north–south deviation associated with pāta.")])+
+        equation("r × (−k r) = 0")+
+        "<p>The line of pull passes through the centre for every positive k. Its moment about that centre is zero. The magnitude and the external effects of the Sun and Moon remain unknown.</p>"+
+        "<p>"+link("#obliquity-bhaskara","Bhāskara II")+" · "+link("#obliquity-sankara-variya","Śaṅkara Vāriyar")+" · "+link("#SS.12.32","SS XII.32")+"</p>")
+    body += panel("Two readings of the motion rule",
+        equation("v = m + (u − m) × (H − R*) / H")+
+        "<p>Here m is the manda-corrected daily motion, u the śīghrocca rate and H the final karṇa. The literal rule uses the full radius. Raṅganātha uses the kojyā of the final śīghra correction.</p>"+
+        f"<p>On January 1 of each year from 1500 to 2030, two sine tables and seven bodies gave {counts['paired_checks']:,} comparisons. In {counts['direction_disagreements']} cases the recipes disagreed on direct versus retrograde motion.</p>"+
+        table(["Body","Disagreements across both witnesses"],[(b.title(),counts["different_direction_"+b]) for b in ("MERCURY","VENUS","MARS","JUPITER","SATURN")])+
+        f"<p>Within those disagreements, the centred one-day longitude change agreed with Raṅganātha in {counts['centred_day_agrees_COSINE_FINAL_SIGHRA']} cases and the literal reading in {counts['centred_day_agrees_TRIJYA']}. Both calculations use the engine’s own positions. Each witness counts separately.</p>"+
+        "<p>"+link("#SS.2.50","SS II.50")+" · "+link(SS+"02/","Sanskrit commentaries")+" · "+link("data/attraction-disagreements.csv","Disagreement log (CSV)")+" · "+link("data/attraction-summary.json","Annual check (JSON)")+"</p>")
+    body += callout("Synthetic experiment","Four artificial campaigns used a known change of −60″ per SS century. The inverse returned −60.69″ to −59.31″ per SS century. This tests recovery of a supplied trend. The physical tilt law remains undetermined.")
+    body += panel("Why the season of observation matters",
+        "<p>At nearly the same season each century, a solar phase relationship and a time trend both matched the synthetic readings. Changing the two interior seasons ruled out all three tested phase relationships for these data.</p>"+
+        table(["Quantity tested alone","Varied-season result"], [
+            ("Elapsed SS centuries","Compatible with both interior readings"),
+            ("Solar anomaly jyā","Inconsistent"), ("Lunar anomaly jyā","Inconsistent"),
+            ("Lunar node jyā","Inconsistent")]))
+    body += panel("Run the experiment",
+        "<p>Use independent readings to test a time trend and three separate phase hypotheses. Omitting all readings returns only the motion and direction calculations.</p>"+
+        "<p>"+link("examples/ss_attraction.json","Input JSON")+" · "+link("data/attraction.json","Calculated results")+" · "+link("data/ATTRACTION.md","Methods and references")+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
+    return page("obliquity-attraction","Earth’s pull and planetary motion",body,
+                "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
 
 
 def build_pages(root, page, panel, metric, link, callout, equation, report_block,
@@ -141,7 +190,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
                  dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
                  R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
                 for key,name,period,rid,*_ in PROFILES],raw_first=True))
-    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
     overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
     generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
 
@@ -182,6 +231,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
     inv += report_block(report,"Full native derivation, test coverage and SS references")
     generated.append(page("obliquity-ss-inverse","SS-only inverse algorithms",inv,"Native shadow, daylight, jyā and ayana observations → maximum declination and seasonal-clock phase.",GROUP))
 
+    generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     for key,name,period,rid,source,derived,formulas,extra_refs in PROFILES:
         row=R.get(rid)
         content='<div class="section-actions">'+link("#obliquity","← Obliquity chronology")+'</div>'
@@ -190,6 +240,8 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
             content+='<div class="atlas-metrics">'+metric(dms(value,0),"Source / adopted maximum")+metric(f"{value:.8f}°","Decimal degrees")+'</div>'
         content+=panel("Research and source evidence",p(source))
         calculated=p(derived)+''.join(equation(f) for f in formulas)
+        if key in ("brahmagupta","bhaskara","sankara-variya","paramesvara","kamalakara","ranganatha","varahamihira"):
+            calculated+='<p>'+link("#obliquity-attraction","Earth’s pull and planetary motion tests")+'</p>'
         if key=="bhudhara":
             q=data["bhudhara_quadrant"]
             calculated+='<p class="sanskrit" lang="sa">पूर्वैः परमक्रान्तिर्वेददृगंशात्मिका लब्धा ।</p>'+table(

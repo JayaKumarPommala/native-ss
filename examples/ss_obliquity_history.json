@@ -1,0 +1,162 @@
+{
+  "mode": "ss_obliquity_history",
+  "profile": "SS_OBLIQUITY_HISTORY_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "epochs": [
+    {
+      "axis": "KALPA_SOLAR_YEARS",
+      "value": 0
+    },
+    {
+      "axis": "CREATION_SOLAR_YEARS",
+      "value": 0
+    },
+    {
+      "axis": "KALI_SOLAR_YEARS",
+      "value": -2160000
+    },
+    {
+      "axis": "KALI_SOLAR_YEARS",
+      "value": 0
+    },
+    {
+      "axis": "KALI_SOLAR_YEARS",
+      "value": 4533
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": -3101,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": -999,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 1,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 499,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 1000,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 1500,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 1700,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 1860,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 1900,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 2026,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "PROLEPTIC_GREGORIAN_DATE",
+      "year": 2030,
+      "month": 1,
+      "day": 1
+    },
+    {
+      "axis": "KALPA_SOLAR_YEARS",
+      "value": 4320000000
+    }
+  ],
+  "observations": [
+    {
+      "id": "synthetic_a",
+      "epoch": {
+        "axis": "KALI_SOLAR_YEARS",
+        "value": 100
+      },
+      "site": "Synthetic common site, not an historical observation",
+      "provenance": "Constructed geometry fixture; not observed or fitted",
+      "evidence_kind": "SYNTHETIC",
+      "season_confirmed": true,
+      "local_apparent_noon": true,
+      "solar_center_shadow": true,
+      "north_solstice": {
+        "height": "12",
+        "signed_shadow": "-1.282430047",
+        "height_error": "0.001",
+        "shadow_error": "0.01"
+      },
+      "south_solstice": {
+        "height": "12",
+        "signed_shadow": "10.842832048",
+        "height_error": "0.001",
+        "shadow_error": "0.01"
+      },
+      "equinox": {
+        "height": "12",
+        "signed_shadow": "3.899036355",
+        "height_error": "0.001",
+        "shadow_error": "0.01"
+      }
+    },
+    {
+      "id": "synthetic_b",
+      "epoch": {
+        "axis": "KALI_SOLAR_YEARS",
+        "value": 200
+      },
+      "site": "Synthetic common site, not an historical observation",
+      "provenance": "Constructed geometry fixture; not observed or fitted",
+      "evidence_kind": "SYNTHETIC",
+      "season_confirmed": true,
+      "local_apparent_noon": true,
+      "solar_center_shadow": true,
+      "north_solstice": {
+        "height": "12",
+        "signed_shadow": "-1.218915550",
+        "height_error": "0.001",
+        "shadow_error": "0.01"
+      },
+      "south_solstice": {
+        "height": "12",
+        "signed_shadow": "10.729238294",
+        "height_error": "0.001",
+        "shadow_error": "0.01"
+      },
+      "equinox": {
+        "height": "12",
+        "signed_shadow": "3.899036355",
+        "height_error": "0.001",
+        "shadow_error": "0.01"
+      }
+    }
+  ],
+  "include_epoch_boundaries": false
+}

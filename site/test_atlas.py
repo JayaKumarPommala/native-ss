@@ -106,7 +106,15 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==11
+    assert len(examples)==12
+    with (out/'data'/'OBLIQUITY_EPOCHS_V1.csv').open(encoding='utf-8') as f:
+        epochs=list(csv.DictReader(f))
+    assert len(epochs)==11945 and sum(r['status']=='PRE_CREATION_NO_SKY_INFERENCE' for r in epochs)==42
+    assert all(r['authenticated_observed_obliquity_deg']=='' for r in epochs)
+    assert all(r['ss_tabular_obliquity_deg']=='24.0' for r in epochs if r['status']=='NATIVE_MODEL_ONLY')
+    with (out/'data'/'OBLIQUITY_EVIDENCE_V1.csv').open(encoding='utf-8') as f:
+        evidence=list(csv.DictReader(f))
+    assert len(evidence)==15 and all(r['authenticated_dated_observation']=='NO' for r in evidence)
     for example in examples: json.loads(example.read_text())
     archives=list((out/'benchmarks').glob('*-full-engine.json'))
     assert len(archives)==3

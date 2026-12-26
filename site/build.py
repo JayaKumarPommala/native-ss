@@ -1,6 +1,6 @@
 """Build the SS-only static source reader; no external runtime dependencies."""
 from pathlib import Path
-import argparse,shutil
+import argparse,shutil,sys
 from accuracy import build_accuracy
 from atlas import build_atlas
 def main():
@@ -12,6 +12,12 @@ def main():
     for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'):
         shutil.copyfile(Path(__file__).with_name(name),out/name)
     (out/'source-ledger.html').write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Native Sūrya Siddhānta</title><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap"><nav><a href="sector-clock.html">Interactive sector clock ↗</a><a href="https://github.com/JayaKumarPommala/native-ss/tree/feature/native-ss-engine-optimization">GitHub repository</a></nav><div class="hero"><h1>Native Sūrya Siddhānta</h1><p>SS-ACCURACY-20 · Source ledger and Sanskrit chapter reader</p><p><a style="color:#a7e8d9;font-weight:650" href="sector-clock.html">Open the interactive sector clock →</a></p></div></div></header><main class="wrap">{content}</main><footer class="wrap">500 verse records · 14 chapters</footer></body></html>',encoding='utf-8')
+    # Generate the exhaustive SS epoch register from exact source arithmetic.
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'optimized'))
+    from ss_accuracy.obliquity_history import write_epoch_csv
+    write_epoch_csv(out/'data'/'OBLIQUITY_EPOCHS_V1.csv')
+    for name in ('OBLIQUITY_EVIDENCE_V1.csv','OBLIQUITY_HISTORY_V1.md'):
+        shutil.copyfile(Path(__file__).resolve().parents[1]/'research'/'ss-accuracy'/name,out/'data'/name)
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

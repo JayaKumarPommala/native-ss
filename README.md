@@ -6,7 +6,7 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, eleven JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, twelve JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
 ## Chapter-wise Sanskrit and source references
 
@@ -19,6 +19,12 @@ All 500 numbered records display Devanagari, IAST, an English reading, direct or
 [Live sector clock](https://jayakumarpommala.github.io/native-ss/sector-clock.html) · [14-chapter source reader](https://jayakumarpommala.github.io/native-ss/) · [Browser scope and validation](site/README-sector-clock.md)
 
 Rotate the native graha needles, project the SS stellar catalogue, compare obliquity interpretations, inspect correction traces, and screen a date range using compatible JSON constraints. The static browser implementation is checked against source-engine output; the full Python workflow remains separate.
+
+## SS-OBLIQUITY-HISTORY-01 — historical shadow inference and all native epochs
+
+[Source audit](research/ss-accuracy/OBLIQUITY_HISTORY_V1.md) · [Evidence register](research/ss-accuracy/OBLIQUITY_EVIDENCE_V1.csv) · [Input JSON](examples/ss_obliquity_history.json) · [Live geometry](https://jayakumarpommala.github.io/native-ss/#geometry)
+
+Independent opposite-solstice signed shadows recover tilt and latitude without assuming the SS maximum, using III.8 and III.13–18. The 24° fixed value is independently confirmed textually by XII.68 (360°/15). The current kalpa's 11,945 native epoch boundaries and all 600,000 mathematical ayana cycles are covered; pre-creation boundaries have no sky inference. The 15-entry audit contains no qualified independently dated solstice observation, so no historical tilt law is introduced. All previous engine constants and baseline are unchanged.
 
 ## SS-GEOMETRY-FRAME-01 — obliquity, kakṣā and explicit projections
 

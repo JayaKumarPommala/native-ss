@@ -173,6 +173,10 @@ def run_request(req,telemetry=None):
         if telemetry:telemetry.mark("time_conversion")
         from ss_accuracy.birth_time import run_time_conversion
         return run_time_conversion(req)
+    if req.get("mode") == "ss_obliquity_history":
+        if telemetry:telemetry.mark("ss_obliquity_history")
+        from ss_accuracy.obliquity_history import run_obliquity_history
+        return run_obliquity_history(req)
     if req.get("mode") == "ss_geometry_trace":
         if telemetry:telemetry.mark("ss_geometry_trace")
         from ss_accuracy.geometry_rules import run_geometry_trace

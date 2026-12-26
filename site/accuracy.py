@@ -18,14 +18,19 @@ def build_accuracy(out):
         ('MASTER_VERSE_LEDGER.csv','Master verse ledger'),('MASTER_FORMULA_LEDGER.csv','Master formula ledger'),
         ('MASTER_ATOMIC_RULE_LEDGER.csv','Atomic rules'),('PARAMETER_LEDGER.csv','Source parameters'),
         ('SOURCE_ISSUE_LEDGER.csv','Source issues'),('CHAPTER_STATUS.csv','Chapter status'),('LEDGER_SUMMARY.json','Summary JSON'),
+        ('ACCURACY12_REPORT.md','Manuscript and observation audit'),
+        ('CHAPTER_EVIDENCE_12.csv','Evidence by chapter'),('PENN_LINKS_12.csv','Manuscript images by verse'),
+        ('PENN_FOLIOS_12.csv','Penn folio map'),('NUMERICAL_EVIDENCE_12.csv','Numerical comparisons'),
+        ('OBSERVATION_REVIEW_12.csv','Observation review'),
         ("LOCUS_EVIDENCE_11.csv","Variant locations"),
         ('ACCURACY11_REPORT.md','Accuracy-11 report'),('VERSE_ADJUDICATION_11.csv','Reading adjudication audit'),
         ('TEXT_ADJUDICATION_SUMMARY_11.json','Text adjudication summary'),('TEXT_REVIEW_QUEUE_10.csv','Prior alternatives (V10)'),
-        ('CHAPTER_VALIDATION_09.csv','Chapter execution evidence'),('OPERATOR_VALIDATION_09.csv','All operator fixtures'),('CHAPTER_OPERATION_VALIDATION_09.csv','All chapter-operation links'),('ATOMIC_VALIDATION_09.csv','Atomic rule fixtures'),('READING_IMPACT_11.csv','Reading impact register'),('SS_ONLY_BINDING_AUDIT_09.csv','Formula binding audit'),('VALIDATION_11.log','Correctness validation')]]
+        ('CHAPTER_VALIDATION_09.csv','Chapter execution evidence'),('OPERATOR_VALIDATION_09.csv','All operator fixtures'),('CHAPTER_OPERATION_VALIDATION_09.csv','All chapter-operation links'),('ATOMIC_VALIDATION_09.csv','Atomic rule fixtures'),('READING_IMPACT_11.csv','Reading impact register'),('SS_ONLY_BINDING_AUDIT_09.csv','Formula binding audit'),('VALIDATION_12.log','Correctness validation')]]
     context={r['verse_id']:r for r in rows('UNLINKED_VERSE_REVIEW_03.csv')}
     for name,_ in downloads:shutil.copyfile(ROOT/name,out/'data'/('accuracy-'+name))
     impact={r['verse_id']:r['interpretation_gate'] for r in rows('READING_IMPACT_11.csv')}
     readings={r['verse_id']:r for r in rows('VERSE_ADJUDICATION_11.csv')}
+    penn={r['verse_id']:r for r in rows('PENN_LINKS_12.csv')}
     links=[]
     for ch in chapters:
         n=int(ch['chapter']); fname=f'ss-chapter-{n:02d}.html'
@@ -44,6 +49,12 @@ def build_accuracy(out):
                 r = readings[vid]
                 selection = (f'<p><strong>Selected Sanskrit contexts</strong></p>'
                              f'<p>{escape(r["selected_contexts"])}</p><p>{escape(r["reason"])}</p>')
+            if vid in penn:
+                m=penn[vid]
+                selection += (f'<p><a href="{escape(m["image"])}">Penn Ms. Coll. 390 Item 1817, fol. {escape(m["folio"])}</a>'
+                              f' · {escape(m["reading"])} · {escape(m["assessment"])}</p>')
+            if vid == 'SS.11.23':
+                selection += '<p>Two Nepal catalogue transcriptions read mahat where the archive reads hitam. See the manuscript audit for folio references.</p>'
             content.append(f'<article class="verse" id="{vid}"><h2>{vid} · {topic}</h2><p class="sanskrit" lang="sa-Deva">{deva}</p><p class="iast" lang="sa-Latn">{iast}</p><p class="footnote">{status} · {loc} · Prior edition decision {escape(v["accuracy10_selected_edition"])}</p>{selection}<p class="footnote">Formula register: {fs}</p>'+ (f'<p>Archive correction: <span lang="sa-Latn">{correction}</span></p>' if correction else '')+(f'<p class="footnote">{note}</p>' if note else '')+'</article>')
         prev=f'<a href="ss-chapter-{n-1:02d}.html">Previous chapter</a>' if n>1 else ''
         nxt=f'<a href="ss-chapter-{n+1:02d}.html">Next chapter</a>' if n<14 else ''
@@ -52,4 +63,4 @@ def build_accuracy(out):
     dls=' · '.join(f'<a href="data/accuracy-{name}">{escape(label)}</a>' for name,label in downloads)
     matches=sum(v for k,v in summary['collation'].items() if 'MATCH_NORMALIZED' in k)
     scope=summary['formula_scope']; exact=scope['EXACT_DECLARED_ARITHMETIC']; proc=scope['DECLARED_PROCEDURE']; partial=scope.get('TEXTUAL_CONSTRUCTION',0)
-    return f'''<section id="accuracy" class="section"><h2>Precision and accuracy</h2><p>500 Sanskrit verse records · 125 formula groups · 40 atomic rules · 171 parameters.</p><div class="grid"><div class="panel"><h3>Formula implementation</h3><ul><li>{exact} exact declared arithmetic groups</li><li>{proc} declared-input procedures</li><li>{partial} partially specified textual constructions</li></ul><p>All 14 chapter routes execute 125 groups through 145 operations, with {summary['source_v9_validation']['chapter_operation_link_passes']} chapter-operation fixture passes and {summary['source_v9_validation']['atomic_rule_fixture_passes']} atomic-rule checks. Declared inputs and prior physical and boundary limits remain; independent sky accuracy is not certified.</p></div><div class="panel"><h3>Sanskrit and commentary evidence</h3><p>{summary['source_v11_text']['working_selections']} working readings across {summary['source_v11_text']['sites']} disputed sites. The other 426 records retain prior normalized agreements or edition decisions. Critical authentication remains open.</p><p>Corroboration of digitized editions and commentary is not independent manuscript authentication.</p></div><div class="panel"><h3>Evidence and downloads</h3><p class="accuracy-downloads">{dls}</p></div></div><h3 class="reader-heading">Sanskrit chapter reader</h3><div class="chapter-list">{''.join(links)}</div></section>'''
+    return f'''<section id="accuracy" class="section"><h2>Precision and accuracy</h2><p>500 Sanskrit verse records · 125 formula groups · 40 atomic rules · 171 parameters.</p><div class="grid"><div class="panel"><h3>Formula implementation</h3><ul><li>{exact} exact declared arithmetic groups</li><li>{proc} declared-input procedures</li><li>{partial} partially specified textual constructions</li></ul><p>All 14 chapter routes execute 125 groups through 145 operations, with {summary['source_v9_validation']['chapter_operation_link_passes']} chapter-operation fixture passes and {summary['source_v9_validation']['atomic_rule_fixture_passes']} atomic-rule checks. Declared inputs and prior physical and boundary limits remain; independent sky accuracy is not certified.</p></div><div class="panel"><h3>Sanskrit and commentary evidence</h3><p>{summary['source_v11_text']['working_selections']} working readings across {summary['source_v11_text']['sites']} disputed sites. The other 426 records retain prior normalized agreements or edition decisions. Direct image checks cover {len(penn)} passages in I–IV. All chapters remain open for critical authentication and independent observation.</p><p>Corroboration of digitized editions and commentary is not independent manuscript authentication.</p></div><div class="panel"><h3>Evidence and downloads</h3><p class="accuracy-downloads">{dls}</p></div></div><h3 class="reader-heading">Sanskrit chapter reader</h3><div class="chapter-list">{''.join(links)}</div></section>'''

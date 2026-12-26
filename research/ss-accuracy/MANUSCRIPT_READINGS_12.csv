@@ -1,0 +1,30 @@
+verse_id,folio,anchor,reading,assessment
+SS.1.12,2r,lowest lines,nākṣatram,Time classification visible
+SS.1.15,2v,upper numerical gloss,४३२००००,Four-age duration in solar years
+SS.1.18,2v,manvantara passage,manvantaram ihocyate,Supports V11 naming verb
+SS.1.30,3v,opening numeral rows,२२९६८३२,Mars revolution count
+SS.1.31,3v,Jupiter numeral gloss,३६४२२०,Jupiter revolution count
+SS.1.33,3v,lunar node numeral gloss,२३२२३८,Magnitude only. Direction is separately indicated by vāma
+SS.1.36,4r,civil day passage,sāvanāhāni,Supports civil days noun
+SS.1.40,4r,after the list of days,sahasraguṇitāḥ,Supports thousandfold factor
+SS.1.49,4v,intercalation line,māsaghnāḥ,Multiplication term visible
+SS.1.52,4v,near lower edge,māsavarṣapau,Dual ending supported
+SS.1.61,5r,local correction,pariśodhayet,Subtraction verb
+SS.1.62,5r,meridian list,avantī,Place name only
+SS.2.16,6v,above table,caturviṃśa,Count of tabular entries
+SS.2.20,6v,numeric row between 3084 and 3256,३१७७,Provisional digit reading for entry 18
+SS.2.21,6v,numeric row between 3372 and 3431,३४०९,Provisional digit reading for entry 22
+SS.2.22,6v,last sine before caption,३४३८,Radius at quadrant
+SS.2.35,7v,odd quadrant list,vasuyamā,Number word in planetary list
+SS.2.43,8r,four corrections,śaighra mānda punar mānda śaighra,Order only. Inflections suppressed
+SS.2.45,8r,following signs,tulādāv ṛṇam,Negative at Libra
+SS.2.50,8v,opening lines,taccheṣaṃ vivareṇa,Remainder multiplied by difference
+SS.3.2,9v,second verse,dvādaśāṅgulam,Height of twelve fingers
+SS.3.21,10r,around numeral 21,koṭijā | śaṅkumāna,Looks like koṭijā before the marker versus V11 koṭijyā. Gnomon follows the marker. Preserve both
+SS.3.24,10r,foot of page,bāhur uttaraḥ,Northern arm
+SS.3.50,11v,second line,adhikasya ca,Supports short vowel before ca
+SS.3.51,11v,before III close,bhacakrārdha,Half circle term
+SS.4.1,11v,after III close,sārdhāni ṣaṭ sahasrāṇi,Sun diameter in yojanas
+SS.4.3,11v,lunar orbit conversion,tithyāptā,Division term
+SS.4.7,11v,second half before marker 7,bhāgādikau samau,Supports the dual at the second site
+SS.4.9,11v,final line,chādako bhāskarasyenduḥ,Partial verse only

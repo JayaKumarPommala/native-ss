@@ -1,0 +1,30 @@
+﻿verse_id,folio,anchor,reading,assessment,image,scope
+SS.1.12,2r,lowest lines,nākṣatram,Time classification visible,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0001_web.jpg,LOCAL_READING_ONLY
+SS.1.15,2v,upper numerical gloss,४३२००००,Four-age duration in solar years,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0002_web.jpg,LOCAL_READING_ONLY
+SS.1.18,2v,manvantara passage,manvantaram ihocyate,Supports V11 naming verb,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0002_web.jpg,LOCAL_READING_ONLY
+SS.1.30,3v,opening numeral rows,२२९६८३२,Mars revolution count,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0003_web.jpg,LOCAL_READING_ONLY
+SS.1.31,3v,Jupiter numeral gloss,३६४२२०,Jupiter revolution count,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0003_web.jpg,LOCAL_READING_ONLY
+SS.1.33,3v,lunar node numeral gloss,२३२२३८,Magnitude only. Direction is separately indicated by vāma,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0003_web.jpg,LOCAL_READING_ONLY
+SS.1.36,4r,civil day passage,sāvanāhāni,Supports civil days noun,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0003_web.jpg,LOCAL_READING_ONLY
+SS.1.40,4r,after the list of days,sahasraguṇitāḥ,Supports thousandfold factor,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0003_web.jpg,LOCAL_READING_ONLY
+SS.1.49,4v,intercalation line,māsaghnāḥ,Multiplication term visible,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0004_web.jpg,LOCAL_READING_ONLY
+SS.1.52,4v,near lower edge,māsavarṣapau,Dual ending supported,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0004_web.jpg,LOCAL_READING_ONLY
+SS.1.61,5r,local correction,pariśodhayet,Subtraction verb,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0004_web.jpg,LOCAL_READING_ONLY
+SS.1.62,5r,meridian list,avantī,Place name only,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0004_web.jpg,LOCAL_READING_ONLY
+SS.2.16,6v,above table,caturviṃśa,Count of tabular entries,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0006_web.jpg,LOCAL_READING_ONLY
+SS.2.20,6v,numeric row between 3084 and 3256,३१७७,Provisional digit reading for entry 18,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0006_web.jpg,LOCAL_READING_ONLY
+SS.2.21,6v,numeric row between 3372 and 3431,३४०९,Provisional digit reading for entry 22,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0006_web.jpg,LOCAL_READING_ONLY
+SS.2.22,6v,last sine before caption,३४३८,Radius at quadrant,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0006_web.jpg,LOCAL_READING_ONLY
+SS.2.35,7v,odd quadrant list,vasuyamā,Number word in planetary list,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0007_web.jpg,LOCAL_READING_ONLY
+SS.2.43,8r,four corrections,śaighra mānda punar mānda śaighra,Order only. Inflections suppressed,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0007_web.jpg,LOCAL_READING_ONLY
+SS.2.45,8r,following signs,tulādāv ṛṇam,Negative at Libra,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0007_web.jpg,LOCAL_READING_ONLY
+SS.2.50,8v,opening lines,taccheṣaṃ vivareṇa,Remainder multiplied by difference,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0008_web.jpg,LOCAL_READING_ONLY
+SS.3.2,9v,second verse,dvādaśāṅgulam,Height of twelve fingers,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0009_web.jpg,LOCAL_READING_ONLY
+SS.3.21,10r,around numeral 21,koṭijā | śaṅkumāna,Looks like koṭijā before the marker versus V11 koṭijyā. Gnomon follows the marker. Preserve both,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0009_web.jpg,LOCAL_READING_ONLY
+SS.3.24,10r,foot of page,bāhur uttaraḥ,Northern arm,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0009_web.jpg,LOCAL_READING_ONLY
+SS.3.50,11v,second line,adhikasya ca,Supports short vowel before ca,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0011_web.jpg,LOCAL_READING_ONLY
+SS.3.51,11v,before III close,bhacakrārdha,Half circle term,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0011_web.jpg,LOCAL_READING_ONLY
+SS.4.1,11v,after III close,sārdhāni ṣaṭ sahasrāṇi,Sun diameter in yojanas,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0011_web.jpg,LOCAL_READING_ONLY
+SS.4.3,11v,lunar orbit conversion,tithyāptā,Division term,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0011_web.jpg,LOCAL_READING_ONLY
+SS.4.7,11v,second half before marker 7,bhāgādikau samau,Supports the dual at the second site,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0011_web.jpg,LOCAL_READING_ONLY
+SS.4.9,11v,final line,chādako bhāskarasyenduḥ,Partial verse only,https://openn.library.upenn.edu/Data/0002/mscoll390_item1817/data/web/2706_0011_web.jpg,LOCAL_READING_ONLY

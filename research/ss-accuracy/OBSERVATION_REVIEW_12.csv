@@ -1,0 +1,8 @@
+chapter,source,location,evidence,why_excluded
+1,Kapilesvara Tattvamrta,2714–2717,Solar revolution in civil units credited to observation,No dated endpoints or observing log. OCR sexagesimal reading requires print confirmation
+3,Kamalakara,3011,Era and ayana discussion,An era reference in an argument does not date a measured solar position
+8,Hall Ranganatha,2603–2605,Globe alignment and Revati reference,Instructions for measurement without an independent dated series
+8,Hall Ranganatha,2613,Cart marker at one sign plus seventeen degrees and two degrees south,Source of the implemented threshold. Cannot validate itself
+8,Kapilesvara Tattvamrta,14236–14238,Instrument procedure for longitude and deflection,Instruction to check rather than a dated result
+8,Kapilesvara Tattvamrta,14295–14297 and 14304–14306,Cart marker and yogatara discussed separately,No epoch or uncertainty. Do not merge the two targets
+12,Kapilesvara Tattvamrta,17607,Qualitative inference about distance of the stars,No measured angular baseline or dated distance estimate

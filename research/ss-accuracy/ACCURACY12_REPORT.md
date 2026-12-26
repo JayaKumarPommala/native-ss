@@ -1,0 +1,25 @@
+# SS-ACCURACY-12 — manuscript and observation audit
+
+The review covers all 14 chapters. **No chapter has sufficient evidence for complete manuscript authentication or independent observational certification.** Direct image work covers selected passages in I–IV. The previous working readings remain editorial choices. No numerical profile, parameter, benchmark, baseline or archived Sanskrit has been changed.
+
+## What the manuscript shows
+
+The [University of Pennsylvania manuscript, Ms. Coll. 390 Item 1817](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1817.html) has eleven paper leaves and lacks its ending. The [folio map](PENN_FOLIOS_12.csv) indexes 21 text-bearing faces from 1v through 11v. Its ranges are approximate. Numeral glosses, displaced verse boundaries and commentary make numbering alone unreliable. The [29 selected passages](PENN_LINKS_12.csv) link to the images. The upper face in each paired image is the verso. The lower face is the next recto. Readings are normalized visual notes, not diplomatic transcriptions. Dates, scribal identity and authenticity of the physical object have not been established here.
+
+- I.33, 3v. The lunar node gloss reads 232238 in magnitude. The direction is given separately. This supports retaining the unadjusted parameter.
+- II.20–22, 6v. In the lower numerical row I read 3177 between 3084 and 3256, and 3409 between 3372 and 3431. Both readings are provisional. They agree with the recurrence profile. The number-word profile differs by +2 and −8 table units respectively. Both reach 3438. A single copy cannot settle the original reading.
+- III.21, 10r. The form before the marker appears to be koṭijā, followed by the gnomon phrase after the marker. This qualifies the V11 GRETIL junction. Keep both readings for collation.
+- IV.7, 11v. The dual immediately before samau supports the V11 second-half choice. The image ends within the opening part of IV.9.
+- XI.23. [NAK 5/2697, 95r2–4](https://indology.info/NGMCP-Descriptive-Catalogue/B%20351-3%20S%C5%ABryasiddh%C4%81nta.html) and [NAK 5/2690, 108v3–6](https://indology.info/NGMCP-Descriptive-Catalogue/B%20355-19%20S%C5%ABryasiddh%C4%81nta%20and%20Kira%E1%B9%87%C4%81val%C4%AB.html) report **mahat** where the archive and Hall line 3224 read **hitam**. This additional variant precedes the two V11 sites. The catalogue transcriptions support rahasyaṃ and chrotum in the second half. Both accompany Dādābhāī's commentary. Neither transcription counts as an image inspection or evidence of an independent lineage. Their closing statements identify the first part ending at XI, so catalogue completeness does not supply XII–XIV.
+
+[Hall's preface](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sUrya-siddhAntaH_saTIkaH_BI/) lines 56–77 identifies four root-text copies and five commentary copies. A lacks I and part of II, c lacks most of XIII, and d and e cover separate portions. None is dated according to Hall. The printed edition cannot stand for nine complete independent collation records.
+
+## What can be compared numerically
+
+[Kapileśvara's Tattvāmṛta](https://archive.org/details/WaEz_surya-siddhanta-of-pt.-shri-kapileshwar-shastri-144-kashi-sanskrit-series), OCR lines 2714–2717, attributes a solar period to observation. Interpreting 365, 15, 30, 22, 30 as days and successive sixtieths yields 1168827/3200 days. SS I.37 civil days divided by I.15 solar years yield 394479457/1080000 days. Engine minus commentary is 689/2160000 day, equivalent to 27.56 seconds on an 86400-second day. Scaling this same difference gives 1378 days per four-age cycle. This is one conditional textual discrepancy, not a measured sky error. The OCR requires checking against the print. No correction was fitted.
+
+The [observation review](OBSERVATION_REVIEW_12.csv) distinguishes instructions, thresholds, era references and reported measures. The search included the available numbered Raṅganātha, Kamalākara, Parameśvara and Kapileśvara extracts for observation words, first-person reports and era references. OCR gaps and wording variants limit this search. No qualifying independent series was identified. No modern ephemeris or outside astronomical work was used. The [chapter matrix](CHAPTER_EVIDENCE_12.csv) identifies what each observable claim needs. Narrative material and definitions cannot receive a sky residual. For a meaningful comparison the prediction inputs must be independent of the measured result, with a recoverable event, frame, site where relevant, units and uncertainty. No error statistic is assigned to an empty sample.
+
+## Reproduction
+
+Run `python research/ss-accuracy/accuracy12.py` to rebuild the image links, chapter matrix and [numerical comparisons](NUMERICAL_EVIDENCE_12.csv). Run `bash run_ss_only_checks.sh` for baseline parity and regression tests. The script reproduces comparisons from the recorded visual readings. It does not independently decipher handwriting. The earlier numbered extract references are identified in the V7–V10 source summaries.

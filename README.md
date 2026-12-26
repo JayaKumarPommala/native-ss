@@ -2,7 +2,13 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
-## SS-ACCURACY-11
+## SS-ACCURACY-12
+
+The [manuscript and observation audit](research/ss-accuracy/ACCURACY12_REPORT.md) links 29 selected passages in chapters I–IV to Penn manuscript images and records a further catalogue variant at XI.23. The [14-chapter matrix](research/ss-accuracy/CHAPTER_EVIDENCE_12.csv) distinguishes direct readings from missing observations. Full manuscript authentication and independent observational certification remain open in all chapters.
+
+[Manuscript images by verse](research/ss-accuracy/PENN_LINKS_12.csv) · [Numerical comparisons](research/ss-accuracy/NUMERICAL_EVIDENCE_12.csv) · [Observation review](research/ss-accuracy/OBSERVATION_REVIEW_12.csv) · [Validation log](research/ss-accuracy/VALIDATION_12.log)
+
+## SS-ACCURACY-11 (historical)
 
 All 74 outstanding verses now have source-located working readings at 150 disputed sites. The other 426 records retain their earlier normalized agreements or edition decisions. These choices preserve the alternatives and do not establish a unique critical text. The numerical engine and baseline remain unchanged.
 

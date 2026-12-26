@@ -7,19 +7,20 @@ import argparse
 import csv
 import json
 import re
+from obliquity_atlas import GROUP as OBLIQUITY_GROUP, ITEMS as OBLIQUITY_ITEMS, PROFILES
 
 class AtlasParser(HTMLParser):
     def __init__(self):
         super().__init__();self.ids=[];self.links=[];self.pages=[];self.topics=[];self.frames=[];self.verse_count=0
-        self.formula_memberships=[];self.formula_chapters=[];self.current_formula_chapter=None;self.menu_names=[]
+        self.formula_memberships=[];self.formula_chapters=[];self.current_formula_chapter=None;self.menu_names=[];self.topic_groups={};self.page_groups={}
         self.verse_ids=[];self.current_verse=None;self.verse_translations={};self.verse_formulas=[];self.verse_commentary=[];self.references={};self.verse_sections=Counter()
     def handle_starttag(self,tag,attrs):
         d=dict(attrs);classes=d.get('class','').split()
         if 'id' in d:self.ids.append(d['id'])
         if 'href' in d:self.links.append(d['href'])
         if 'src' in d:self.links.append(d['src'])
-        if 'atlas-page' in classes:self.pages.append(d['id'])
-        if 'data-topic' in d:self.topics.append(d['href'][1:])
+        if 'atlas-page' in classes:self.pages.append(d['id']);self.page_groups[d['id']]=d.get('data-group')
+        if 'data-topic' in d:self.topics.append(d['href'][1:]);self.topic_groups[d['href'][1:]]=d['data-topic']
         if tag=='iframe':self.frames.append(d['data-src'])
         if 'verse' in classes:
             self.verse_count+=1
@@ -54,8 +55,19 @@ def test(out):
     p=AtlasParser();p.feed((out/'index.html').read_text(encoding='utf-8'))
     assert not [k for k,v in Counter(p.ids).items() if v>1],'Duplicate HTML ids'
     assert set(p.topics)==set(p.pages)|{k for k,n in p.formula_chapters},'Every menu topic must have a page or chapter formula section'
-    assert len(p.menu_names)==6 and set(p.menu_names)=={'atlas-main-menu'},'Main menus must share one exclusive accordion'
-    assert len(p.pages)==35 and p.verse_count==500
+    assert len(p.menu_names)==7 and set(p.menu_names)=={'atlas-main-menu'},'Main menus must share one exclusive accordion'
+    assert len(p.pages)==35+len(OBLIQUITY_ITEMS) and p.verse_count==500
+    expected_obliquity={key for key,_ in OBLIQUITY_ITEMS}
+    assert {key for key,v in p.topic_groups.items() if v==OBLIQUITY_GROUP}==expected_obliquity
+    assert {key for key,v in p.page_groups.items() if v==OBLIQUITY_GROUP}==expected_obliquity
+    assert len({profile[0] for profile in PROFILES})==len(PROFILES)
+    # Ensure every individual profile has its own research, calculation and references.
+    html=(out/'index.html').read_text(encoding='utf-8')
+    for key,*_ in PROFILES:
+        block=html.split(f'id="obliquity-{key}"',1)[1].split('</section>',1)[0]
+        assert all(x in block for x in ("Research and source evidence","Derived calculations and interpretation","Documents and references")),key
+    assert 'data/SIDDHANTIC_EVIDENCE.json' in html and 'data/SIDDHANTIC_ANNUAL_COMPARISON.csv' in html
+    assert len(p.topics)==len(set(p.topics)), 'Duplicate topic links'
     assert p.formula_chapters==[(f'formulas-chapter-{n:02d}',n) for n in range(1,15)]
     ledger=Path(__file__).resolve().parents[1]/'research'/'ss-accuracy'/'MASTER_FORMULA_LEDGER.csv'
     with ledger.open(encoding='utf-8-sig',newline='') as f:

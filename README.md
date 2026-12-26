@@ -22,11 +22,15 @@ Rotate the native graha needles, project the SS stellar catalogue, compare obliq
 
 ## SS-OBLIQUITY-HISTORY-01 — historical shadow inference and all native epochs
 
-[Source audit](research/ss-accuracy/OBLIQUITY_HISTORY_V1.md) · [Evidence register](research/ss-accuracy/OBLIQUITY_EVIDENCE_V1.csv) · [Input JSON](examples/ss_obliquity_history.json) · [Live geometry](https://jayakumarpommala.github.io/native-ss/#geometry)
+[Source audit](research/ss-accuracy/OBLIQUITY_HISTORY_V1.md) · [Evidence register](research/ss-accuracy/OBLIQUITY_EVIDENCE_V1.csv) · [Input JSON](examples/ss_obliquity_history.json) · [Native obliquity](https://jayakumarpommala.github.io/native-ss/#obliquity-ss)
 
 Independent opposite-solstice signed shadows recover tilt and latitude without assuming the SS maximum, using III.8 and III.13–18. The 24° fixed value is independently confirmed textually by XII.68 (360°/15). The current kalpa's 11,945 native epoch boundaries and all 600,000 mathematical ayana cycles are covered; pre-creation boundaries have no sky inference. The 15-entry audit contains no qualified independently dated solstice observation, so no historical tilt law is introduced. All previous engine constants and baseline are unchanged.
 
 ## SIDDHANTIC-OBLIQUITY-02 — historical observations and geometry
+
+[Obliquity menu — astronomer-by-astronomer atlas](https://jayakumarpommala.github.io/native-ss/#obliquity) · [Derived models and comparisons](https://jayakumarpommala.github.io/native-ss/#obliquity-derived) · [Evidence and outstanding gates](https://jayakumarpommala.github.io/native-ss/#obliquity-evidence)
+
+The atlas has a dedicated mutually exclusive Obliquity menu with individual pages for the historical researchers, including Āryabhaṭa, Parameśvara, Nīlakaṇṭha, Bhūdhara, Raṅganātha, Kamalākara and Jagannātha, plus separate native and external model pages. Each page distinguishes author/source evidence, our derived geometry, nominal Swiss comparisons where available, and reference links. Inherited values are not counted as additional observations.
 
 [Comparative Siddhantic report](research/siddhantic-obliquity/REPORT.md) · [Evidence and references](research/siddhantic-obliquity/EVIDENCE.json) · [Benchmark summary](research/siddhantic-obliquity/SUMMARY.json) · [Annual comparison](research/siddhantic-obliquity/ANNUAL_COMPARISON.csv)
 

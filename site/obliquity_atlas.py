@@ -1,0 +1,261 @@
+"""Render person-specific obliquity pages from committed evidence, not new fits.
+
+The atlas keeps source claims, modern comparison and our derivations separate.
+All numeric benchmarks are read from the existing research archives.
+"""
+import csv
+import json
+from html import escape
+
+GROUP = "Obliquity"
+SS = "https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/"
+KERALA = "https://articles.adsabs.harvard.edu/pdf/1998BASI...26...11R"
+
+# Each person has their own topic, even if their numerical value shares a
+# transmission/observation family. No shared value is counted twice.
+PROFILES = (
+    ("aryabhata", "Āryabhaṭa", "499 CE · text epoch", "ARYABHATA",
+     "Āryabhaṭīya, Gītikāpāda 8: the ecliptic's maximum declination is 24°, and lunar orbital inclination is 4.5°. The separate orbital inclinations complement the geometric treatment of the celestial circles in Golapāda.",
+     "Ideal two-plane calculation: 24° + 4.5° = 28.5° and 24° − 4.5° = 19.5°. These are calculated lunar declination envelopes, not dated observations.",
+     ["D_major = ε + i = 28.5°", "D_minor = ε − i = 19.5°"], []),
+    ("varahamihira", "Varāhamihira", "6th century CE", None,
+     "Bṛhat Saṃhitā III.1–3 describes the discrepancy between older solstitial nakṣatra locations (middle of Āśleṣā / beginning of Dhaniṣṭhā) and contemporary solstitial signs. It proposes checking the turning points by horizon marks or gnomon shadows. Pañcasiddhāntikā discusses terrestrial equilibrium by analogy.",
+     "A solstitial longitude shift constrains the equinoctial/seasonal reference, not the maximum declination. The independent signed-shadow equation can be applied only if actual extrema are provided.",
+     ["ε = (z_S − z_N) / 2"], [("Bṛhat Saṃhitā III.1 (Sanskrit)", "https://www.wisdomlib.org/hinduism/book/brihat-samhita-sanskrit/d/doc1218193.html"),
+        ("Bṛhat Saṃhitā III, course of the Sun (translation)", "https://sourcelibrary.org/book/brihat-samhita-the-great-compilation-varahamihira/chapter/4-chapter-3-the-transit-of-the-sun"),
+        ("Pañcasiddhāntikā XIII.1–4, Thibaut edition", "https://www.wilbourhall.org/pdfs/pancha_dli.pdf")]),
+    ("bhaskara", "Bhāskara II", "12th century CE", None,
+     "Siddhāntaśiromaṇi, Golādhyāya, Bhuvanakośa 6, describes Earth's attractive power (ākṛṣṭi śakti) acting on heavy objects. This is relevant to terrestrial attraction, distinct from a quantified torque on Earth's spin axis.",
+     "Earth's tilt is the angle between the spin and orbital-pole vectors. A physical time derivative also requires the evolution of those vectors, including coupling parameters not supplied by this passage.",
+     ["ε = acos(s · n)", "dε/dt = −(ṡ · n + s · ṅ) / sin ε"], [("Bhuvanakośa 6, Sanskrit/translation reproduction", "https://iish.org/ebooks/indian_scientific_heritage_3.pdf#page=89")]),
+    ("mahendra", "Mahendra Sūri", "1370 CE · Śaka 1292", "MAHENDRA",
+     "Yantrarāja presents astronomical tables and astrolabe construction in Sanskrit. The 23°35′ table value belongs to the transmitted instrument tradition, not a securely dated fresh measurement by its author.",
+     "The table parameter equals 84,900 arcseconds. Compare it with Swiss mean obliquity at the text's nominal epoch only; do not use it as an observation anchor.",
+     ["23°35′ = 23 + 35/60 degrees"], []),
+    ("malayendu", "Malayendu Sūri", "Yantrarāja commentary", "MAHENDRA",
+     "Malayendu's commentary supplements the astrolabe's declination and shadow tables. The 23°35′ maximum is also found in the table tradition engraved on a later Sanskrit instrument.",
+     "The declination table can be reproduced geometrically from the adopted maximum. The result is a calculated table, not independently measured declination.",
+     ["sin δ = sin λ · sin(23°35′)"], []),
+    ("paramesvara", "Parameśvara", "14th–15th centuries", "PARAMESVARA",
+     "Vivaraṇa on SS III.11 gives positive ayana of 14° at Kali 4533; this is a longitude correction, not a measurement of the Earth's tilt. His observational research and treatment of inclined planetary circles are relevant, but the reviewed eclipse observations cannot be recast as solstice-shadow observations.",
+     "Signed shadows determine zenith distance and, with a latitude or a paired solstice, the solar declination/obliquity. No historical tilt is inferred from the 14° ayana value.",
+     ["z = atan2(s, g)", "ε = (z_S − z_N) / 2"], [("Kerala planetary model study, BASI 26 (1998)", KERALA)]),
+    ("ulugh-beg", "Ulugh Beg", "Samarkand observatory · nominal 1438 CE", "SAMARKAND",
+     "The reported 23°30′17″ result of the Samarkand astronomical programme is attested in later Sanskrit astronomical works. Kaye's chronological table uses 1438; his text gives 1436 as the completion of the tables, not an observation day.",
+     "This is the first of the two reported-result anchors used in the independent historical secant. The original observing log and exact date remain unverified.",
+     ["ε₁ = 23°30′17″ = 84,617″"], []),
+    ("qushji", "ʿAlī al-Qūshjī", "15th century CE · transmission", "SAMARKAND",
+     "Hayatagantha, a Sanskrit rendering of an astronomical work attributed to al-Qūshjī, reports 23°30′17″. The critical edition of Bhūdhara's work traces the same result to the Samarkand observational tradition. Its direct route to Bhūdhara is uncertain.",
+     "The value is assigned to the same ULUGH_BEG_QUSHJI evidence family. It is not an additional observation or a distinct fitted parameter.",
+     ["ε = 84,617″ = 23.504722222…°"], []),
+    ("nilakantha", "Nīlakaṇṭha Somayājī", "1501 CE · Tantrasaṅgraha", "NILAKANTHA",
+     "Tantrasaṅgraha revised the equation of centre for Mercury and Venus and unified planetary latitude/projection treatments. These were influential corrections to planetary geometry. The solar declination formula in chapter II nevertheless retains sin 24°.",
+     "The derived relation explicitly distinguishes solar declination from planetary latitude: rotate a celestial direction from the ecliptic to the equator. It gives the general independent inverse when latitude, longitude and declination are independently known.",
+     ["sin δ = sin β cos ε + cos β sin λ sin ε", "For the Sun (β = 0): sin δ = sin λ sin 24°"], []),
+    ("ganesa", "Gaṇeśa Daivajña", "1520 CE · Grahalāghava epoch", None,
+     "Grahalāghava supplied influential planetary mean-motion parameters and gave rise to the Gaṇeśa-pakṣa school. This is another plausible candidate when discussing accepted astronomical revisions around 1500.",
+     "No time-variable obliquity parameter attributable to Gaṇeśa has been authenticated in the current review. Do not infer a tilt change from improved mean planetary motion.",
+     [], [("Study of planetary mean motions in the 1520 Grahalāghava", "https://journals.sagepub.com/doi/abs/10.1177/00218286241241812")]),
+    ("jyeshthadeva", "Jyeṣṭhadeva", "c. 1550 CE · Yuktibhāṣā", None,
+     "Yuktibhāṣā elaborates the Kerala-school method of projecting an inclined planetary orbit onto the ecliptic, as described in the comparative BASI study. Its geometry is relevant to coordinate conversion rather than an Earth-pole torque law.",
+     "A common rotation preserves angular separations between all ecliptic directions. Therefore independent equatorial observations or a physical Earth-pole model are required to identify ε, even with complete ecliptic planetary alignment information.",
+     ["(Rε u) · (Rε v) = u · v"], [("Kerala planetary model study, BASI 26 (1998), pp. 11–30", KERALA)]),
+    ("bhudhara", "Bhūdhara", "1572 CE · SS commentator; later quadrant treatise", "BHUDHARA",
+     "Sūryasiddhāntavivaraṇa dates to 1572. The distinct Turyayantraprakāśa 5.9 differentiates the 24° of the ancients (pūrva) and 23°30′17″ of contemporary astronomers (ādhunika); 5.5–8 prescribes the 55-unit cosine line on a radius-60 sine quadrant.",
+     "The rounded 55-unit line can be reproduced from the adopted obliquity but is not a third independent measurement. The value 23°30′17″ shares the Samarkand evidence family; the treatise itself does not give an authenticated observation day.",
+     ["R = 60; t = R cos ε", "ε = acos(55/60) (rounded construction only)"], []),
+    ("ranganatha", "Raṅganātha", "1603 CE · SS commentary", "SS_NATIVE",
+     "His commentary on SS III explains signed shadow directions, solstitial turning points and the search for latitude or declination; on XII.68 it explains the circumference fraction that produces a 24° angular arc.",
+     "The native geometrical check 360°/15 = 24° is independent of the jyā-table interpolation, but is not an independent dated observation. His discussion of differences in planetary motion with time does not specify an obliquity drift coefficient.",
+     ["360° / 15 = 24°", "z = atan2(s, g)"], [("SS I and commentaries", SS+"01/"),("SS III and commentaries", SS+"03/"),("SS XII and commentaries", SS+"12/")]),
+    ("kamalakara", "Kamalākara", "17th century CE · SS commentary", None,
+     "Sauravāsanā discusses the maximum declination observationally and treats ayana corrections and their signs. His remarks on fixed revolution counts within a kalpa differ from a general claim of time-varying counts.",
+     "Retain the distinction: ayana shifts solar longitude/seasonal reference, whereas ε specifies the angular separation of the poles. Signed meridian shadows can estimate ε if actual recorded measurements exist.",
+     ["sin δ = sin(λ + ayana) sin ε", "Changing λ does not change the maximum |δ| = ε"], [("SS I.8–9 with commentary",SS+"01/"),("SS III.10–17 with commentary", SS+"03/"),("Sauravāsanā print", "https://wilbourhall.org/pdfs/SuryaSiddhanta.pdf")]),
+    ("manirama", "Maṇirāma", "1644 CE · instrument evidence", "MANIRAMA",
+     "A dated astrolabe made for Maṇirāma preserves the 23°35′ declination table associated with the Yantrarāja/Malayendu tradition. This page concerns evidence from the instrument, not an attribution of a new observation to its owner.",
+     "Its value is a retention of the earlier table parameter. It is not used as an independent historical observation or as a validation point.",
+     ["23°35′ = 84,900″"], []),
+    ("jagannatha", "Jagannātha Samrāṭ", "Śaka 1651 · 1729–30 CE", "JAGANNATHA",
+     "A reported instrument-based maximum declination of 23°28′ was found at Indraprastha, with recorded latitude 28°39′ N, using a meridian wall with double quadrants. The record is corroborated across the published accounts. The exact day, raw altitudes, instrument errors and original manuscript folio are outstanding.",
+     "The second anchor is 84,480 arcseconds. With the first anchor (84,617″, nominal 1438), the derived change is −137″ across 291 nominal years. The observed value is recorded at arcminute resolution, not independently certified to arcseconds.",
+     ["ε₂ = 23°28′ = 84,480″", "Δε = 84,480″ − 84,617″ = −137″"], []),
+    ("jai-singh", "Sawāī Jai Singh II", "c. 1735 CE · updated tables", "JAI_TABLES",
+     "The updated Zīj-i Muḥammad Shāhī tables recomputed obliquity-dependent quantities using 23°28′ and the observatory latitude. This corroborates the adoption of Jagannātha's Delhi result, not a second observation.",
+     "Independent reconstruction must use the Delhi result only once. The table reference epoch is not the epoch or time of the actual measured maximum declination.",
+     ["ε_adopted = 23°28′ = 84,480″"], []),
+)
+
+ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native")]
+ITEMS += [("obliquity-"+p[0], p[1]) for p in PROFILES]
+ITEMS += [("obliquity-derived", "Derived historical law & Swiss"), ("obliquity-laskar", "Jacques Laskar — external models"),
+          ("obliquity-evidence", "Evidence & outstanding work")]
+
+
+def dms(deg, decimals=2):
+    # Round total arcseconds before splitting, so 60 seconds carries normally.
+    sign = "−" if deg < 0 else ""
+    scale = 10**decimals
+    total = round(abs(deg)*3600*scale)
+    d, rem = divmod(total, 3600*scale)
+    m, s = divmod(rem, 60*scale)
+    return f"{sign}{d}°{m:02d}′{s/scale:0{3+decimals if decimals else 2}.{decimals}f}″"
+
+
+def table(headers, values, *, raw_first=False):
+    def esc(v): return escape(str(v),quote=True)
+    body = []
+    for row in values:
+        body.append("<tr>"+"".join(f'<td data-label="{esc(h)}">{v if i==0 and raw_first else esc(v)}</td>'
+                                   for i,(h,v) in enumerate(zip(headers,row)))+"</tr>")
+    return '<div class="table-wrap"><table><thead><tr>'+''.join(f'<th scope="col">{esc(h)}</th>' for h in headers)+'</tr></thead><tbody>'+''.join(body)+'</tbody></table></div>'
+
+
+def build_pages(root, page, panel, metric, link, callout, equation, report_block,
+                native_details, physical_details):
+    source_dir = root/"research/siddhantic-obliquity"
+    physical_dir = root/"research/physical-obliquity"
+    evidence = json.loads((source_dir/"EVIDENCE.json").read_text(encoding="utf-8"))
+    data = json.loads((source_dir/"SUMMARY.json").read_text(encoding="utf-8"))
+    physical = json.loads((physical_dir/"COMPARISON_SUMMARY.json").read_text(encoding="utf-8"))
+    R = {r["id"]:r for r in evidence["records"]}
+    pkey = data["native_obliquity"]
+    epochs = {r["year"]:r for r in data["key_epochs"]}
+    # All comparison values come from the frozen benchmark archives; no
+    # recalculation with Swiss or fitted correction enters the site build.
+    swiss = {int(r["epoch"].split()[0]):float(r["swiss_mean_deg"])
+             for r in physical["historical_key_epochs"] if r["epoch"].endswith(" CE")}
+    with (physical_dir/"ANNUAL_1500_2030.csv").open(encoding="utf-8",newline="") as f:
+        swiss.update({int(r["epoch"].split()[0]):float(r["swiss_mean_deg"]) for r in csv.DictReader(f)})
+    swiss.update({y:r["swiss_mean_deg"] for y,r in epochs.items()})
+    e=lambda x:escape(str(x),quote=True)
+    p=lambda x:"<p>"+e(x)+"</p>"
+    generated=[]
+    bm=data["benchmark"]["all_1500_2030"]
+    a=data["authentication"]
+    overview= '<div class="atlas-metrics">'+metric(dms(pkey["ss_tabular_deg"],0),"Native SS constant")+metric(str(a["independent_observation_families_with_reported_epoch_proxy"]),"Reported observation families")+metric(f'{bm["source_secant"]["rmse_arcsec"]:.3f}″',"Historical model vs Swiss RMSE")+metric("0","Native constants changed")+'</div>'
+    overview+=panel("Research chronology",p("Select an astronomer to see their work, source references, original value and our separate derivation. Reported results, reused table values, and source-only procedures are distinguished; a date attached to a book is not necessarily the day of observation.")+
+         table(["Astronomer / topic","Epoch or attribution","Recorded value","Evidence role"],
+               [(link("#obliquity-ss","Sūrya Siddhānta — native"),"Received text","24°00′00″","Fixed native parameter")]+
+               [(link("#obliquity-"+key,name),period,
+                 dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
+                 R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
+                for key,name,period,rid,*_ in PROFILES],raw_first=True))
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
+    generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
+
+    # Native historical rule and original independent measurement section.
+    ss=panel("Native source value",p("The received text gives a fixed maximum declination. Chapter II.28 prescribes the jyā 1397 on radius 3438. The tabular value is 24°; the same ratio interpreted with continuous trigonometry is distinct.")+
+       equation("ε_tabular = inverse_jyā(1397) = 24°")+
+       equation(f"ε_continuous = asin(1397/3438) = {pkey['ss_continuous_deg']:.10f}°")+
+       equation("SS XII.68: 360° / 15 = 24°")+
+       '<p class="sanskrit" lang="sa">परमापक्रमज्या तु सप्तरन्ध्रगुणेन्दवः ।<br>तद्गुणा ज्या त्रिजीवाप्ता तच्चापं क्रान्तिरुच्यते ॥ २८ ॥</p>'+
+       "<p>"+link("#SS.2.28","SS II.28 in chapter reader")+" · "+link("#SS.12.68","SS XII.68 in chapter reader")+"</p>")
+    ss+=panel("Native lunar cycles",table(["Native period","Revolution count","SS solar years","Julian years"],
+       [(label,f"{r['revolutions']:,}",f"{r['period_ss_years']:.9f}",f"{r['period_julian_years']:.9f}")
+        for label,r in [("Lunar nodal regression",data["native_cycles"]["MOON_NODE"]),("Lunar apsidal revolution",data["native_cycles"]["MOON_APOGEE"])]] )+
+       p("The source frequency of the lunar node is relevant to nutation, but SS does not quantify terrestrial torque or the amplitude of axial nutation. The 7,200-year ayana clock is a separate longitude quantity."))
+    ss+=native_details
+    generated.append(page("obliquity-ss","Sūrya Siddhānta — native obliquity",ss,"Original source constants, trigonometry, signed observations and the native epoch register.",GROUP))
+
+    for key,name,period,rid,source,derived,formulas,extra_refs in PROFILES:
+        row=R.get(rid)
+        content='<div class="section-actions">'+link("#obliquity","← Obliquity chronology")+'</div>'
+        if row and row["value_dms"]:
+            value=sum(v*f for v,f in zip(row["value_dms"],(1,1/60,1/3600)))
+            content+='<div class="atlas-metrics">'+metric(dms(value,0),"Source / adopted maximum")+metric(f"{value:.8f}°","Decimal degrees")+'</div>'
+        content+=panel("Research and source evidence",p(source))
+        calculated=p(derived)+''.join(equation(f) for f in formulas)
+        if key=="bhudhara":
+            q=data["bhudhara_quadrant"]
+            calculated+='<p class="sanskrit" lang="sa">पूर्वैः परमक्रान्तिर्वेददृगंशात्मिका लब्धा ।</p>'+table(
+                  ["Quantity","Result"],[("Earlier 24° cosine length",f'{q["cosine_lengths_from_ancient_and_modern_values"][0]:.8f}'),
+                   ("Newer 23°30′17″ cosine length",f'{q["cosine_lengths_from_ancient_and_modern_values"][1]:.8f}'),
+                   ("Angle implied by rounded 55",f'{q["angle_from_rounded_cosine_deg"]:.8f}°')])
+        if key=="paramesvara": calculated+='<p>'+link("#obliquity-ss","Native paired-solstice method and all epochs")+'</p>'
+        if key in ("ulugh-beg","qushji","jagannatha","jai-singh"):
+            calculated+='<p>'+link("#obliquity-derived","See the independent two-point historical law")+'</p>'
+        if key in ("aryabhata","nilakantha","jyeshthadeva","varahamihira"):
+            calculated+='<p>'+link("#obliquity-derived","See the independent solar/lunar inverse geometry")+'</p>'
+        content+=panel("Derived calculations and interpretation",calculated)
+        if row and row["value_dms"] and row.get("nominal_year") in swiss:
+            year=row["nominal_year"]; data_value=swiss[year]
+            # Shared families use the same record/epoch, and the labels below
+            # explicitly prevent treating inherited numerical rows as observations.
+            content+=panel("Swiss comparison at the recorded nominal label",
+                table(["Comparison quantity","Value"],[("Nominal label",f"{year} CE (Jan 1 Gregorian TT comparator)"),("Source/adopted maximum",dms(value)),("Swiss mean obliquity",dms(data_value)),("Source minus Swiss",f"{(value-data_value)*3600:+.2f}″")])+
+                p("A comparison at a table, text or reported year label, not a verified observation day. For a transmitted or adopted value it is not an independent accuracy test. No adjustment is applied."))
+        if row:
+            content+=panel("Evidence classification",table(["Field","Details"],[
+              ("Evidence ID",row["id"]),("Classification",row["classification"].replace("_"," ").capitalize()),
+              ("Independent family",row["family"]),("Source locator",row["reference"]),
+              *([("Site",row["site"]),("Instrument",row["instrument"])] if "site" in row else [])])+p(row["reason"]))
+        else:
+            content+=callout("Evidence boundary","No independent dated maximum-declination value or source-derived secular tilt law is established in the reviewed passage.")
+        reference_labels={
+            "SS_NATIVE":["SS II and commentaries","SS XII and commentaries"],
+            "ARYABHATA":["Āryabhaṭīya Gītikāpāda 8"],
+            "MAHENDRA":["Sarma — instrument catalogue","Sarma — Yantrarāja at Edinburgh","Yantrarāja manuscript catalogue"],
+            "SAMARKAND":["SaKHYa — critical edition, pp. 43–44","Kaye — observatory report, pp. 3, 136"],
+            "PARAMESVARA":["SS III and Vivaraṇa","Plofker — Kerala observing practice"],
+            "NILAKANTHA":["Tantrasaṅgraha, 2011 edition, p. 78","Kerala planetary model study, BASI 26"],
+            "BHUDHARA":["Turyayantraprakāśa critical edition","SS Vivaraṇa catalogue p. 99","SS Vivaraṇa catalogue p. 100"],
+            "MANIRAMA":["Sarma — Yantrarāja at Edinburgh"],
+            "JAGANNATHA":["Kaye — observatory report p. 46","Tukaram — Manuscript Heritage on Astronomy pp. 148–149","Van Dalen — Jai Singh tables p. 42","Candidate Sārakaustubha scan (exact folio unresolved)"],
+            "JAI_TABLES":["Van Dalen — Jai Singh tables p. 42"],
+        }
+        if row:
+            labels=reference_labels[row["id"]]
+            assert len(labels)==len(row["urls"])
+            refs=list(zip(labels,row["urls"]))
+        else:
+            refs=[]
+        refs += extra_refs
+        content+=panel("Documents and references","<ul>"+''.join("<li>"+link(u,l)+"</li>" for l,u in refs)+
+            "<li>"+link("data/SIDDHANTIC_EVIDENCE.json","Structured source evidence register")+"</li>"+
+            "<li>"+link("data/SIDDHANTIC_REPORT.md","Complete comparative research report")+"</li></ul>")
+        generated.append(page("obliquity-"+key,name,content,period,GROUP))
+
+    derived=panel("Independent historical secant",
+         p("Only two distinct reported-result families are used. The nominal-year interval is not a set of authenticated raw observation dates. The 1438 and 1729 labels independently give 84,617″ and 84,480″.")+
+         equation("ε(Y) = [84617 − 137(Y − 1438)/291] / 3600 degrees")+
+         equation(f"dε/dY = −13700/291 = {epochs[1729]['rate_arcsec_per_nominal_century']:.8f}″ per nominal century")+
+         p("Alternative labels 1436/1438 and 1729/1730 give −47.0790 to −46.5986″ per nominal century. These are sensitivity scenarios, not proven observation-date error bounds."))
+    derived+=panel("Annual Swiss mean comparison",table(["Range","Samples","Historical RMSE","Fixed SS RMSE"],
+        [(label,str(r["source_secant"]["n"]),f'{r["source_secant"]["rmse_arcsec"]:.6f}″',f'{r["native_fixed"]["rmse_arcsec"]:.6f}″')
+         for label,r in [("1500–2030",bm),("1500–1729 interpolation",data["benchmark"]["interpolation_1500_1729"]),("1730–2030 extrapolation",data["benchmark"]["extrapolation_1730_2030"])]] )+
+        table(["Year","Historical model","Swiss mean","Residual","Model status"],
+           [(str(y),dms(r["mean_proxy_deg"]),dms(r["swiss_mean_deg"]),f'{r["historical_minus_swiss_arcsec"]:+.2f}″',r["status"].capitalize()) for y,r in epochs.items()])+
+        "<p>"+link("data/SIDDHANTIC_SUMMARY.json","Complete summary (JSON)")+" · "+link("data/SIDDHANTIC_ANNUAL_COMPARISON.csv","531 annual results (CSV)")+"</p>"+
+        p("No Swiss-derived adjustment. The nearly 28″ offset remains. Values after 1729 are explicit demonstration extrapolation, not certified measurements."))
+    m=data["ideal_native_lunar_standstill"]; lunar=data["lunar_coordinate_check"]
+    derived+=panel("Independent solar and lunar inverse geometry",
+        equation("z = atan2(s, g); ε = (z_S − z_N)/2; φ = (z_S + z_N)/2")+
+        p("Signed north/south solstice shadows cancel site latitude. The current manuscript ledger has no authenticated raw paired readings.")+
+        equation(f"D_major = ε + i = {m['obliquity_deg']+m['inclination_deg']}°; D_minor = ε − i = {m['obliquity_deg']-m['inclination_deg']}°")+
+        equation("ε = (D_major + D_minor)/2; i = (D_major − D_minor)/2")+
+        equation("sin δ = sin β cos ε + cos β sin λ sin ε")+
+        p(f"Modern same-model geometry check: {lunar['samples']} Swiss coordinate samples, {lunar['counts']['UNIQUE']} unique inversions, {lunar['counts']['AMBIGUOUS']} ambiguous. Both branches are kept. This is a mathematical consistency check only, not historical observations.")+
+        p("The ideal fixed-plane lunar standstill method requires real dated observations with appropriate parallax, frame, nutation and varying inclination corrections."))
+    derived+=panel("Planetary projection",p(data["planetary_projection_identifiability"])+
+        equation("ε = acos(s · n); dε/dt = −(ṡ · n + s · ṅ)/sin ε")+
+        p("Earth spin-pole and orbital-pole evolution are not reconstructed by the native nodal frequencies alone. No physical law was fitted."))
+    generated.append(page("obliquity-derived","Derived historical law & Swiss comparison",derived,"Research calculations independent of the Swiss comparator; historical, geometric and physical outputs are explicitly separated.",GROUP))
+
+    # Earlier external-model table/report remain intact, rehomed under Laskar.
+    laskar=panel("Published external secular solutions",p("Laskar (1986) integrates orbital-plane motion and Earth's rotational dynamics. La2004 supplies a reduced 16-term spectral approximation. They are published physical models, not derived from the Siddhāntic values and not fitted to Swiss."))
+    laskar+=physical_details
+    generated.append(page("obliquity-laskar","Jacques Laskar — external physical research",laskar,"Independent published physical models and Swiss Vondrák comparison, outside the native SS engine.",GROUP))
+
+    ev=panel("Observation gates",'<div class="atlas-metrics">'+metric(a["raw_dated_solar_campaigns"],"Raw solar campaigns")+metric(a["raw_dated_lunar_standstill_campaigns"],"Raw lunar campaigns")+metric(a["independent_observation_families_with_reported_epoch_proxy"],"Reported result families")+'</div>'+
+        p("Published critical-edition readings and historical reports are available. Original manuscript folio collation, exact observation day, raw instrument readings, calibration and independent holdout remain open."))
+    ev+=panel("Evidence register",table(["Evidence ID","Value","Classification","Family"],
+       [(r["id"],dms(sum(v*f for v,f in zip(r["value_dms"],(1,1/60,1/3600))),0) if r["value_dms"] else "Not established",r["classification"].replace("_"," ").capitalize(),r["family"]) for r in R.values()])+
+       "<p>"+link("data/SIDDHANTIC_EVIDENCE.json","Full evidence and reference URLs")+" · "+link("data/OBLIQUITY_EVIDENCE_V1.csv","Native SS evidence ledger")+"</p>")
+    ev+=panel("Remaining questions",p("Retrieve and collate Bhūdhara's underlying manuscripts and Jagannātha's exact observation folio; find independently dated raw solar and lunar extrema with known site and instrument; determine the dynamical Earth-pole response from adequately authenticated parameters.")+
+       p("Ādi Parva's calendrical wheel and cosmological rotation imagery do not establish a quantitative axial-tilt law; these passages remain contextual rather than measuring records."))
+    ev+=report_block(source_dir/"REPORT.md","Complete comparative report and references")
+    generated.append(page("obliquity-evidence","Obliquity evidence & outstanding research",ev,"Textual provenance, independence, access gaps and the next observational gates.",GROUP))
+    assert len(generated)==len(ITEMS)
+    return generated

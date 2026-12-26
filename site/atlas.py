@@ -7,6 +7,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 from collections import Counter
+from obliquity_atlas import GROUP as OBLIQUITY_GROUP, ITEMS as OBLIQUITY_ITEMS, build_pages as build_obliquity_pages
 from reader_data import (reference_class, equation_html, REFERENCE_PUBLIC_ALTERNATE, TRANSLATIONS, records)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -159,6 +160,7 @@ def build_atlas(out, accuracy_html):
     chapter_options=[(i+1,c['name_sanskrit']) for i,c in enumerate(chapters)]
     groups=[
         ('Start here',[('overview','Overview'),('foundation','Mathematical foundation'),('architecture','Engine & architecture'),('geometry','Celestial geometry')]),
+        (OBLIQUITY_GROUP, OBLIQUITY_ITEMS),
         ('Interactive workflows',[('clock','Sector clock'),('birth','Birth date & time search'),('time','Historical date & time zones'),('examples','JSON requests & CLI')]),
         ('Formulas',[('formulas','All formulas by chapter')]+[(f'formulas-chapter-{int(c["chapter"]):02d}',c['chapter']+'. '+c['name_sanskrit']) for c in chapters]+[('atomic','Atomic rules'),('parameters','Source parameters')]),
         ('Sanskrit verses',[('corpus','All 500 verses by chapter')]+[(f'chapter-{int(c["chapter"]):02d}',c['chapter']+'. '+c['name_sanskrit']) for c in chapters]+[('manuscript','Whish MS 12 & textual review')]),
@@ -169,6 +171,7 @@ def build_atlas(out, accuracy_html):
         ('Mathematical foundation','Epoch, revolution counts, ahargaṇa and native jyā arithmetic.','#foundation','SS I–III','∑'),
         ('Sector clock','Rotate Earth-centered graha needles and inspect stellar alignments.','#clock','Interactive','◉'),
         ('Celestial geometry','Graha-kakṣā, śīghrocca, vikṣepa and obliquity derived from SS.','#geometry','Native rules','△'),
+        ('Obliquity','Astronomer-by-astronomer source values, observations, derivations and Swiss comparison.','#obliquity','Historical & physical research','ε'),
         ('Formulas by chapter','Read all source formulas grouped into the fourteen chapters, with their expressions, inputs, outputs and evidence.','#formulas',num(len(formulas))+' unique formulas','≡'),
         ('Sanskrit verses','Read every indexed verse with Devanagari, IAST, English translation, linked formulas and commentary evidence.','#corpus','500 records','अ'),
         ('Birth workflow','Full and partial observation JSON, phase families and inverse search.','#birth','23-constraint example','⌚'),
@@ -182,7 +185,7 @@ def build_atlas(out, accuracy_html):
     <div class="atlas-metrics">{''.join(metric(num(v),label) for v,label in zip(expected,['Chapters','Sanskrit verse records','Formula groups','Atomic rules','Source parameters']))}</div>
     <div class="section-heading"><h2>Explore the research</h2><p>Source-first mathematics, executable workflows, and separate evidence gates.</p></div>
     <div class="topic-grid">{''.join(navcard(*c) for c in overview_cards)}</div>
-    {callout('Model scope','Only Sūrya Siddhānta and its commentary tradition are used for the astronomical model. The baseline and constants are unchanged. Declared-input execution and independent source arithmetic are not empirical astronomical accuracy or complete manuscript authentication.')}
+    {callout('Model scope','Only Sūrya Siddhānta and its commentary tradition are used for the native astronomical model. Comparative historical and external physical obliquity research are separately labeled. The baseline and constants are unchanged. Declared-input execution and independent source arithmetic are not empirical astronomical accuracy or complete manuscript authentication.')}
     </section>''')
     foundation = '''<div class="atlas-metrics">'''+metric('4,320,000','Solar years / mahāyuga')+metric('1,577,917,828','Civil days / mahāyuga')+metric('3,438','Trijyā radius')+metric('24°','SS tabular obliquity')+'''</div>
     <div class="two-col">'''+panel('Native epoch & phase','<p>Chapter I separates the creation interval, the Kali origin, the phase of the lunar apsis and the signed revolutions of the node. Signed fractional civil days are preserved.</p><div class="equation">λ(t) = (λ₀ + 360 × R × t/P) mod 360</div><p>P = 1,577,917,828 civil days per mahāyuga. Kalpa references use 1,000 times that period. R and λ₀ are source-specific, not fitted.</p>')+panel('Native trigonometry','<p>SS II.17–22 and II.32–33 define the jyā table and inverse arc recovery; GRETIL number words and Raṅganātha recurrence remain separate witnesses.</p><div class="equation">ε = 22°30′ + (1397 − 1315)/(1520 − 1315) × 3°45′ = 24°</div><p>Continuous arcsin of 1397/3438 is 23.9751819037°. It is an alternate interpretation, not a tilt derived from an epoch.</p>')+'''</div>'''
@@ -194,14 +197,8 @@ def build_atlas(out, accuracy_html):
     pages.append(page('architecture','Engine & architecture',architecture,'Native computation separated from input conversion, geometry and evidence tests.','Start here'))
     geometry = '''<div class="two-col">'''+panel('Obliquity & reference frame','<p class="sanskrit" lang="sa">परमापक्रमज्या तु सप्तरन्ध्रगुणेन्दवः ।<br>तद्गुणा ज्या त्रिजीवाप्ता तच्चापं क्रान्तिरुच्यते ॥ २८ ॥</p><p>SS II.28 fixes the maximum declination jyā. The tabular mode gives exactly 24°. The alternate 23.9751819° mode is explicit.</p><p>SS III.9–12 ayana depends on elapsed native time; tilt does not. The two supported signs remain explicit.</p>')+panel('Graha-kakṣā & true longitude','<p>Chapter XII circumferences distinguish mean rotors and śīghrocca. The final śīghra longitude is already geocentric. No second geocentric correction is introduced.</p><p>Vikṣepa and both additive and spherical declinations are independently labeled. Normalized projection rings are not physical distances.</p>')+'''</div>'''
     geometry+=report_block(LEDGER/'GEOMETRY_FRAME_AUDIT_V1.md','Complete geometry & frame audit')
-    geometry+=panel('Historical obliquity · independent gnomon reconstruction','<p>SS III.8, 13–18: signed meridian shadow angles at opposite solstices determine tilt without assuming site latitude or the fixed 1397 jyā. The original source gives 24° across its native epochs; independently authenticated dated shadows remain unavailable in the reviewed evidence.</p>'+equation_html('z = inverse_jyā(3438 s / √(g² + s²)); ε = (z_S − z_N) / 2; φ = (z_S + z_N) / 2')+'<p>'+link('data/OBLIQUITY_EPOCHS_V1.csv','All 11,945 native epoch boundaries (CSV)')+' · '+link('data/OBLIQUITY_EVIDENCE_V1.csv','15 source evidence entries (CSV)')+' · '+link('examples/ss_obliquity_history.json','Example JSON')+'</p>')
-    geometry+=report_block(LEDGER/'OBLIQUITY_HISTORY_V1.md','Independent historical obliquity and all SS epochs')
-    siddhantic=ROOT/'research'/'siddhantic-obliquity'
-    geometry+=panel('Comparative Siddhantic obliquity · historical observations',
-        '<p>Bhūdhara (SS commentary, 1572) distinguishes 24° and 23°30′17″ in his separate quadrant work. The Delhi record gives 23°28′ (Śaka 1651). Two reported result families define a provisional secant, not an authenticated physical law or an SS correction.</p>'
-        +equation_html('ε(Y) = [84617 − 137(Y − 1438)/291] / 3600')
-        +'<p>531 annual comparisons, 1500–2030: 28.362″ RMSE against Swiss mean tilt; 1730–2030 is demonstration extrapolation. Raw observation campaigns remain unverified.</p>'
-        +'<p>'+link('data/SIDDHANTIC_REPORT.md','Research report')+' · '+link('data/SIDDHANTIC_EVIDENCE.json','Evidence and source references')+' · '+link('data/SIDDHANTIC_SUMMARY.json','Complete benchmark')+' · '+link('data/SIDDHANTIC_ANNUAL_COMPARISON.csv','Annual comparison')+'</p>')
+    native_details=panel('Historical obliquity · independent gnomon reconstruction','<p>SS III.8, 13–18: signed meridian shadow angles at opposite solstices determine tilt without assuming site latitude or the fixed 1397 jyā. The original source gives 24° across its native epochs; independently authenticated dated shadows remain unavailable in the reviewed evidence.</p>'+equation_html('z = inverse_jyā(3438 s / √(g² + s²)); ε = (z_S − z_N) / 2; φ = (z_S + z_N) / 2')+'<p>'+link('data/OBLIQUITY_EPOCHS_V1.csv','All 11,945 native epoch boundaries (CSV)')+' · '+link('data/OBLIQUITY_EVIDENCE_V1.csv','15 source evidence entries (CSV)')+' · '+link('examples/ss_obliquity_history.json','Example JSON')+'</p>')
+    native_details+=report_block(LEDGER/'OBLIQUITY_HISTORY_V1.md','Independent historical obliquity and all SS epochs')
     external=ROOT/'research'/'physical-obliquity'
     physical=json.loads((external/'COMPARISON_SUMMARY.json').read_text(encoding='utf-8'))
     physical_bench=physical['benchmarks']
@@ -216,15 +213,18 @@ def build_atlas(out, accuracy_html):
                ('Max (arcsec)',f"{values['max_abs_arcsec']:.6f}"))
         result_rows.append('<tr>'+''.join(f'<td data-label="{e(k)}">{e(v)}</td>' for k,v in cells)+'</tr>')
     physical_table='<div class="table-wrap"><table><thead><tr><th>Grid</th><th>Model</th><th>Samples</th><th>RMSE (arcsec)</th><th>Max (arcsec)</th></tr></thead><tbody>'+''.join(result_rows)+'</tbody></table></div>'
-    geometry+=panel('External physical obliquity · Swiss comparison',
+    physical_details=panel('External physical obliquity · Swiss comparison',
         '<p>Separate opt-in research, not a modification of SS. Laskar 1986 implements the published physical secular polynomial; La2004 supplies a coarser long-period approximation. Both are evaluated independently of the Swiss API, not fitted to it.</p>'
         +equation_html('u = (JD_TT − 2451545.0) / 3652500')+equation_html('ε(u) = Σ cᵢ uⁱ / 3600')
         +physical_table+'<p>Comparison is mean-to-mean, at the same TT epochs. Swiss 2.10.03 uses the Vondrák model, which shares earlier La93 scientific lineage; neither model is an independent historical observation. No physical extrapolation through the kalpa.</p>'
         +'<p>'+link('data/COMPARISON_SUMMARY.json','Complete results (JSON)')+' · '+link('data/HISTORICAL_KEY_EPOCHS.csv','Selected historical dates (CSV)')+' · '+link('data/ANNUAL_1500_2030.csv','Annual 1500–2030 (CSV)')+' · '+link('data/POLYNOMIAL_CENTURY_GRID.csv','Century grid (CSV)')+' · '+link('data/LONG_PERIOD_MILLENNIUM_GRID.csv','Millennium grid (CSV)')+' · '+link('data/SS_NATIVE_SUPPORTED_EPOCHS.csv','45 in-domain native boundaries (CSV)')+' · '+link('examples/physical_obliquity_research.json','Optional research JSON')+'</p>')
-    geometry+=report_block(external/'PHYSICAL_OBLIQUITY_V1.md','Physical law, benchmark, epoch coverage and references')
+    physical_details+=report_block(external/'PHYSICAL_OBLIQUITY_V1.md','Physical law, benchmark, epoch coverage and references')
 
+    geometry+=panel('Obliquity research','<p>The detailed material now has its own main menu, with a separate page for each astronomer, source and derived results.</p><p>'+link('#obliquity','Obliquity research chronology')+' · '+link('#obliquity-ss','Native SS obliquity')+' · '+link('#obliquity-derived','Historical law and Swiss comparison')+' · '+link('#obliquity-laskar','External physical research')+'</p>')
     geometry+=report_block(LEDGER/'SKY_GEOMETRY_WORKFLOW_V1.md','Three-shell workflow & star projection')
     pages.append(page('geometry','Celestial geometry',geometry,'Earth-centered directions across planets and the Chapter VIII source stars.','Start here'))
+    pages.extend(build_obliquity_pages(ROOT,page,panel,metric,link,callout,equation_html,report_block,
+                                          native_details,physical_details))
     pages.append(page('clock','Interactive sector clock','<div class="section-actions"><a class="action primary" href="sector-clock.html">Open standalone clock ↗</a></div><iframe class="atlas-frame clock-frame" title="Native Sūrya Siddhānta interactive sector clock" data-src="sector-clock.html" loading="lazy"></iframe>'+callout('Browser scope','The browser screens four constraint types in UTC, capped at 300,000 visited intervals. The full Python workflow supports broader inputs and rational replay. A compatible interval is conditional on the model.'),'Inspect all nine graha needles, source stars, the 1500–2030 timeline and inverse JSON search.','Interactive workflows'))
     birth = panel('Full inverse workflow','<p>Input geocentric observations, nakṣatra/pāda, rāśi, longitude, latitude, relative geometry, tithi, star references, site coordinates and other explicit constraints; search across a declared historical range. The coupled sector-clock strategy intersects phase families before source-defined interval screening.</p><p>Use the available synthetic 23-constraint and source geometry examples. The model returns all compatible windows, residuals, uncertainty and diagnostics; it does not force a date.</p><p>'+link('#examples','Open all input JSON formats')+' · '+link('#clock','Try the browser search')+'</p>')
     birth+=report_block(LEDGER/'BIRTH_WORKFLOW_V1.md','Birth workflow — full specification')
@@ -322,7 +322,7 @@ def build_atlas(out, accuracy_html):
     pages.append(page('diagnostics','Diagnostics & failure analysis',diagnostic,'Identify source-stage errors, rejected constraints and incomplete search status.','Research & validation'))
     report_names=[('ACCURACY20_REPORT.md','Accuracy 20 — independent chapter arithmetic & events'),('INDEPENDENT_ACCURACY_19.md','Accuracy 19 — independent SS reference'),('ACCURACY18_REPORT.md','Accuracy 18 — operation review & manuscript evidence'),('ACCURACY17_REPORT.md','Accuracy 17 — flagged operations & OCR'),('ACCURACY16_REPORT.md','Accuracy 16 — dependency and tracing audit'),('ACCURACY15_REPORT.md','Accuracy 15 — midnight discrepancy & Whish'),('ACCURACY14_REPORT.md','Accuracy 14 — manuscript scans'),('ACCURACY13_REPORT.md','Accuracy 13 — source catalogue'),('ACCURACY12_REPORT.md','Accuracy 12 — direct-image evidence'),('ACCURACY11_REPORT.md','Accuracy 11 — reading adjudication'),('ACCURACY10_REPORT.md','Accuracy 10 — chapter boundary tests'),('ACCURACY09_REPORT.md','Accuracy 9 — all operations')]
     research=''.join(report_block(LEDGER/name,title) for name,title in report_names)
-    research+=panel('Native workflow research','<ul>'+''.join(f'<li>{link(h,t)}</li>' for h,t in [('#foundation','Native epoch'),('#geometry','Obliquity and celestial geometry'),('#birth','Birth workflow and sector clock'),('#time','Calendar and time zones'),('#diagnostics','Logger and failure tracing')])+'</ul>')
+    research+=panel('Native workflow research','<ul>'+''.join(f'<li>{link(h,t)}</li>' for h,t in [('#foundation','Native epoch'),('#geometry','Celestial geometry'),('#obliquity','Obliquity research by astronomer'),('#birth','Birth workflow and sector clock'),('#time','Calendar and time zones'),('#diagnostics','Logger and failure tracing')])+'</ul>')
     pages.append(page('research','Research audit reports',research,'Open the committed research reports, including historical stages and current evidence limits.','Research & validation'))
     # Evidence classification records the *existing* audit, not a fresh assertion of live URL accessibility.
     ref_status={r['id']:reference_class(r) for r in refs}

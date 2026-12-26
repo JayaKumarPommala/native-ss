@@ -1,0 +1,14 @@
+{
+  "native_days": 1371,
+  "states": 19194,
+  "parity_fields": 42,
+  "max_reference_error_arcsec": 7.762443540105044e-55,
+  "stations": 50,
+  "bhukti_station_matches": 48,
+  "commutation_station_matches": 48,
+  "native_station_interval": [
+    1872000,
+    1872730
+  ],
+  "qualification": "Source arithmetic agreement and kinematic consistency only; no independent sky observations."
+}

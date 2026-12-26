@@ -2,6 +2,12 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-ACCURACY-19 — independent SS reference
+
+[Independent calculation report](research/ss-accuracy/INDEPENDENT_ACCURACY_19.md) · [Precision comparison](research/ss-accuracy/INDEPENDENT_ACCURACY_19.csv) · [Motion consistency](research/ss-accuracy/MOTION_CONSISTENCY_19.csv) · [Station comparisons](research/ss-accuracy/STATION_CONSISTENCY_19.csv)
+
+A separate high-precision SS I–II reference validates arithmetic and exposes differences between traditional daily motion, threshold-based retrogression and the derivative of its longitude. No empirical sky accuracy is claimed.
+
 ## SS-ACCURACY-18
 
 [Report](research/ss-accuracy/ACCURACY18_REPORT.md) · [Operation review](research/ss-accuracy/LINK_REVIEW_18.csv) · [Proofs](research/ss-accuracy/SOURCE_PROOFS_18.json) · [Whish inventory](research/ss-accuracy/WHISH_VERSES_18.csv)

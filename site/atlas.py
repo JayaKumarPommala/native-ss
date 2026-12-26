@@ -196,6 +196,27 @@ def build_atlas(out, accuracy_html):
     geometry+=report_block(LEDGER/'GEOMETRY_FRAME_AUDIT_V1.md','Complete geometry & frame audit')
     geometry+=panel('Historical obliquity · independent gnomon reconstruction','<p>SS III.8, 13–18: signed meridian shadow angles at opposite solstices determine tilt without assuming site latitude or the fixed 1397 jyā. The original source gives 24° across its native epochs; independently authenticated dated shadows remain unavailable in the reviewed evidence.</p>'+equation_html('z = inverse_jyā(3438 s / √(g² + s²)); ε = (z_S − z_N) / 2; φ = (z_S + z_N) / 2')+'<p>'+link('data/OBLIQUITY_EPOCHS_V1.csv','All 11,945 native epoch boundaries (CSV)')+' · '+link('data/OBLIQUITY_EVIDENCE_V1.csv','15 source evidence entries (CSV)')+' · '+link('examples/ss_obliquity_history.json','Example JSON')+'</p>')
     geometry+=report_block(LEDGER/'OBLIQUITY_HISTORY_V1.md','Independent historical obliquity and all SS epochs')
+    external=ROOT/'research'/'physical-obliquity'
+    physical=json.loads((external/'COMPARISON_SUMMARY.json').read_text(encoding='utf-8'))
+    physical_bench=physical['benchmarks']
+    result_rows=[]
+    for label,grid,method in (('1500–2030 CE, annual','modern_1500_2030','laskar1986'),
+                              ('5000 BCE–2030 CE, annual','historical_5000bce_2030','laskar1986'),
+                              ('±10,000 Julian years, annual','polynomial_full_domain','laskar1986'),
+                              ('±200,000 Julian years, 100-year steps','long_period_swiss_domain','la2004_reduced')):
+        values=physical_bench[grid][method]
+        cells=(('Grid',label),('Model','Laskar 1986' if method=='laskar1986' else 'La2004 reduced'),
+               ('Samples',num(values['count'])),('RMSE (arcsec)',f"{values['rmse_arcsec']:.6f}"),
+               ('Max (arcsec)',f"{values['max_abs_arcsec']:.6f}"))
+        result_rows.append('<tr>'+''.join(f'<td data-label="{e(k)}">{e(v)}</td>' for k,v in cells)+'</tr>')
+    physical_table='<div class="table-wrap"><table><thead><tr><th>Grid</th><th>Model</th><th>Samples</th><th>RMSE (arcsec)</th><th>Max (arcsec)</th></tr></thead><tbody>'+''.join(result_rows)+'</tbody></table></div>'
+    geometry+=panel('External physical obliquity · Swiss comparison',
+        '<p>Separate opt-in research, not a modification of SS. Laskar 1986 implements the published physical secular polynomial; La2004 supplies a coarser long-period approximation. Both are evaluated independently of the Swiss API, not fitted to it.</p>'
+        +equation_html('u = (JD_TT − 2451545.0) / 3652500')+equation_html('ε(u) = Σ cᵢ uⁱ / 3600')
+        +physical_table+'<p>Comparison is mean-to-mean, at the same TT epochs. Swiss 2.10.03 uses the Vondrák model, which shares earlier La93 scientific lineage; neither model is an independent historical observation. No physical extrapolation through the kalpa.</p>'
+        +'<p>'+link('data/COMPARISON_SUMMARY.json','Complete results (JSON)')+' · '+link('data/HISTORICAL_KEY_EPOCHS.csv','Selected historical dates (CSV)')+' · '+link('data/ANNUAL_1500_2030.csv','Annual 1500–2030 (CSV)')+' · '+link('data/POLYNOMIAL_CENTURY_GRID.csv','Century grid (CSV)')+' · '+link('data/LONG_PERIOD_MILLENNIUM_GRID.csv','Millennium grid (CSV)')+' · '+link('data/SS_NATIVE_SUPPORTED_EPOCHS.csv','45 in-domain native boundaries (CSV)')+' · '+link('examples/physical_obliquity_research.json','Optional research JSON')+'</p>')
+    geometry+=report_block(external/'PHYSICAL_OBLIQUITY_V1.md','Physical law, benchmark, epoch coverage and references')
+
     geometry+=report_block(LEDGER/'SKY_GEOMETRY_WORKFLOW_V1.md','Three-shell workflow & star projection')
     pages.append(page('geometry','Celestial geometry',geometry,'Earth-centered directions across planets and the Chapter VIII source stars.','Start here'))
     pages.append(page('clock','Interactive sector clock','<div class="section-actions"><a class="action primary" href="sector-clock.html">Open standalone clock ↗</a></div><iframe class="atlas-frame clock-frame" title="Native Sūrya Siddhānta interactive sector clock" data-src="sector-clock.html" loading="lazy"></iframe>'+callout('Browser scope','The browser screens four constraint types in UTC, capped at 300,000 visited intervals. The full Python workflow supports broader inputs and rational replay. A compatible interval is conditional on the model.'),'Inspect all nine graha needles, source stars, the 1500–2030 timeline and inverse JSON search.','Interactive workflows'))
@@ -213,7 +234,7 @@ def build_atlas(out, accuracy_html):
         ('birth_workflow_source_geometry.json','Source geometry 24-constraint request'),('birth_workflow_all_timezones.json','All requested clock representations'),
         ('time_conversion_historical.json','Standalone historical conversion'),('birth_workflow_geometry.json','Birth request with geometry'),
         ('sky_geometry_observations.json','Date-free sky geometry'),('ss_geometry_trace.json','Standalone geometry trace'),
-        ('ss_obliquity_history.json','Independent solstice shadow and native epoch audit'),('ss_accuracy09_all_operations.json','All registered V9 operations')]:
+        ('ss_obliquity_history.json','Independent solstice shadow and native epoch audit'),('physical_obliquity_research.json','External physical obliquity research (TT)'),('ss_accuracy09_all_operations.json','All registered V9 operations')]:
         source=ROOT/'examples'/name; assert source.is_file(),name
         validated=json.loads(source.read_text(encoding='utf-8'))
         shutil.copyfile(source,example_dir/name)

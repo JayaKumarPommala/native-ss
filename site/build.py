@@ -18,6 +18,12 @@ def main():
     write_epoch_csv(out/'data'/'OBLIQUITY_EPOCHS_V1.csv')
     for name in ('OBLIQUITY_EVIDENCE_V1.csv','OBLIQUITY_HISTORY_V1.md'):
         shutil.copyfile(Path(__file__).resolve().parents[1]/'research'/'ss-accuracy'/name,out/'data'/name)
+    # Publish external physical research separately; build needs no Swiss dependency.
+    physical = Path(__file__).resolve().parents[1]/'research'/'physical-obliquity'
+    for name in ('PHYSICAL_OBLIQUITY_V1.md','COMPARISON_SUMMARY.json','HISTORICAL_KEY_EPOCHS.csv',
+                 'ANNUAL_1500_2030.csv','POLYNOMIAL_CENTURY_GRID.csv','LONG_PERIOD_MILLENNIUM_GRID.csv',
+                 'SS_NATIVE_SUPPORTED_EPOCHS.csv'):
+        shutil.copyfile(physical/name,out/'data'/name)
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

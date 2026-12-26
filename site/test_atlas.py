@@ -106,7 +106,7 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==12
+    assert len(examples)==13
     with (out/'data'/'OBLIQUITY_EPOCHS_V1.csv').open(encoding='utf-8') as f:
         epochs=list(csv.DictReader(f))
     assert len(epochs)==11945 and sum(r['status']=='PRE_CREATION_NO_SKY_INFERENCE' for r in epochs)==42
@@ -115,6 +115,13 @@ def test(out):
     with (out/'data'/'OBLIQUITY_EVIDENCE_V1.csv').open(encoding='utf-8') as f:
         evidence=list(csv.DictReader(f))
     assert len(evidence)==15 and all(r['authenticated_dated_observation']=='NO' for r in evidence)
+    physical=json.loads((out/'data'/'COMPARISON_SUMMARY.json').read_text())
+    assert physical['benchmarks']['modern_1500_2030']['laskar1986']['count']==531
+    assert physical['native_epoch_coverage']['la2004_reduced_in_domain']==45
+    for name,expected in [('HISTORICAL_KEY_EPOCHS.csv',21),('ANNUAL_1500_2030.csv',531),
+                          ('POLYNOMIAL_CENTURY_GRID.csv',201),('LONG_PERIOD_MILLENNIUM_GRID.csv',401),
+                          ('SS_NATIVE_SUPPORTED_EPOCHS.csv',45)]:
+        with (out/'data'/name).open(encoding='utf-8') as f:assert len(list(csv.DictReader(f)))==expected
     for example in examples: json.loads(example.read_text())
     archives=list((out/'benchmarks').glob('*-full-engine.json'))
     assert len(archives)==3

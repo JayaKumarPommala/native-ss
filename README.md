@@ -6,7 +6,7 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, twelve JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, thirteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
 ## Chapter-wise Sanskrit and source references
 
@@ -25,6 +25,12 @@ Rotate the native graha needles, project the SS stellar catalogue, compare obliq
 [Source audit](research/ss-accuracy/OBLIQUITY_HISTORY_V1.md) · [Evidence register](research/ss-accuracy/OBLIQUITY_EVIDENCE_V1.csv) · [Input JSON](examples/ss_obliquity_history.json) · [Live geometry](https://jayakumarpommala.github.io/native-ss/#geometry)
 
 Independent opposite-solstice signed shadows recover tilt and latitude without assuming the SS maximum, using III.8 and III.13–18. The 24° fixed value is independently confirmed textually by XII.68 (360°/15). The current kalpa's 11,945 native epoch boundaries and all 600,000 mathematical ayana cycles are covered; pre-creation boundaries have no sky inference. The 15-entry audit contains no qualified independently dated solstice observation, so no historical tilt law is introduced. All previous engine constants and baseline are unchanged.
+
+## EXTERNAL-PHYSICAL-OBLIQUITY-01 — time-dependent law versus Swiss
+
+[Physical law, benchmark and references](research/physical-obliquity/PHYSICAL_OBLIQUITY_V1.md) · [Full metric archive](research/physical-obliquity/COMPARISON_SUMMARY.json) · [Input JSON](examples/physical_obliquity_research.json) · [Live geometry](https://jayakumarpommala.github.io/native-ss/#geometry)
+
+Separate opt-in external research, not an SS-native correction. Laskar (1986) is evaluated from the published physical secular coefficients without fitting Swiss; the 531 annual 1500–2030 comparisons give 0.047937″ RMSE and 0.095884″ maximum deviation, while 7,030 annual 5000 BCE–2030 CE comparisons give 0.689411″ RMSE and 0.983213″ maximum. The reduced La2004 long-period law is exploratory only. Actual Swiss 2.10.03 mean data use TT and Vondrák 2011; the models have related scientific lineage and are not independent observations. All 11,945 native boundaries are accounted for, with physical outputs only in declared model domains. Baseline and SS constants unchanged.
 
 ## SS-GEOMETRY-FRAME-01 — obliquity, kakṣā and explicit projections
 

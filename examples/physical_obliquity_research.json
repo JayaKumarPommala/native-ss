@@ -1,0 +1,13 @@
+{
+  "mode": "physical_obliquity_research",
+  "profile": "EXTERNAL_PHYSICAL_OBLIQUITY_V1",
+  "compare_swiss": false,
+  "epochs": [
+    {"id": "Kali calendar label (nominal TT)", "year": -3101, "month": 2, "day": 18, "calendar": "JULIAN"},
+    {"id": "1500 CE", "year": 1500, "month": 1, "day": 1, "calendar": "GREGORIAN"},
+    {"id": "J2000", "jd_tt": 2451545.0},
+    {"id": "2026 CE", "year": 2026, "month": 1, "day": 1, "calendar": "GREGORIAN"},
+    {"id": "2030 CE", "year": 2030, "month": 1, "day": 1, "calendar": "GREGORIAN"},
+    {"id": "100000 Julian years before J2000", "jd_tt": -34073455.0}
+  ]
+}

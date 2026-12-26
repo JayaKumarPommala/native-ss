@@ -2,6 +2,18 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-BIRTH-WORKFLOW-02 — Gregorian, Julian and time-zone conversions
+
+[Conversion documentation](research/ss-accuracy/BIRTH_TIME_CONVERSIONS_V1.md) · [Birth request with all time zones](examples/birth_workflow_all_timezones.json) · [Standalone historical conversion](examples/time_conversion_historical.json)
+
+The birth workflow now accepts Julian and Gregorian input dates, fixed offsets,
+named IANA time zones, and local mean time, and returns requested formats together
+with the native Ahargaṇa. It distinguishes repeated/skipped civil times, handles
+recorded historical offsets and recurring DST rules, and labels ancient named-zone
+extrapolations explicitly. The pinned TZDB is a presentation/input layer, not a
+change to the SS astronomical model. The independent `mode: time_conversion`
+endpoint converts an instant without a birth search.
+
 ## SS-BIRTH-WORKFLOW-01 — inverse birth year and local time
 
 [Workflow documentation](research/ss-accuracy/BIRTH_WORKFLOW_V1.md) · [Full synthetic request](examples/birth_workflow_request.json) · [Partial-observation request](examples/birth_workflow_partial.json)

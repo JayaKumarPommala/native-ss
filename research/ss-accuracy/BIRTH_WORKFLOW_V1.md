@@ -1,5 +1,8 @@
 # SS-BIRTH-WORKFLOW-01 — inverse date and time from partial observations
 
+**Additive update:** Gregorian/Julian input, named and historical clock conversion,
+including DST-aware local time constraints, are specified in [SS-BIRTH-WORKFLOW-02](BIRTH_TIME_CONVERSIONS_V1.md). The original fixed-offset workflow remains supported.
+
 This additive workflow joins existing Sūrya Siddhānta calculations to an inverse search.
 It does not change the V4 inverse solver, native rates, baseline, source archive or historical
 benchmark evidence. No modern ephemeris, bīja adjustment, empirical calibration, external

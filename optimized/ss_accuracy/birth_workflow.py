@@ -13,6 +13,8 @@ import numpy as np
 from native_model import Native, ANG, MP, SP, AC, NODE_KALPA, RATE, D, mod, wrap
 from . import exact, planet_rules, ss_only, epoch_rules
 from .birth_calendar import EPOCH_JD, REFERENCE_LONGITUDE_DEG, year_range, label
+from .birth_time import (location_clock, Output, OffsetSeries, parse_instant, primary_label,
+                         unix_native, exact_native, TZDB_VERSION)
 
 PROFILE='SS_BIRTH_WORKFLOW_V1'
 LOG=logging.getLogger('ss.birth_workflow')
@@ -146,7 +148,7 @@ class Star:
 
 class Config:
     def __init__(self,req):
-        obj(req,('mode','profile','search_window','location','obliquity_deg','witness','ayana_sign','constraints','stars','solver','zodiac'),
+        obj(req,('mode','profile','search_window','location','obliquity_deg','witness','ayana_sign','constraints','stars','solver','zodiac','output'),
             ('mode','search_window','location','obliquity_deg','constraints'),'birth request')
         if req['mode']!='birth_workflow' or req.get('profile',PROFILE)!=PROFILE:raise ValueError('invalid birth workflow profile')
         self.witness=req.get('witness','GRETIL_NUMBER_WORDS')
@@ -156,21 +158,41 @@ class Config:
         self.default_frame=frame(req.get('zodiac','nirayana'))
         self.m=WitnessNative(self.witness,self.sign)
         self.lb,self.bb,self.cb=bounds(self.m)
-        loc=obj(req['location'],('latitude_deg','longitude_deg','utc_offset_minutes'),('latitude_deg','longitude_deg'),'location')
+        loc=obj(req['location'],('latitude_deg','longitude_deg','utc_offset_minutes','timezone'),('latitude_deg','longitude_deg'),'location')
         self.lat=num(loc['latitude_deg'],'latitude',-90,90);self.lon=num(loc['longitude_deg'],'longitude',-180,180)
         self.eps=num(req['obliquity_deg'],'obliquity',.001,89.999)
-        self.offset=(num(loc['utc_offset_minutes'],'UTC offset',-840,840)/1440 if 'utc_offset_minutes' in loc else self.lon/360)
-        self.clock='FIXED_UTC_OFFSET' if 'utc_offset_minutes' in loc else 'LOCAL_MEAN_SOLAR_TIME'
-        sw=obj(req['search_window'],('start_year','end_year','start_native_day','end_native_day'),name='search window')
-        if set(sw)=={'start_year','end_year'}:
-            self.start,self.end=year_range(sw['start_year'],sw['end_year'],self.offset)
-            # Calendar input is the union of the stated years, not the first
-            # instant of the following year. Native-day input is closed.
-            self.end=float(np.nextafter(self.end,-np.inf))
+        self.primary_zone=location_clock(loc)
+        self.offset=float(self.primary_zone.fixed/86400) if self.primary_zone.fixed is not None else None
+        self.clock=('IANA_TIME_ZONE' if self.offset is None else
+                    'LOCAL_MEAN_SOLAR_TIME' if self.primary_zone.name in ('LOCAL_MEAN_TIME','LMT') else 'FIXED_UTC_OFFSET')
+        self.output=Output(req.get('output'),self.primary_zone,self.lon)
+        sw=obj(req['search_window'],('start_year','end_year','calendar','start_native_day','end_native_day','start','end'),name='search window')
+        if set(sw) in ({'start_year','end_year'},{'start_year','end_year','calendar'}):
+            sy,ey=sw['start_year'],sw['end_year']
+            # Preserve V1 fixed-clock Gregorian boundaries for old requests.
+            cal=sw.get('calendar','GREGORIAN')
+            if type(sy) is not int or type(ey) is not int or not -10000<=sy<=ey<=10000 or ey-sy>10000:
+                raise ValueError('supported calendar years -10000..10000, at most 10001 years per search')
+            if self.offset is not None and 'calendar' not in sw:
+                self.start,self.end=year_range(sy,ey,self.offset)
+                self.end=float(np.nextafter(self.end,-np.inf))
+            else:
+                a,b=(parse_instant({'calendar':cal,'year':y,'month':1,'day':1},self.primary_zone,self.lon) for y in (sy,ey+1))
+                self.start,self.end=float(a),float(b)
+                if exact_native(self.start)<a:self.start=float(np.nextafter(self.start,np.inf))
+                if exact_native(self.end)>=b:self.end=float(np.nextafter(self.end,-np.inf))
             self.window_basis='INCLUSIVE_LOCAL_CALENDAR_YEARS'
+            self.window_calendar=cal
         elif set(sw)=={'start_native_day','end_native_day'}:
             self.start=num(sw['start_native_day'],'start native day',-5e6,5e6);self.end=num(sw['end_native_day'],'end native day',-5e6,5e6)
             self.window_basis='CLOSED_NATIVE_DAY_INTERVAL'
+            self.window_calendar=None
+        elif set(sw)=={'start','end'}:
+            a,b=(parse_instant(sw[k],self.primary_zone,self.lon) for k in ('start','end'))
+            self.start,self.end=float(a),float(b)
+            if not -5e6<=self.start<=self.end<=5e6:raise ValueError('search native-day endpoints outside supported range')
+            self.window_basis='CLOSED_CONVERTED_INSTANT_INTERVAL'
+            self.window_calendar=None
         else:raise ValueError('provide exactly one complete search-window pair')
         if not 0<self.end-self.start<=3660000:raise ValueError('nonempty search window, at most about 10000 years')
         opt=obj(req.get('solver',{}),('resolution_seconds','max_nodes','max_results','result_offset','initial_cell_days'),name='solver')
@@ -200,6 +222,9 @@ class Config:
         if len({c.id for c in self.constraints})!=len(self.constraints):raise ValueError('duplicate constraint IDs')
         used={a for c in self.constraints for a in c.args if isinstance(a,str) and a in self.stars}
         if set(self.stars)-used:raise ValueError('star supplied without an associated constraint: '+str(sorted(set(self.stars)-used)))
+        self.offset_series=(OffsetSeries(self.primary_zone,self.start,self.end) if self.offset is None and any(c.kind=='local_time' and c.args==('OUTPUT_CLOCK',) for c in self.constraints) else None)
+    def local_label(self,t):
+        return label(t,self.offset) if self.offset is not None else primary_label(t,self.primary_zone)
     def lonrate(self,b,f):
         if b=='Ascendant':
             c=math.cos(math.radians(self.lat));s=math.sin(math.radians(self.lat));eps=math.radians(self.eps)
@@ -354,7 +379,10 @@ class Evaluator:
         if k=='star_altitude':
             s=self.cfg.stars[a[0]];return self.altitude(self.star_lon(s,'tropical'),s.lat)
         if k=='local_time':
-            off=self.cfg.lon/360 if a[0]=='LOCAL_MEAN' else self.cfg.offset
+            if a[0]=='LOCAL_MEAN':off=self.cfg.lon/360
+            elif self.cfg.offset is not None:off=self.cfg.offset
+            elif len(self.t)==1:off=self.cfg.primary_zone.info(unix_native(float(self.t[0])))['offset_seconds']/86400
+            else:off=self.cfg.offset_series.at(self.t)
             return mod(360*(np.remainder(self.t,1)+off-REFERENCE_LONGITUDE_DEG/360))
         if k=='commutation_motion':return self.commutation(a[0])
         raise AssertionError(k)
@@ -434,9 +462,14 @@ def _screen(cfg,telemetry=None):
                 if not np.any(alive):break
                 d=np.abs(c.residual(ev.value(c)));stats['constraint_evaluations'][c.id]+=len(seg)
                 excursion=c.speed*half+NUMERIC_GUARD
+                dmin=dmax=d
+                if cfg.offset_series is not None and c.kind=='local_time' and c.args==('OUTPUT_CLOCK',):
+                    # Bound every potentially active offset at a clock jump;
+                    # using just midpoint offset could lose a repeated hour.
+                    dmin,dmax=cfg.offset_series.clock_distances(seg[:,0],seg[:,1],mid,c.center,d)
                 if c.circular and c.radius==180 and c.kind not in SECTORS:continue
-                alive &= d-excursion<=c.radius
-                inside &= d+excursion<c.radius
+                alive &= dmin-excursion<=c.radius
+                inside &= dmax+excursion<c.radius
             valid=alive&inside
             if np.any(valid):accepted.append(seg[valid])
             ambiguous=alive&~inside
@@ -454,9 +487,11 @@ def _screen(cfg,telemetry=None):
             break
     return merge_intervals(accepted),merge_intervals(boundary),merge_intervals(not_screened),stats
 
-def interval(cfg,a,b):
-    return {'start_native_day':a,'end_native_day':b,'start_local':label(a,cfg.offset),
-            'end_local':label(b,cfg.offset),'duration_seconds':(b-a)*86400}
+def interval(cfg,a,b,rich=False):
+    result={'start_native_day':a,'end_native_day':b,'start_local':cfg.local_label(a),
+            'end_local':cfg.local_label(b),'duration_seconds':(b-a)*86400}
+    if rich:result.update(start_time_conversions=cfg.output.convert(a),end_time_conversions=cfg.output.convert(b))
+    return result
 
 def _rank(cfg,groups):
     # Use the midpoint of the broadest proven interval, otherwise the midpoint
@@ -501,10 +536,11 @@ def solve(cfg,telemetry=None):
         moon,sun=ev.lon('Moon')[0],ev.lon('Sun')[0]
         asc_ok=abs(cfg.lat)+cfg.eps<90-1e-4
         results.append({'rank':cfg.page+len(results)+1,'status':state,
-            'candidate_window':interval(cfg,g['lo'],g['hi']),
+            'candidate_window':interval(cfg,g['lo'],g['hi'],rich=True),
             'confirmed_intervals':[interval(cfg,*p) for p in g['confirmed']],
             'unresolved_boundary_intervals':[interval(cfg,*p) for p in g['boundary']],
-            'representative_native_day':t,'birth_local':label(t,cfg.offset),'birth_reference_zero_offset':label(t),
+            'representative_native_day':t,'birth_local':cfg.local_label(t),'birth_reference_zero_offset':label(t),
+            'time_conversions':cfg.output.convert(t),
             'normalized_residual_rms':float(np.sqrt(np.mean([(r['residual']/r['half_width'])**2 for r in details]))),
             'all_constraints_match_at_representative':all_pass,'source_replay_max_difference_arcsec':diff*3600,
             'constraints':details,'grahas':chart,
@@ -521,7 +557,8 @@ def solve(cfg,telemetry=None):
     return {'profile':PROFILE,'status':status,'search_complete':not pending,
             'candidate_window_count':len(groups),'confirmed_window_count':proven,
             'boundary_only_window_count':len(groups)-proven,'representative_sample_match_count':int(np.sum(sampled)),
-            'search_window':interval(cfg,cfg.start,cfg.end),'window_basis':cfg.window_basis,'window_end_inclusive_in_native_day_space':True,
+            'search_window':interval(cfg,cfg.start,cfg.end,rich=True),'window_basis':cfg.window_basis,'window_calendar':cfg.window_calendar,
+            'window_end_inclusive_in_native_day_space':True,'conversion_metadata':cfg.output.metadata(),
             'result_offset':cfg.page,'results_returned':len(results),'results':results,
             'budget_unscreened_intervals_count':len(pending),
             'budget_unscreened_days':sum(b-a for a,b in pending),
@@ -529,7 +566,7 @@ def solve(cfg,telemetry=None):
             'resolution_seconds':cfg.res*86400,'diagnostics':stats,
             'model':{'witness':cfg.witness,'ayana_sign':cfg.sign,'reference_longitude_deg':REFERENCE_LONGITUDE_DEG,
                      'latitude_deg':cfg.lat,'longitude_deg':cfg.lon,'fixed_obliquity_deg':cfg.eps,
-                     'obliquity_is_epoch_constraint':False,'clock':cfg.clock,'offset_minutes':cfg.offset*1440,
+                     'obliquity_is_epoch_constraint':False,'clock':cfg.clock,'timezone':cfg.primary_zone.name,'offset_minutes':cfg.offset*1440 if cfg.offset is not None else None,
                      'calendar':'PROLEPTIC_GREGORIAN_ASTRONOMICAL_YEAR','epoch_jd_zero_offset':EPOCH_JD,
                      'horizon':'GEOCENTRIC_SPHERICAL_GEOMETRY_NO_REFRACTION_OR_PARALLAX',
                      'stars':[vars(s) for s in cfg.stars.values()]},
@@ -538,7 +575,7 @@ def solve(cfg,telemetry=None):
               'Sector ownership is half-open at representative points; boundary uncertainty is retained at the requested numerical resolution.',
               'Literal commutation retrograde is not the derivative of physical longitude. The interval search uses analytic speed bounds and a numeric guard.',
               'A unique feasible window is conditional on input, witness, model and search range; it is not a certified historical birth date.',
-              'Calendar and clock labels are model conversions, not observed UTC or historical time zones. Representative and ranking are not probabilities.',
+              'Calendar and clock labels are model conversions; modern IANA rules are not proof of historical civil time, and BCE named offsets are extrapolations. Representative and ranking are not probabilities.',
               'Independent source-path replay checks arithmetic, not real-sky observational accuracy.']}
 
 def run_birth_workflow(req,telemetry=None):

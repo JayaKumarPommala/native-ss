@@ -1,0 +1,99 @@
+{
+  "mode": "birth_workflow",
+  "profile": "SS_BIRTH_WORKFLOW_V1",
+  "search_window": {
+    "start_year": -4999,
+    "end_year": 2026
+  },
+  "location": {
+    "latitude_deg": 25.3,
+    "longitude_deg": 82.5
+  },
+  "obliquity_deg": 24,
+  "witness": "GRETIL_NUMBER_WORDS",
+  "ayana_sign": -1,
+  "stars": [
+    {
+      "name": "EXAMPLE_STAR",
+      "coordinate_mode": "FIXED_NIRAYANA_ECLIPTIC",
+      "longitude_deg": 1.75497006,
+      "latitude_deg": 1.5
+    }
+  ],
+  "constraints": [
+    {
+      "id": "sun",
+      "kind": "longitude",
+      "body": "Sun",
+      "longitude_deg": 172.3167404,
+      "tolerance_deg": 0.035
+    },
+    {
+      "id": "moon",
+      "kind": "longitude",
+      "body": "Moon",
+      "longitude_deg": 1.25497006,
+      "tolerance_deg": 0.035
+    },
+    {
+      "id": "jupiter",
+      "kind": "longitude",
+      "body": "Jupiter",
+      "longitude_deg": 150.31048086,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "saturn",
+      "kind": "longitude",
+      "body": "Saturn",
+      "longitude_deg": 199.10154677,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "star-moon",
+      "kind": "star_separation",
+      "body": "Moon",
+      "star": "EXAMPLE_STAR",
+      "separation_deg": 5.94368433,
+      "tolerance_deg": 0.1
+    },
+    {
+      "id": "sun-alt",
+      "kind": "altitude",
+      "body": "Sun",
+      "altitude_deg": -12.69341115,
+      "tolerance_deg": 0.15
+    }
+  ],
+  "solver": {
+    "resolution_seconds": 1,
+    "max_nodes": 3000000,
+    "max_results": 20
+  },
+  "output": {
+    "calendars": [
+      "GREGORIAN",
+      "JULIAN",
+      "SS_AHARGANA"
+    ],
+    "timezones": [
+      "UTC",
+      "IST",
+      "EST",
+      "EDT",
+      "CST",
+      "CDT",
+      "MST",
+      "MDT",
+      "PST",
+      "PDT",
+      "Asia/Kolkata",
+      "America/New_York",
+      "America/Chicago",
+      "America/Denver",
+      "America/Los_Angeles",
+      "LOCAL_MEAN_TIME"
+    ],
+    "precision": 0
+  }
+}

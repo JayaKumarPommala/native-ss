@@ -169,6 +169,10 @@ def parse_time(value,ending=False):
     return b.datetime_to_native(d)
 
 def run_request(req,telemetry=None):
+    if req.get("mode") == "time_conversion":
+        if telemetry:telemetry.mark("time_conversion")
+        from ss_accuracy.birth_time import run_time_conversion
+        return run_time_conversion(req)
     if req.get("mode") == "birth_workflow":
         from ss_accuracy.birth_workflow import run_birth_workflow
         return run_birth_workflow(req,telemetry)

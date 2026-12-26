@@ -1,0 +1,1698 @@
+[
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": -3000000.123456,
+    "ayana": 15.200336893556402,
+    "rows": {
+      "Sun": {
+        "nirayana": 230.98483516510345,
+        "tropical": 246.18517205865984,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 21.873428809567198,
+        "tropical": 37.0737657031236,
+        "latitude": 0.582213699424326
+      },
+      "Mercury": {
+        "nirayana": 210.38321739819023,
+        "tropical": 225.58355429174662,
+        "latitude": 2.0147214006620007
+      },
+      "Venus": {
+        "nirayana": 251.79510000962856,
+        "tropical": 266.99543690318495,
+        "latitude": -0.8078821838329505
+      },
+      "Mars": {
+        "nirayana": 100.31011617268638,
+        "tropical": 115.51045306624277,
+        "latitude": 1.743025747350463
+      },
+      "Jupiter": {
+        "nirayana": 195.67984210616237,
+        "tropical": 210.88017899971877,
+        "latitude": 0.8196376115713825
+      },
+      "Saturn": {
+        "nirayana": 135.69978580605928,
+        "tropical": 150.90012269961568,
+        "latitude": 0.9647809715716774
+      },
+      "Rahu": {
+        "nirayana": 14.443552698626604,
+        "tropical": 29.643889592183008,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 194.4435526986266,
+        "tropical": 209.643889592183,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": -1811945.42453,
+    "ayana": -20.410759182793136,
+    "rows": {
+      "Sun": {
+        "nirayana": 100.8547883187541,
+        "tropical": 80.44402913596096,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.682085744623974,
+        "tropical": 345.27132656183085,
+        "latitude": -3.894009624739329
+      },
+      "Mercury": {
+        "nirayana": 127.52043681036517,
+        "tropical": 107.10967762757204,
+        "latitude": -0.9878877481082996
+      },
+      "Venus": {
+        "nirayana": 75.47326593572078,
+        "tropical": 55.06250675292764,
+        "latitude": -0.5198577498925496
+      },
+      "Mars": {
+        "nirayana": 149.8716152258474,
+        "tropical": 129.46085604305426,
+        "latitude": 0.7625506390597635
+      },
+      "Jupiter": {
+        "nirayana": 265.8707481658184,
+        "tropical": 245.45998898302526,
+        "latitude": -0.19580508457236354
+      },
+      "Saturn": {
+        "nirayana": 244.56137533533632,
+        "tropical": 224.1506161525432,
+        "latitude": 1.1807133767441955
+      },
+      "Rahu": {
+        "nirayana": 65.58828385284397,
+        "tropical": 45.177524670050836,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 245.58828385284397,
+        "tropical": 225.17752467005084,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": -0.5,
+    "ayana": 2.053338864698162e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 1.6322431162898283,
+        "tropical": 1.6322636496784753,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 358.4152236437601,
+        "tropical": 358.41524417714874,
+        "latitude": 0.12653943160276065
+      },
+      "Mercury": {
+        "nirayana": 356.8386957773618,
+        "tropical": 356.83871631075044,
+        "latitude": -0.6401995780303901
+      },
+      "Venus": {
+        "nirayana": 0.37404256426100346,
+        "tropical": 0.37406309764965046,
+        "latitude": -0.9936176921091677
+      },
+      "Mars": {
+        "nirayana": 5.343244663879204,
+        "tropical": 5.3432651972678515,
+        "latitude": -0.4694688228372761
+      },
+      "Jupiter": {
+        "nirayana": 0.5940053056515922,
+        "tropical": 0.5940258390402391,
+        "latitude": -0.821486845004911
+      },
+      "Saturn": {
+        "nirayana": 353.9473733518377,
+        "tropical": 353.94739388522635,
+        "latitude": -1.7231286141495614
+      },
+      "Rahu": {
+        "nirayana": 180.0264924061686,
+        "tropical": 180.02651293955722,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.026492406168586058,
+        "tropical": 0.02651293955723304,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": 0,
+    "ayana": -0.0,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.120902251376123,
+        "tropical": 2.120902251376123,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.046037946428571,
+        "tropical": 5.046037946428571,
+        "latitude": -0.39583333333333437
+      },
+      "Mercury": {
+        "nirayana": 357.77977764643236,
+        "tropical": 357.77977764643236,
+        "latitude": -0.5918601142195782
+      },
+      "Venus": {
+        "nirayana": 0.995573797129212,
+        "tropical": 0.995573797129212,
+        "latitude": -0.9850199920957015
+      },
+      "Mars": {
+        "nirayana": 5.718761792448062,
+        "tropical": 5.718761792448062,
+        "latitude": -0.4653737979365712
+      },
+      "Jupiter": {
+        "nirayana": 0.7152233288336249,
+        "tropical": 0.7152233288336249,
+        "latitude": -0.8213953149710177
+      },
+      "Saturn": {
+        "nirayana": 354.0133607512561,
+        "tropical": 354.0133607512561,
+        "latitude": -1.723442685466722
+      },
+      "Rahu": {
+        "nirayana": 180.0,
+        "tropical": 180.0,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.0,
+        "tropical": 0.0,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": 0.25,
+    "ayana": -1.0266694318634697e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.365231667701808,
+        "tropical": 2.3652214010074895,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 8.331241938803993,
+        "tropical": 8.331231672109675,
+        "latitude": -0.653133112565166
+      },
+      "Mercury": {
+        "nirayana": 358.25028084984564,
+        "tropical": 358.2502705831513,
+        "latitude": -0.5676847756543015
+      },
+      "Venus": {
+        "nirayana": 1.305960220325081,
+        "tropical": 1.3059499536307624,
+        "latitude": -0.9807264643150552
+      },
+      "Mars": {
+        "nirayana": 5.906411863660727,
+        "tropical": 5.9064015969664085,
+        "latitude": -0.46332634959481406
+      },
+      "Jupiter": {
+        "nirayana": 0.7758200676088872,
+        "tropical": 0.7758098009145686,
+        "latitude": -0.8213490647940573
+      },
+      "Saturn": {
+        "nirayana": 354.04636425189835,
+        "tropical": 354.046353985204,
+        "latitude": -1.723599342193238
+      },
+      "Rahu": {
+        "nirayana": 179.9867537969157,
+        "tropical": 179.9867435302214,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 359.9867537969157,
+        "tropical": 359.98674353022136,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": 1811945.42453,
+    "ayana": 20.410759182793132,
+    "rows": {
+      "Sun": {
+        "nirayana": 258.2565554209362,
+        "tropical": 278.6673146037293,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 347.64985171465474,
+        "tropical": 8.060610897447873,
+        "latitude": 3.6044313296133823
+      },
+      "Mercury": {
+        "nirayana": 234.85147635750366,
+        "tropical": 255.26223554029679,
+        "latitude": 2.069714239543694
+      },
+      "Venus": {
+        "nirayana": 284.57442515025394,
+        "tropical": 304.9851843330471,
+        "latitude": -1.3423175462659935
+      },
+      "Mars": {
+        "nirayana": 198.74627717220744,
+        "tropical": 219.15703635500057,
+        "latitude": 1.0600530413173537
+      },
+      "Jupiter": {
+        "nirayana": 94.15347355689622,
+        "tropical": 114.56423273968934,
+        "latitude": 0.24411916948378784
+      },
+      "Saturn": {
+        "nirayana": 121.03729054602081,
+        "tropical": 141.44804972881394,
+        "latitude": 0.6160039011310009
+      },
+      "Rahu": {
+        "nirayana": 294.41171614715597,
+        "tropical": 314.8224753299491,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 114.41171614715597,
+        "tropical": 134.8224753299491,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": 1850000.125,
+    "ayana": 21.973543091243915,
+    "rows": {
+      "Sun": {
+        "nirayana": 327.05235407952506,
+        "tropical": 349.025897170769,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 288.552562498939,
+        "tropical": 310.5261055901829,
+        "latitude": -2.280800620041752
+      },
+      "Mercury": {
+        "nirayana": 328.19394667350065,
+        "tropical": 350.1674897647446,
+        "latitude": -0.8814550521322787
+      },
+      "Venus": {
+        "nirayana": 12.013667362692388,
+        "tropical": 33.9872104539363,
+        "latitude": 1.2977575769173315
+      },
+      "Mars": {
+        "nirayana": 320.572924658406,
+        "tropical": 342.54646774964993,
+        "latitude": -0.9007064555929444
+      },
+      "Jupiter": {
+        "nirayana": 2.576010262337162,
+        "tropical": 24.549553353581075,
+        "latitude": -0.8179086109893676
+      },
+      "Saturn": {
+        "nirayana": 298.6410864773684,
+        "tropical": 320.6146295686123,
+        "latitude": -0.48738488668369884
+      },
+      "Rahu": {
+        "nirayana": 78.0905531983127,
+        "tropical": 100.06409628955662,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 258.0905531983127,
+        "tropical": 280.06409628955663,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": -1,
+    "nativeDay": 3000000.875,
+    "ayana": -15.200367757046472,
+    "rows": {
+      "Sun": {
+        "nirayana": 127.11684940917024,
+        "tropical": 111.91648165212376,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 348.77657613430455,
+        "tropical": 333.57620837725807,
+        "latitude": 0.2560169568644264
+      },
+      "Mercury": {
+        "nirayana": 154.57589102092254,
+        "tropical": 139.37552326387606,
+        "latitude": -1.360320432250668
+      },
+      "Venus": {
+        "nirayana": 108.13863971676119,
+        "tropical": 92.93827195971471,
+        "latitude": 0.43276849003161477
+      },
+      "Mars": {
+        "nirayana": 270.03257024270965,
+        "tropical": 254.83220248566317,
+        "latitude": -3.5521894655830883
+      },
+      "Jupiter": {
+        "nirayana": 163.18002022960826,
+        "tropical": 147.97965247256178,
+        "latitude": 0.8641177333962249
+      },
+      "Saturn": {
+        "nirayana": 231.97794726638114,
+        "tropical": 216.77757950933466,
+        "latitude": 1.380456684782522
+      },
+      "Rahu": {
+        "nirayana": 345.5166268835642,
+        "tropical": 330.3162591265177,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 165.5166268835642,
+        "tropical": 150.3162591265177,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": -3000000.123456,
+    "ayana": -15.200336893556402,
+    "rows": {
+      "Sun": {
+        "nirayana": 230.98483516510345,
+        "tropical": 215.78449827154705,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 21.873428809567198,
+        "tropical": 6.6730919160107955,
+        "latitude": 0.582213699424326
+      },
+      "Mercury": {
+        "nirayana": 210.38321739819023,
+        "tropical": 195.18288050463383,
+        "latitude": 2.0147214006620007
+      },
+      "Venus": {
+        "nirayana": 251.79510000962856,
+        "tropical": 236.59476311607216,
+        "latitude": -0.8078821838329505
+      },
+      "Mars": {
+        "nirayana": 100.31011617268638,
+        "tropical": 85.10977927912998,
+        "latitude": 1.743025747350463
+      },
+      "Jupiter": {
+        "nirayana": 195.67984210616237,
+        "tropical": 180.47950521260597,
+        "latitude": 0.8196376115713825
+      },
+      "Saturn": {
+        "nirayana": 135.69978580605928,
+        "tropical": 120.49944891250288,
+        "latitude": 0.9647809715716774
+      },
+      "Rahu": {
+        "nirayana": 14.443552698626604,
+        "tropical": 359.2432158050702,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 194.4435526986266,
+        "tropical": 179.2432158050702,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": -1811945.42453,
+    "ayana": 20.410759182793136,
+    "rows": {
+      "Sun": {
+        "nirayana": 100.8547883187541,
+        "tropical": 121.26554750154725,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.682085744623974,
+        "tropical": 26.09284492741711,
+        "latitude": -3.894009624739329
+      },
+      "Mercury": {
+        "nirayana": 127.52043681036517,
+        "tropical": 147.9311959931583,
+        "latitude": -0.9878877481082996
+      },
+      "Venus": {
+        "nirayana": 75.47326593572078,
+        "tropical": 95.8840251185139,
+        "latitude": -0.5198577498925496
+      },
+      "Mars": {
+        "nirayana": 149.8716152258474,
+        "tropical": 170.28237440864052,
+        "latitude": 0.7625506390597635
+      },
+      "Jupiter": {
+        "nirayana": 265.8707481658184,
+        "tropical": 286.2815073486115,
+        "latitude": -0.19580508457236354
+      },
+      "Saturn": {
+        "nirayana": 244.56137533533632,
+        "tropical": 264.97213451812945,
+        "latitude": 1.1807133767441955
+      },
+      "Rahu": {
+        "nirayana": 65.58828385284397,
+        "tropical": 85.9990430356371,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 245.58828385284397,
+        "tropical": 265.9990430356371,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": -0.5,
+    "ayana": -2.053338864698162e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 1.6322431162898283,
+        "tropical": 1.6322225829011814,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 358.4152236437601,
+        "tropical": 358.41520311037146,
+        "latitude": 0.12653943160276065
+      },
+      "Mercury": {
+        "nirayana": 356.8386957773618,
+        "tropical": 356.83867524397317,
+        "latitude": -0.6401995780303901
+      },
+      "Venus": {
+        "nirayana": 0.37404256426100346,
+        "tropical": 0.37402203087235647,
+        "latitude": -0.9936176921091677
+      },
+      "Mars": {
+        "nirayana": 5.343244663879204,
+        "tropical": 5.343224130490557,
+        "latitude": -0.4694688228372761
+      },
+      "Jupiter": {
+        "nirayana": 0.5940053056515922,
+        "tropical": 0.5939847722629452,
+        "latitude": -0.821486845004911
+      },
+      "Saturn": {
+        "nirayana": 353.9473733518377,
+        "tropical": 353.9473528184491,
+        "latitude": -1.7231286141495614
+      },
+      "Rahu": {
+        "nirayana": 180.0264924061686,
+        "tropical": 180.02647187277995,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.026492406168586058,
+        "tropical": 0.026471872779939076,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": 0,
+    "ayana": 0.0,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.120902251376123,
+        "tropical": 2.120902251376123,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.046037946428571,
+        "tropical": 5.046037946428571,
+        "latitude": -0.39583333333333437
+      },
+      "Mercury": {
+        "nirayana": 357.77977764643236,
+        "tropical": 357.77977764643236,
+        "latitude": -0.5918601142195782
+      },
+      "Venus": {
+        "nirayana": 0.995573797129212,
+        "tropical": 0.995573797129212,
+        "latitude": -0.9850199920957015
+      },
+      "Mars": {
+        "nirayana": 5.718761792448062,
+        "tropical": 5.718761792448062,
+        "latitude": -0.4653737979365712
+      },
+      "Jupiter": {
+        "nirayana": 0.7152233288336249,
+        "tropical": 0.7152233288336249,
+        "latitude": -0.8213953149710177
+      },
+      "Saturn": {
+        "nirayana": 354.0133607512561,
+        "tropical": 354.0133607512561,
+        "latitude": -1.723442685466722
+      },
+      "Rahu": {
+        "nirayana": 180.0,
+        "tropical": 180.0,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.0,
+        "tropical": 0.0,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": 0.25,
+    "ayana": 1.0266694318634697e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.365231667701808,
+        "tropical": 2.365241934396127,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 8.331241938803993,
+        "tropical": 8.331252205498311,
+        "latitude": -0.653133112565166
+      },
+      "Mercury": {
+        "nirayana": 358.25028084984564,
+        "tropical": 358.25029111654,
+        "latitude": -0.5676847756543015
+      },
+      "Venus": {
+        "nirayana": 1.305960220325081,
+        "tropical": 1.3059704870193998,
+        "latitude": -0.9807264643150552
+      },
+      "Mars": {
+        "nirayana": 5.906411863660727,
+        "tropical": 5.906422130355046,
+        "latitude": -0.46332634959481406
+      },
+      "Jupiter": {
+        "nirayana": 0.7758200676088872,
+        "tropical": 0.7758303343032058,
+        "latitude": -0.8213490647940573
+      },
+      "Saturn": {
+        "nirayana": 354.04636425189835,
+        "tropical": 354.0463745185927,
+        "latitude": -1.723599342193238
+      },
+      "Rahu": {
+        "nirayana": 179.9867537969157,
+        "tropical": 179.98676406361002,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 359.9867537969157,
+        "tropical": 359.98676406361005,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": 1811945.42453,
+    "ayana": -20.410759182793132,
+    "rows": {
+      "Sun": {
+        "nirayana": 258.2565554209362,
+        "tropical": 237.84579623814307,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 347.64985171465474,
+        "tropical": 327.2390925318616,
+        "latitude": 3.6044313296133823
+      },
+      "Mercury": {
+        "nirayana": 234.85147635750366,
+        "tropical": 214.44071717471053,
+        "latitude": 2.069714239543694
+      },
+      "Venus": {
+        "nirayana": 284.57442515025394,
+        "tropical": 264.1636659674608,
+        "latitude": -1.3423175462659935
+      },
+      "Mars": {
+        "nirayana": 198.74627717220744,
+        "tropical": 178.3355179894143,
+        "latitude": 1.0600530413173537
+      },
+      "Jupiter": {
+        "nirayana": 94.15347355689622,
+        "tropical": 73.74271437410309,
+        "latitude": 0.24411916948378784
+      },
+      "Saturn": {
+        "nirayana": 121.03729054602081,
+        "tropical": 100.62653136322768,
+        "latitude": 0.6160039011310009
+      },
+      "Rahu": {
+        "nirayana": 294.41171614715597,
+        "tropical": 274.00095696436284,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 114.41171614715597,
+        "tropical": 94.00095696436284,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": 1850000.125,
+    "ayana": -21.973543091243915,
+    "rows": {
+      "Sun": {
+        "nirayana": 327.05235407952506,
+        "tropical": 305.07881098828113,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 288.552562498939,
+        "tropical": 266.57901940769506,
+        "latitude": -2.280800620041752
+      },
+      "Mercury": {
+        "nirayana": 328.19394667350065,
+        "tropical": 306.2204035822567,
+        "latitude": -0.8814550521322787
+      },
+      "Venus": {
+        "nirayana": 12.013667362692388,
+        "tropical": 350.04012427144846,
+        "latitude": 1.2977575769173315
+      },
+      "Mars": {
+        "nirayana": 320.572924658406,
+        "tropical": 298.5993815671621,
+        "latitude": -0.9007064555929444
+      },
+      "Jupiter": {
+        "nirayana": 2.576010262337162,
+        "tropical": 340.6024671710932,
+        "latitude": -0.8179086109893676
+      },
+      "Saturn": {
+        "nirayana": 298.6410864773684,
+        "tropical": 276.66754338612446,
+        "latitude": -0.48738488668369884
+      },
+      "Rahu": {
+        "nirayana": 78.0905531983127,
+        "tropical": 56.11701010706879,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 258.0905531983127,
+        "tropical": 236.11701010706878,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "sign": 1,
+    "nativeDay": 3000000.875,
+    "ayana": 15.200367757046472,
+    "rows": {
+      "Sun": {
+        "nirayana": 127.11684940917024,
+        "tropical": 142.31721716621672,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 348.77657613430455,
+        "tropical": 3.976943891351027,
+        "latitude": 0.2560169568644264
+      },
+      "Mercury": {
+        "nirayana": 154.57589102092254,
+        "tropical": 169.77625877796902,
+        "latitude": -1.360320432250668
+      },
+      "Venus": {
+        "nirayana": 108.13863971676119,
+        "tropical": 123.33900747380767,
+        "latitude": 0.43276849003161477
+      },
+      "Mars": {
+        "nirayana": 270.03257024270965,
+        "tropical": 285.23293799975613,
+        "latitude": -3.5521894655830883
+      },
+      "Jupiter": {
+        "nirayana": 163.18002022960826,
+        "tropical": 178.38038798665474,
+        "latitude": 0.8641177333962249
+      },
+      "Saturn": {
+        "nirayana": 231.97794726638114,
+        "tropical": 247.17831502342761,
+        "latitude": 1.380456684782522
+      },
+      "Rahu": {
+        "nirayana": 345.5166268835642,
+        "tropical": 0.7169946406106646,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 165.5166268835642,
+        "tropical": 180.71699464061066,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": -3000000.123456,
+    "ayana": 15.200336893556402,
+    "rows": {
+      "Sun": {
+        "nirayana": 230.98483516510345,
+        "tropical": 246.18517205865984,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 21.873428809567198,
+        "tropical": 37.0737657031236,
+        "latitude": 0.582213699424326
+      },
+      "Mercury": {
+        "nirayana": 210.38321739819023,
+        "tropical": 225.58355429174662,
+        "latitude": 2.0147214006620007
+      },
+      "Venus": {
+        "nirayana": 251.79510000962856,
+        "tropical": 266.99543690318495,
+        "latitude": -0.8078821838329505
+      },
+      "Mars": {
+        "nirayana": 100.30396629068191,
+        "tropical": 115.50430318423831,
+        "latitude": 1.7428086862270324
+      },
+      "Jupiter": {
+        "nirayana": 195.67984210616237,
+        "tropical": 210.88017899971877,
+        "latitude": 0.8195908925148762
+      },
+      "Saturn": {
+        "nirayana": 135.69970351012122,
+        "tropical": 150.90004040367762,
+        "latitude": 0.9647785730096197
+      },
+      "Rahu": {
+        "nirayana": 14.443552698626604,
+        "tropical": 29.643889592183008,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 194.4435526986266,
+        "tropical": 209.643889592183,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": -1811945.42453,
+    "ayana": -20.410759182793136,
+    "rows": {
+      "Sun": {
+        "nirayana": 100.8547883187541,
+        "tropical": 80.44402913596096,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.682085744623974,
+        "tropical": 345.27132656183085,
+        "latitude": -3.894009624739329
+      },
+      "Mercury": {
+        "nirayana": 127.52043681036517,
+        "tropical": 107.10967762757204,
+        "latitude": -0.9878877481082996
+      },
+      "Venus": {
+        "nirayana": 75.47326593572078,
+        "tropical": 55.06250675292764,
+        "latitude": -0.5198577498925496
+      },
+      "Mars": {
+        "nirayana": 149.8736409710926,
+        "tropical": 129.46288178829948,
+        "latitude": 0.7625215819459149
+      },
+      "Jupiter": {
+        "nirayana": 265.8656204673367,
+        "tropical": 245.4548612845436,
+        "latitude": -0.1957158799238493
+      },
+      "Saturn": {
+        "nirayana": 244.56137533533632,
+        "tropical": 224.1506161525432,
+        "latitude": 1.1807133767441955
+      },
+      "Rahu": {
+        "nirayana": 65.58828385284397,
+        "tropical": 45.177524670050836,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 245.58828385284397,
+        "tropical": 225.17752467005084,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": -0.5,
+    "ayana": 2.053338864698162e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 1.6322431162898283,
+        "tropical": 1.6322636496784753,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 358.4238743088348,
+        "tropical": 358.42389484222343,
+        "latitude": 0.12586006000003575
+      },
+      "Mercury": {
+        "nirayana": 356.8386957773618,
+        "tropical": 356.83871631075044,
+        "latitude": -0.6401995780303901
+      },
+      "Venus": {
+        "nirayana": 0.3743819035427123,
+        "tropical": 0.3744024369313593,
+        "latitude": -0.9936115255673772
+      },
+      "Mars": {
+        "nirayana": 5.344755949767261,
+        "tropical": 5.344776483155909,
+        "latitude": -0.46928279555287256
+      },
+      "Jupiter": {
+        "nirayana": 0.5940053056515922,
+        "tropical": 0.5940258390402391,
+        "latitude": -0.8215826969977865
+      },
+      "Saturn": {
+        "nirayana": 353.947284794711,
+        "tropical": 353.9473053280996,
+        "latitude": -1.7228756680007125
+      },
+      "Rahu": {
+        "nirayana": 180.0264924061686,
+        "tropical": 180.02651293955722,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.026492406168586058,
+        "tropical": 0.02651293955723304,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": 0,
+    "ayana": -0.0,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.120902251376123,
+        "tropical": 2.120902251376123,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.046037946428571,
+        "tropical": 5.046037946428571,
+        "latitude": -0.39583333333333437
+      },
+      "Mercury": {
+        "nirayana": 357.77977764643236,
+        "tropical": 357.77977764643236,
+        "latitude": -0.5918601142195782
+      },
+      "Venus": {
+        "nirayana": 0.9955945713166252,
+        "tropical": 0.9955945713166252,
+        "latitude": -0.9850196151446448
+      },
+      "Mars": {
+        "nirayana": 5.720412545875865,
+        "tropical": 5.720412545875865,
+        "latitude": -0.4651673600771927
+      },
+      "Jupiter": {
+        "nirayana": 0.7152233288336249,
+        "tropical": 0.7152233288336249,
+        "latitude": -0.8214657773617029
+      },
+      "Saturn": {
+        "nirayana": 354.01324665640385,
+        "tropical": 354.01324665640385,
+        "latitude": -1.723140006855262
+      },
+      "Rahu": {
+        "nirayana": 180.0,
+        "tropical": 180.0,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.0,
+        "tropical": 0.0,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": 0.25,
+    "ayana": -1.0266694318634697e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.365231667701808,
+        "tropical": 2.3652214010074895,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 8.331241938803993,
+        "tropical": 8.331231672109675,
+        "latitude": -0.653133112565166
+      },
+      "Mercury": {
+        "nirayana": 358.25027275779763,
+        "tropical": 358.2502624911033,
+        "latitude": -0.567680291316666
+      },
+      "Venus": {
+        "nirayana": 1.3059590943083959,
+        "tropical": 1.3059488276140772,
+        "latitude": -0.9807264847316163
+      },
+      "Mars": {
+        "nirayana": 5.908133019430132,
+        "tropical": 5.908122752735813,
+        "latitude": -0.46310985195389465
+      },
+      "Jupiter": {
+        "nirayana": 0.7758200676088872,
+        "tropical": 0.7758098009145686,
+        "latitude": -0.8214068325670967
+      },
+      "Saturn": {
+        "nirayana": 354.04623637986003,
+        "tropical": 354.0462261131657,
+        "latitude": -1.7232717814298995
+      },
+      "Rahu": {
+        "nirayana": 179.9867537969157,
+        "tropical": 179.9867435302214,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 359.9867537969157,
+        "tropical": 359.98674353022136,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": 1811945.42453,
+    "ayana": 20.410759182793132,
+    "rows": {
+      "Sun": {
+        "nirayana": 258.2565554209362,
+        "tropical": 278.6673146037293,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 347.64985171465474,
+        "tropical": 8.060610897447873,
+        "latitude": 3.6044313296133823
+      },
+      "Mercury": {
+        "nirayana": 234.85147635750366,
+        "tropical": 255.26223554029679,
+        "latitude": 2.0690065488870797
+      },
+      "Venus": {
+        "nirayana": 284.57442515025394,
+        "tropical": 304.9851843330471,
+        "latitude": -1.3454316505299817
+      },
+      "Mars": {
+        "nirayana": 198.7447232459769,
+        "tropical": 219.15548242877003,
+        "latitude": 1.060100832730899
+      },
+      "Jupiter": {
+        "nirayana": 94.16521306045345,
+        "tropical": 114.57597224324658,
+        "latitude": 0.24431621274175283
+      },
+      "Saturn": {
+        "nirayana": 121.03729054602081,
+        "tropical": 141.44804972881394,
+        "latitude": 0.6160039011310009
+      },
+      "Rahu": {
+        "nirayana": 294.41171614715597,
+        "tropical": 314.8224753299491,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 114.41171614715597,
+        "tropical": 134.8224753299491,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": 1850000.125,
+    "ayana": 21.973543091243915,
+    "rows": {
+      "Sun": {
+        "nirayana": 327.05119451848844,
+        "tropical": 349.02473760973237,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 288.55331784552243,
+        "tropical": 310.52686093676635,
+        "latitude": -2.280850976480648
+      },
+      "Mercury": {
+        "nirayana": 328.19395176070725,
+        "tropical": 350.1674948519512,
+        "latitude": -0.8814548962441191
+      },
+      "Venus": {
+        "nirayana": 12.013667362692388,
+        "tropical": 33.9872104539363,
+        "latitude": 1.2977575769173315
+      },
+      "Mars": {
+        "nirayana": 320.5702145700079,
+        "tropical": 342.54375766125185,
+        "latitude": -0.901961589479809
+      },
+      "Jupiter": {
+        "nirayana": 2.576010262337162,
+        "tropical": 24.549553353581075,
+        "latitude": -0.8177606937516224
+      },
+      "Saturn": {
+        "nirayana": 298.640970286506,
+        "tropical": 320.6145133777499,
+        "latitude": -0.4873810427317494
+      },
+      "Rahu": {
+        "nirayana": 78.0905531983127,
+        "tropical": 100.06409628955662,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 258.0905531983127,
+        "tropical": 280.06409628955663,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": -1,
+    "nativeDay": 3000000.875,
+    "ayana": -15.200367757046472,
+    "rows": {
+      "Sun": {
+        "nirayana": 127.11684940917024,
+        "tropical": 111.91648165212376,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 348.77657613430455,
+        "tropical": 333.57620837725807,
+        "latitude": 0.2560169568644264
+      },
+      "Mercury": {
+        "nirayana": 154.5759523486055,
+        "tropical": 139.37558459155903,
+        "latitude": -1.3603215518110763
+      },
+      "Venus": {
+        "nirayana": 108.13863971676119,
+        "tropical": 92.93827195971471,
+        "latitude": 0.43276849003161477
+      },
+      "Mars": {
+        "nirayana": 270.0280909780765,
+        "tropical": 254.82772322103,
+        "latitude": -3.5520322739348362
+      },
+      "Jupiter": {
+        "nirayana": 163.18002022960826,
+        "tropical": 147.97965247256178,
+        "latitude": 0.8641177333962249
+      },
+      "Saturn": {
+        "nirayana": 231.97854641434327,
+        "tropical": 216.7781786572968,
+        "latitude": 1.3804587815211602
+      },
+      "Rahu": {
+        "nirayana": 345.5166268835642,
+        "tropical": 330.3162591265177,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 165.5166268835642,
+        "tropical": 150.3162591265177,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": -3000000.123456,
+    "ayana": -15.200336893556402,
+    "rows": {
+      "Sun": {
+        "nirayana": 230.98483516510345,
+        "tropical": 215.78449827154705,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 21.873428809567198,
+        "tropical": 6.6730919160107955,
+        "latitude": 0.582213699424326
+      },
+      "Mercury": {
+        "nirayana": 210.38321739819023,
+        "tropical": 195.18288050463383,
+        "latitude": 2.0147214006620007
+      },
+      "Venus": {
+        "nirayana": 251.79510000962856,
+        "tropical": 236.59476311607216,
+        "latitude": -0.8078821838329505
+      },
+      "Mars": {
+        "nirayana": 100.30396629068191,
+        "tropical": 85.10362939712552,
+        "latitude": 1.7428086862270324
+      },
+      "Jupiter": {
+        "nirayana": 195.67984210616237,
+        "tropical": 180.47950521260597,
+        "latitude": 0.8195908925148762
+      },
+      "Saturn": {
+        "nirayana": 135.69970351012122,
+        "tropical": 120.49936661656483,
+        "latitude": 0.9647785730096197
+      },
+      "Rahu": {
+        "nirayana": 14.443552698626604,
+        "tropical": 359.2432158050702,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 194.4435526986266,
+        "tropical": 179.2432158050702,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": -1811945.42453,
+    "ayana": 20.410759182793136,
+    "rows": {
+      "Sun": {
+        "nirayana": 100.8547883187541,
+        "tropical": 121.26554750154725,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.682085744623974,
+        "tropical": 26.09284492741711,
+        "latitude": -3.894009624739329
+      },
+      "Mercury": {
+        "nirayana": 127.52043681036517,
+        "tropical": 147.9311959931583,
+        "latitude": -0.9878877481082996
+      },
+      "Venus": {
+        "nirayana": 75.47326593572078,
+        "tropical": 95.8840251185139,
+        "latitude": -0.5198577498925496
+      },
+      "Mars": {
+        "nirayana": 149.8736409710926,
+        "tropical": 170.28440015388574,
+        "latitude": 0.7625215819459149
+      },
+      "Jupiter": {
+        "nirayana": 265.8656204673367,
+        "tropical": 286.27637965012985,
+        "latitude": -0.1957158799238493
+      },
+      "Saturn": {
+        "nirayana": 244.56137533533632,
+        "tropical": 264.97213451812945,
+        "latitude": 1.1807133767441955
+      },
+      "Rahu": {
+        "nirayana": 65.58828385284397,
+        "tropical": 85.9990430356371,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 245.58828385284397,
+        "tropical": 265.9990430356371,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": -0.5,
+    "ayana": -2.053338864698162e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 1.6322431162898283,
+        "tropical": 1.6322225829011814,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 358.4238743088348,
+        "tropical": 358.42385377544616,
+        "latitude": 0.12586006000003575
+      },
+      "Mercury": {
+        "nirayana": 356.8386957773618,
+        "tropical": 356.83867524397317,
+        "latitude": -0.6401995780303901
+      },
+      "Venus": {
+        "nirayana": 0.3743819035427123,
+        "tropical": 0.3743613701540653,
+        "latitude": -0.9936115255673772
+      },
+      "Mars": {
+        "nirayana": 5.344755949767261,
+        "tropical": 5.344735416378614,
+        "latitude": -0.46928279555287256
+      },
+      "Jupiter": {
+        "nirayana": 0.5940053056515922,
+        "tropical": 0.5939847722629452,
+        "latitude": -0.8215826969977865
+      },
+      "Saturn": {
+        "nirayana": 353.947284794711,
+        "tropical": 353.94726426132235,
+        "latitude": -1.7228756680007125
+      },
+      "Rahu": {
+        "nirayana": 180.0264924061686,
+        "tropical": 180.02647187277995,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.026492406168586058,
+        "tropical": 0.026471872779939076,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": 0,
+    "ayana": 0.0,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.120902251376123,
+        "tropical": 2.120902251376123,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 5.046037946428571,
+        "tropical": 5.046037946428571,
+        "latitude": -0.39583333333333437
+      },
+      "Mercury": {
+        "nirayana": 357.77977764643236,
+        "tropical": 357.77977764643236,
+        "latitude": -0.5918601142195782
+      },
+      "Venus": {
+        "nirayana": 0.9955945713166252,
+        "tropical": 0.9955945713166252,
+        "latitude": -0.9850196151446448
+      },
+      "Mars": {
+        "nirayana": 5.720412545875865,
+        "tropical": 5.720412545875865,
+        "latitude": -0.4651673600771927
+      },
+      "Jupiter": {
+        "nirayana": 0.7152233288336249,
+        "tropical": 0.7152233288336249,
+        "latitude": -0.8214657773617029
+      },
+      "Saturn": {
+        "nirayana": 354.01324665640385,
+        "tropical": 354.01324665640385,
+        "latitude": -1.723140006855262
+      },
+      "Rahu": {
+        "nirayana": 180.0,
+        "tropical": 180.0,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 0.0,
+        "tropical": 0.0,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": 0.25,
+    "ayana": 1.0266694318634697e-05,
+    "rows": {
+      "Sun": {
+        "nirayana": 2.365231667701808,
+        "tropical": 2.365241934396127,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 8.331241938803993,
+        "tropical": 8.331252205498311,
+        "latitude": -0.653133112565166
+      },
+      "Mercury": {
+        "nirayana": 358.25027275779763,
+        "tropical": 358.250283024492,
+        "latitude": -0.567680291316666
+      },
+      "Venus": {
+        "nirayana": 1.3059590943083959,
+        "tropical": 1.3059693610027145,
+        "latitude": -0.9807264847316163
+      },
+      "Mars": {
+        "nirayana": 5.908133019430132,
+        "tropical": 5.90814328612445,
+        "latitude": -0.46310985195389465
+      },
+      "Jupiter": {
+        "nirayana": 0.7758200676088872,
+        "tropical": 0.7758303343032058,
+        "latitude": -0.8214068325670967
+      },
+      "Saturn": {
+        "nirayana": 354.04623637986003,
+        "tropical": 354.0462466465544,
+        "latitude": -1.7232717814298995
+      },
+      "Rahu": {
+        "nirayana": 179.9867537969157,
+        "tropical": 179.98676406361002,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 359.9867537969157,
+        "tropical": 359.98676406361005,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": 1811945.42453,
+    "ayana": -20.410759182793132,
+    "rows": {
+      "Sun": {
+        "nirayana": 258.2565554209362,
+        "tropical": 237.84579623814307,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 347.64985171465474,
+        "tropical": 327.2390925318616,
+        "latitude": 3.6044313296133823
+      },
+      "Mercury": {
+        "nirayana": 234.85147635750366,
+        "tropical": 214.44071717471053,
+        "latitude": 2.0690065488870797
+      },
+      "Venus": {
+        "nirayana": 284.57442515025394,
+        "tropical": 264.1636659674608,
+        "latitude": -1.3454316505299817
+      },
+      "Mars": {
+        "nirayana": 198.7447232459769,
+        "tropical": 178.33396406318377,
+        "latitude": 1.060100832730899
+      },
+      "Jupiter": {
+        "nirayana": 94.16521306045345,
+        "tropical": 73.75445387766032,
+        "latitude": 0.24431621274175283
+      },
+      "Saturn": {
+        "nirayana": 121.03729054602081,
+        "tropical": 100.62653136322768,
+        "latitude": 0.6160039011310009
+      },
+      "Rahu": {
+        "nirayana": 294.41171614715597,
+        "tropical": 274.00095696436284,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 114.41171614715597,
+        "tropical": 94.00095696436284,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": 1850000.125,
+    "ayana": -21.973543091243915,
+    "rows": {
+      "Sun": {
+        "nirayana": 327.05119451848844,
+        "tropical": 305.0776514272445,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 288.55331784552243,
+        "tropical": 266.5797747542785,
+        "latitude": -2.280850976480648
+      },
+      "Mercury": {
+        "nirayana": 328.19395176070725,
+        "tropical": 306.2204086694633,
+        "latitude": -0.8814548962441191
+      },
+      "Venus": {
+        "nirayana": 12.013667362692388,
+        "tropical": 350.04012427144846,
+        "latitude": 1.2977575769173315
+      },
+      "Mars": {
+        "nirayana": 320.5702145700079,
+        "tropical": 298.596671478764,
+        "latitude": -0.901961589479809
+      },
+      "Jupiter": {
+        "nirayana": 2.576010262337162,
+        "tropical": 340.6024671710932,
+        "latitude": -0.8177606937516224
+      },
+      "Saturn": {
+        "nirayana": 298.640970286506,
+        "tropical": 276.66742719526206,
+        "latitude": -0.4873810427317494
+      },
+      "Rahu": {
+        "nirayana": 78.0905531983127,
+        "tropical": 56.11701010706879,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 258.0905531983127,
+        "tropical": 236.11701010706878,
+        "latitude": 0.0
+      }
+    }
+  },
+  {
+    "witness": "RANGANATHA_RECURRENCE",
+    "sign": 1,
+    "nativeDay": 3000000.875,
+    "ayana": 15.200367757046472,
+    "rows": {
+      "Sun": {
+        "nirayana": 127.11684940917024,
+        "tropical": 142.31721716621672,
+        "latitude": 0.0
+      },
+      "Moon": {
+        "nirayana": 348.77657613430455,
+        "tropical": 3.976943891351027,
+        "latitude": 0.2560169568644264
+      },
+      "Mercury": {
+        "nirayana": 154.5759523486055,
+        "tropical": 169.776320105652,
+        "latitude": -1.3603215518110763
+      },
+      "Venus": {
+        "nirayana": 108.13863971676119,
+        "tropical": 123.33900747380767,
+        "latitude": 0.43276849003161477
+      },
+      "Mars": {
+        "nirayana": 270.0280909780765,
+        "tropical": 285.22845873512296,
+        "latitude": -3.5520322739348362
+      },
+      "Jupiter": {
+        "nirayana": 163.18002022960826,
+        "tropical": 178.38038798665474,
+        "latitude": 0.8641177333962249
+      },
+      "Saturn": {
+        "nirayana": 231.97854641434327,
+        "tropical": 247.17891417138975,
+        "latitude": 1.3804587815211602
+      },
+      "Rahu": {
+        "nirayana": 345.5166268835642,
+        "tropical": 0.7169946406106646,
+        "latitude": 0.0
+      },
+      "Ketu": {
+        "nirayana": 165.5166268835642,
+        "tropical": 180.71699464061066,
+        "latitude": 0.0
+      }
+    }
+  }
+]

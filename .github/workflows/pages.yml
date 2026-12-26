@@ -22,6 +22,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify browser kernel and inverse workflow
+        run: node site/test_sector_clock.mjs
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - uses: actions/configure-pages@v5
@@ -38,3 +43,4 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+

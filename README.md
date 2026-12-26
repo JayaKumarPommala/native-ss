@@ -2,6 +2,12 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## Interactive static sector clock
+
+[Live sector clock](https://jayakumarpommala.github.io/native-ss/sector-clock.html) · [14-chapter source reader](https://jayakumarpommala.github.io/native-ss/) · [Browser scope and validation](site/README-sector-clock.md)
+
+Rotate the native graha needles, project the SS stellar catalogue, compare obliquity interpretations, inspect correction traces, and screen a date range using compatible JSON constraints. The static browser implementation is checked against source-engine output; the full Python workflow remains separate.
+
 ## SS-GEOMETRY-FRAME-01 — obliquity, kakṣā and explicit projections
 
 [Source audit and references](research/ss-accuracy/GEOMETRY_FRAME_AUDIT_V1.md) · [Standalone geometry trace](examples/ss_geometry_trace.json) · [Synthetic 24-constraint request](examples/birth_workflow_source_geometry.json)

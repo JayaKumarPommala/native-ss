@@ -44,7 +44,7 @@ def check_links():
     wire = run_accuracy_request(dict(mode='source_accuracy',profile=v.PROFILE,
                                     operation='engine_execute',arguments=dict(steps=steps)))
     json.dumps(wire,allow_nan=False)
-    counts = Counter(mismatches=0)
+    counts = Counter(mismatches=0,classification_conflicts=0)
     for row in wire['result']['steps']:
         sid = row['id']
         path,value = expected.pop(sid)
@@ -60,7 +60,7 @@ def check_links():
         for m in markers:
             if m['kind']=='candidate':
                 counts['candidate_fields'] += 1
-            if m['kind']=='classification' and v.contains_limit(m['marker']):
+            if m['kind'] in ('classification','candidate') and v.contains_limit(m['marker'],m['path'].rsplit('.',1)[-1]):
                 diag.event('dependency.classification_conflict',logging.WARNING,
                            step_id=sid,**m)
                 counts['classification_conflicts'] += 1

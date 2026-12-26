@@ -1,0 +1,27 @@
+﻿step,tested_field,markers,categories,supplement
+2:F.motion_class:motion_taxonomy,exact_ratio,1,INPUT,True
+4:F.contacts:r94_eclipse_pipeline,source_result.events.0.status,47,GEOMETRY OBSERVATION SOURCE_BOUNDARY,False
+4:F.half_duration:eclipse_half_duration,external.half_ghatika.lower,1,GEOMETRY,False
+4:F.lunar_eclipse:r94_eclipse_pipeline,source_result.events.0.status,47,GEOMETRY OBSERVATION SOURCE_BOUNDARY,False
+5:F.solar_eclipse:tabular_solar_eclipse,status,1,OBSERVATION,False
+5:F.solar_eclipse:r94_eclipse_pipeline,source_result.events.0.actual_visibility_status,49,GEOMETRY OBSERVATION SOURCE_BOUNDARY,False
+6:F.eclipse_colour:colour_rule,source_colour,1,OBSERVATION,False
+6:F.perceptible:perceptibility_rule,source_assertion,1,OBSERVATION,False
+7:F.yuddha:yuddha_geometry,half_sum_arcmin,1,INPUT,False
+8:F.rohini_cart:rohini_cart_rule,source_numeric_predicate,1,SOURCE_BOUNDARY,False
+8:F.star_catalogue:star_identification,candidate_ids,1,OUTSIDE_SS,False
+9:F.heliacal_days:heliacal,source_linear_days,1,OBSERVATION,False
+9:F.heliacal_kalamsa:heliacal,time_degrees,1,OBSERVATION,False
+9:F.heliacal_rule:heliacal_class,event,1,OBSERVATION,False
+9:F.heliacal_rule:heliacal,source_linear_days,1,OBSERVATION,False
+9:F.kalamsa:heliacal,threshold_time_degrees,1,OBSERVATION,False
+9:F.star_visibility:star_visibility_rule,threshold_class,1,OBSERVATION,False
+9:F.star_visibility:heliacal,threshold_time_degrees,1,OBSERVATION,False
+10:F.heliacal_kalamsa:heliacal,time_degrees,1,OBSERVATION,False
+11:F.pata:mahapata,events.0.kind,2,EXCLUDED,False
+11:F.vyatipata:mahapata,events.0.kind,2,EXCLUDED,False
+13:F.armillary:armillary_assembly,drive.westward_rotation_deg,14,INPUT,True
+13:F.armillary:armillary_construction,equator.radius_angula.lower,3,INPUT SOURCE_BOUNDARY,True
+13:F.armillary:armillary_layout,zodiac_divisions_deg.11,1,SOURCE_BOUNDARY,False
+13:F.clocks:clock_instrument_model,elapsed_prana,4,INPUT OBSERVATION SOURCE_BOUNDARY,True
+13:F.clocks:clock_register,elapsed_prana,5,CALIBRATION INPUT SOURCE_BOUNDARY,True

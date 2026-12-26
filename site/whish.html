@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whish 12 · Grantha transcription</title><link rel="stylesheet" href="style.css">
+<style>
+main{padding-block:2rem}select,button,textarea{background:white;color:#222;border:1px solid #85949a;border-radius:5px;padding:.6rem;font:inherit}
+button{cursor:pointer}button:hover{background:#ffedc9}textarea{font-size:1.7rem;width:100%;min-height:6rem}
+#viewport{overflow:auto;background:#292823;margin:1rem 0}#scan{display:block;max-width:none;width:1824px}
+#letters{display:flex;gap:.25rem;flex-wrap:wrap;margin:1rem 0}#letters button{min-width:2.7rem;font-size:1.24rem}
+#letters small{display:block;font-size:.74rem}label{display:inline-block;margin:.5rem .5rem .5rem 0}
+#marks{overflow-wrap:anywhere}#info{font-weight:bold}#controls{display:flex;gap:.5rem;flex-wrap:wrap}
+</style></head>
+<body><main class="wrap"><a href="index.html#accuracy">← SS source ledger</a>
+<h1>Whish 12 · Grantha transcription</h1>
+<p>Read the indicated half of the image. Select one or more estimated line bands, including adjacent sides if necessary. Mark uncertain letters with ?. Drafts stay in this tab until exported. A draft does not certify a verse.</p>
+<label>Archive ID <select id="verse"></select></label><label>Candidate side <select id="side"></select></label>
+<a id="full" target="_blank" rel="noopener">Open image</a>
+<label>Local leaf crops <input id="crops" type="file" multiple accept="image/png"></label><span id="loadStatus"></span><p id="info"></p><div id="viewport"><img id="scan" alt="Whish 12 palm leaves"></div>
+<div id="bands"></div><p id="marks"></p>
+<textarea lang="sa-Gran" id="reading" aria-label="Grantha reading" spellcheck="false"></textarea>
+<details><summary>Grantha keyboard</summary><div id="letters"></div></details>
+<div id="controls"><button id="save">Export CSV</button><button id="clear">Clear line selection</button></div>
+<p id="message" role="status"></p>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id),V=el('verse'),S=el('side'),T=el('reading');
+const drafts=new Map(), lines=new Map(data.lines.map(l=>[l.line_id,l]));
+const draft=()=>drafts.get(V.value);
+for(const id of data.ids){V.add(new Option(id,id));drafts.set(id,{text:'',ids:new Set()})}
+for(const s of data.sides)S.add(new Option(s.side,s.side));
+const local=new Map();
+el('crops').onchange=async event=>{
+ const files=Array.from(event.target.files);
+ let count=0;
+ for(const f of files){
+  const s=data.sides.find(x=>x.side.padStart(3,'0')+'.png'===f.name);
+  if(!s)continue;
+  const bytes=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());
+  if(Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('')!==s.png_sha256)continue;
+  if(local.has(s.side))URL.revokeObjectURL(local.get(s.side));
+  local.set(s.side,URL.createObjectURL(f));count++;
+ }
+ show();el('loadStatus').textContent=count+' of '+files.length+' matched';
+};
+el('scan').onerror=()=>{el('info').textContent+=' · Preview unavailable. Load verified PNG crops above.'};
+function show(){
+ const s=data.sides[S.selectedIndex];
+ el('info').textContent='Capture '+s.capture+' · '+s.half+' leaf';
+ el('full').href=s.preview;
+ el('scan').src=local.get(s.side)||s.preview;
+ el('bands').replaceChildren();
+ for(const id of lines.keys()){
+  if(!id.startsWith(s.side+'-'))continue;
+  const line=lines.get(id), box=document.createElement('input'), label=document.createElement('label');
+  box.type='checkbox';box.checked=draft().ids.has(id);
+  box.onchange=()=>{if(box.checked)draft().ids.add(id);else draft().ids.delete(id);marks()};
+  label.append(box,' '+id+' ('+line.y0+'–'+line.y1+' px)');el('bands').append(label);
+ }
+ marks();
+}
+function marks(){el('marks').textContent='Selected in reading order · '+[...draft().ids].join(', ')}
+V.onchange=()=>{T.value=draft().text;show()};S.onchange=show;T.oninput=()=>draft().text=T.value;
+el('clear').onclick=()=>{draft().ids.clear();show()};
+for(const [glyph,hint] of data.keys){
+ const b=document.createElement('button'),small=document.createElement('small');
+ b.textContent=glyph;small.textContent=hint;b.append(small);
+ b.onclick=()=>{T.setRangeText(glyph,T.selectionStart,T.selectionEnd,'end');T.oninput();T.focus()};
+ el('letters').append(b);
+}
+el('save').onclick=()=>{
+ const csv=['verse_id,line_ids,crop_sha256,grantha'];
+ for(const [id,d] of drafts){
+  if(!d.text.trim()&&!d.ids.size)continue;
+  if(!d.text.trim()||!d.ids.size||!/^[\u{11300}-\u{11363}।॥ ?\n]+$/u.test(d.text)){
+    el('message').textContent='Check the Grantha text and line selection for '+id;return;
+  }
+  const ids=[...d.ids];
+  csv.push([id,ids.join(' '),ids.map(k=>lines.get(k).crop_sha256).join(' '),d.text.trim().replaceAll('\n',' ')].join(','));
+ }
+ if(csv.length===1){el('message').textContent='Enter a reading first.';return}
+ const a=document.createElement('a');a.download='whish-readings.csv';
+ a.href=URL.createObjectURL(new Blob([csv.join('\n')],{type:'text/csv;charset=utf-8'}));a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),10000);el('message').textContent='Exported '+(csv.length-1)+' drafts.';
+};
+show();
+</script></main></body></html>

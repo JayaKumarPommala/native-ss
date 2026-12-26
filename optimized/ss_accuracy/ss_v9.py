@@ -16,10 +16,20 @@ def limited(x):
     if not isinstance(x,dict):return False
     s=x.get('status')
     return (isinstance(s,str) and (s in LIMITS or s.startswith(('PARTIAL','UNRESOLVED','NOT_CERTIFIED')))) or (isinstance(x.get('source_result'),dict) and limited(x['source_result']))
-def contains_limit(x):
-    if isinstance(x,dict):return limited(x) or any(contains_limit(v) for v in x.values())
-    if isinstance(x,(list,tuple)):return any(contains_limit(v) for v in x)
-    return x is None or isinstance(x,str) and (x in LIMITS or x.startswith(('PARTIAL','UNRESOLVED','NOT_CERTIFIED')))
+def contains_limit(x, field=None):
+    """Only an exact eclipse label in its own field is safe as a dependency."""
+    if isinstance(x,dict):
+        return limited(x) or any(contains_limit(value,key) for key,value in x.items())
+    if isinstance(x,(list,tuple)):
+        return any(contains_limit(value) for value in x)
+    if x is None:
+        return True
+    if not isinstance(x,str):
+        return False
+    if (field,x) in (('classification','PARTIAL'),('candidate','PARTIAL_CANDIDATE')):
+        return False
+    return x in LIMITS or x.startswith(('PARTIAL','UNRESOLVED','NOT_CERTIFIED'))
+
 def chapter_manifest(chapter=None):
     out=old.chapter_manifest(chapter)
     out['profile']=PROFILE
@@ -40,7 +50,7 @@ def _execute(steps,chapters):
                 if isinstance(y,dict) and isinstance(key,str) and key in y:y=y[key]
                 elif isinstance(y,(list,tuple)) and type(key) is int and 0<=key<len(y):y=y[key]
                 else:raise ValueError('invalid result reference path')
-            if y is None or (isinstance(y,str) and (y in LIMITS or y.startswith(('PARTIAL','UNRESOLVED','NOT_CERTIFIED')))) or contains_limit(y):
+            if contains_limit(y, x['path'][-1] if x['path'] else None):
                 raise ValueError('cannot use unresolved source result as input')
             return y
         if isinstance(x,dict):return {k:resolve(v) for k,v in x.items()}

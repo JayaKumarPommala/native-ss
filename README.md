@@ -2,7 +2,11 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
-## SS diagnostics
+## SS-ACCURACY-16
+
+[Results and reproduction](research/ss-accuracy/ACCURACY16_REPORT.md) · [26 flagged links](research/ss-accuracy/LINK_REVIEW_16.csv) · [Trace](research/ss-accuracy/DIAGNOSTICS_16.jsonl)
+
+## Historical SS-ACCURACY-15 diagnostics
 
 [Run the logger and review findings](research/ss-accuracy/DIAGNOSTICS_15.md) · [Recorded trace](research/ss-accuracy/DIAGNOSTICS_15.jsonl)
 

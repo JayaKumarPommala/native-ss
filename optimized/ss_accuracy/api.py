@@ -6,7 +6,7 @@ import logging
 from . import diagnostics as diag
 import numpy as np
 from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, context_rules
-from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8, ss_v9
+from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8, ss_v9, resolution
 from ss_recovered.api import UNVE
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -54,7 +54,9 @@ def _dispatch(req,info=None):
     _finite_inputs(args)
     if info is not None:
         info['stage']='dispatch'
-    if profile==ss_v9.PROFILE and op in ss_v9.OPERATORS:
+    if profile==resolution.PROFILE and op in resolution.OPERATORS:
+        ret=resolution.OPERATORS[op](**args)
+    elif profile==ss_v9.PROFILE and op in ss_v9.OPERATORS:
         ret=ss_v9.OPERATORS[op](**args)
     elif profile==ss_v8.PROFILE and op in ss_v8.OPERATORS:
         ret=ss_v8.OPERATORS[op](**args)

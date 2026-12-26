@@ -2,6 +2,12 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-ACCURACY-14
+
+[Results](research/ss-accuracy/ACCURACY14_REPORT.md) · [44 references](research/ss-accuracy/REFERENCES_14.md) · [Whish MS 12 scan](https://archive.org/details/raswhish12-12) · [Chapter evidence](research/ss-accuracy/CHAPTER_EVIDENCE_14.csv)
+
+The Whish scan has 304 indexed pages. The 1860 printed day count differs by one day from the engine for 6 February. The dated examples test calculations. Full manuscript collation and observational certification remain open.
+
 ## SS-ACCURACY-13
 
 [Audit report](research/ss-accuracy/ACCURACY13_REPORT.md) · [39 document and access references](research/ss-accuracy/REFERENCES_13.md) · [Evidence for each chapter](research/ss-accuracy/CHAPTER_EVIDENCE_13.csv)

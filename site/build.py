@@ -24,6 +24,9 @@ def main():
                  'ANNUAL_1500_2030.csv','POLYNOMIAL_CENTURY_GRID.csv','LONG_PERIOD_MILLENNIUM_GRID.csv',
                  'SS_NATIVE_SUPPORTED_EPOCHS.csv'):
         shutil.copyfile(physical/name,out/'data'/name)
+    historical = Path(__file__).resolve().parents[1]/'research'/'siddhantic-obliquity'
+    for name in ('REPORT.md','EVIDENCE.json','SUMMARY.json','ANNUAL_COMPARISON.csv'):
+        shutil.copyfile(historical/name,out/'data'/('SIDDHANTIC_'+name))
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

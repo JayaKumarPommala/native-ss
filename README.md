@@ -26,6 +26,12 @@ Rotate the native graha needles, project the SS stellar catalogue, compare obliq
 
 Independent opposite-solstice signed shadows recover tilt and latitude without assuming the SS maximum, using III.8 and III.13–18. The 24° fixed value is independently confirmed textually by XII.68 (360°/15). The current kalpa's 11,945 native epoch boundaries and all 600,000 mathematical ayana cycles are covered; pre-creation boundaries have no sky inference. The 15-entry audit contains no qualified independently dated solstice observation, so no historical tilt law is introduced. All previous engine constants and baseline are unchanged.
 
+## SIDDHANTIC-OBLIQUITY-02 — historical observations and geometry
+
+[Comparative Siddhantic report](research/siddhantic-obliquity/REPORT.md) · [Evidence and references](research/siddhantic-obliquity/EVIDENCE.json) · [Benchmark summary](research/siddhantic-obliquity/SUMMARY.json) · [Annual comparison](research/siddhantic-obliquity/ANNUAL_COMPARISON.csv)
+
+Bhūdhara, an SS commentator (1572), distinguishes 24° and 23°30′17″ in a separate quadrant treatise. Delhi's reported 23°28′ (Śaka 1651) provides a second result family. A separate two-point historical secant gives −47.079″/nominal century and 28.362″ RMSE against 531 Swiss annual mean-tilt values (1500–2030). It does not authenticate raw observation campaigns or identify a physical law; later years are explicitly extrapolation. Solar and lunar inverse methods plus planetary projection identifiability are tested. Native constants and prior physical model remain unchanged.
+
 ## EXTERNAL-PHYSICAL-OBLIQUITY-01 — time-dependent law versus Swiss
 
 [Physical law, benchmark and references](research/physical-obliquity/PHYSICAL_OBLIQUITY_V1.md) · [Full metric archive](research/physical-obliquity/COMPARISON_SUMMARY.json) · [Input JSON](examples/physical_obliquity_research.json) · [Live geometry](https://jayakumarpommala.github.io/native-ss/#geometry)

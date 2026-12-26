@@ -1,0 +1,75 @@
+{
+  "schema": "SIDDHANTIC_OBLIQUITY_EVIDENCE_V1",
+  "scope": "SS and other Siddhantic literature; transmitted astronomical values explicitly identified as such",
+  "authentication": {
+    "raw_dated_solar_campaigns": 0,
+    "raw_dated_lunar_standstill_campaigns": 0,
+    "independent_observation_families_with_reported_epoch_proxy": 2,
+    "all_raw_manuscripts_authenticated": false,
+    "physical_secular_law_identified": false
+  },
+  "records": [
+    {
+      "id":"SS_NATIVE","family":"SS","classification":"FIXED_NATIVE_PARAMETER","value_dms":[24,0,0],"nominal_year":null,
+      "reference":"SS II.28, XII.68, XIII.10–12; Raṅganātha, Parameśvara, Kamalākara; previous OBLIQUITY_HISTORY_V1",
+      "urls":["https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/02/","https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/12/"],
+      "reason":"1397/3438 and 360/15 are internal textual constructions. No measurement epoch inferred from Kali or composition."
+    },
+    {
+      "id":"ARYABHATA","family":"ARYABHATIYA","classification":"FIXED_TEXTUAL_PARAMETER","value_dms":[24,0,0],"nominal_year":499,
+      "reference":"Āryabhaṭīya Gītikāpāda 8, composition epoch label only",
+      "urls":["https://indike.org/pramana/in.astro.siddhanta.early.aryabhatiya%2Adasagitisutra-aryabhata-i.1.8"],
+      "reason":"24° and 4.5° lunar inclination; not a dated raw measurement."
+    },
+    {
+      "id":"MAHENDRA","family":"YANTRARAJA","classification":"INHERITED_TABLE_PARAMETER","value_dms":[23,35,0],"nominal_year":1370,
+      "reference":"Mahendra Sūri, Yantrarāja (Śaka 1292); Malayendu commentary, pp. 7–9; S.R. Sarma, Catalogue of Indian Astronomical Instruments, p.4352, and Yantrarāja at Edinburgh, pp.97–98",
+      "urls":["https://srsarma.in/catalogue/docs/A_Descriptive_Catalogue_of_Indian_Astronomical_%20Instruments_Abridged_Version.pdf#page=580","https://www.academia.edu/47851666/Yantrar%C4%81ja_at_Edinburgh_On_a_Sanskrit_Astrolabe_made_for_Ma%E1%B9%87ir%C4%81ma_in_AD_1644","https://tylergneill.github.io/ngmcp-wiki-mirror/B%20344-11%20Yantrar%C4%81j%C4%81gama.html"],
+      "reason":"Islamicate astrolabe table parameter transmitted into Sanskrit; not a new measurement at Delhi or a holdout observation. NAK 5/2956 complete catalogue, folio of numerical table not inspected."
+    },
+    {
+      "id":"SAMARKAND","family":"ULUGH_BEG_QUSHJI","classification":"TRANSMITTED_OBSERVATIONAL_RESULT","value_dms":[23,30,17],"nominal_year":1438,"alternative_year_labels":[1436,1438],"display_step_arcsec":1,
+      "reference":"Bhūdhara Turyayantraprakāśa 5.9 and Hayatagantha p.24 reported in SaKHYa, SCIAMVS 15 (2014), pp.22–23,43–44; Kaye (1918) pp.3,136",
+      "urls":["https://sciamvs.org/files/SCIAMVS_15_003-055_SaKHYa.pdf#page=41","https://architexturez.net/system/files/2015.70372.Astronomical-Observatories-Of-Jai-Singh.pdf"],
+      "reason":"Kaye p.136 tabulates 1438; p.3 gives table completion 1436. Neither is an authenticated observation day. Khafri attribution to Samarkand as reported by SaKHYa; Sanskrit transmission, not independent Indian measurement. Epoch alternatives are sensitivity scenarios, not a certified date interval."
+    },
+    {
+      "id":"PARAMESVARA","family":"SS_COMMENTARY","classification":"DATED_AYANA_NOT_TILT","value_dms":null,"nominal_year":null,
+      "reference":"SS III.11 Vivaraṇa, Kali 4533, positive 14°; prior OBLIQUITY_EVIDENCE_V1 O05; Parameśvara's eclipse observations not solstice data",
+      "urls":["https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/03/","https://sanskrit.uohyd.ac.in/Algorithms_in_Ancient_India/Material/Kim_Plofkar_Maths_in_India.pdf#page=264"],
+      "reason":"Ayana longitude offset and eclipse timings cannot be promoted to maximum declination."
+    },
+    {
+      "id":"NILAKANTHA","family":"KERALA","classification":"FIXED_TEXTUAL_PARAMETER","value_dms":[24,0,0],"nominal_year":1501,
+      "reference":"Tantrasaṅgraha chapter II, Ramasubramanian & Sriram (2011) p.78, eqs.2.76–2.77; planetary revision discussed in Ramasubramanian et al., BASI 26 (1998), pp.11–30",
+      "urls":["https://www.ms.uky.edu/~sohum/ma330/files/chennai_talks/Tantrasangraha%20%20-%20Ramasubramanian_Sriram%20%282011%29.pdf#page=125","https://articles.adsabs.harvard.edu/pdf/1998BASI...26...11R"],
+      "reason":"Revised śīghra, interior planet equation of centre, and unified vikṣepa adopted by later Kerala authors; declination equation still explicitly uses 24°. Not a secular tilt law."
+    },
+    {
+      "id":"BHUDHARA","family":"ULUGH_BEG_QUSHJI","classification":"TEXTUALLY_ATTESTED_ADOPTION","value_dms":[23,30,17],"nominal_year":null,
+      "reference":"Bhūdhara, Turyayantraprakāśa 5.8–9, critical edition SaKHYa SCIAMVS 15 (2014), pp.22–23,43–44, manuscripts V 35097 f.6b and B 12828 f.8a; introduction pp.6–8; SS Vivaraṇa catalogue Asiatic Society no.6942 p.99–100 and incomplete no.8815 p.100",
+      "urls":["https://sciamvs.org/files/SCIAMVS_15_003-055_SaKHYa.pdf","https://jainqq.org/explore/020277/101","https://jainqq.org/explore/020277/102"],
+      "reason":"SS commentary dates to 1572; quadrant treatise probably later, no exact composition date. Verse 5.9 decodes 24 ancient and 23°30′17″ modern. V marginal gloss yavanamatakrāntiḥ; edition traces same reported Samarkand value, direct transmission route uncertain. Not a second observation. Editions consulted, raw manuscript images not reviewed."
+    },
+    {
+      "id":"MANIRAMA","family":"YANTRARAJA","classification":"INHERITED_INSTRUMENT_TABLE","value_dms":[23,35,0],"nominal_year":1644,
+      "reference":"S.R. Sarma, Yantrarāja at Edinburgh, pp.97–98, fig.6 and table 3; dated Sanskrit astrolabe",
+      "urls":["https://www.academia.edu/47851666/Yantrar%C4%81ja_at_Edinburgh_On_a_Sanskrit_Astrolabe_made_for_Ma%E1%B9%87ir%C4%81ma_in_AD_1644"],
+      "reason":"Material evidence of retention of Malayendu's table, not a 1644 measured tilt. Excluded from fitting and validation."
+    },
+    {
+      "id":"JAGANNATHA","family":"DELHI_JAI_SINGH","classification":"CORROBORATED_REPORTED_OBSERVATION","value_dms":[23,28,0],"nominal_year":1729,"alternative_year_labels":[1729,1730],"display_step_arcsec":60,
+      "reference":"Jagannātha, Siddhānta Samrāj report, Kaye (1918) §41 p.46 and p.3 (OCR omits minutes there), Śālivāhana 1651; B.H. Tukaram, Manuscript Heritage on Astronomy pp.148–149, cites Siddhānta Sārāṃśa; B. van Dalen, IJHS 35 (2000), p.42",
+      "urls":["https://architexturez.net/system/files/2015.70372.Astronomical-Observatories-Of-Jai-Singh.pdf","https://namami.gov.in/sites/default/files/book_pdf/Samiksika%20Series%2012Manuscript%20heritage%20on%20astronomy%20Book.pdf#page=151","https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol35_1_4_BvDalen.pdf#page=2","https://archive.org/details/SiddhantaSaraKaustubhShriJagannatha2792GhaAlm12Shlf4DevanagariJyotish"],
+      "site":"Indraprastha (Delhi), recorded latitude 28°39′ N","instrument":"meridian wall with double quadrants, Kaye §41",
+      "reason":"Reported measured maximum verified against multiple published accounts. Śaka year spans 1729–30; exact day, raw altitude pair, corrections, instrument calibration and original folio not authenticated. Displayed arcminute is not a proven error bound. Candidate Sārakaustubha scan is not assumed identical to cited Sārāṃśa/Samrāj."
+    },
+    {
+      "id":"JAI_TABLES","family":"DELHI_JAI_SINGH","classification":"DERIVED_TABLE_ADOPTION","value_dms":[23,28,0],"nominal_year":1735,
+      "reference":"B. van Dalen, Origin of the mean motion tables of Jai Singh, IJHS 35 (2000), p.42",
+      "urls":["https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol35_1_4_BvDalen.pdf#page=2"],
+      "reason":"Zīj tables recomputed with reported 23°28′. Corroboration of adoption, not another independent observation."
+    }
+  ],
+  "fit_policy":"Only SAMARKAND and JAGANNATHA, separate non-native model; use reported year proxies. No Swiss data used as input. Strict dated raw-observation gate remains closed."
+}

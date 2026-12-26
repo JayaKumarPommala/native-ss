@@ -196,6 +196,12 @@ def build_atlas(out, accuracy_html):
     geometry+=report_block(LEDGER/'GEOMETRY_FRAME_AUDIT_V1.md','Complete geometry & frame audit')
     geometry+=panel('Historical obliquity · independent gnomon reconstruction','<p>SS III.8, 13–18: signed meridian shadow angles at opposite solstices determine tilt without assuming site latitude or the fixed 1397 jyā. The original source gives 24° across its native epochs; independently authenticated dated shadows remain unavailable in the reviewed evidence.</p>'+equation_html('z = inverse_jyā(3438 s / √(g² + s²)); ε = (z_S − z_N) / 2; φ = (z_S + z_N) / 2')+'<p>'+link('data/OBLIQUITY_EPOCHS_V1.csv','All 11,945 native epoch boundaries (CSV)')+' · '+link('data/OBLIQUITY_EVIDENCE_V1.csv','15 source evidence entries (CSV)')+' · '+link('examples/ss_obliquity_history.json','Example JSON')+'</p>')
     geometry+=report_block(LEDGER/'OBLIQUITY_HISTORY_V1.md','Independent historical obliquity and all SS epochs')
+    siddhantic=ROOT/'research'/'siddhantic-obliquity'
+    geometry+=panel('Comparative Siddhantic obliquity · historical observations',
+        '<p>Bhūdhara (SS commentary, 1572) distinguishes 24° and 23°30′17″ in his separate quadrant work. The Delhi record gives 23°28′ (Śaka 1651). Two reported result families define a provisional secant, not an authenticated physical law or an SS correction.</p>'
+        +equation_html('ε(Y) = [84617 − 137(Y − 1438)/291] / 3600')
+        +'<p>531 annual comparisons, 1500–2030: 28.362″ RMSE against Swiss mean tilt; 1730–2030 is demonstration extrapolation. Raw observation campaigns remain unverified.</p>'
+        +'<p>'+link('data/SIDDHANTIC_REPORT.md','Research report')+' · '+link('data/SIDDHANTIC_EVIDENCE.json','Evidence and source references')+' · '+link('data/SIDDHANTIC_SUMMARY.json','Complete benchmark')+' · '+link('data/SIDDHANTIC_ANNUAL_COMPARISON.csv','Annual comparison')+'</p>')
     external=ROOT/'research'/'physical-obliquity'
     physical=json.loads((external/'COMPARISON_SUMMARY.json').read_text(encoding='utf-8'))
     physical_bench=physical['benchmarks']

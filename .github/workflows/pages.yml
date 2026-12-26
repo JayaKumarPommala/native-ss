@@ -29,6 +29,8 @@ jobs:
         run: node site/test_sector_clock.mjs
       - name: Verify standalone physical-obliquity model (no Swiss dependency)
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_physical_obliquity.py'
+      - name: Verify Siddhantic historical obliquity (no Swiss dependency)
+        run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_siddhantic_obliquity.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

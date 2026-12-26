@@ -1,0 +1,531 @@
+{
+  "profile": "SIDDHANTIC_HISTORICAL_OBLIQUITY_V1",
+  "native_constants_changed": false,
+  "authenticated_physical_law": null,
+  "comparison_only": true,
+  "authentication": {
+    "raw_dated_solar_campaigns": 0,
+    "raw_dated_lunar_standstill_campaigns": 0,
+    "independent_observation_families_with_reported_epoch_proxy": 2,
+    "all_raw_manuscripts_authenticated": false,
+    "physical_secular_law_identified": false
+  },
+  "native_obliquity": {
+    "witness": "GRETIL_NUMBER_WORDS",
+    "paramakranti_jya": 1397,
+    "trijya": 3438,
+    "table_lower_arc_deg": 22.5,
+    "table_upper_arc_deg": 26.25,
+    "table_lower_jya": 1315,
+    "table_upper_jya": 1520,
+    "ss_tabular_deg": 24.0,
+    "ss_tabular_exact": "24",
+    "ss_continuous_deg": 23.975181903708638,
+    "tabular_minus_continuous_arcsec": 89.345146648904,
+    "epoch_dependent": false,
+    "verse_ids": [
+      "SS.2.17–22",
+      "SS.2.28",
+      "SS.2.32–33"
+    ],
+    "qualification": "Fixed maximum declination in SS; not an epoch-dependent physical tilt or age estimate."
+  },
+  "native_epoch_coverage": {
+    "kalpa_solar_years": 4320000000,
+    "creation_completion_kalpa_year": 17064000,
+    "current_krta_end_kalpa_year": 1970784000,
+    "current_kali_start_kalpa_year": 1972944000,
+    "brahma_lifespan_years": 100,
+    "brahma_elapsed_years_at_kalpa_start": 50,
+    "brahma_day_solar_years": 4320000000,
+    "brahma_night_solar_years": 4320000000,
+    "prior_kalpas_and_brahma_nights": "NO_CONTINUOUS_SKY_OR_OBLIQUITY_LAW_IN_REVIEWED_SS",
+    "manvantaras": 14,
+    "manvantara_sandhis": 15,
+    "mahayugas_in_manvantaras": 994,
+    "inclusive_yugas": 3976,
+    "unique_epoch_boundaries": 11945,
+    "pre_creation_boundaries": 42,
+    "ayana_cycle_solar_years": "7200",
+    "ayana_cycles_per_kalpa": 600000,
+    "ayana_quarter_intervals_per_kalpa": 2400000,
+    "post_creation_ayana_cycles": 597630,
+    "tropic_check_degrees": 24,
+    "ss_obliquity": {
+      "witness": "GRETIL_NUMBER_WORDS",
+      "paramakranti_jya": 1397,
+      "trijya": 3438,
+      "table_lower_arc_deg": 22.5,
+      "table_upper_arc_deg": 26.25,
+      "table_lower_jya": 1315,
+      "table_upper_jya": 1520,
+      "ss_tabular_deg": 24.0,
+      "ss_tabular_exact": "24",
+      "ss_continuous_deg": 23.975181903708638,
+      "tabular_minus_continuous_arcsec": 89.345146648904,
+      "epoch_dependent": false,
+      "verse_ids": [
+        "SS.2.17–22",
+        "SS.2.28",
+        "SS.2.32–33"
+      ],
+      "qualification": "Fixed maximum declination in SS; not an epoch-dependent physical tilt or age estimate."
+    },
+    "epoch_dependent_obliquity_law_identified": false,
+    "qualification": "All current-kalpa boundaries enumerated; all ayana phases covered symbolically, not individual historical observations."
+  },
+  "native_cycles": {
+    "MOON_NODE": {
+      "revolutions": -232238,
+      "cycle": "MAHAYUGA",
+      "period_days_exact": "788958914/116119",
+      "period_ss_years": 18.60160697215787,
+      "period_julian_years": 18.602052925962056
+    },
+    "MOON_APOGEE": {
+      "revolutions": 488203,
+      "cycle": "MAHAYUGA",
+      "period_days_exact": "1577917828/488203",
+      "period_ss_years": 8.84877806977835,
+      "period_julian_years": 8.84899020985036
+    },
+    "SUN_APSIS": {
+      "revolutions": 387,
+      "cycle": "KALPA",
+      "period_days_exact": "1577917828000/387",
+      "period_ss_years": 11162790.697674418,
+      "period_julian_years": 11163058.313745674
+    },
+    "MARS_APSIS": {
+      "revolutions": 204,
+      "cycle": "KALPA",
+      "period_days_exact": "394479457000/51",
+      "period_ss_years": 21176470.588235293,
+      "period_julian_years": 21176978.271664586
+    },
+    "MERCURY_APSIS": {
+      "revolutions": 368,
+      "cycle": "KALPA",
+      "period_days_exact": "98619864250/23",
+      "period_ss_years": 11739130.43478261,
+      "period_julian_years": 11739411.867987977
+    },
+    "JUPITER_APSIS": {
+      "revolutions": 900,
+      "cycle": "KALPA",
+      "period_days_exact": "15779178280/9",
+      "period_ss_years": 4800000.0,
+      "period_julian_years": 4800115.07491064
+    },
+    "VENUS_APSIS": {
+      "revolutions": 535,
+      "cycle": "KALPA",
+      "period_days_exact": "315583565600/107",
+      "period_ss_years": 8074766.355140187,
+      "period_julian_years": 8074959.939102011
+    },
+    "SATURN_APSIS": {
+      "revolutions": 39,
+      "cycle": "KALPA",
+      "period_days_exact": "1577917828000/39",
+      "period_ss_years": 110769230.76923077,
+      "period_julian_years": 110771886.34409168
+    },
+    "MARS_NODE": {
+      "revolutions": -214,
+      "cycle": "KALPA",
+      "period_days_exact": "788958914000/107",
+      "period_ss_years": 20186915.887850467,
+      "period_julian_years": 20187399.847755026
+    },
+    "MERCURY_NODE": {
+      "revolutions": -488,
+      "cycle": "KALPA",
+      "period_days_exact": "197239728500/61",
+      "period_ss_years": 8852459.016393442,
+      "period_julian_years": 8852671.244712245
+    },
+    "JUPITER_NODE": {
+      "revolutions": -174,
+      "cycle": "KALPA",
+      "period_days_exact": "788958914000/87",
+      "period_ss_years": 24827586.20689655,
+      "period_julian_years": 24828181.421951585
+    },
+    "VENUS_NODE": {
+      "revolutions": -903,
+      "cycle": "KALPA",
+      "period_days_exact": "1577917828000/903",
+      "period_ss_years": 4784053.156146179,
+      "period_julian_years": 4784167.848748146
+    },
+    "SATURN_NODE": {
+      "revolutions": -662,
+      "cycle": "KALPA",
+      "period_days_exact": "788958914000/331",
+      "period_ss_years": 6525679.758308157,
+      "period_julian_years": 6525836.204561292
+    }
+  },
+  "bhudhara_quadrant": {
+    "radius": 60,
+    "prescribed_cosine_length": 55,
+    "angle_from_rounded_cosine_deg": 23.556464309101234,
+    "cosine_lengths_from_ancient_and_modern_values": [
+      54.812727458556054,
+      55.02163242238781
+    ],
+    "qualification": "Rounded construction parameter, not a third independent observation."
+  },
+  "ideal_native_lunar_standstill": {
+    "obliquity_deg": 24.0,
+    "inclination_deg": 4.5,
+    "obliquity_bounds_deg": [
+      24.0,
+      24.0
+    ],
+    "inclination_bounds_deg": [
+      4.5,
+      4.5
+    ],
+    "authenticated": false,
+    "qualification": "Ideal geocentric envelopes; no raw dated historical standstill pair available."
+  },
+  "planetary_projection_identifiability": "Common rigid rotation preserves all ecliptic angular separations; absolute equatorial data or dynamical Earth pole model needed.",
+  "historical_model_qualification": "Two-parameter historical secant from two reported results; model not independently validated; Swiss reserved for comparison.",
+  "swiss_version": "2.10.03",
+  "benchmark": {
+    "all_1500_2030": {
+      "source_secant": {
+        "n": 531,
+        "mean_signed_arcsec": -28.35862292954355,
+        "rmse_arcsec": 28.362015324307468,
+        "max_abs_arcsec": 29.06291098501157
+      },
+      "native_fixed": {
+        "n": 531,
+        "mean_signed_arcsec": 1908.589830678704,
+        "rmse_arcsec": 1909.9371869077133,
+        "max_abs_arcsec": 2032.6449927950562
+      }
+    },
+    "interpolation_1500_1729": {
+      "source_secant": {
+        "n": 230,
+        "mean_signed_arcsec": -27.92577059803263,
+        "rmse_arcsec": 27.926654870362785,
+        "max_abs_arcsec": 28.28987129471585
+      },
+      "native_fixed": {
+        "n": 230,
+        "mean_signed_arcsec": 1838.1687311201804,
+        "rmse_arcsec": 1838.4307198877132,
+        "max_abs_arcsec": 1891.7101287052901
+      }
+    },
+    "extrapolation_1730_2030": {
+      "source_secant": {
+        "n": 301,
+        "mean_signed_arcsec": -28.68937388053196,
+        "rmse_arcsec": 28.690230427792407,
+        "max_abs_arcsec": 29.06291098501157
+      },
+      "native_fixed": {
+        "n": 301,
+        "mean_signed_arcsec": 1962.399973198506,
+        "rmse_arcsec": 1962.8216883371522,
+        "max_abs_arcsec": 2032.6449927950562
+      }
+    }
+  },
+  "lunar_coordinate_check": {
+    "samples": 372,
+    "counts": {
+      "UNIQUE": 362,
+      "AMBIGUOUS": 10,
+      "INCONSISTENT": 0,
+      "UNDERDETERMINED": 0
+    },
+    "max_nearest_solution_minus_swiss_arcsec": 3.2997604648699053e-09,
+    "max_forward_declination_arcsec": 7.354117315117037e-11,
+    "qualification": "Modern same-model synthetic coordinate check; ambiguous cases not resolved using Swiss. No observational evidence."
+  },
+  "key_epochs": [
+    {
+      "year": 1370,
+      "status": "EXTRAPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.51361492936235,
+      "display_rounding_scenario_bounds_deg": [
+        23.511224489795918,
+        23.515733581519665
+      ],
+      "arcsec_exact": "24632863/291",
+      "jd_tt": 2221442.5,
+      "swiss_mean_deg": 23.521101597555926,
+      "swiss_true_deg": 23.52186418632055,
+      "ss_fixed_minus_swiss_arcsec": 1724.0342487986652,
+      "historical_minus_swiss_arcsec": -26.952005496870868
+    },
+    {
+      "year": 1436,
+      "status": "EXTRAPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.504983772432226,
+      "display_rounding_scenario_bounds_deg": [
+        23.504583333333333,
+        23.50518088965254
+      ],
+      "arcsec_exact": "24623821/291",
+      "jd_tt": 2245547.5,
+      "swiss_mean_deg": 23.51255491975854,
+      "swiss_true_deg": 23.510891705086344,
+      "ss_fixed_minus_swiss_arcsec": 1754.8022888692585,
+      "historical_minus_swiss_arcsec": -27.256130374728116
+    },
+    {
+      "year": 1438,
+      "status": "INTERPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.504722222222224,
+      "display_rounding_scenario_bounds_deg": [
+        23.50426763367463,
+        23.50486111111111
+      ],
+      "arcsec_exact": "84617",
+      "jd_tt": 2246278.5,
+      "swiss_mean_deg": 23.51229560289023,
+      "swiss_true_deg": 23.509651073021416,
+      "ss_fixed_minus_swiss_arcsec": 1755.7358295951715,
+      "historical_minus_swiss_arcsec": -27.264170404822607
+    },
+    {
+      "year": 1500,
+      "status": "INTERPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.496614165712103,
+      "display_rounding_scenario_bounds_deg": [
+        23.494480944254835,
+        23.498520738203958
+      ],
+      "arcsec_exact": "24615053/291",
+      "jd_tt": 2268923.5,
+      "swiss_mean_deg": 23.504258857827534,
+      "swiss_true_deg": 23.504783144462127,
+      "ss_fixed_minus_swiss_arcsec": 1784.6681118208792,
+      "historical_minus_swiss_arcsec": -27.520891615550624
+    },
+    {
+      "year": 1572,
+      "status": "INTERPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.487198358151968,
+      "display_rounding_scenario_bounds_deg": [
+        23.483115756541526,
+        23.491157724505328
+      ],
+      "arcsec_exact": "24605189/291",
+      "jd_tt": 2295220.5,
+      "swiss_mean_deg": 23.494917993593315,
+      "swiss_true_deg": 23.493406178298795,
+      "ss_fixed_minus_swiss_arcsec": 1818.295223064065,
+      "historical_minus_swiss_arcsec": -27.79068758885046
+    },
+    {
+      "year": 1644,
+      "status": "INTERPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.47778255059183,
+      "display_rounding_scenario_bounds_deg": [
+        23.471750568828213,
+        23.4837947108067
+      ],
+      "arcsec_exact": "24595325/291",
+      "jd_tt": 2321518.5,
+      "swiss_mean_deg": 23.485569343335303,
+      "swiss_true_deg": 23.48289377047866,
+      "ss_fixed_minus_swiss_arcsec": 1851.9503639929085,
+      "historical_minus_swiss_arcsec": -28.03245387650577
+    },
+    {
+      "year": 1729,
+      "status": "INTERPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.466666666666665,
+      "display_rounding_scenario_bounds_deg": [
+        23.458333333333332,
+        23.475102264079148
+      ],
+      "arcsec_exact": "84480",
+      "jd_tt": 2352564.5,
+      "swiss_mean_deg": 23.47452496424853,
+      "swiss_true_deg": 23.476479138187962,
+      "ss_fixed_minus_swiss_arcsec": 1891.7101287052901,
+      "historical_minus_swiss_arcsec": -28.28987129471585
+    },
+    {
+      "year": 1730,
+      "status": "EXTRAPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.466535891561666,
+      "display_rounding_scenario_bounds_deg": [
+        23.45817344406262,
+        23.475
+      ],
+      "arcsec_exact": "24583543/291",
+      "jd_tt": 2352929.5,
+      "swiss_mean_deg": 23.474395075143512,
+      "swiss_true_deg": 23.47577470395189,
+      "ss_fixed_minus_swiss_arcsec": 1892.177729483356,
+      "historical_minus_swiss_arcsec": -28.293060894647226
+    },
+    {
+      "year": 1900,
+      "status": "EXTRAPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.44430412371134,
+      "display_rounding_scenario_bounds_deg": [
+        23.430992268041237,
+        23.457893990929705
+      ],
+      "arcsec_exact": "8186751/97",
+      "jd_tt": 2415020.5,
+      "swiss_mean_deg": 23.452288880338664,
+      "swiss_true_deg": 23.451652699646324,
+      "ss_fixed_minus_swiss_arcsec": 1971.7600307808111,
+      "historical_minus_swiss_arcsec": -28.74512385836283
+    },
+    {
+      "year": 2000,
+      "status": "EXTRAPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.431226613211148,
+      "display_rounding_scenario_bounds_deg": [
+        23.415003340969836,
+        23.44783163265306
+      ],
+      "arcsec_exact": "24546553/291",
+      "jd_tt": 2451544.5,
+      "swiss_mean_deg": 23.439279622266785,
+      "swiss_true_deg": 23.437679629659005,
+      "ss_fixed_minus_swiss_arcsec": 2018.593359839575,
+      "historical_minus_swiss_arcsec": -28.990832600291583
+    },
+    {
+      "year": 2026,
+      "status": "EXTRAPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.4278264604811,
+      "display_rounding_scenario_bounds_deg": [
+        23.410846219931273,
+        23.445215419501135
+      ],
+      "arcsec_exact": "8180997/97",
+      "jd_tt": 2461041.5,
+      "swiss_mean_deg": 23.435896795250102,
+      "swiss_true_deg": 23.438137082660244,
+      "ss_fixed_minus_swiss_arcsec": 2030.7715370996334,
+      "historical_minus_swiss_arcsec": -29.05320516840675
+    },
+    {
+      "year": 2030,
+      "status": "EXTRAPOLATION",
+      "anchor_ids": [
+        "SAMARKAND",
+        "JAGANNATHA"
+      ],
+      "rate_arcsec_per_nominal_century_exact": "-13700/291",
+      "rate_arcsec_per_nominal_century": -47.07903780068729,
+      "mean_proxy_deg": 23.427303360061092,
+      "display_rounding_scenario_bounds_deg": [
+        23.410206662848417,
+        23.44481292517007
+      ],
+      "arcsec_exact": "24542443/291",
+      "jd_tt": 2462502.5,
+      "swiss_mean_deg": 23.435376390890262,
+      "swiss_true_deg": 23.435000368313002,
+      "ss_fixed_minus_swiss_arcsec": 2032.6449927950562,
+      "historical_minus_swiss_arcsec": -29.06291098501157
+    }
+  ],
+  "nominal_year_sensitivity_rates_arcsec_per_century": [
+    {
+      "year0": 1436,
+      "year1": 1729,
+      "rate": -46.75767918088737
+    },
+    {
+      "year0": 1436,
+      "year1": 1730,
+      "rate": -46.59863945578231
+    },
+    {
+      "year0": 1438,
+      "year1": 1729,
+      "rate": -47.07903780068729
+    },
+    {
+      "year0": 1438,
+      "year1": 1730,
+      "rate": -46.917808219178085
+    }
+  ],
+  "epoch_rule": "Jan 1 Gregorian TT for Swiss, nominal civil-year axis for secant; no actual observation date claimed.",
+  "historical_observation_certified": false
+}

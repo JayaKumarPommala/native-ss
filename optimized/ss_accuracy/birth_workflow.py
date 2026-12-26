@@ -12,6 +12,7 @@ import unicodedata
 import numpy as np
 from native_model import Native, ANG, MP, SP, AC, NODE_KALPA, RATE, D, mod, wrap
 from . import exact, planet_rules, ss_only, epoch_rules
+from .birth_diagnostics import IntervalTrace, finite
 from .birth_calendar import EPOCH_JD, REFERENCE_LONGITUDE_DEG, year_range, label
 from .birth_time import (location_clock, Output, OffsetSeries, parse_instant, primary_label,
                          unix_native, exact_native, TZDB_VERSION)
@@ -195,8 +196,10 @@ class Config:
             self.window_calendar=None
         else:raise ValueError('provide exactly one complete search-window pair')
         if not 0<self.end-self.start<=3660000:raise ValueError('nonempty search window, at most about 10000 years')
-        opt=obj(req.get('solver',{}),('resolution_seconds','max_nodes','max_results','result_offset','initial_cell_days','strategy','max_clock_windows'),name='solver')
+        opt=obj(req.get('solver',{}),('resolution_seconds','max_nodes','max_results','result_offset','initial_cell_days','strategy','max_clock_windows','trace_diagnostics'),name='solver')
         self.strategy=opt.get('strategy','INTERVAL_SCREEN')
+        self.trace=opt.get('trace_diagnostics',False)
+        if type(self.trace) is not bool:raise ValueError('trace_diagnostics must be boolean')
         if self.strategy not in ('INTERVAL_SCREEN','SECTOR_CLOCK'):raise ValueError('solver strategy must be INTERVAL_SCREEN or SECTOR_CLOCK')
         self.clock_budget=integer(opt.get('max_clock_windows',200000),'max clock windows',1,250000)
         self.res=num(opt.get('resolution_seconds',60),'resolution seconds',.1,86400)/86400
@@ -397,24 +400,56 @@ def source_replay(cfg,t):
     """Independently re-evaluate all grahas using existing rational source routes."""
     ev=Evaluator(cfg,[t]);q=Fraction.from_float(float(t))
     diffs=[];ph=ss_only.phase_state(q)
+    def compare(body,field,delta):
+        delta=float(delta);finite(delta,stage='source_replay',constraint=f'{body}.{field}',native_day=[t])
+        diffs.append((delta,body,field))
+        if cfg.trace:LOG.debug('SOURCE_REPLAY body=%s field=%s native_day=%.12f difference_deg=%.12g',body,field,t,delta)
+    def compare_stage(body,field,vector,source,circular=True):
+        v=float(vector);r=float(source)
+        finite([v,r],stage='source_stage',constraint=f'{body}.{field}',native_day=[t,t])
+        delta=abs(float(wrap(v-r))) if circular else abs(v-r)
+        LOG.debug('SOURCE_STAGE body=%s field=%s native_day=%.12f vector_deg=%.12g source_deg=%.12g difference_deg=%.12g',
+                  body,field,t,v,r,delta)
+        compare(body,field,delta)
     for b in BODIES:
         if b in ('Rahu','Ketu'):
             lon=float(ph[b.lower()+'_deg']);lat=0.
         else:
             st=ss_only.planet_state(q,b.upper(),cfg.witness,motion_radius='TRIJYA')
             lon=float(st['true_longitude_deg']);lat=float(st['latitude_arcmin']/60)
+            if cfg.trace:
+                mean=st['mean_state'];stages=st['stages']
+                compare_stage(b,'mean',cfg.m.mean(ev.t,b)[0],mean['mean_longitude_deg'])
+                compare_stage(b,'mandocca',cfg.m.ap(ev.t,b)[0],mean['apsis_deg'])
+                if mean['node_deg'] is not None:
+                    compare_stage(b,'node',cfg.m.mean_node(ev.t,b)[0],mean['node_deg'])
+                if b in cfg.cb:
+                    v=ev.stages(b)
+                    compare_stage(b,'shighrocca',v['shighrocca'][0],mean['sighrocca_deg'])
+                    for key,src in (('half_shighra','first_sighra'),('half_manda','first_manda'),
+                                    ('full_manda','third_manda'),('full_shighra','fourth_sighra')):
+                        divisor=2 if key.startswith('half_') else 1
+                        compare_stage(b,key,v[key][0],stages[src]['equation_deg']/divisor,False)
+                    compare_stage(b,'intermediate',v['intermediate'][0],stages['half_corrected_longitude_deg'])
+                    compare_stage(b,'after_manda',v['after_manda'][0],stages['manda_corrected_longitude_deg'])
+                else:
+                    compare_stage(b,'single_manda',cfg.m.mcor(cfg.m.ap(ev.t,b)-cfg.m.mean(ev.t,b),b)[0],
+                                  stages['single_manda']['equation_deg'],False)
             if b in cfg.cb:
                 a=float(st['stages']['fourth_sighra']['argument_deg']%360)
-                diffs.append(abs(float(wrap(a-ev.commutation(b)[0]))));ev._comm[b]=np.array([a])
-        diffs.extend((abs(float(wrap(lon-ev.lon(b)[0]))),abs(lat-ev.latitude(b)[0])))
+                compare(b,'commutation',abs(float(wrap(a-ev.commutation(b)[0]))));ev._comm[b]=np.array([a])
+        compare(b,'longitude',abs(float(wrap(lon-ev.lon(b)[0]))))
+        compare(b,'latitude',abs(lat-ev.latitude(b)[0]))
         ev._lon[b]=np.array([lon]);ev._lat[b]=np.array([lat])
     aya=float(ss_only.ayanamsa(q,first_correction='ADD' if cfg.sign==1 else 'SUBTRACT')['ayanamsa_deg'])
-    diffs.append(abs(aya-ev.aya()[0]));ev._aya=np.array([aya])
+    compare('frame','ayana',abs(aya-ev.aya()[0]));ev._aya=np.array([aya])
     # Local spherical geometry is evaluated on replayed source longitudes,
     # not claimed as independent authentication of horizon observations.
-    maxdiff=float(max(diffs))
+    maxdiff,body,field=max(diffs)
     if maxdiff>NUMERIC_GUARD:
-        raise ArithmeticError(f'source replay disagrees with vector kernel by {maxdiff} deg')
+        LOG.error('SOURCE_REPLAY_MISMATCH body=%s field=%s native_day=%.12f difference_deg=%.12g limit_deg=%g',
+                  body,field,t,maxdiff,NUMERIC_GUARD)
+        raise ArithmeticError(f'source replay disagrees with vector kernel: {body}.{field} by {maxdiff} deg')
     return ev,maxdiff
 
 def merge_intervals(parts):
@@ -465,6 +500,7 @@ def _screen(cfg,telemetry=None):
     # Geometry relationships are tested first, then the original observations.
     order=(sorted([(c,True) for c in cfg.geometry_pairs],key=by_cost)+
            sorted([(c,False) for c in cfg.constraints],key=by_cost))
+    trace=IntervalTrace(order) if cfg.trace else None
     if cfg.geometry:
         stats['geometry_prefilter']={'derived_constraints':len(cfg.geometry_pairs),'excluded_intervals':0,'evaluations':{c.id:0 for c in cfg.geometry_pairs}}
     while len(pending):
@@ -482,7 +518,9 @@ def _screen(cfg,telemetry=None):
             # only when every interval in that chunk has already been excluded.
             for c,derived in order:
                 if not np.any(alive):break
-                d=np.abs(c.residual(ev.value(c)))
+                values=ev.value(c)
+                finite(values,stage='true_position',constraint=c.id,native_day=mid)
+                d=np.abs(c.residual(values))
                 if derived:stats['geometry_prefilter']['evaluations'][c.id]+=len(seg)
                 else:stats['constraint_evaluations'][c.id]+=len(seg)
                 excursion=c.speed*half+NUMERIC_GUARD
@@ -491,9 +529,12 @@ def _screen(cfg,telemetry=None):
                     # Bound every potentially active offset at a clock jump;
                     # using just midpoint offset could lose a repeated hour.
                     dmin,dmax=cfg.offset_series.clock_distances(seg[:,0],seg[:,1],mid,c.center,d)
+                    finite(dmin,stage='clock_bounds_min',constraint=c.id,native_day=mid)
+                    finite(dmax,stage='clock_bounds_max',constraint=c.id,native_day=mid)
                 if c.circular and c.radius==180 and c.kind not in SECTORS:continue
+                rejected=alive & (dmin-excursion>c.radius)
+                if trace is not None:trace.record(c,derived,alive,rejected,seg,mid,values,dmin,excursion)
                 if derived:
-                    rejected=alive & (dmin-excursion>c.radius)
                     stats['geometry_prefilter']['excluded_intervals']+=int(np.sum(rejected))
                     alive &= ~rejected
                 else:
@@ -514,6 +555,24 @@ def _screen(cfg,telemetry=None):
         if stats['evaluated_intervals']>=cfg.budget:
             if len(pending):not_screened.append(pending)
             break
+    if trace is not None:
+        stats['true_gate_trace']=trace.finish(stats['rejected_intervals'])
+        # Even a no-match request has source-stage spot checks. Bound their
+        # number independently of interval count, and do not change pruning.
+        checks=[];seen=set()
+        for gate in stats['true_gate_trace']['gates']:
+            example=gate['closest_certified_rejection']
+            if example is None:continue
+            t=example['mid_native_day']
+            if t in seen:continue
+            if len(checks)>=8:break
+            seen.add(t);_,diff=source_replay(cfg,t)
+            checks.append({'gate_id':gate['id'],'derived_relationship':gate['derived_relationship'],
+                           'native_day':t,'max_source_replay_difference_arcsec':diff*3600})
+            LOG.info('REJECTED_SAMPLE_REPLAY id=%s native_day=%.12f max_difference_arcsec=%.12g',
+                     gate['id'],t,diff*3600)
+        stats['true_gate_trace']['rejected_sample_source_replays']=checks
+    if not_screened:LOG.warning('SEARCH_BUDGET_EXHAUSTED strategy=%s nodes=%d budget=%d',cfg.strategy,stats['evaluated_intervals'],cfg.budget)
     return merge_intervals(accepted),merge_intervals(boundary),merge_intervals(not_screened),stats
 
 def interval(cfg,a,b,rich=False):
@@ -532,7 +591,7 @@ def _rank(cfg,groups):
     for i in range(0,len(points),8192):
         sl=slice(i,i+8192);ev=Evaluator(cfg,points[sl]);res=[];ok=[]
         for c in cfg.constraints:
-            x=ev.value(c);res.append((c.residual(x)/c.radius)**2);ok.append(passes(c,x))
+            x=ev.value(c);finite(x,stage='ranking',constraint=c.id,native_day=points[sl]);res.append((c.residual(x)/c.radius)**2);ok.append(passes(c,x))
         scores[sl]=np.sqrt(np.mean(res,axis=0));sampled[sl]=np.all(ok,axis=0)
     return points,scores,sampled,sorted(range(len(groups)),key=lambda i:(not bool(groups[i]['confirmed']),not bool(sampled[i]),scores[i],points[i]))
 
@@ -551,14 +610,16 @@ def solve(cfg,telemetry=None):
         g=groups[i];t=float(points[i]);ev,diff=source_replay(cfg,t)
         details=[];all_pass=True
         for c in cfg.constraints:
-            x=float(ev.value(c)[0]);r=float(c.residual(x));ok=bool(passes(c,x));all_pass &=ok
+            x=float(ev.value(c)[0]);finite(x,stage='candidate_replay',constraint=c.id,native_day=[t]);r=float(c.residual(x));ok=bool(passes(c,x));all_pass &=ok
             row={'id':c.id,'kind':c.kind,'arguments':list(c.args),'predicted':x,'target_center':c.center,
                  'half_width':c.radius,'residual':r,'unit':c.unit,'matches':ok}
             if c.kind=='local_time':row.update(predicted_hour=x/15,residual_minutes=r*4)
             if c.kind.startswith('star_') and c.kind!='star_altitude':
                 row['star_coordinate_mode']=cfg.stars[c.args[1]].mode
             details.append(row)
-        if g['confirmed'] and not all_pass:raise ArithmeticError('confirmed component failed source replay')
+        if g['confirmed'] and not all_pass:
+            LOG.error('CONFIRMED_REPLAY_REJECTION native_day=%.12f constraints=%s',t,[r['id'] for r in details if not r['matches']])
+            raise ArithmeticError('confirmed component failed source replay')
         state='CONFIRMED_INTERVAL' if g['confirmed'] else 'SAMPLED_MATCH' if all_pass else 'BOUNDARY_UNRESOLVED'
         chart={}
         for b in BODIES:
@@ -621,6 +682,15 @@ def solve(cfg,telemetry=None):
 
 def run_birth_workflow(req,telemetry=None):
     if telemetry:telemetry.mark('birth_validate_input')
-    cfg=Config(req)
-    LOG.info('birth workflow profile=%s witness=%s search_days=%.3f constraints=%d resolution_seconds=%g',PROFILE,cfg.witness,cfg.end-cfg.start,len(cfg.constraints),cfg.res*86400)
-    return solve(cfg,telemetry)
+    try:
+        cfg=Config(req)
+    except (ValueError,TypeError) as exc:
+        LOG.warning('REQUEST_VALIDATION_FAILED type=%s message=%s',type(exc).__name__,exc)
+        raise
+    LOG.info('birth workflow profile=%s witness=%s strategy=%s ayana_sign=%d search_days=%.3f constraints=%d resolution_seconds=%g trace=%s',
+             PROFILE,cfg.witness,cfg.strategy,cfg.sign,cfg.end-cfg.start,len(cfg.constraints),cfg.res*86400,cfg.trace)
+    try:
+        return solve(cfg,telemetry)
+    except Exception:
+        LOG.exception('BIRTH_WORKFLOW_INTERNAL_FAILURE strategy=%s witness=%s ayana_sign=%d',cfg.strategy,cfg.witness,cfg.sign)
+        raise

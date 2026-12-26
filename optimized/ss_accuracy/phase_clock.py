@@ -218,9 +218,17 @@ def prepare(cfg):
         else:
             trial,work=apply_gate(ranges,g,cfg.sign,remaining);remaining-=work
             row["work_units"]=work
-            if trial is None:row["status"]="SKIPPED_BUDGET_RETAINED_ALL"
+            if trial is None:
+                row["status"]="SKIPPED_BUDGET_RETAINED_ALL"
+                LOG.warning("PHASE_GATE_BUDGET_FALLBACK id=%s families_retained=%d remaining_work=%d",g.id,len(ranges),remaining)
             else:ranges=trial;row["status"]="APPLIED"
         row["intervals_after"]=len(ranges);details.append(row)
+        if row["status"]=="APPLIED" and not ranges:
+            LOG.info("PHASE_INTERSECTION_EMPTY id=%s kind=%s input_families=%d",g.id,g.kind,row["intervals_before"])
+        if cfg.trace:
+            LOG.info("PHASE_GATE id=%s kind=%s derived=%s status=%s families=%d->%d target_deg=%g tolerance_deg=%g correction_bound_deg=%g",
+                     g.id,g.kind,g.derived,row["status"],row["intervals_before"],len(ranges),
+                     float(g.center),float(g.tolerance),float(g.correction))
         LOG.debug("phase gate=%s status=%s families=%d->%d work=%d",g.id,
                   row["status"],row["intervals_before"],len(ranges),row.get("work_units",0))
     total_days=sum((hi-lo for lo,hi in ranges),Q(0))

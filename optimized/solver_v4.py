@@ -216,8 +216,11 @@ def run_request(req,telemetry=None):
 if __name__=='__main__':
     import argparse,itertools
     parser=argparse.ArgumentParser();parser.add_argument('--input');parser.add_argument('--output',default='solver_v4_results.json');parser.add_argument('--telemetry-dir',help='Write opt-in inverse request stage telemetry to an empty directory')
+    parser.add_argument('--log-level',choices=['DEBUG','INFO','WARNING','ERROR'],default='INFO')
+    parser.add_argument('--log-file',default='solver_v4.log',help='Path for this run log (overwritten)')
     args=parser.parse_args()
-    logging.basicConfig(level=logging.INFO,format='%(asctime)s %(message)s',handlers=[logging.StreamHandler(),logging.FileHandler('solver_v4.log','w')])
+    logging.basicConfig(level=getattr(logging,args.log_level),format='%(asctime)s %(levelname)s %(name)s %(message)s',
+                        handlers=[logging.StreamHandler(),logging.FileHandler(args.log_file,'w')])
     metrics=None
     if args.telemetry_dir:
         if not args.input:parser.error('--telemetry-dir requires --input')

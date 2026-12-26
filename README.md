@@ -2,6 +2,18 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-BIRTH-DIAGNOSTICS-01 — error and rejection tracing
+
+[Logger events, numerical guards and fault-injection tests](research/ss-accuracy/BIRTH_WORKFLOW_DIAGNOSTICS_V1.md)
+
+Enable `"solver":{"strategy":"SECTOR_CLOCK","trace_diagnostics":true}`
+to emit first-exclusion counts, certified rejection margins, and bounded
+rational source-stage replays even for a completed no-match search.
+Use CLI `--log-level DEBUG --log-file birth_workflow.log` for mean,
+manda, śīghra and source comparison values. Nonfinite values and real
+source replay mismatches fail loudly, while a completed no-match is
+reported separately from software faults and incomplete search budgets.
+
 ## SS-SECTOR-CLOCK-01 — coupled celestial clock inversion
 
 [Sector-clock algorithm, sources and validation](research/ss-accuracy/SECTOR_CLOCK_WORKFLOW_V1.md) · [Complete 23-constraint sector-clock JSON](examples/birth_workflow_sector_clock.json)

@@ -4,7 +4,7 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 ## SS-BIRTH-WORKFLOW-02 — Gregorian, Julian and time-zone conversions
 
-[Conversion documentation](research/ss-accuracy/BIRTH_TIME_CONVERSIONS_V1.md) · [Birth request with all time zones](examples/birth_workflow_all_timezones.json) · [Standalone historical conversion](examples/time_conversion_historical.json)
+[Conversion documentation](research/ss-accuracy/BIRTH_TIME_CONVERSIONS_V1.md) · [Complete 23-constraint request](examples/birth_workflow_complete_23_constraints.json) · [Birth request with all time zones](examples/birth_workflow_all_timezones.json) · [Standalone historical conversion](examples/time_conversion_historical.json)
 
 The birth workflow now accepts Julian and Gregorian input dates, fixed offsets,
 named IANA time zones, and local mean time, and returns requested formats together
@@ -13,6 +13,19 @@ recorded historical offsets and recurring DST rules, and labels ancient named-zo
 extrapolations explicitly. The pinned TZDB is a presentation/input layer, not a
 change to the SS astronomical model. The independent `mode: time_conversion`
 endpoint converts an instant without a birth search.
+
+The complete synthetic JSON example covers all nine grahas, Lagna, all 14
+constraint types, all three calendars and sixteen clock representations.
+It searches 5000 BCE–2026 CE and recovers one confirmed candidate window
+near 1200 BCE August 19, 04:37 local mean time; all 23 constraints match.
+Run it directly:
+
+```sh
+python optimized/solver_v4.py --input examples/birth_workflow_complete_23_constraints.json --output /tmp/birth-complete.json
+PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_birth_workflow_complete.py' -v
+```
+
+The fixture is synthetic, not evidence of a historical birth or physical sky accuracy.
 
 ## SS-BIRTH-WORKFLOW-01 — inverse birth year and local time
 

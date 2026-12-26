@@ -8,6 +8,28 @@ It does not change the V4 inverse solver, native rates, baseline, source archive
 benchmark evidence. No modern ephemeris, bīja adjustment, empirical calibration, external
 astronomical system or date prior is used.
 
+## Complete 23-constraint request
+
+[Complete JSON fixture](../../examples/birth_workflow_complete_23_constraints.json)
+contains every supported constraint kind (14), ten exact longitude comparisons
+(nine grahas plus Lagna), and 13 additional observations, for 23 total.
+It requests Gregorian, Julian and SS Ahargaṇa with 16 time representations
+and six decimal places. It is synthetic and all constraints are mutually
+consistent within the declared model. Replace known observations and remove
+unknown ones; delete unused star definitions.
+
+Validated against the existing SS engine: complete search from 5000 BCE
+through 2026 CE; one confirmed window at year 1200 BCE, August 19,
+approximately 04:36:46–04:37:15 LMT, representative 04:37:00.
+All 23 checks match. The approximately 29-second interval is not a
+certification of birth-time accuracy. The separate regression test verifies
+coverage, search completeness, exact-source replay and output formats.
+
+```sh
+python optimized/solver_v4.py --input examples/birth_workflow_complete_23_constraints.json --output /tmp/birth-complete.json
+PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_birth_workflow_complete.py' -v
+```
+
 ## Run
 
 ```sh

@@ -2,6 +2,12 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-ACCURACY-15
+
+[Midnight reconciliation](research/ss-accuracy/ACCURACY15_REPORT.md) · [47 sources](research/ss-accuracy/REFERENCES_15.md) · [Whish leaf sides](research/ss-accuracy/FOLIOS_15.csv) · [500 verse records](research/ss-accuracy/WHISH_VERSES_15.csv)
+
+The 6 February 1860 Washington start is Kali day 1,811,981. The 14 elapsed tithis printed in the calculation give 1,811,982 at the reference meridian. The source discrepancy is retained. The Whish catalogue supports six excerpt comparisons and reports an additional closing passage. Full transcription and observational certification remain open.
+
 ## SS-ACCURACY-14
 
 [Results](research/ss-accuracy/ACCURACY14_REPORT.md) · [44 references](research/ss-accuracy/REFERENCES_14.md) · [Whish MS 12 scan](https://archive.org/details/raswhish12-12) · [Chapter evidence](research/ss-accuracy/CHAPTER_EVIDENCE_14.csv)

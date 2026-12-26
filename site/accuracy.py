@@ -18,6 +18,10 @@ def build_accuracy(out):
         ('MASTER_VERSE_LEDGER.csv','Master verse ledger'),('MASTER_FORMULA_LEDGER.csv','Master formula ledger'),
         ('MASTER_ATOMIC_RULE_LEDGER.csv','Atomic rules'),('PARAMETER_LEDGER.csv','Source parameters'),
         ('SOURCE_ISSUE_LEDGER.csv','Source issues'),('CHAPTER_STATUS.csv','Chapter status'),('LEDGER_SUMMARY.json','Summary JSON'),
+        ('ACCURACY15_REPORT.md','Accuracy-15 report'),('REFERENCES_15.csv','All sources'),
+        ('CHAPTER_EVIDENCE_15.csv','Chapter review'),('WHISH_VERSES_15.csv','Whish verse ledger'),
+        ('WHISH_EXCERPTS_15.csv','Catalogue readings'),('FOLIOS_15.csv','Leaf sides'),('CAPTURES_15.csv','Original scans'),
+        ('BOUNDARIES_15.csv','1860 day counts'),('OPPOSITION_15.csv','Opposition by meridian'),
         ('ACCURACY14_REPORT.md','Accuracy-14 report'),('REFERENCES_14.csv','Full register'),('WHISH_14.csv','Whish scan index'),
         ('CHAPTER_EVIDENCE_14.csv','Chapter and commentary locations'),('DATE_REVIEW_14.csv','Dated calculations'),
         ('DAY_CHECKS_14.csv','Day counts'),('PHASE_CHECKS_14.csv','Mean longitudes'),
@@ -31,13 +35,13 @@ def build_accuracy(out):
         ("LOCUS_EVIDENCE_11.csv","Variant locations"),
         ('ACCURACY11_REPORT.md','Accuracy-11 report'),('VERSE_ADJUDICATION_11.csv','Reading adjudication audit'),
         ('TEXT_ADJUDICATION_SUMMARY_11.json','Text adjudication summary'),('TEXT_REVIEW_QUEUE_10.csv','Prior alternatives (V10)'),
-        ('CHAPTER_VALIDATION_09.csv','Chapter execution evidence'),('OPERATOR_VALIDATION_09.csv','All operator fixtures'),('CHAPTER_OPERATION_VALIDATION_09.csv','All chapter-operation links'),('ATOMIC_VALIDATION_09.csv','Atomic rule fixtures'),('READING_IMPACT_11.csv','Reading impact register'),('SS_ONLY_BINDING_AUDIT_09.csv','Formula binding audit'),('VALIDATION_14.log','Correctness validation')]]
+        ('CHAPTER_VALIDATION_09.csv','Chapter execution evidence'),('OPERATOR_VALIDATION_09.csv','All operator fixtures'),('CHAPTER_OPERATION_VALIDATION_09.csv','All chapter-operation links'),('ATOMIC_VALIDATION_09.csv','Atomic rule fixtures'),('READING_IMPACT_11.csv','Reading impact register'),('SS_ONLY_BINDING_AUDIT_09.csv','Formula binding audit'),('VALIDATION_15.log','Correctness validation')]]
     context={r['verse_id']:r for r in rows('UNLINKED_VERSE_REVIEW_03.csv')}
     for name,_ in downloads:shutil.copyfile(ROOT/name,out/'data'/('accuracy-'+name))
     impact={r['verse_id']:r['interpretation_gate'] for r in rows('READING_IMPACT_11.csv')}
     readings={r['verse_id']:r for r in rows('VERSE_ADJUDICATION_11.csv')}
     penn={r['verse_id']:r for r in rows('PENN_LINKS_12.csv')}
-    refs={r['id']:r for r in rows('REFERENCES_14.csv')}
+    refs={r['id']:r for r in rows('REFERENCES_15.csv')}
     variants=rows('CATALOGUE_COLLATION_13.csv')
     def citation(key):
         r=refs[key]
@@ -45,6 +49,13 @@ def build_accuracy(out):
             return escape(key)
         return f'<a href="{escape(r["url"],quote=True)}">{escape(key)}</a>'
     bibliography=''.join(f'<li>{citation(k)} · {escape(r["document"])} — {escape(r["locator_note"])}</li>' for k,r in refs.items())
+    sides={r['candidate_folio']:r for r in rows('FOLIOS_15.csv')}
+    excerpts={r['verse_id']:r for r in rows('WHISH_EXCERPTS_15.csv')}
+    def scan_link(side):
+        r=sides[side]
+        return (f'<a href="{escape(r["preview"])}">Leaf {escape(side)} · '
+                f'capture {r["capture"]}, {r["half"]}</a>')
+    folios=''.join(f'<li>{scan_link(side)}</li>' for side in sides)
     links=[]
     for ch in chapters:
         n=int(ch['chapter']); fname=f'ss-chapter-{n:02d}.html'
@@ -67,6 +78,10 @@ def build_accuracy(out):
                 m=penn[vid]
                 selection += (f'<p><a href="{escape(m["image"])}">Penn Ms. Coll. 390 Item 1817, fol. {escape(m["folio"])}</a>'
                               f' · {escape(m["reading"])} · {escape(m["assessment"])}</p>')
+            if vid in excerpts:
+                record=excerpts[vid]
+                selection += (f'<p>Whish catalogue · {citation("WC")} · {escape(record["source"])} · '
+                              f'{escape(record["comparison"])} Candidate location · {scan_link(record["side"])}</p>')
             for item in variants:
                 if item['verse_id']==vid:
                     sources=' · '.join(citation(k) for k in item['reference_ids'].split())
@@ -80,4 +95,4 @@ def build_accuracy(out):
     dls=' · '.join(f'<a href="data/accuracy-{name}">{escape(label)}</a>' for name,label in downloads)
     matches=sum(v for k,v in summary['collation'].items() if 'MATCH_NORMALIZED' in k)
     scope=summary['formula_scope']; exact=scope['EXACT_DECLARED_ARITHMETIC']; proc=scope['DECLARED_PROCEDURE']; partial=scope.get('TEXTUAL_CONSTRUCTION',0)
-    return f'''<section id="accuracy" class="section"><h2>Precision and accuracy</h2><p>500 Sanskrit verse records · 125 formula groups · 40 atomic rules · 171 parameters.</p><div class="grid"><div class="panel"><h3>Formula implementation</h3><ul><li>{exact} exact declared arithmetic groups</li><li>{proc} declared-input procedures</li><li>{partial} partially specified textual constructions</li></ul><p>All 14 chapter routes execute 125 groups through 145 operations, with {summary['source_v9_validation']['chapter_operation_link_passes']} chapter-operation fixture passes and {summary['source_v9_validation']['atomic_rule_fixture_passes']} atomic-rule checks. Declared inputs and prior physical and boundary limits remain; independent sky accuracy is not certified.</p></div><div class="panel"><h3>Sanskrit and commentary evidence</h3><p>{summary['source_v11_text']['working_selections']} working readings across {summary['source_v11_text']['sites']} disputed sites. The other 426 records retain prior normalized agreements or edition decisions. Direct image checks cover {len(penn)} passages in I–IV. All chapters remain open for critical authentication and independent observation.</p><p>Corroboration of digitized editions and commentary is not independent manuscript authentication.</p></div><div class="panel"><h3>Evidence and downloads</h3><p class="accuracy-downloads">{dls}</p></div></div><p>{citation("W")} · Whish MS 12, both volumes (178 MB PDF). All 304 PDF pages are indexed. Verse collation and independent observational certification remain open.</p><details id="references"><summary>Documents and manuscript references ({len(refs)})</summary><ol>{bibliography}</ol></details><h3 class="reader-heading">Sanskrit chapter reader</h3><div class="chapter-list">{''.join(links)}</div></section>'''
+    return f'''<section id="accuracy" class="section"><h2>Precision and accuracy</h2><p>500 Sanskrit verse records · 125 formula groups · 40 atomic rules · 171 parameters.</p><div class="grid"><div class="panel"><h3>Formula implementation</h3><ul><li>{exact} exact declared arithmetic groups</li><li>{proc} declared-input procedures</li><li>{partial} partially specified textual constructions</li></ul><p>All 14 chapter routes execute 125 groups through 145 operations, with {summary['source_v9_validation']['chapter_operation_link_passes']} chapter-operation fixture passes and {summary['source_v9_validation']['atomic_rule_fixture_passes']} atomic-rule checks. Declared inputs and prior physical and boundary limits remain; independent sky accuracy is not certified.</p></div><div class="panel"><h3>Sanskrit and commentary evidence</h3><p>{summary['source_v11_text']['working_selections']} working readings across {summary['source_v11_text']['sites']} disputed sites. The other 426 records retain prior normalized agreements or edition decisions. Direct image checks cover {len(penn)} passages in I–IV. All chapters remain open for critical authentication and independent observation.</p><p>Corroboration of digitized editions and commentary is not independent manuscript authentication.</p></div><div class="panel"><h3>Evidence and downloads</h3><p class="accuracy-downloads">{dls}</p></div></div><p>{citation("W")} · Whish MS 12, both volumes (178 MB PDF). All 304 PDF pages are indexed. Six verses have catalogue comparisons. No chapter has full manuscript or observational certification.</p><details id="whish"><summary>Whish 12(1) · 44 candidate leaf sides</summary><p>Open each image and use the indicated half. The proposed order runs backwards through the scan. The catalogue records an additional passage after XIV.27 on 21v. Its numbering remains open.</p><ol>{folios}</ol></details><details id="references"><summary>Documents and manuscript references ({len(refs)})</summary><ol>{bibliography}</ol></details><h3 class="reader-heading">Sanskrit chapter reader</h3><div class="chapter-list">{''.join(links)}</div></section>'''

@@ -1,0 +1,501 @@
+﻿verse_id,chapter,archive_iast,previous_reading,whish_evidence,candidate_side,comparison,direct_authentication
+SS.1.1,1,acintyāvyaktarūpāya nirguṇāya guṇātmane | samastajagadādhāra mūrtaye brahmaṇe namaḥ ||1||,NORMALIZED_AGREEMENT,CATALOGUE_EXCERPT,1r,The catalogue corrects guṇanmane to guṇātmane. Its mūrttaye doubles t. Keep the editorial correction distinct from the manuscript spelling.,OPEN
+SS.1.2,1,alpāvaśiṣṭe tu kṛte mayo nāma mahāsuraḥ | rahasyaṃ paramaṃ puṇyaṃ jijñāsurjñānamuttamam ||2||,NORMALIZED_AGREEMENT,CATALOGUE_EXCERPT,1r,After spacing normalization the words agree. RAS and WC reproduce the same witness.,OPEN
+SS.1.3,1,vedāṅgam agrayam akhilam jyotiṣām gatikāraṇam | ārādhayan vivasvantaṃ tapastepe sudurścaram,GRETIL_READING_CORROBORATED,CATALOGUE_EXCERPT,1r,agryam versus archive agrayam. The close tepetidustaraṃ differs from the archive ending tepe sudurścaram. Preserve sandhi and do not silently import the Nepal form.,OPEN
+SS.1.4,1,toṣitastapasā tena prītastasmai varārthine | grahāṇāṃ caritaṃ prādānmayāya savitā svayam 4,NORMALIZED_AGREEMENT,CATALOGUE_EXCERPT,1r,The catalogue separates prādāt mayāya where the archive joins prādānmayāya. Sandhi accounts for the final consonant before m.,OPEN
+SS.1.5,1,viditaste mayā bhāvastōṣitastapasā hyaham | dadyāṃ kālāśrayaṃ jñānaṃ grahāṇāṃ caritaṃ mahat ||5||,NORMALIZED_AGREEMENT,CATALOGUE_EXCERPT,1r,The catalogue has tapasārādhitas tv ahaṃ and jyotiṣāñ where the archive has tōṣitastapasā hyaham and grahāṇāṃ. This changes the words.,OPEN
+SS.1.6,1,na me tejaḥ sahaḥ kaścidākhyātuṃ nāsti me kṣaṇaḥ | madaṃśaḥ puruṣo'yaṃ te niśśeṣaṃ kathayiṣyati 6,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.7,1,ityuktvāntardadhe devaḥ samādiśyāṃśamātmanaḥ | sa pumān mayamāhedam praṇataṃ prāñjalisthitam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.8,1,śṛṇuṣvaikamanāḥ pūrvaṁ yaduktaṁ jñānamuttamam | yuge yuge maharṣīṇāṁ svayameva vivasvatā 8,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.9,1,śāstramādyaṃ tadevedaṃ yat pūrvaṃ prāha bhāskaraḥ | yugānāṃ varivartana kālabhedo'tra kevalaḥ ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.10,1,lokānāmantakṛt kālaḥ kālo’nyaḥ kalanātmakaḥ | sa dvidhā sthūlasūkṣmatvānmūrtaścāmūrta ucyate,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.11,1,prāṇādiḥ kathito mūrtas-truṭyādyo-'mūrtasaṃjñakaḥ | ṣaḍbhiḥ prāṇair-vināḍī syāt tat-ṣaṣṭyā nāḍikā smṛtā || 11 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.12,1,nāḍīṣaṣṭyā tu nākṣatramahorātraṁ prakīrtitam | tattriṁśatā bavenmāsaḥ sāvano'rkodayais tathā ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.13,1,aindavas tithibhis tadvat saṃkrāntyā saura ucyate | māsair dvādaśabhir varṣa divyaṃ tadaha ucyate 13,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.14,1,surāsurāṇām anyonyam ahorātraṁ viparyayāt | tat ṣaṣṭiḥ ṣaḍguṇā divyaṁ varṣam āsuram eva ca,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.15,1,tad dvādaśa-sahasrāṇi caturyugam udāhṛtam | sūryābda-saṅkhyayā dvitri-sāgarair ayutāhataiḥ || 15,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.16,1,sandhyāsandhyāṃśasahitaṃ vijñeyaṃ taccaturuyugam | kṛtādīnāṃ vyavastheyaṃ dharmapādavyavasthayā,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.17,1,yugasya daśamo bhāgaścatustridvyekasaṅguṇaḥ | kramāt kṛtayugādīnāṃ ṣaṣṭhāṃśaḥ sandhyayoḥ svakaḥ 17,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.18,1,yugānāṃ saptatiḥ saikā manvantaramihochyate | kṛtābdasaṅkhyā tasyānte sandhiḥ prokto jalaplavaḥ ||18||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.19,1,sasandhayaste manavaḥ kalpe jñeyāś caturdaśa | kṛtapramāṇaḥ kalpādau sandhiḥ pañcadaśaḥ smṛtaḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.20,1,itthaṃ yugasahasreṇa bhūtasaṃhārakārakaḥ | kalpo brāhmamahaḥ proktaṃ śarvarī tasya tāvatī,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.21,1,paramāyuḥ śataṃ tasya tayā'horātrasaṅkhyayā | āyuṣo'rdhamitaṃ tasya śeṣakalpo'yamādimah || 21,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.22,1,kalpād asmāc ca manavaḥ ṣaḍ vyatītāḥ sasandhayaḥ | vaivasvatasya ca manor yugānāṃ trighano gataḥ || 22,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.23,1,aṣṭāviṁśādyugād asmād yātam etat kṛtaṁ yugam | ataḥ kālaṁ prasaṅkhyāya saṅkhyām ekatra piṇḍayet || 23 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.24,1,graharttadevadaiṣṭyādi sṛjato'sya carācaram | kṛtādrivedā divyābdāḥ śataghnā vedhaso gatāḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.25,1,paścād vrajanto'tijavān nakṣatraiḥ satataṃ grahāḥ | jīyamānāstu lambante tulyameva svamārgagāḥ || 25,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.26,1,prāggatitvam atasteṣāṁ bhagaṇaiḥ pratyahaṁ gatiḥ | pariṇāhavasād bhinnā tadvasād bhāni bhuñjate ||26||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.27,1,śīghragastānyathā'lpena kālena mahatā'lpagaḥ | teṣāṃ tu parivartana pauṣṇānte bhagaṇaḥ smṛtaḥ 27,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.28,1,vikalānāṃ kalā ṣaṣṭhayā tatṣaṣṭhayā bhāga ucyate | tattriṃśatā bhavedrāśirbhagaṇo dvādaśaiva te ||28||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.29,1,yuge sūryajñaśukrāṇāṃ khacatuṣkaradārṇavāḥ | kujārkiguruśīghrāṇāṃ bhagaṇāḥ pūrvayāyinām ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.30,1,indo rasāgnitritrīṣu saptabhūdharamārgaṇāḥ | dasratryaṣṭarasāṅkākṣilocanāni kujasya tu,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.31,1,budhaśīghrasya śūnyartukhāditryaṅkanagendavaḥ | bṛhaspateḥ khadasrākṣi vedaṣaḍvahnyastathā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.32,1,sitaśīghrasya ṣaṭsaptatriyamāśvikhbhūdharāḥ | śaner bhujaṅgaṣaṭpañcarasavedaniśākarāḥ 32,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.33,1,candroccasyāgniśūnyāśvivasusarpārṇavā yuge | vāmaṃ pātasya vasvagnisyamāśviśikhidassrakāḥ || 33 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.34,1,bhānām aṣṭākṣivasvadrittridvidvayaṣṭaśarendavaḥ | bhodayā bhagaṇaiḥ svaiḥ svair ūnāḥ svasvodāyā yuge,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.35,1,bhavanti śaśino māsāḥ sūryendubhagaṇāntaram | ravimāsonitāste tu śeṣāḥ syuradhimāsakāḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.36,1,sāvanāhāni cāndrebhyo dyubhyaḥ projjhaya tithikṣayāḥ | udayādudayaṃ bhānorbhūmisāvanavāsaraḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.37,1,vasudvayāṣṭādrirūpāṅkasaptādritithayo yuge | cāndrāḥ khāṣṭakhakhavvyomakhāgnikhartuniśākarāḥ ||37||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.38,1,ṣaḍvahnitrihutāśāṅgatithayaścādhimāsakāḥ | tithikṣayā yamārthāśvīdvyaṣṭavyomaśarāśvinah || 38 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.39,1,khacatuṣkasamudrāṣṭa kupaṃca ravimāsakāḥ | bhavanti bhodayā bhānubhagaṇairūnitāḥ kvahāḥ || 39 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.40,1,adhimāsonarātryarcācāndrasāvanavāsarāḥ | ete sahastrguṇitāḥ kalpe syurbhagaṇādayaḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.41,1,prāggateḥ sūryamandasya kalpe saptāṣṭavahnayaḥ | kaujasya vedakhayamā baudhasyāṣṭartuvahnayaḥ || 41 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.42,1,Khakharandhrāṇi jaivasya śaukrasyārthaguṇeṣavaḥ | Go'gnayaḥ śanimandasya pātānām atha vāmataḥ ||42||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.43,1,manudassrāstu kaujasya baudhasyāṣṭāṣṭasāgarāḥ | kṛtādricandrā jaivasya trikhāṅkāśca bhṛgostathā ||43||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.44,1,śanipātasyā bhagaṇāḥ kalpe yamarasartavaḥ | bhagaṇāḥ pūrvamevātra proktāścandroccapātayoḥ ||44||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.45,1,ṣaṇmanūnāṃ tu sampīḍya kālaṃ tatsandhibhiḥ saha | kalpādisandhinā sārdhaṃ vaivasvatamanostathā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.46,1,yugānāṃ trighanaṃ yātaṃ tathā kṛtayugaṃ tvidam | projjhaya sṛṣṭestataḥ kālaṃ pūrvoktaṃ divyasaṅkhyayā || 46,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.47,1,sūryābdasaṅkhyayā jñeyāḥ kṛtasyānte gatā amī | khacatuṣkayamādrayagniśararandhraniśākarāḥ 47,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.48,1,ata ūrdhvam amī yuktā gatakālābda-saṅkhyayā | māsīkṛtā yutā māsair madhuśuklādibhir gataiḥ ||48||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.49,1,pṛthaksthāste'dhimāsanāḥ sūryamāsavibhājitāḥ | labdhādhimāsakairyuktā dinīkṛtya dinānvitāḥ ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.50,1,dviṣṭhās tithikṣayābhyastāś cāndravāsarabhājitāḥ | labdhonarātrir-ohitā laṅkāyām-ardharātrikaḥ || 50 ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.51,1,sāvano dyugaṇaḥ sūryāddinamāsābdapāstatas | saptabhiḥ kṣayitaḥ śeṣaḥ sūryādyo vāsaresvaraḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.52,1,māsābdadinasaṅkhyā''ptam dvitrighnam rūpasaṃyutam | saptoddhṛtāvaśeṣau tu vijñeyau māsavarṣapau,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.53,1,yathā svabhagaṇābhyasto dinarāśiḥ kuvāsaraiḥ | vibhājito madhyagatyā bhagaṇādirgraho bhavet,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.54,1,evaṃ svaśīghramandoccā ye proktāḥ pūrvayāyinaḥ | vilomagatayaḥ pātāstadvaccakrād viśodhitāḥ 54,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.55,1,dvādaśaghnā guroryātā bhagaṇā vartamānakaiḥ | rāśibhiḥ sahitāḥ śuddhāḥ ṣaṣṭyā syurvijayādayaḥ ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.56,1,vistareṇaitaduditaṃ saṃkṣepād vyāvahārikam | madhyamānayanaṃ kāryaṃ grahāṇāmiṣṭato yugāt || 56,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.57,1,asmin kṛtayugasyānte sarve madhyagatā grahāḥ | vinā tu pātamandoccān meṣādau tulyatāmitāḥ ||57||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.58,1,makarādau śaśāṅkoccaṃ tatpātastu tulādigah | niraṃśatvaṃ gatāścānye noktāste mandacāriṇaḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.59,1,yojanāni śatānyaṣṭau bhūkarṇo dviguṇāni tu | tad-vargato daśaguṇāt padaṁ bhūparidhirbhavet 56,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.60,1,lambajyāghnas trijīvāptaḥ sphuṭo bhūparidhiḥ svakaḥ | tena deśāntarābhyastā grahabhuktir vibhājita ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.61,1,kalādi tatphalaṃ prācyāṃ grahebhyah pariśodhayet | rekhāpratīcīsaṃsthāne prakṣipet syuḥ svadeśajāḥ || 61,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.62,1,rākṣasālayadevaukāḥ śailayormadhyasūtragāḥ | rohitakamavantī ca yathā sannihitaṃ saraḥ 62,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.1.63,1,atītyonmīlanādindoḥ dṛksiddhirgaṇitāgatāt | yadā bhavet tadā prācyāṃ svasthānaṃ madhyato bhavet ||63||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.1.64,1,aprāpya ca bhavet paścādevaṃ vāpi nimīlanāt | tayorantaranāḍībhir hanyād bhūparidhiṃ sphuṭam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.65,1,ṣaṣṭyā vibhajya labdhaistu yojanaiḥ prāgathāparaiḥ | svadeśaḥ paridhau jñeyaḥ kuryāddeśāntaraṃ hi taiḥ 65,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.66,1,vāraprāvṛttiḥ prāgdeśe kṣapārdhe'bhyadhike bhavet | taddeśāntaranāḍībhiḥ paścādūne vinirdiśet ||66||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.67,1,iṣṭanāḍīguṇā bhuktiḥ ṣaṣṭyā bhaktā kalādikam | gate śodhyaṃ yutaṃ gamye kṛtvā tātkālikaḥ bhavet,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.1.68,1,bhacakraliptāśītyaṁśaṁ paramaṁ dakṣiṇottaram | vikṣipyate svapātena svakrāntyantādanuṣṇaguḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.69,1,tannavāṃśaṃ dviguṇitaṃ jīvas triguṇitaṃ kujaḥ | budhaśukrārkajāḥ pātair vikṣipyante caturguṇam || 66 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.1.70,1,evaṃ trighanarandhrārkarasārkārkā daśāhatāḥ | candrādīnāṃ kramāduktā madhyavikṣepaliptikāḥ 70,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.1,2,adṛśyarūpāḥ kālasya mūrttayo bhagaṇāśritāḥ | śīghramandoccāpātākhyā grahāṇāṃ gatihetavaḥ ||1||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.2,2,tadvātaraśmibhir baddhās taiḥ savyetarapāṇibhiḥ | prāk paścād apakṛṣyante yathāsannaṃ svadiṅmukham 2,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.3,2,pravahākhyo marut tāṃstu svoccābhimukhamīrayet | pūrvāparāpakṛṣṭāste gatiṃ yānti pṛthagvidhām,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.4,2,Grahāt prāgbhagaṇārdhasthaḥ prāṅmukhaṃ karṣati graham | Uccasaṃjño'parārdhasthastadvat paścānmukhaṃ graham || 4 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.5,2,svoccāpakṛṣṭā bhagaṇaiḥ prāṅmukhaṃ yānti yad grahāḥ | tat teṣu dhanamityuktaṃ phalaṃ paścānmukheṣvṛṇam,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.6,2,dakṣiṇottarato'pyevaṃ pāto rāhaḥ svarahaṃsā | vikṣipaty_eṣa vikṣepaṃ candrādīnām_apakramāt ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.7,2,uttarābhimukhaṃ pāto vikṣipatyaparārdhagaḥ | grahaṃ prāgbhagaṇārdhastho yāmyāyām apakarṣati ||7||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.8,2,budhabhārgavayoḥ śīghrāt tadvat pāto yadā sthitaḥ | tacchīghrākārṣaṇāt tau tu vikṣipyete yathoktavat,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.9,2,mahattvānmaṇḍalasyārkaḥ svalpamevāpakṛṣyate | maṇḍalālpatayā candrastato bahvapakṛṣyate || 6 ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.10,2,bhaumādayo 'lpamūrttitvācchīghramandoccasaṁjñakaiḥ | daivatair apakṛṣyante sudūramativegitāḥ || 10 ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.11,2,ato dhanarṇaṁ sumahat teṣāṁ gativasādbhavet | ākṛṣyamāṇāstair evaṁ vyomni yāntyanilāhatāḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.12,2,vakrā'tivakrā vikalā mandā mandatarā samā | tathā śīghratarā śīghrā grahāṇāmaṣṭadhā gatiḥ 12,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.13,2,tatrātiśīghrā śīghrākhyā mandā mandatarāsamā | ṛjvīti pañcadhā jñeyā yā vakrā sātivakragā 13,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.14,2,tattadgativashānnityaṃ yathā dṛk tulyatāṃ grahāḥ | prayānti tat pravakṣyāmi sphuṭīkaraṇamādarāt,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.15,2,rāśiliptāṣṭamo bhāgaḥ prathamaṃ jyārdhamucyate | tattadvibhaktalabdhonamiśritaṃ tad dvitīyakam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.16,2,ādyenaivaṃ kramāt piṇḍān bhaktvā labdhonasaṃyutāḥ | khaṇḍakāḥ syuścatuviṃśajjyārdhapiṇḍāḥ kramādamī || 16,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.17,2,tattvāśvino'ṅkābdhikṛtā rūpabhūmidharartavaḥ | khāṅkāṣṭau pañcaśūnyeśā bāṇarūpaguṇendavaḥ 17,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.18,2,śūnyalocanapañcaikāśchidrarūpamunīndavaḥ | viyaccandrātidhṛtayo guṇarandhrāmbarāśvinaḥ || 18 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.19,2,muniṣaḍyamnetrāṇi candrāgnikṛtadasrakāḥ | pañcāṣṭaviṣayākṣīṇi kuñjarāśvinagāśvinaḥ ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.20,2,randhrapañcāṣṭakayamā vasvadrayaṅkayamāstathā | kṛtāṣṭaśūnyajvalanā nagādriśaśivahnayaḥ || 20 ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.21,2,ṣaṭpañcalocanaguṇāścandranetrāgmivahnayaḥ | yamādrivahnijvalanā randhraśūnyārṇavāgnayaḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.22,2,rūpāgnisāgaraguṇā vasvagnikṛtavahnayaḥ | projjhayotkrameṇa vyāsārdhādutkramajyārdhapiṇḍakāḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.23,2,munayo randhrayamalā rasaṣaṭkā munīśvarāḥ | dvyaṣṭakā rūpaṣaḍdasrāḥ sāgarārthahutāśanāḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.24,2,khartuvedā navādrayarthā diṅnāgārūyarthakuñjarāḥ | nagāmbaraviyaccandrā rūpabhūdaraśaṅkarāḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.25,2,sharārṇavahutāśaikā bhujaṅgākṣiśarendavaḥ | navarūpamahībhrekā gajaikāṅkaniśākarāḥ || 25,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.26,2,guṇāśvirūpanetrāṇi pāvakāgniguṇāśvinaḥ | vasvarṇavārthayamalāsturaṅgartunagāśvinaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.27,2,navāṣṭanavānetrāṇi pāvakāikayamāgnayaḥ | gajāgnisāgaraguṇā utkramajyārdhapiṇḍakāḥ 27,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.28,2,paramāpakramajyā tu saptarandhraguṇendavaḥ | tadguṇā jyā trijīvāptā taccāpaṃ krāntirucyate || 28 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.29,2,grahaṃ saṃśodhya mandoccāt tathā śīghrād viśodhya ca | śeṣaṃ kendraṃ padaṃ tasmād bhujajyā koṭireva ca || 26 ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.30,2,gatād bhujajyā viṣame gamyāt koṭiḥ pade bhavet | yugme tu gamyād bāhujyā koṭijyā tu gatād bhavet 30,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.31,2,liptās tattvayamair bhaktā labdhaṃ jyāpiṇḍakaṃ gatam | gatagamyāntarābhyastaṃ vibhajet tattvalocanaiḥ 31,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.32,2,tadavāptaphalaṃ yojyaṃ jyāpiṇḍe gatasaṃjñake | syāt kramajyāvidhirayamutkramajyāsvapi smṛtaḥ,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.33,2,jyāṃ projjhaya śeṣaṃ tattvāśvi-hataṃ tad-vivaroddhṛtam | saṅkhyā-tattvāśvi-saṃvarge saṃyojya dhanur ucyate || 33,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.34,2,raver mandaparidhyaṃśā manavaḥ śītago radāḥ | yugmānte viṣamānte ca nakha liptonitāstayoḥ || 34,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.35,2,yugmānte'rthādrayah khāgnisurāḥ sūryā navārṇavāḥ | oje dvayagā vasuyamā radā rudrā gajābdhayah 35,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.36,2,kujādīnām ataḥ śaighrayā yugmānte'rthāgnidastrakāḥ | guṇāgnicandrāḥ khanagā dvirasākṣīṇi go'gnayaḥ ||36||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.37,2,ojānte dvitriyamalā dviviśve yamaparvatāḥ | khartudassrā viyadvedāḥ śīghrakarmaṇi kīrtitāḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.38,2,ojayugmāntaraguṇā bhujajyā trijyayoddhṛtā | yugmavṛtte dhanarṇaṁ syād ojād ūne'dhike sphuṭam || 38 ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.39,2,tadguṇe bhujakoṭijye bhagaṇāṃśavibhājite | tadbhujajyāphaladhanurmāndaṃ liptādikaṃ phalam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.40,2,śaighrayaṃ koṭiphalaṃ kendre makarādau dhanaṃ smṛtam | saṃśodhyaṃ tu trijīvāyāṃ kartyādau koṭijaṃ phalam || 40 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.41,2,tad-bāhu-phala-varṇaikyān mūlaṃ karṇaś calābhidhaḥ | trijyābhyastaṃ bhuja-phala cala-karṇa-vibhājitam || 41 ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.42,2,Labdhasya cāpaṃ liptādiphalaṃ śaighrayamidaṃ smṛtam | Etadādye kujādīnāṃ caturthe caiva karmaṇi || 42 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.43,2,māndaṃ karmaikam arkendraumādīnām athocyate | śaighraṃ māndaṃ punarmāndaṃ śaighraṃ catvāryanu-kramāt,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.44,2,madhye śīghraphalasyārdhaṃ māndamardhaphalaṃ tathā | madhyagrahe mandaphalaṃ sakalaṃ śaighrayameva ca || 44 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.45,2,ajādīkendre sarveṣāṃ śaighraye mānde ca karmaṇi | dhanaṃ grahāṇāṃ liptādi tulādāvṛṇameva ca,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.46,2,arkabāhuphalābhyastā grahabhuktirvibhājitā | bhacakrakalikābhistu liptāḥ kāryā grahe'rkavat,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.47,2,svamandabhuktisaṃśuddhā madhyabhuktirniśāpateḥ | dorjyantarādikaṃ kṛtvā bhuktāvṛṇadhanaṃ bhavet ||47||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.48,2,grahabhukteḥ phalaṃ kāryaṃ grahavanmandakarmaṇi | dorjyāntaraguṇā bhuktistattvanetrodhṛtā punaḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.49,2,svamandaparidhikṣuṇā bhagaṇāṃśoddhṛtāḥ kalāḥ | kartyādau tu dhanaṃ tatra makarādāvṛṇaṃ smṛtam ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.50,2,mandasphuṭīkṛtāṃ bhuktiṃ projjhaya śīghroccabhuktitaḥ | taccheṣaṃ vīvareṇātha hanyāt trijyāntyakarṇayoḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.51,2,calakarṇahataṃ bhuktau karṇe trijyā'dhike dhanam | ṛṇamūne'dhike projjhaya śeṣaṃ vakragatirbhavet || 51 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.52,2,dūrasthitaḥ svaśīghroccād grahaḥ śithilaraśmibhiḥ | savyetarākṛṣṭatanurbhaved vakragatistadā,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.53,2,kṛtartucandrairvedendraiḥ śūnyatryekairguṇāṣṭibhiḥ | śararudrairścaturtheṣu kendrāṁśairbhūsatādayaḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.54,2,bhavanti vakriṇas taiḥ svaiḥ svaiś cakrād viśodhitaiḥ | avaśiṣṭāṃśatulyaiḥ svaiḥ kendrair ujjhanti vakratām ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.55,2,mahatvācchīghraparidheḥ saptame bhṛgubhūsutau | aṣṭame jīvaśaśijau navame tu śanaiścaraḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.56,2,kujārkigurupātānāṃ grahavacchīghrajaṃ phalam | vāmaṃ tṛtīyakaṃ māndaṃ budhabhārgavayoḥ phalam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.57,2,svapātonād grahājīvā śīghraddhṛgujasaumyayoḥ | vikṣepaghnyantyakarnāptā vikṣepastrijyayā vidhoḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.2.58,2,vikṣepāpakramaikatve krāntirvikṣepasaṃyutā | digbhede viyutā spaṣṭā bhāskarasya yathā''gatā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.59,2,grahodayaprāṇahatā khakhāṣṭaikoddhṛtā gatiḥ | cakrāsavo labdhayutāḥ svāhorātrāsavaḥ smṛtāḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.60,2,krānteḥ kramotkramajye dve kṛtvā tatrotkramajyayā | hīnā trijyā dinavyāsadalaṃ taddakṣiṇottaram,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.61,2,krāntijyā viṣuvadbhāghnī kṣitijyā dvādaśoddhṛtā | trijyāguṇā'horātrārdhakarṇāptā carajā'savaḥ 61,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.62,2,tatkārmukamudakkrāntau dhanahānī pṛthak sthite | svāhorātracaturbhāge dinarātridale smṛte ||62||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.2.63,2,yāmyakrāntau viparyaste dviguṇe tu dinakṣape | vikṣepayuktonitayā krāntyā bhānāmapi svake,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.64,2,bhabhogo'ṣṭaśatīliptāḥ khāśviśailāstathā titheḥ | grahaliptā bhabhogāptā bhāni bhuktyā dinādikam 64,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.65,2,ravīnduyogaliptāśca yogā bhabhogabhājitāḥ | gatā gamyāśca ṣaṣṭighnyo bhuktiyogāptanāḍikāḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.2.66,2,arkonacandraliptābhyastithayo bhogabhājitāḥ | gatā gamyāśca ṣaṣṭighnyo nāḍyo bhuktyantaroddhṛtāḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.67,2,dhruvāṇi śakunir nāgaṃ tṛtīyaṃ tu catuṣpadam | kiṃstughnaṃ tu caturdaśyāḥ kṛṣṇāyāś cāparārdhataḥ ||67||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.68,2,bavādīni tataḥ sapta carākhyakaraṇāni ca | māse'ṣṭakṛtva ekaikaṁ karaṇānāṁ pravartate 68,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.2.69,2,tithyardhabhogaṃ sarveṣāṃ karaṇānāṃ prakalpayet | eṣā sphuṭagatiḥ proktā sūryādīnāṃ khacāriṇām ||66||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.1,3,śilātale'mbusaṃśuddhe vajralepē'pi vā same | tatra śaṅkvaṅgulairiṣṭaiḥ samaṃ maṇḍalamālikhet,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.2,3,tanmadhye sthāpayecchaṅku kalpanādvādaśāṅgulam | tacchāyāgraṁ spṛśedyatra vṛtte pūrvāparārdhayoḥ ||2||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.3,3,tatra bindū vidhāyobhau vṛtte pūrvāparābhidhau | tanmadhye timinā rekhā kartavyā dakṣiṇottarā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.4,3,yāmyottaradiśormadhye timinā pūrvapaścimā | diṅmadhyamatsyaiḥ saṃsādhyā vidiśastadvadeva hi || 4 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.5,3,caturasraṃ bahiḥ kuryāt sūtrair-madhyād-vinirgataiḥ | bhujasūtrāṅgulaistatra dattai-riṣṭaprabhā smṛtā || 5 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.6,3,prākpaścimāśritā rekhā procyate samamaṇḍale | unmaṇḍale ca viṣuvanmaṇḍale parikīrtyate,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.7,3,rekhā prācyaparā sādhyā viṣuvadbhāgragā tathā | iṣṭacchāyāviṣuvator madhyamāgrā'bhidhīyate,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.8,3,śaṅkucchāyākṛtiyuter mūlaṁ karṇo'sya vargataḥ | projjhaya śaṅkakṛtiṁ mūlaṁ chāyā śaṅkur viparyayāt ||8||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.9,3,triṃśatkṛtyo yuge bhānāṃ cakraṃ prāk parilambate | tadguṇād bhūdinairbhaktād dyugaṇādyadavāpyate,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.10,3,Taddostṛighnā daśāptāṃśā vijñeyā ayanābhidhāḥ | Tatsaṃskṛtād grahāt krānticchāyācaradalādikam || 10 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.11,3,Sphuṭaṁ dṛktulyatāṁ gacchedayane viṣuvatdvaye | Prāk cakraṁ calitaṁ hīne chāyārkāt karaṇāgate ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.12,3,antarāṃśairathāvṛtya paścāccheṣaistathā'dhike | evaṃ viṣuvatī chāyāsvadeśe yā dinārdhajā ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.13,3,dakṣiṇottararekhāyāṃ sā tatra viṣuvat prabhā | śaṅkucchāyāhate trijye viṣuvatkarṇabhājite 13,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.14,3,lambākṣajye tayōścāpē lambākṣau dakṣiṇau sadā | madhyacchāyā bhujastēna guṇitā tribhamaurvikā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.15,3,svakarṇāptā dhanurlipṭā natāstā dakṣiṇe bhuje | uttarāścotpre yāmyāstāḥ sūryakrāntiliptikāḥ 15,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.16,3,digbhede miśritāḥ sāmye viśliṣṭāścākṣaliptikāḥ | tābhyo'kṣajyā ca tad_vargaṃ projjhaya trijyākṛteḥ padam,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.17,3,lambajyā'rkaguṇā'kṣajyā viṣuvadbhā'tha lambayā | svākṣārkanatabhāgānāṁ diksāmye'ntaraman'yathā,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.18,3,digbhede'pakramaḥ śeṣastasya jyā trijyayā hatā | paramāpakramajyāptā cāpaṃ meṣādīgo raviḥ 18,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.19,3,kartryādau projjhaya cakrārthāt tulādau bhārdhasaṃyutāt | mṛgādau projjhaya bhagaṇānmadhyāhne'rkaḥ sphuṭo bhavet,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.20,3,tanmāndamasakṛd vāmaṃ phalaṃ madhyo divākaraḥ | svākṣārkāpakramayutirdiksāmye'ntaramanathā 20,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.3.21,3,śeṣaṃ natāṃśāḥ sūryasya tadbāhujyā ca koṭijā | śaṅkamānāṅgalābhyaste bhujatrijye yathākramam,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.3.22,3,koṭijyayā vibhajyāpte chāyākarṇāvahardale | krāntijyā viṣuvatkarṇaguṇāptā śaṅkujīvayā ||22||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.23,3,arkāgrā seṣṭakarṇaghnī madhyakarṇoddhṛtā svakā | viṣuvadbhāyutā'rkāgrā yāmye syāduttaro bhujaḥ ||23||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.24,3,viṣuvatyāṃ viśodhyodaggole syād bāhuruttaraḥ | viparyayād bhujo yāmyaḥ bhavet prācyaparāntare ||24||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.3.25,3,mādhyāhniko bhujo nityaṃ chāyā mādhyāhnikī smṛtā | lambākṣajīve viṣuvacchāyādvādaśasaṅguṇe,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.26,3,krāntijyāpte tu tau karṇau samamaṇḍalage ravau | saumyākṣonā yadā krāntiḥ syāttadā dyudalaśravaḥ ||26||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.27,3,viṣuvacchāyayā'bhyastaḥ karṇo madhyāgrayoddhṛtaḥ | svakrāntijyā trijīvāghnī lambajyāptā'gramaurvikā ||27||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.28,3,sveṣṭakarṇahatā bhaktā trijyayā'grā'ṅgulādikā | trijyāvarḡārdhato'grajyāvarḡonād dvādaśāhatāt ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.29,3,punar dvādaśanighnācca labhyate yat phalaṃ budhaiḥ | śaṅkuvargārdhasaṃyukta viṣuvadvargabhājitāt,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.30,3,tadeva karaṇīnām tāṁ pṛthak sthāpayed budhaḥ | arkaghnī viṣuvacchāyā'grajayā guṇitā tathā 30,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.31,3,bhaktā phalākhyaṃ tad-varga-saṃyukta-karaṇī-padam | phalena hīna-saṃyuktaṃ dakṣiṇottara-golayoḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.32,3,yāmyayorvidisoḥ śaṅkurevaṃ yāmyottare ravau | paribhramati śaṅkostu śaṅkuruttarayostu saḥ 32,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.33,3,tat trijyā-varga-viśleṣān mūlaṃ dṛgjyā'bhidhīyate | svaśaṅkunā vibhajyāpte dṛktrijye dvādaśāhate || 33 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.34,3,chāyākarṇau tu koṇeṣu yathāsvaṃ deśakālayoḥ | trijyodajāyuktā yāmyāyāṃ tadvivarjitā,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.35,3,Antyā natotkramajyonā svāhorātrārdhasaṅguṇā | Trijyābhaktā bhavet chedo lambajyāghno'tha bhājitaḥ ||35||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.3.36,3,tribhajyayā bhavechchaṅkas tadvar_gaṁ pariśodhayet | trijyāvar_gāt padaṁ dṛg_jyā chāyākar_ṇau tu pūr_vavat,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.37,3,abhīṣṭacchāyayā'bhyastā trijyā tatkarṇabhājitā | dṛgjyā tadvargasaṃśuddhāt trijyāvarḡācca yat padam || 37 ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.38,3,śaṅkaḥ sa tribhajīvāghnaḥ svalambajyāvibhājitaḥ | chedaḥ sa trijyayābhyastaḥ svāhorātrārdhabhājitaḥ || 38 ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.39,3,unnatajyā tayā hīnā svāntyā śeṣasya kārmukam | utkramajyābhirevaṃ syuḥ prākpaścārdhanatāsavaḥ || 36 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.40,3,iṣṭāgrāghnī tu lambajyā svakarnāṅgulabhājitā | krāntijyā sā trijīvāghnī paramāpakramoddhṛtā || 40,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.41,3,Taccāpaṃ bhādikaṃ kṣetraṃ padai-s-tatra bhavo raviḥ | Iṣṭe'hni madhye prāk paścād dhṛte bāhutrayāntare ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.42,3,matsyadvayāntarayutestrispṛksūtreṇa bhābhramaḥ | tribhadyukarṇārdhaguṇāḥ svāhorātrārdhabhājitāḥ,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.43,3,kramād ekadvitribhajyās taccāpāni pṛthak pṛthak | svādho'dhaḥ pariśodhyā'tha meṣāl laṅkoddayāsavaḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.3.44,3,khāgāṣṭayo'rthago'gaikāḥ śaratryaṅkahimāṃśavaḥ | svadeśacarakhaṇḍonā bhavantīṣṭodayāsavaḥ ||44||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.45,3,vyastā vyastairyutāḥ svaiḥ svaiḥ karkaṭādyāstatastrayaḥ | utkrameṇa ṣaḍ evaite bhavantīṣṭāstulādayaḥ ||45||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.46,3,gatabhogyāsavaḥ kāryā bhāskarādiṣṭakālikāt | svodayāsuhatā bhuktabhogyā bhaktāḥ khavahnibhiḥ || 46 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.3.47,3,abhīṣṭaghaṭikāsubhyo bhogyāsūn praviśodhayet | tadvat tadeṣyalagnāsūnevaṃ yātān tathotkramāt || 47 ||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.48,3,śeṣaṃ cet triṃśatā 'bhyastam aśuddhena vibhājitam | bhāgahīnaṃ ca yuktaṃ ca tallagnaṃ kṣitije tadā || 48,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.49,3,prāk-paścān-natā-nāḍībhis-tasmāl-laṅkodāyāsubhiḥ | bhānau kṣayadhane kṛtvā madhyalagnaṁ tadā bhavet ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.3.50,3,bhogyāsūnūnakasyātha bhuktāsūnadhikasyā ca | sampīḍyāntaralagnāsūnevaṃ syāt kālasādhanam ||50||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.3.51,3,sūryādūne niśāśeṣe lagne'rkādadhike divā | bhacakrārthayutād bhānoradhike'stamayāt param,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.4.1,4,sārdhāni ṣaṭ sahasrāṇi yojanāni vivasvataḥ | viṣkambho maṇḍalasyendoḥ sahāśītyā catuśśatam 1,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.4.2,4,sphuṭasvabhuktyā guṇitau madhyabhuktyoddhṛtau sphuṭau | raveḥ svabhagaṇābhyastaḥ śaśāṅkabhagaṇoddhṛtaḥ 2,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.4.3,4,śaśāṅkakakṣāguṇito bhājito vā'rkakakṣayā | viṣkambhaścandrakakṣāyāṁ tithyāptā mānaliptikāḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.4.4,4,sphuṭendubhuktirbhūvyāsa guṇitā madhyayoddhṛtā | labdhaṃ sūcī mahīvyāsasphuṭārkaśravaṇāntaram 4,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.4.5,4,madhyenduvyāsaguṇitaṁ madhyārkavyāsabhājitam | viśodhya labdhaṁ sūcyāṁ tu tamo liptāstu pūrvavat || 5,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.4.6,4,bhānor bhārdhe mahīcchāyā tat-tulye 'rka-same 'pi vā | śaśāṅka-pāte grahaṇaṁ kiyad-bhāgādhikonake,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.4.7,4,tulyau rāśyādibhiḥ syātām amāvāsyāntakālikau | sūryendū paurṇamāsyante bhārdhe bhāgādibhiḥ samau,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.4.8,4,sataiṣyaparvanāḍīnāṃ svaphalenonasaṃyutau | samaliptau bhavetāṃ tau pātastātkālika'nyathā || 8 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.4.9,4,chādako bhāskarasyenduradhaḥstho ghanavad bhavet | bhūcchāyāṃ prāṅmukhaścandro viśatyasya bhavedasau ||6||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.4.10,4,tātkālikeinduvikṣepaṃ chādyacchādakamānayoḥ | yogārdhāt projya yaccheṣaṃ tāvacchnnaṃ taducyate || 10 ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.4.11,4,grāhyamānādhike tasmin sakalaṃ nyūnamanyathā | yogārdhādadhike na syād vikṣepe grāsasambhavaḥ || 11,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.4.12,4,grāhya-grāhaka-saṃyoga-viyogau dalitau pṛthak | vikṣepa-varga-hīnābhyāṃ tad-vargābhyām ubhe pade ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.4.13,4,ṣaṣṭyā saṅguṇya sūryendvor bhuktyantaravibhājite | syātāṁ sthitivimardārdhe nāḍikādiphale tayoḥ 13,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.4.14,4,sthityardhanāḍikā'bhyastā gatayaḥ ṣaṣṭibhājitāḥ | liptādi pragrahe śodhyaṃ mokṣe deyaṃ punaḥ punaḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.4.15,4,tadvikṣepaiḥ sthitidalaṃ vimardārdhaṃ tathā'sakṛt | saṃsādhyamanyathā pāte talliptādi phalaṃ svakam || 15,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.4.16,4,sphuṭatithyavasāne tu madhyagrahaṇamādiśet | sthityardhanāḍikāhīne sparśo mokṣastu saṃyute ||16||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.4.17,4,tad-vadev vimardārdha-nāḍikā hīna-saṃyute | nimīlanonmīlanākhye bhavetāṃ sakala-grahe,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.4.18,4,iṣṭanāḍīvihīnena stityardhenārkacandrayoḥ | bhuktyantaraṃ samāhanyāt ṣaṣṭyāptāḥ koṭiliptikāḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.4.19,4,bhānor grahe koṭiliptā madhyasthityardhasaṅguṇāḥ | sphuṭasthityardhasaṃbhaktāḥ sphuṭāḥ koṭikalāḥ smṛtāḥ ||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.4.20,4,kṣepo bhujastayorvargayutermūlaṃ śravastu tat | mānayogārdhataḥ projjhaya grāsastātkaliko bhavet || 20,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.4.21,4,madhyagrahaṇataścordhvamiṣṭanāḍīrviśodhayet | sthityardhānmaukṣikāccheṣaṃ prāgvaccheṣaṃ tu maukṣike ||21||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.4.22,4,grāhyagrāhakayogārdhācchodhyāḥ svacchannaliptikāḥ | tadvargāt projjhya tatkālavikṣepasya kṛtiṃ padam 22,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.4.23,4,koṭiliptā raveḥ spaṣṭasthityardhenāhatā hatāḥ | madhyena liptāstannāḍyaḥ sthitivaddmāsanāḍikāḥ || 23,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.4.24,4,natajyā'kṣajyayā'bhyastā trijyāptā tasya kārmukam | valanāṃśāḥ saumyayāmyāḥ pūrvāparakapālayoḥ ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.4.25,4,rāśitrayayutād grāhyāt krāntyāṁśair diksamair yutāḥ | bhede'ntarājyā valanā saptatyaṅgulabhājitā,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.4.26,4,sonnataṁ dinamadhyārdhaṁ dinārdhāptaṁ phalena tu | chindyād vikṣepamānāni tānyeṣāmaṅgulāni tu || 26 ||,VERSE_BOUNDARY_NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.5.1,5,Madhyalagnasame bhānau harijasya na sambhavaḥ | Akṣodaṅghyabhakrāntisāmye nāvanaterapi || 1 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.5.2,5,deśakālaviśeṣeṇa yathā'vanatisambhavaḥ | lambanasyāpi pūrvānyadigvaśācca tathocyate,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.5.3,5,lagnaṃ parvāntanāḍīnāṃ kuryyāt svairudayāsubhiḥ | tajyā'ntyāpakramajyāghnī lambajyāptodayābhidhā,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.5.4,5,tadā laṅkodayairlagnaṃ madhyasaṃjñaṃ yathoditam | tatkrāntyakṣāṃśasaṃyogo diksāmye'ntaramanyathā,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.5.5,5,śeṣaṃ natāṃśāstanmaurvī madhyajyā sā'bhidhīyate | madhyodayajyayā'bhyastā trijyāptā vargitaṃ phalam 5,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.5.6,5,madhyajyāvargaviśliṣṭaṃ dṛkṣepaḥ śeṣataḥ padam | tattrijyāvargaviśleṣānmūlaṃ śaṅkaḥ sa dṛggatiḥ || 6 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.5.7,5,natāṃśabāhukoṭijye sphuṭe dṛkkṣepadṛggatī | ekajyāvaṛgatashchedo labdhaṃ dṛggatijīvayā 7,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.5.8,5,madhyalagnārkaviśleṣajyā chedena vibhājitā | ravīndvorlambanaṃ jñeyaṃ prākpaścād ghaṭikādikam || 8 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.5.9,5,madhyalagnādhike bhānau tithyantāt praviśodhayet | dhanamūne'sakṛt karma yāvat sarvaṁ sthirībhavet ||6||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.5.10,5,dṛkṣepaḥ śītatigmāṃśvormadhyabhuktyantarāhataḥ | tithighnatrijyayā bhakto labdhaṃ sā'vanatirbhavet ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.5.11,5,dṛkṣepāt saptatihṛtād bhaved vā'vanatiḥ phalam | athavā trijjyayā bhaktāt saptasaptakasaṅguṇāt,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.5.12,5,madhyajyādigvaśāt sā ca vijñeyā dakṣiṇottarā | senduvikṣepadiksāmye yuktā viśleṣitā'nyathā,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.5.13,5,tathā sthitivimardārdhagrasādyaṃ tu yathoditam | pramāṇaṃ valanābhīṣṭagrāsādi himaraśmivat,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.5.14,5,Sthityarthonādhikāt prāgvat tithyantāllambanaṃ punaḥ | grāsamokṣodbhavaṃ sādhyaṃ tanmadhyaharijāntaram 14,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.5.15,5,prākkapāle'dhikaṃ madhyād bhavet prāgrahaṇaṃ yadi | maukṣikaṃ lambanaṃ hīnaṃ paścārdhe tu viparyayaḥ || 15,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.5.16,5,tadā mokṣasthitidale deyaṃ prāgrahaṇe tathā | harijāntarakaṃ śodhyaṃ yatraitat syād viparyayaḥ || 16 ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.5.17,5,etad uktaṃ kapālaikye tad bhede lambanaikatā | sve sve sthitidale yojyā vimardārdhe'pi coktavat || 17 ||,VERSE_BOUNDARY_NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.1,6,na chedyakamṛte yasmādbhedā grahaṇayoḥ sphuṭāḥ | jñāyante tat pravakṣyāmi chedyakajñānamuttamam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.2,6,susādhitāyāmavanau binduṃ kṛtvā tato likhet | saptavargāṅgulenādau maṇḍalaṃ valanāśritam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.3,6,grāhya-grāhyakayogārdhasammitena dvitīyakam | maṇḍalaṃ tatsamāsākhyaṃ grāhyārdhena tṛtīyakam ||3||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.6.4,6,yāmyottarāprācyaparāsādhanaṃ pūrvavat diśām | prāgindorgrahaṇaṃ paścānmokṣo'rkasya viparyāt ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.6.5,6,yathādiśaṃ prāgrahaṇaṃ valanaṃ himadīdhideḥ | maukhikaṃ tu viparyastaṃ viparītamidaṃ raveḥ || 5 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.6.6,6,valanāgrānnayenmadhyaṃ sūtraṃ yad yatra saṃspṛśet | tatsamāse tato deyau vikṣepau grāsamaukṣikau,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.7,6,vikṣepāgrāt punaḥ sūtraṃ madhyabinduṃ praveśayet | tadgrāhyabindusaṃsparśād grāsamokṣau vinirdiśet,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.8,6,nityaśo'rkasya vikṣepāḥ parilekhe yathādiśam | viparītāḥ śaśāṅkasya tadvaśādatha madhyamam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.9,6,valanaṁ prāṅmukhaṁ deyaṁ tadvikṣepaikatā yadi | bhede paścānmukhaṁ deyamindoḥ bhānorviparyayāt ||6||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.6.10,6,valanāgrāt punaḥ sūtraṃ madhyabinduṃ praveśayet | madhyasūtreṇa vikṣepaṃ valanābhimukhaṃ nayet || 10,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.11,6,vikṣepāgrāllikhed vṛttaṃ grāhakārdhena tena yat | grāhyavṛttaṃ samākrāntaṃ tadgrastaṃ tamasā bhavet 11,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.12,6,chhedyakaṃ likhatā bhūmau phalake vā vipaścitā | viparyayo diśāṃ kāryaḥ pūrvāparakapālayoḥ || 12,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.6.13,6,svacchavāddvādaśāṃśo'pi grastaś candrasya dṛśyate | liptātrayam api grastaṃ tīkṣṇatvān na vivasvataḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.6.14,6,svasaṃjñitāstrayaḥ kāryā vikṣepāgreṣu bindavaḥ | tatra prāṅgadhyayormadhye tathā maukṣikamadhyayoḥ ||14||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.6.15,6,likhenmatsyau tayormadhyānmukhapucchaviniḥsṛtam | prasārya sūtradvitayaṃ tayoryatra yutirbhavet,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.16,6,Tatra sūtreṇa vilikhec cāpaṃ bindutrayaspṛśā | Sa panthā grāhakasyokto yenāsau samprayāsyati,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.6.17,6,grāhyagrāhakayogārdhāt projjhayeṣṭagrāsamāgatam | avaśiṣṭāṅgulasamāṁ śalāṁ madhyabindutaḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.6.18,6,tayormārgōnmukhīṁ dadyād grāsataḥ prāg grahāśritām | vimuñcato mokṣadiśi grāhakādhvānamēva sā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.19,6,spṛśet yatra tato vṛttaṃ grāhakārdhena saṃlikhet | tena grāhyaṃ yadākrāntaṃ tat tamograstamādiśet,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.6.20,6,mānāntarārdhena mitāṃ śalākāṃ grāsadiṅgurakhīm | nimīlanākhyāṃ dadyāt sā tanmārge yatra saṃspṛśet || २०,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.6.21,6,tato grāhakakhaṇḍena prāgvanmaṇḍalamālikhet | tadgrāhyamaṇḍalayutiryatra tatra nimīlanam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.6.22,6,evam unmīlane mokṣadiṅgukhīṁ samprasārayet | vilikhenmaṇḍalaṃ prāgvad unmīlanamathoktavat 22,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.6.23,6,adhardhādūne sadhūmraṃ syāt kṛṣṇamardhādhike bhavet | vimuñcataḥ kṛṣṇatāmra kapilaṃ sakalagrahe,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.6.24,6,rahasyametad devānāṁ na deyaṁ yasya kasyacit | suparīkṣitaśiṣyāya deyaṁ vatsaravāsine,VERSE_BOUNDARY_NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.7.1,7,tārāgrahāṇām anyonyam syātām yuddhasamāgamau | samāgamaḥ śaśāṅkena sūryeṇāstamanam saha ||1||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.7.2,7,śīghra mandādhike'tītaḥ saṃyogo bhavitā'nyathā | dvayoḥ prāgyāyinorevaṃ vakriṇostu viparyayāt || 2,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.7.3,7,prāgyāyinyadhike'tīto vakriṇyeṣyaḥ samāgamaḥ | grahāntarakalāḥ svasvabhuktilipṭāsamāhatāḥ || 3 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.4,7,bhuktyantareṇa vibhajedanulomavilomayoḥ | dvayorvakriṇyathaikasmin bhuktiyogena bhājayet || 4 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.7.5,7,labdhaṃ liptādikaṃ śodhyaṃ gate deyaṃ bhaviṣyati | viparyayād vakragatyor ekasmiṃs tu dhanavyayau || 5 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.7.6,7,samaliptau bhavetāṁ tau grahau bhagaṇasaṁsthitau | vivaraṁ tadvaduddhṛtya dinādi phalamiṣyate || 6 ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.7.7,7,kṛtvā dinakṣapāmānaṃ tathā vikṣepaliptikāḥ | natonnataṃ sādhayitvā svakāllagnavasāṭ tayoḥ ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.8,7,viṣuvacchāyayā'bhyastād vikṣepād dvādaśoddhṛtāt | phalaṃ svanatanāḍīghnaṃ svadinārdhavibhājitam,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.9,7,labdhaṃ prācyām ṛṇaṃ saumyād vikṣepāt paścime dhanam | dakṣiṇe prākkapāle svaṃ paścime tu tathā kṣayaḥ,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.10,7,satribhagraha-ja-krāntibhāgaghnāḥ kṣepaliptikāḥ | vikalāḥ svamṛṇaṃ krāntikṣepayorbhinnatulyayoḥ || 10 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.7.11,7,nakṣatragrahayogeṣu grahāstodayasādhane | śṛṅgonnatau tu candrasya dṛkkarmādāvidaṃ smṛtam ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.7.12,7,tātkālikau punaḥ kāryau vikṣepau ca tatastayoḥ | diktulye tvantaraṃ bhede yogaḥ śiṣṭaṃ grahāntaram || 12 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.13,7,kujārkījñāmarejyānāṃ triṃśadardhārardhavardhitāḥ | viṣkambhāścandrakakṣāyāṃ bhṛgoḥ ṣaṣṭirudāhṛtā ||13||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.7.14,7,tricatukkarṇayutyāptāste dvighnāstrijyayā hatāḥ | sphuṭāḥ svakkarṇāstithyāptā bhaveyurmānaliptikāḥ 14,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.15,7,chāyābhūmau viparyaste svacchāyāgre tu darśayet | grahaḥ svadarpaṇāntaḥsthaḥ śaṅkvagre sampradṛśyate,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.16,7,pañcahastocchritau śaṅka yathādigbhramasaṃsthitau | grahāntareṇa vikṣiptāvadhō hastanikhātagau 16,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.7.17,7,chāyākarṇau tato dadyācchāyāgrācchaṅkumūrdhagau | chāyākarṇāgrasaṃyoge saṃsthitasya pradarśayet,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.7.18,7,svaśaṅkumūrdhagau vyogni grahau dṛktulyatāmitau | ullekhaṃ tārakāsparśād bhede bhedaḥ prakīrtyate 18,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.19,7,yuddham aṃśuvimardākhyam aṃśuyoge parasparam | aṃśādūne'pasavyākhyaṃ yuddham eko'tra ced aṇuḥ || 16 ||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.20,7,samāgamo'ṃśādadhike bhavataścedbalānvitau | apasavye jito yuddhe pihito'ṇuradīptimān ||20||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.21,7,rukṣo vivarṇo vidhvasto vijito dakṣiṇāśritaḥ | udakstho dīptimān sthūlo jayī yāmye'pi yo balī,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.22,7,āsannāvapyubhau dīptau bhavataścet samāgamaḥ | svalpau dvāvapi vidhvastau bhavetāṃ kūṭavigrahau ||22||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.7.23,7,udakstho dakṣiṇastho vā bhārgavaḥ prāyaśo jayī | śaśāṅkenaivam eteṣāṁ kuryāt saṁyogasādhanam || 23,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.7.24,7,bhāvābhāvāya lokānāṃ kalpaneyaṃ pradarśitā | svamārgagāḥ prayāntyete dūramanyon'nyamāśritāḥ || 24,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.8.1,8,procyante liptikā bhānāṃ svabhogo'tha daśāhataḥ | bhavantyatītadhiṣṇyānāṃ yogaliptāyutā dhruvāḥ ||1||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.8.2,8,aṣṭārṇavāḥ śūnyakṛtāḥ pañcaṣaṣṭirnageṣavaḥ | aṣṭārthā abdhayo'ṣṭāgā aṅgāgā manavastathā 2,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.3,8,kṛteṣavo yugarasāḥ śūnyabāṇā viyadrasāḥ | khavedāḥ sāgaranagā gajāgāḥ sāgarartavaḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.8.4,8,manavo'tha rasā vedā vaiśvamāpyārdhabhogagam | āpyasyaivābhijit prānte vaiśvānte śravaṇasthitiḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.5,8,tricatuṣpādayoḥ sandhau śraviṣṭhā śravaṇasya tu | svabhogato viyannāgāḥ ṣaṭkṛtiryamalāśvinaḥ 5,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.8.6,8,randhrādrayah kramādeṣāṁ vikṣepāḥ svādapakramāt | diṅgāsaviṣayāḥ saumye yāmye pañca diśo nava || 6 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.7,8,Saumye rasāḥ khaṃ yāmye'gāḥ saumye khārkāstrayodaśa | Dakṣiṇe rudrayamalāḥ saptatriṁśadathottare || 7 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.8,8,yāmye 'dhyardhatrikakṛtā nava sārdhaśareṣavaḥ | uttarasyāṃ tathā ṣaṣṭistriṃśat ṣaṭtriṃśadeva hi,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.8.9,8,dakṣiṇe tvar'dhabhāgas tu caturviṁśatir uttare | bhāgāḥ ṣaḍviṁśatiḥ khaṁ ca dāsrādīnāṁ yathākramam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.10,8,aśītibhāgair yāmyāyām-agastyo mithunāntagaḥ | viṁśe ca mithunasyāṁśe mṛgavyādho vyavasthitaḥ || 10 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.11,8,vikṣepo dakṣiṇe bhāgaiḥ khārṇavaiḥ svādapakramāt | hutabhugbrahmahṛdayau vṛṣe dvāviṃśabhāgagau || 11 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.12,8,aṣṭābhistriṁśatā caiva vikṣiptāvuttareṇa tau | golaṁ badhvā parīkṣeta vikṣepaṁ dhruvakaṁ sphuṭam 12,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.8.13,8,vṛṣe saptadaśe bhāge yasya yāmyoṃ'śakadvayāt | vikṣepo'bhyadhiko bhindyād-rohiṇyāḥ śakaṭaṃ tu saḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.8.14,8,grahavad dyuniśe bhānāṁ kuryād dṛkkarma pūrvavat | grahamelakavaccheṣaṁ grahabhuktyā dināni ca,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.15,8,eṣyo hīne grahe yogo dhruvakādadhike gataḥ | viparyayād vakragate grahe jñeyaḥ samāgamaḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.8.16,8,phālgunyorbhādrapadayostathaivāṣāḍhayordvayoḥ | viśākhāśvinisaumyānāṁ yogatārottarā smṛtā || 16 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.17,8,Paścimottaratārāyā dvitīyā paścime sthitā | Hastasya yogatārā sā śraviṣṭhāyāśca paścimā || 17,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.18,8,jyeṣṭhāśravaṇamaitrāṇāṁ bārhaspatyasya madhyamā | bharaṇyāgneyapitryāṇāṁ revatyāś caiva dakṣiṇā || 18 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.19,8,Rohiṇyādityamūlānāṃ prācī sārpasya caiva hi | Yathā pratyavaśeṣāṇāṃ sthūlā syād yogatārakā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.20,8,Pūrvasyāṁ brahmahṛdayādaṁśakaiḥ pañcabhiḥ sthitaḥ | Prajāpatirvṛṣānte'sau saumye'ṣṭatriṁśadaṁśakaiḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.8.21,8,apām vatsas tu citrāyā uttare 'mśais tu pañcabhiḥ | bṛhat kiñcid ato bhāgair āpaḥ ṣaḍbhis tathottare 21,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.9.1,9,athodayāstamayayoḥ parijñānaṃ prakīrtyate | divākarakarākrāntamūrtīnām-alpatejasām,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.9.2,9,sūryādabhyadhikāḥ paścādastaṃ jīvakujārkajāḥ | ūnāḥ prāgudayaṃ yānti śukrajñau vakriṇau tathā ||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.9.3,9,Ūnā vivasvataḥ prācyāmastaṃ candrajñabhārgavāḥ | vrajantyabhyadhikāḥ paścādudayaṃ śīghrayāyinaḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.9.4,9,sūryāstakālikau paścāt prācyāmudayakālikau | divā cārkagrahau kuryād dṛkkarmātha grahasya tu || 4 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.5,9,tato lagnāntaraprāṇāḥ kālāṃśāḥ ṣaṣṭibhājitāḥ | pratīcyāṃ ṣaḍbhayutayoḥ tadvallagnāntarāsavaḥ ||5||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.9.6,9,ekādaśāmarejyasya tithisaṃkhyā'rkajasya ca | astāṃśā bhūmiputrasya daśa saptā'dhikāstataḥ ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.7,9,paścādastamayo'aṣṭābhirudayaḥ prāṅgahattyā | prāgastamudayaḥ paścādalpatvāddaśabhirbhūgoḥ 7,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.9.8,9,evaṃ budho dvādaśabhiścaturdaśabhiraṃśakaiḥ | vakrī śīghragatiścārkāt karotyastamayodayau,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.9.9,9,ebhyo'dhikaiḥ kālabhāgair dṛśyā nyūnairadarśanāḥ | bhavanti loke khacarā bhānubhāgrastamūrtayaḥ 6,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.10,9,tatkālāṃśāntarakalā bhuktyantaravibhājitāḥ | dinādi tatphalaṃ labdhaṃ bhuktiyogena vakriṇaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.11,9,tallagnāsuhate bhuktī aṣṭādaśaśatoddhṛte | syātāṃ kālagatī tābhyāṃ dinādi gatagamyayoḥ ||11||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.12,9,Svātyagastyamṛgavyādhacitrājyeṣṭhāḥ punarvasuḥ | Abhijid brahmahṛdayaṃ trayodaśabhiraṃśakaiḥ ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.13,9,hastaśravaṇaphālgunyaḥ śraviṣṭhā rohiṇī maghāḥ | caturdaśāṃśakair dṛśyā viśākhā'śvinidaivatam,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.9.14,9,kṛttikāmaitramūlāni sārpa raudrarkṣam eva ca | dṛśyante pañcadaśabhirāṣāḍhādvitayaṃ tathā ||14||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.9.15,9,bharaṇītiṣyasoumyāni soukṣmyāt triḥsaptakāṃśakaiḥ | śeṣāṇi saptadaśabhirdṛśyādṛśyāni bhāni tu,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.9.16,9,aṣṭādaśaśatābhyastā dṛśyāṃśāḥ svodayāsubhiḥ | vibhajya labdhāḥ kṣetrāṃśāstair dṛśyā'dṛśyatā'tha vā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.17,9,prāgeṣāmudayaḥ paścādasto dṛkkarma pūrvavat | gataiṣyadivasaprāptirbhānubhuktyā sadaiva hi ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.9.18,9,abhijid brahmahṛdayaṃ svātīvaiṣṇavavāsavāḥ | ahirbudhyamudaksthatvānna lupyante'rkaraśmibhiḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.10.1,10,udayāstaviddhiḥ prāgvat kartavyaḥ śītagorapi | bhāgaird vādaśabhiḥ paścād dṛśyaḥ prāg yātyadṛśyatām 1,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.10.2,10,ravīndvoḥ ṣaḍbhayutayoḥ prāgvallagnāntarāsavaḥ | ekarāśau ravīndrośca kāryā vivaraliptikāḥ 2,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.10.3,10,tannāḍikāhate bhuktī ravīndroḥ ṣaṣṭibhājite | tatphalānvitayorbhūyaḥ kartavyā vivarāsavaḥ 3,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.10.4,10,evaṃ yāvat sthirībhūtā ravīndvorantarāsavaḥ | taiḥ prāṇairastametīnduḥ śukle'rkāstamayāt param || 4,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.10.5,10,bhagaṇārdhaṃ raverdatvā kāryāstadvivarāsavaḥ | taiḥ prāṇaiḥ kṛṣṇapakṣe tu śītāṃśurudayaṃ vrajet,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.10.6,10,arkendroḥ krāntiviśleṣo diksāmye yutiranyathā | tajjyendurarkādyatrāsau vijñeyā dakṣiṇottarā,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.10.7,10,madhyāhnendhuprabhākarṇasaṅgaṇā yadi sottarā | tadārkaghna-akṣajīvāyāṁ śodhyā yojyā ca dakṣiṇā ||7||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.10.8,10,śeṣaṃ lambajyayā bhaktaṃ labdho bāhuḥ svadiṅmukhaḥ | koṭiḥ śaṅkas-tayor-vargayuter-mūlaṃ śrutir-bhavet ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.10.9,10,sūryonaśītagorliptāḥ śuklaṃ navaśatoddhṛtāḥ | candrabimbāṅgulābhyastaṃ hṛtaṃ dvādaśabhiḥ sphuṭam ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.10.10,10,datvā'rkasañjitaṃ bindu tato bāhaṃ svadiṅgukham | tataḥ paścānmukhīṃ koṭiṃ karṇaṃ koṭyagramadhyagam,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.10.11,10,koṭikarṇayutādvindor bimbaṃ tātkālikaṃ likhet | karṇasūtreṇa diksiddhiṃ prathamaṃ parikalpayet,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.10.12,10,śuklaṃ karṇena tad-bimbayogād antar-mukhaṃ nayet | śuklāgra-yāmyottarayoḥ madhye matsyau prasādhayet || 12 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.10.13,10,tanmadhyasūtrasaṃyogād bindutrispṛg likheddhanuḥ | prāg bimbaṃ yādṛgeva syāt tādṛk tatra dine śaśī 13,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.10.14,10,koṭyā diksādhanāt tiryak sūtrānte śṛṅgamunnatam | darśayedunnatāṁ koṭiṁ kṛtvā candrasya sā''kṛtiḥ ||14||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.10.15,10,kṛṣṇe ṣaḍbhayutaṃ sūryaṃ viśodhyendoḥ tathā'sitam | dadyād vāmaṃ bhujaṃ tatra paścimaṃ maṇḍalaṃ vidhoḥ 15,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.11.1,11,ekāyanagatau syātām sūryācandramasau yadā | tadyutau maṇḍale krāntyostulyatve vaidhṛtābhidhaḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.11.2,11,viparītayanagatau candrārkau krāntiliptikāḥ | samāstadā vyatīpāto bhagaṇārdhe tayoryutau ||2||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.11.3,11,tulyāṃśujālasamparkāt tayos tu pravahāhataḥ | taddṛkkrodhabhavo vahnir lokābhāvāya jāyate,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.4,11,vināśayati pāto'smin lokānāmasakṛdyataḥ | vyatīpātaḥ prasiddho'yaṃ saṃjñābhedena vaidhṛtaḥ ||4||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.5,11,sa kṛṣṇo dāruṇavapur lohitākṣo mahodaraḥ | sarvāniṣṭakaro raudro bhūyo bhūyaḥ prajāyate,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.6,11,bhāskarendvorbhacakrāntaścakrārdhāvadhisaṃsthayoḥ | dṛktulyasādhitāṃśādiyuktayoḥ svāvapakramau 6,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.7,11,Atha ojapadagasyendoḥ krāntirvikṣepasaṃskṛtā | Yadi syādadhikā bhānoḥ krānteḥ pāto gatastadā || 7 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.11.8,11,ūnā cet syāt tadā bhāvī vāmaṃ yugmapadasya ca | padānyatvaṃ vidhoḥ krāntir vikṣepācced viśuddhyati,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.11.9,11,krāntyoyai trijyayā'bhyaste parakrāntijyayoddhṛte | taccāpāntaramardhaṃ vā yojyaṃ bhāvini śītagau 6,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.11.10,11,śodhyaṃ candrād gate pāte tatsūryagatitāḍitam | candrabhuktyā hṛtaṃ bhānau liptādi śaśivat phalam || 10 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.11,11,tadvacchaśāṅkapātasya phalaṃ deyaṃ viparyayāt | karmetadasakṛt tāvad yāvat krāntī same tayoḥ ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.11.12,11,krāntyoḥ samatve pāto'tha prakṣiptāṃśo'nite vidhau | hīne'rdharātrikād yāto bhāvī tātkālike'dhike 12,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.13,11,sthirīkṛtārdharātrendvor dvayorvivaraliptikāḥ | ṣaṣṭighnyaścandrabhuktyāptāḥ pātakālasya nāḍikāḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.14,11,ravīndumānyogārdhaṃ ṣaṣṭyā saṅguṇya bhājayet | tayorbhuktyantarēṇāptaṃ sthityardhaṃ nāḍikādi tat || 14 ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.11.15,11,pātakālaḥ sphuṭo madhyaḥ so'pi sthityardhavarjitaḥ | tasya sambhavakālaḥ syāt tatsaṃyukto'ntyasaṃjñitaḥ,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.11.16,11,ādyantakālayormadhyaḥ kālo jñeyo'tidāruṇaḥ | prajvalajjvalanākāraḥ sarvakarmasu garhitaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.17,11,ekāyanagataṃ yāvadarkendrormaṇḍalāntaram | sambhavastāvadevāsya sarvakarmavināśakṛt || 17,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.11.18,11,snānadānajapaśrāddhavratahomādikarmabhiḥ | prāpyate sumahacchreyastatkālajñānatastathā,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.11.19,11,ravīndvostulyatā krāntyorviṣuvatsannidhau yadā | dvirbhaveddhi tadā pātaḥ syādabhāvo viparyayāt ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.20,11,śaśāṅkārkayuter liptā bhabhogena vibhājitāḥ | labdhaṃ saptadaśānto'nyo vyatīpātastṛtīyakaḥ ||20||,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.11.21,11,sārpendrapauṣṇayadhisṇyānāmantyāḥ pādā bhasandhayaḥ | tadagrabheṣvādyapādā gaṇḍāntaṃ nāma kīrtyate,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.11.22,11,vyatīpātatrayaṃ ghoraṃ gaṇḍāntatritayaṃ tathā | etad bhasandhitritayaṃ sarvakarmasu varjayet,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.11.23,11,ityetat paramaṃ puṇyaṃ jyotiṣāṃ caritaṃ hitam | rahasyaṃ mahadākhyātaṃ kimanyaccharotumicchasi,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.1,12,athārkāśasamudbhūtaṃ praṇipatya kṛtāñjaliḥ | bhaktyā paramayā'bhyarcya papracchedaṃ mayāsuraḥ ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.2,12,bhagavan kimpramāṇā bhūḥ kimākārā kimāśrayā | kiṃvibhāgā kathaṃ cātra sapta pātālabhūmayaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.3,12,ahorātravyavasthāṃ ca vidadhāti kathaṃ raviḥ | kathaṃ paryeti vasudhāṃ bhuvanāni vibhāvayan ||3||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.4,12,devāsurāṇām anyonyam ahorātraṃ viparyāt | kimarthaṃ tat kathaṃ vā syād bhānorbhagaṇapūraṇāt,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.5,12,pitryaṃ māsena bhavati nāḍīṣaṣṭhayā tu mānuṣam | tadeva kila sarvatra na bhavet kena hetunā 5,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.6,12,dinābdamāsahorāṇām adhipā na samāḥ kutaḥ | kathaṃ paryeti bhagaṇaḥ sagraho'yaṃ kimāśrayaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.7,12,bhūmeruparyuparyurdhvāḥ kimutsedhāḥ kimantarāḥ | graharttakakṣāḥ kiṃmātrāḥ sthitāḥ kena krameṇa tāḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.8,12,grīṣme tīvrakaro bhānurna hemante tathāvidhaḥ | kiyatī tatkaraprāptirmānāni kati kiñca taiḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.9,12,etaṃ me saṃśayaṃ chindhi bhagavan bhūtabhāvana | anyo na tvāmṛte chettā vidyate sarvadarśivān,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.10,12,iti bhaktyoditaṃ śrutvā mayoktaṃ vākyamasya hi | rahasyamparamadhyāyaṃ tataḥ prāha punaḥ sa tam ||10||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.11,12,śṛṇuṣvaikamanā bhūtvā guhyamadhyātmasaṃjñitam | pravakṣyāmyatibhaktānāṃ nādeyaṃ vidyate mama ||11||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.12,12,vāsudevaḥ paraṃ brahma tanmūrtiḥ puruṣaḥ paraḥ | avyakto nirguṇaḥ śāntaḥ pañcaviṃśātparo'vyayaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.13,12,prakṛtyantargato devo bahirantaśca sarvagaḥ | saṅkarṣaṇo'paḥ sṛṣṭvādau tāsu vīryamavāsṛjat 13,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.14,12,tadaṇḍam abhavaddhaimaṃ sarvatra tamasāvṛtam | tatrāniruddhaḥ prathamaṃ vyaktībhūtaḥ sanātanaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.15,12,hiraṇyagarbho bhagavāneṣa cchandasi paṭhyate | ādityo hyādibhūtatvāt prasūtyā sūrya ucyate,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.16,12,paraṃ jyotistamaḥpāre sūryo'yaṃ saviteti ca | paryeti bhuvanānyeṣa bhāvayan bhūtabhāvanaḥ ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.17,12,prakāśātmā tamohantā mahānityeṣa viśrutaḥ | ṛco'sya maṇḍalaṁ sāmānyusrā mūrtir yajūṁṣi ca,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.18,12,trayīmayo'yaṃ bhagavān kālātmā kālavṛd-vibhuḥ | sarvātmā sarvagaḥ sūkṣmaḥ sarvam asmin pratiṣṭhitam,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.19,12,rathe viśvamaye cakraṃ kṛtvā saṃvatsarātmakam | chandāṃsy-aśvaḥ sapta yuktāḥ paryaṭaty-eṣa sarvadā,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.20,12,tripādam amṛtaṃ guhyaṃ pādo 'yaṃ prakaṭo 'bhavat | so 'haṅkāraṃ jagat-sṛṣṭyai brahmāṇam asṛjat prabhuḥ ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.21,12,tasmai vedān varān datvā sarvalokapitāmaham | pratiṣṭhāpyāṇḍamadhye'tha svayaṃ paryeti bhāvayan || 21,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.22,12,atha sṛṣṭyāṃ manaścakre brahmā'haṅkāramūrtibhṛt | manasaścandramā jajñe sūryo'kṣṇostejasāṃ nidhiḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.23,12,manasaḥ khaṁ tato vāyur agnir āpo dharā kramāt | guṇaikavṛddhayā pañcaiva mahābhūtāni jajñire,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.24,12,"Agnīṣomau Bhānucandrau, tatas tvaṅgārakādayaḥ | Tejobhūkhāmbuvātebhyaḥ kramaśaḥ pañca jajñire || 24",NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.25,12,punar dvādaśadhā'tmānaṁ vyabhajad rāśisaṁjñakam | nakṣatrarūpiṇaṁ bhūyaḥ saptaviṁśātmakam vaśī 25,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.26,12,tataś carācaraṃ viśvaṃ nirmame devapūrvakam | ūrdhvamadhyādarebhyo'tha srotobhyaḥ prakṛtīḥ sṛjan ||26||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.27,12,guṇakarmavibhāgena sṛṣṭvā prāgvadanukramāt | vibhāgaṃ kalpayāmāsa yathāsvaṃ vedadarśanāt || 27,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.28,12,grahanakṣatratārāṇāṃ bhūmerviśvasya vā vibhuḥ | devāsuramanuṣyāṇāṃ siddhānāṃ ca yathākramam,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.29,12,brahmāṇḍam etat suṣiraṃ tatredaṃ bhūrbhuvādikam | kaṭāhadvitayasyaiva samputaṃ golakākṛti || 26 ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.30,12,Brahmāṇḍamadhye paridhiryomakakṣābhidhīyate | Tanmadhye bhramaṇaṁ bhānāmadho'dhaḥ kramaśastathā ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.31,12,mandāmarejyabhūputrasūryaśukrendujeindavaḥ | paribhramantyadho'dhaḥsthāḥ siddhavidyādharā ghanāḥ ||31||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.32,12,madhye samantādaṇḍasya bhūgolo vyomni tiṣṭhati | vibhrāṇaḥ paramām śaktim brahmaṇo dhāraṇātmikām || 32 ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.33,12,tadantarapuṭāḥ sapta nāgāsurasamāśrayāḥ | divyauṣadhirasopetā ramyāḥ pātālabhūmayaḥ ||33||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.34,12,anekaratnanicayo jāmbūnadmayo giriḥ | bhūgolamadhyago merurubhayatra vinirgataḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.35,12,upariṣṭāt sthitāstasyá sendrā devā maharṣayaḥ | adhastādasurāstadvád dviṣanto'nyonyamāśritāḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.36,12,tataḥ samantātparidhiḥ krameṇāyaṃ mahārṇavaḥ | mekhaleva sthito dhātryā devāsuravibhāgakṛt,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.37,12,samantān merumadhyāt tu tulyabhāgeṣu toyadheḥ | dvīpeṣu dikṣu pūrvādinagaryo devanirmitāḥ ||37||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.38,12,bhūvṛttapāde pūrvasyāṁ yamakoṭīti viśrutā | bhadrāśvavarṣe nagarī svarṇaprākāratoraṇā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.39,12,yāmyāyāṁ bhārate varṣe laṅkā tadvatmahāpurī | paścime ketumālākhye romakākhyā prakīrtitā,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.40,12,udak siddhapurī nāma kuruvarṣe prakīrtitā | tasyāṃ siddhā mahātmāno nivasanti gatavyathāḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.41,12,bhūvṛttapādavivarāstāśca anyonyaṃ pratiṣṭhitāḥ | tābhyaścottarago merustāvāneva surāśrayaḥ || 41 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.42,12,tāsāmuparigo yāti viṣuvastho divākaraḥ | na tāsu viṣuvacchāyā nākṣasyonnatiriṣyate 42,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.43,12,merorubhayato madhye dhruvatāre nabhaḥsthite | nirakṣadeśasaṃsthānāmubhaye kṣitajāśraye ||43||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.44,12,ato nākṣocchyastāsu dhruvayoḥ kṣitijasthayoḥ | navatirlambakāṃśāstu merāvakṣāṃśakāstathā,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.45,12,meṣādau devabhāgasthē devānāṁ yāti darśanam | asurāṇāṁ tulādau tu sūryastadbhāgamañcaraḥ ||45||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.46,12,atyāsannatayā tena grīṣme tīvrakarā raveḥ | devabhāge surāṇāṃ tu hemante mandatā'nyathā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.47,12,devasurā viṣuvati kṣitijasthaṃ divākaram | paśyantyanyonyameteṣāṃ vāmasavye dinakṣape,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.48,12,meṣādāvuditaḥ sūryastrīn rāśīn udaguttaram | sañcaran prāgaharmadhyam pūrayen meruvāsinām ||48||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.49,12,Karkādīn sañcaraṁs tadvahnaḥ paścārdhameva saḥ | Tulādīṁstrīn mṛgādīṁśca tadvadeva suradvṣām ||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.50,12,ato dinakṣape teṣāmanyonyaṃ hi viparyayāt | ahorātrapramāṇaṃ ca bhānorbhagaṇapūraṇāt ||50||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.51,12,dinakṣapārdham eteṣām ayanānte viparyayāt | upary ātmānam anyonyam kalpayanti surāsurāḥ || 51,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.52,12,anye'pi samasūtrasthā manyante'dhaḥ parasparam | bhadrāśvaketumālasthā laṅkāsiddhapurāśritāḥ ||52||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.53,12,Sarvatraiva mahīgole svasthānamupari sthitam | Manyante rakhe yato golastasya kvovaṃ kva vāpyadhaḥ || 53,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.54,12,alpakaayatayaa lokaaH svasthaanaat sarvatomukham | pashyanti vrttaamapyetaam chakraakaaraam vasundharaam,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.55,12,savyaṃ bhramati devānām apasavyaṃ sura-dviṣām | upariṣṭād bhagolo 'yaṃ vyace paścān-mukhaḥ sadā,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.56,12,ataḥ tatra dinam triṃśannāḍikam śarvarī tathā | hāni-vṛddhī sadā vāmam surāsura-vibhāgayoḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.57,12,meṣādau tu sadāvṛddhirudaguttarato'dhikā | devāṃśe ca kṣapāhāmirviparītaṃ tathā''sure,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.58,12,tulādau dyuniśorvām̐ kṣayavṛddhī tayorubhe | deśakrāntivaśānnityaṃ tadvijñānaṃ puroditam ||58||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.59,12,bhūvṛttaṃ krāntibhāgaghnaṃ bhagaṇāṃśavibhājitam | avāptayojanairarko vyakṣādyātyuparisthitaḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.60,12,paramāpakramādevaṃ yojanāni viśodhayet | bhūvṛttapādāccheṣāṇi yāni syuryojanāni taiḥ ||60||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.61,12,Ayanānte vilomena devāsuravibhāgayoḥ | nāḍīṣaṣṭyā sakṛdaharniśāpyasmin sakṛt tathā ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.62,12,tadantare'pi ṣaṣṭyante kṣayavṛddhī aharniśoḥ | parato viparīto'yaṃ bhagolaḥ parivartate || 62 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.63,12,ūne bhūvṛttapāde tu dvijyāpakramayojanaiḥ | dhanurmṛgasthaḥ savitā devabhāge na dṛśyate,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.64,12,tathā cāsura-bhāge tu mithune karkaṭe sthitaḥ | naṣṭa-cchāyā-mahī-vṛtta-pāde darśanam ādiśet ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.65,12,ekajyāpakramānītairyojanaiḥ parivarjite | bhūmikakṣācaturthāṃśe vyakṣāccheṣaistu yojanaiḥ ||65||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.66,12,Dhanur-mṛgāli-kumbheṣu saṃsthito'rko na dṛśyate | Devabhāge'surāṇāṃ tu vṛṣādye bhacatuṣṭaye || 66 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.67,12,merau meṣādicakrārthe devāḥ paśyanti bhāskaram | sakṛdevoditaṃ tadvadasurāśca tulādigam,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.68,12,bhūmaṇḍalāt pañcadaśe bhāge deve'tha vāsure | upariṣṭād vrajatyarkaḥ saumyāyāmyāyanāntagaḥ,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.69,12,tadantarālayośchāyā yāmyodak sambhavatyapi | merorabhimukhaṃ yāti parataḥ svavibhāgayoḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.70,12,bhadrāśvoparigaḥ kuryād bhārate tūdayaṃ raviḥ | rātryardhaṃ ketumāle tu kurāvastamayaṃ tadā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.71,12,Bhāratādiṣu varṣeṣu tadvadeva paribhraman | madhyodayārdharātryastakālān kuryāt pradakṣiṇam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.72,12,dhruvonnatir bhacakrasya natir meruṁ prayāsyataḥ | nirakṣābhimukhaṁ yātur viparīte natonnatē || 72 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.73,12,bhacakraṃ dhruvayor baddhamākṣiptaṃ pravahānilaiḥ | paryetyajastraṃ tannaddhā grahakakṣā yathākramam,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.74,12,sakṛtudgatamabdārdhaṃ paśyantyarka surāsurāḥ | pitaraḥ śaśigāḥ pakṣaṃ svadinaṃ ca narā bhuvi || 74 ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.75,12,upariṣṭhasya mahatī kakṣā'lpā'dhaḥsthitasya ca | mahatyā kakṣayā bhāgā mahānto'lpāstathā'lpayā,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.76,12,Kālenālpena bhagaṇaṃ bhuṅge'lpabhramaṇāśritaḥ | grahaḥ kālena mahatā maṇḍale mahati bhraman || 76 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.77,12,svalpayā’to bahūn bhuṅge bhagaṇān śītadīdhitiḥ | mahatyā kakṣayā gacchan tataḥ svalpaṃ śanaiścaraḥ || 77,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.78,12,Mandād adhaḥ krameṇa syuś caturthā divasādhipāḥ | Varṣādhipatayas tadvat tṛtīyāḥ parikīrtitāḥ ||78||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.79,12,ūrdhvakrameṇa śaśino māsānāmadhipāḥ smṛtāḥ | horeśāḥ sūryatanayād adho'dhaḥ kramaśastathā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.80,12,bhaved bhakakṣā tīkṣṇāṁśobhramaṇaṁ ṣaṣṭitāḍitam | sarvopariṣṭād bhramati yojanaiś tair bhamaṇḍalam,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.12.81,12,kalpoktacandrabhaṇā guṇitāḥ śaśikakṣayā | ākāśakakṣā sā jñeyā karavyāptistathā raveḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.82,12,saiva yat kalpabhagaṇairbhaktā tadbhramaṇaṃ bhavet | kuvāsarairvibhajyāhnaḥ sarveṣāṃ prāggatiḥ smṛtā 82,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.83,12,bhuktiyojanajā saṅkhyā sendorbhramaṇasaṅguṇā | svakakṣāptā tu sā tasya tithyāptā gatiliptikāḥ 83,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.84,12,kakṣā bhūkarṇaguṇitā mahīmaṇḍalabhājitā | tatkarṇā bhūmikarṇonā grahaucchyaṃ svaṃ dalīkṛtāḥ,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.85,12,khatrayābdhidvidahanāḥ kakṣā tu himadīdhiteḥ | jñaśīghrasyāṅkakhadvitrikṛtaśūnyendavastathā 85,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.86,12,śukraśīghrasya saptāgnirasābdhirasaṣaḍyamāḥ | tato'rkabudhaśukrāṇāṃ khakhārthekasurārṇavāḥ || 86 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.12.87,12,kujasyāpy-aṅka-śūnyāṅka-ṣaḍ-ved-aika-bhujaṅgamāḥ | candr-occasya kṛtāṣṭābdhivasudvitryaṣṭavahnayaḥ 87,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.88,12,kṛtartumunipañcādriguṇenduviṣayā guroḥ | svarbhānorvedatarkāṣṭadviśailārthakhakuñjarāḥ 88,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.12.89,12,pañcabāṇākṣināgarturasādrayarkāḥ śanestataḥ | bhānāṃ ravikhaśūnyāṅkavasurandhraśarāśvinaḥ 86,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.12.90,12,khavyomakhatrayakhasāgaraṣaṭkanāgavyomāṣṭaśūnyayamarūpanagāṣṭacandrāḥ | brahmāṇḍasamputaparibhramaṇaṃ samantādabhyantare dinakarasya karaprasāraḥ 60,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.13.1,13,Atha gupte śucau deśe strātaḥ śuciralaṅkṛtaḥ | sampūjya bhāskaraṁ bhaktyā grahān bhānyatha guhyakān,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.13.2,13,pāramvaryopadeśena yathājñānaṃ gurormukhāt | ācāryaḥ śiṣyabodhārthaṃ sarvaṃ pratyakṣadarśivān,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.13.3,13,bhūbhagolasya racanāṃ kuryād āścaryakāriṇīm | abhīṣṭaṃ pṛthivīgolaṃ kārayitvā tu dāravam ||3||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.4,13,Daṇḍaṃ tanmadhyagaṃ merorubhayatra vinirgatam | Ādhārakakṣādvitayaṃ kakṣā vaiṣuvatī tathā || 4,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.5,13,bhagaṇāṃśāṅgulaiḥ kāryā dalitais tisra eva tāḥ | svāhorātrārdhakarṇaiś ca tatpramāṇānumānataḥ || 5 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.6,13,krāntivikṣepabhāgaiśca dalitairdakṣiṇottaraiḥ | svaiḥ svairapakramaitistro meṣādīnāmapakramāt ||6||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.13.7,13,kaksāḥ prakalpayet tāśca kartyādīnāṃ viparyayāt | tadvat tissrastulādīnāṃ mṛgādīnāṃ vilomataḥ || 7 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.13.8,13,yāmyagolāśritāḥ kāryāḥ kakṣādhārād dvayorapi | yāmyodaggolasaṁsthānāṁ bhānāmabhijitastathā 8,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.9,13,saptarṣīṇām agastyasya brahmādīnāṁ ca kalpayet | madhye vaiṣuvatī kakṣā sarveṣām eva saṁsthitā,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.10,13,tadādhārayuterūrdhvamayane viṣuvadvayam | viṣuvatsthānato bhāgaiḥ sphuṭairbhagaṇasañcarāt || 10 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.11,13,kṣetrāṇyevamajādīnāṃ tiryagjyābhiḥ prakalpayet | ayanādayanaṃ caiva kakṣā tiryag tathā'parā || 11 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.13.12,13,krāntisaṃjñā tayā sūryaḥ sadā paryeti bhāsayān | candrādyāśca svakaiḥ pātairapamaṇḍalamāśritaiḥ ||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.13.13,13,tato'pakṛṣṭā dṛśyante vikṣepānteṣvapakramāt | udayakṣitije lagnam astam gacchacca tadvacāt || 13 ||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.13.14,13,laṅkodayairyathāsiddhaṃ khamadhyopari madhyamam | madhyakṣitijayormadhye yā jyā sā'ntyā'bhidhīyate || 14 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.15,13,jñeyā caradalajyā ca viṣuvat-kṣitijāntaram | kṛtvopari svakaṃ sthānaṃ madhye kṣitijamaṇḍalam,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.16,13,vastracchannaṃ bahiścāpi lokālokēna vēṣṭitam | amṛtastrāvayōgēna kālabhramaṇasādhanam,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.13.17,13,tuṅgabījasamāyuktaṃ golayantraṃ prasādhayet | gopyametāt prakāśoktaṃ sarvagamyaṃ bhavediha,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.13.18,13,tasmād gurūpadeśena racayed golamuttamam | yuge yuge samucchinā racaneyaṃ vivasvataḥ | prasādāt kasyacid bhūyaḥ prādurbhavati kāmataḥ 18,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.13.19,13,kālasaṁsādhanārthāya tathā yantrāṇi sādhayet | ekākī yojayed bījaṁ yantre vismayakāriṇi ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.13.20,13,śaṅkayaṣṭidhanuścakraiśchāyāyantrairanekadhā | gurūpadeśād vijñeyaṃ kālajñānamatandritaiḥ,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.13.21,13,toyayantrakapālādyairmayūranaravānaraiḥ | sasūtrareṇugarbhaiśca samyakkālaṃ prasādhayet || 21,ARCHIVE_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.13.22,13,pāradārāmbusūtrāṇi śulvatailajalāni ca | bījāni pāṃsavasteṣu prayogāste'pi durlabhāḥ ||22||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.23,13,tāmrapātram adhaśchidaṃ nyastaṃ kuṇḍe'malāmbhasi | ṣaṣṭir majjaty ahorātre sphuṭaṃ yantraṃ kapālakam ||23||,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.13.24,13,narayantraṁ tathā sādhu divā ca vimale ravau | chāyāsaṁsādhanaiḥ proktaṁ kālasādhanamuttamam || 24 ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.13.25,13,graha-nakṣatra-caritaṃ jñātvā golaṃ ca tattvataḥ | grahalokam avāpnoti paryāyeṇātmavān naraḥ 25,VERSE_BOUNDARY_NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.1,14,brāhyaṃ divyaṃ tathā pitryaṃ prājāpatyaṃ gurostathā | saurañca sāvanaṃ cāndramākṣaṃ mānāni vai nava ||1||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.14.2,14,caturbhir vyavahāro'tra sauracāndrārkṣasāvanaiḥ | bārhaspatyena ṣaṣṭyabdaṃ jñeyaṃ nānyais tu nityaśaḥ ||2||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.3,14,saureṇa dyuniśormānam ṣaḍaśītimukhāni ca | ayanaṃ viṣuvaccai vaṃ saṅkrānteḥ puṇyakālatā,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.14.4,14,tulādiṣaḍaśītyahnāṃ ṣaḍaśītimukhaṃ kramāt | taccatuṣṭayameva syāt dvisvabhāveṣu rāśiṣu,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.5,14,ṣaḍviṃśe dhanuṣo bhāge dvāviṃśe'nimiṣasya ca | mithunāṣṭādaśe bhāge kanyāyāstu caturdaśe ||5||,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.14.6,14,tataḥ śeṣāni kanyāyā yānyahāni tu ṣoḍaśa | kratubhis tāni tulyāni pitṝṇāṁ dattam akṣayam,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.7,14,bhacakranābhau viṣuvaddvitayaṃ samasūtragam | ayanadvitayaṃ caiva catasraḥ prathitāstu tāḥ 7,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.8,14,tadantareṣu saṃkrāntidvitayaṃ dvitayaṃ punaḥ | nairantaryāt tu saṃkrānterjñeyaṃ viṣṇupadīdvayam 8,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.9,14,bhānormakarasaṅkrānteḥ ṣaṇmāsā uttarāyaṇam | karkādestu tathaiva syāt ṣaṇmāsā dakṣiṇāyanam,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.10,14,dvirāśināthā ṛtavastato'pi śiśirādayaḥ | meṣādayo dvādaśaite māsāstaireva vatsaraḥ || 10 ||,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.11,14,arkamānakalāḥ ṣaṣṭyā guṇitā bhuktibhājitāḥ | tadardhanāḍyaḥ saṃkrānterarvāk puṇyaṃ tathā pare,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.12,14,arkād vinissṛtaḥ prācīṃ yadyātyaharahaḥ śaśī | taccāndramānam aṃśaistu jñeyā dvādaśabhistithiḥ ||12||,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.13,14,tithiḥ karaṇamudvāhaḥ kṣauraṁ sarvakriyāstathā | vratopavāsayātrāṇāṁ kriyā cāndreṇa gṛhyate 13,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.14,14,Triṃśatā tithibhir māsaś cāndraḥ pitryamahaḥ smṛtam | Niśā ca māsapakṣāntau tayor madhye vibhāgataḥ ||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.15,14,bhacakrabhramaṇaṃ nityaṃ nākṣatraṃ dinamucyate | nakṣatranāmnā māsāstu jñeyāḥ parvāntayogataḥ,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.16,14,kārtikyādiṣu saṃyoge kṛttikādi dvayaṃdvayam | antyopāntyau pañcamaś ca tridhā māsattrayaṃ smṛtam,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.17,14,vaiśākhādiṣu kṛṣṇe ca yogaḥ pañcadaśe tithau | kārtikādīni varṣāṇi gurorastodayāt tathā 17,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.18,14,Udayād udayaṃ bhānoḥ sāvanaṃ tat prakīrtitam | Sāvanāni syuretena yajñakālavidhistu taiḥ || 18,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.19,14,sūtakādiparicchedo dinamāsābdapāstathā | madhyamā grahabhuktistu sāvanenaiva gṛhyate,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.20,14,surāsurāṇām anyonyam ahorātraṃ viparyayāt | yat proktaṃ tad bhaved divyaṃ bhānor bhagaṇapūraṇāt || 20,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.21,14,manvantaravyavasthā ca prājāpatyamudāhṛtam | na tatra dyuniśorbhedo brāhyaṃ kalpaḥ prakīrtitam,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.14.22,14,etat te paramākhyātaṃ rahasyaṃ paramādbhūtam | brahmatat paramaṃ puṇyaṃ sarvapāpapraṇāśanam 22,GRETIL_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.23,14,divyaṃ cākṣaṃ grahāṇāṃ ca darśitaṃ jñānamuttamam | vijñāyārkādilokeṣu sthānaṃ prāpnoti śāśvatam,WORKING_READING_SELECTED,UNALIGNED,,,OPEN
+SS.14.24,14,ityuktvā mayamāmantrya samyak tenābhipūjitaḥ | divamācakrame'rkāśaḥ praviveśa svamaṇḍalam || 24,GRETIL_CORROBORATED_ALL_SITES,UNALIGNED,,,OPEN
+SS.14.25,14,Mayo'tha divyaṃ taj-jñānaṃ jñātvā sākṣād Vivasvataḥ | kṛtakṛtyam ivātmānaṃ mene nirdhūtakalmaṣam,ARCHIVE_READING_CORROBORATED,UNALIGNED,,,OPEN
+SS.14.26,14,jñātvā tam ṛṣayaś cātha sūryalabdhavaraṁ mayam | paribabrur upetyātho jñānaṁ papracchur ādarāt ||26||,NORMALIZED_AGREEMENT,UNALIGNED,,,OPEN
+SS.14.27,14,sa tebhyaḥ pradadau prīto grahāṇāṃ caritaṃ mahat | atyadbhutatamaṃ loke rahasyaṃ brahmasammitam ||27||,NORMALIZED_AGREEMENT,CATALOGUE_EXCERPT,21v,The catalogue starts sarvebhyaḥ rather than sa tebhyaḥ and continues beyond Hall’s ending. Keep the additional passage separate.,OPEN

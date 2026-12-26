@@ -1,0 +1,9 @@
+{
+  "mode": "ss_geometry_trace",
+  "profile": "SS_GEOMETRY_TRACE_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "native_day": "1811945.42453",
+  "ayana_sign": -1,
+  "obliquity_mode": "SS_TABULAR",
+  "coordinate_origin": "GEOCENTRIC"
+}

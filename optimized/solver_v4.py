@@ -173,6 +173,10 @@ def run_request(req,telemetry=None):
         if telemetry:telemetry.mark("time_conversion")
         from ss_accuracy.birth_time import run_time_conversion
         return run_time_conversion(req)
+    if req.get("mode") == "ss_geometry_trace":
+        if telemetry:telemetry.mark("ss_geometry_trace")
+        from ss_accuracy.geometry_rules import run_geometry_trace
+        return run_geometry_trace(req)
     if req.get("mode") == "sky_geometry":
         if telemetry:telemetry.mark("sky_geometry")
         from ss_accuracy.sky_geometry import run_sky_geometry

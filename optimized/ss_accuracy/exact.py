@@ -198,7 +198,11 @@ def orbit_length(body):
     name={'MERCURY':'MERCURY_SIGHROCCA','VENUS':'VENUS_SIGHROCCA'}.get(body,body)
     if name not in REV:raise ValueError('explicit supported mahayuga revolution body required')
     n=abs(REV[name])
-    return {'body':body,'sky_orbit_yojana':SKY_ORBIT,'source_orbit_yojana':Q(SKY_ORBIT,1000*n),
+    return {'body':body,'rotor':name,
+            'circle_role':('SIGHROCCA_CIRCLE' if name.endswith('_SIGHROCCA') else
+                           'AUXILIARY_PHASE_CIRCLE' if name in ('MOON_APOGEE','MOON_NODE') else 'MEAN_GRAHA_CIRCLE'),
+            'sky_orbit_yojana':SKY_ORBIT,'source_orbit_yojana':Q(SKY_ORBIT,1000*n),
+            'mean_graha_orbit_yojana':Q(SKY_ORBIT,1000*REV[name.split('_')[0]+'_MEAN']) if name.endswith('_SIGHROCCA') else None,
             'verse_ids':['SS.12.81','SS.12.82','SS.12.85','SS.12.86','SS.12.87','SS.12.88','SS.12.89','SS.12.90'],
             'qualification':'traditional source orbital circumference; not modern distance or physical orbit'}
 

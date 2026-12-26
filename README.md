@@ -2,6 +2,24 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-GEOMETRY-FRAME-01 — obliquity, kakṣā and explicit projections
+
+[Source audit and references](research/ss-accuracy/GEOMETRY_FRAME_AUDIT_V1.md) · [Standalone geometry trace](examples/ss_geometry_trace.json) · [Synthetic 24-constraint request](examples/birth_workflow_source_geometry.json)
+
+SS II.28 with inverse jyā interpolation yields exactly 24° obliquity
+for both named witnesses. The continuous interpretation of the same
+1397/3438 ratio (23.9751819°) is explicit and remains available. Neither
+is an epoch-sensitive tilt. Legacy explicit caller values are preserved.
+New obliquity observations test model compatibility, not age.
+
+The geometry trace distinguishes mean and śīghrocca kakṣā, native
+vikṣepa, the final already-geocentric śīghra triangle, SS additive
+declination, spherical projection and longitude frame. An explicitly
+named declination basis is supported in inverse requests. Input origin
+is declared or marked legacy-assumed geocentric. No constants or
+baseline/data are changed. The historical Mercury printed circumference
+discrepancy is retained and logged.
+
 ## SS-NATIVE-EPOCH-AUDIT-01 — native source-phase verification
 
 [Epoch, revolution, manda/śīghra audit and SS references](research/ss-accuracy/NATIVE_EPOCH_AUDIT_V1.md)

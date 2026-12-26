@@ -8,8 +8,8 @@ from dataclasses import dataclass
 import math
 import numpy as np
 
-from native_model import EPS, wrap
-from . import ss_only, planet_rules
+from native_model import wrap
+from . import ss_only, planet_rules, geometry_rules
 
 PROFILE = "SS_SKY_GEOMETRY_V1"
 RADII = {"earth": 1., "grahas": 2., "stars": 3.}
@@ -35,12 +35,14 @@ def options(value):
         return None
     if value is True:
         value = {}
-    if not isinstance(value, dict) or set(value)-{"nearest_count"}:
-        raise ValueError("geometry must be boolean or object with nearest_count")
+    if not isinstance(value, dict) or set(value)-{"nearest_count","source_trace"}:
+        raise ValueError("geometry must be boolean or object with nearest_count and optional source_trace")
     n = value.get("nearest_count", 3)
     if type(n) is not int or not 1 <= n <= 35:
         raise ValueError("geometry nearest_count must be 1..35")
-    return {"nearest_count": n}
+    trace=value.get("source_trace",False)
+    if type(trace) is not bool:raise ValueError("geometry source_trace must be boolean")
+    return {"nearest_count": n,"source_trace":trace}
 
 
 def unit(longitude, latitude):
@@ -364,6 +366,10 @@ def geometry_report(directions, eps, ayana, nearest_count, scope):
 def observed_geometry(cfg):
     report=geometry_report(direction_from_constraints(cfg.constraints),cfg.eps,None,
                            cfg.geometry["nearest_count"],"OBSERVED_BEFORE_DATE_SEARCH")
+    report["obliquity_derivation"]=cfg.obliquity
+    report["coordinate_system"]=cfg.coordinate_system
+    if cfg.geometry["source_trace"]:
+        report["source_kaksa"]=geometry_rules.kaksa()
     report["derived_necessary_relative_constraints"]=[
         {"id":c.id,"first":c.args[0],"second":c.args[1],"frame":c.args[2],
          "difference_deg":c.center,"tolerance_deg":c.radius}
@@ -384,6 +390,14 @@ def candidate_geometry(cfg,ev):
                            "SS_MODEL_CANDIDATE_REPRESENTATIVE")
     report["unobserved_grahas"]=[b for b in BODIES if b not in {d.body for d in direction_from_constraints(cfg.constraints)}]
     report["specified_reference_stars"]=[vars(s) for s in cfg.stars.values()]
+    report["obliquity_derivation"]=cfg.obliquity
+    report["coordinate_system"]=cfg.coordinate_system
+    if cfg.geometry["source_trace"]:
+        from fractions import Fraction
+        t=Fraction.from_float(float(ev.t[0]))
+        report["source_frame_trace"]=geometry_rules.frame_trace(t,cfg.sign)
+        report["source_planet_projections"]=[geometry_rules.projection(t,b,cfg.witness,cfg.sign,cfg.eps)
+                                             for b in geometry_rules.epoch_rules.BODIES]
     report["observer_horizon"]={"site_latitude_deg":cfg.lat,"site_longitude_deg":cfg.lon,
         "horizon_altitude_deg":{b:float(ev.altitude(ev.lon(b,"tropical"),ev.latitude(b))[0]) for b in ("Sun","Moon")},
         "basis":"GEOCENTRIC_LOCAL_ORIENTATION_NO_PARALLAX"}
@@ -393,12 +407,13 @@ def candidate_geometry(cfg,ev):
 def run_sky_geometry(req):
     """Pre-date angular geometry for exact longitude/latitude observations."""
     from .birth_workflow import obj, frame, body, num, integer, index, SIGN_NAMES, NAKS, Constraint
-    obj(req,{"mode","profile","zodiac","obliquity_deg","ayana_deg","constraints","geometry"},
+    obj(req,{"mode","profile","zodiac","witness","obliquity_deg","obliquity_mode","coordinate_origin","ayana_deg","constraints","geometry"},
         ("mode","constraints"),"sky geometry request")
     if req["mode"]!="sky_geometry" or req.get("profile",PROFILE)!=PROFILE:
         raise ValueError("invalid geometry profile")
     f=frame(req.get("zodiac","nirayana"))
-    eps=num(req.get("obliquity_deg",math.degrees(EPS)),"obliquity",.001,89.999)
+    eps,obl=geometry_rules.resolve_obliquity(req,req.get("witness","GRETIL_NUMBER_WORDS"))
+    origin=geometry_rules.coordinate_origin(req)
     aya=num(req["ayana_deg"],"declared ayana",-27,27) if "ayana_deg" in req else None
     opt=options(req.get("geometry",True))
     if opt is None:raise ValueError("standalone geometry cannot be disabled")
@@ -436,6 +451,9 @@ def run_sky_geometry(req):
     ds=direction_from_constraints(cs)
     if not ds:raise ValueError("at least one longitude or sector observation required")
     report=geometry_report(ds,eps,aya,opt["nearest_count"],"OBSERVED_NO_DATE_ASSUMED")
-    report["obliquity_basis"]="CALLER_SUPPLIED" if "obliquity_deg" in req else "SS_NATIVE_DEFAULT"
+    report["obliquity_basis"]=obl["geometry_mode"]
+    report["obliquity_derivation"]=obl
+    report["coordinate_system"]=origin
+    if opt["source_trace"]:report["source_kaksa"]=geometry_rules.kaksa()
     report["status"]="GEOMETRY_READY_DATE_UNDETERMINED"
     return report

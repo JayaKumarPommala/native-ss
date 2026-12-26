@@ -63,10 +63,16 @@ no hosted computation endpoint is added to the static Pages dashboard.
 - **Location:** `latitude_deg` north positive, `longitude_deg` east positive,
   optional `utc_offset_minutes`. Default output clock is local mean solar time (LMT).
   An explicitly supplied fixed offset is a conversion convention, not an inferred time zone.
-- **Obliquity:** `obliquity_deg`, explicitly fixed for the spherical coordinate
-  transformation. It does not date the epoch: the native engine does not implement a
-  validated secular obliquity-to-year inversion. Latitude, longitude and obliquity
-  actively constrain the time only through horizon/ascendant constraints.
+- **Obliquity:** the default `obliquity_mode: "SS_TABULAR"` derives 24°
+  using SS II.28 and the named table. `SS_CONTINUOUS` derives 23.9751819°
+  from the same jyā ratio; an existing explicit `obliquity_deg` remains a
+  caller-supplied geometry value. Obliquity is fixed, not an epoch-dependent
+  tilt. A separate obliquity observation only tests constant compatibility.
+  See [geometry and reference-frame audit](GEOMETRY_FRAME_AUDIT_V1.md).
+- **Origin:** `coordinate_origin: "GEOCENTRIC"` (legacy omission is
+  explicitly marked assumed). Other origins are rejected. Site latitude
+  and longitude affect the local horizon/clock, not geocentric longitude
+  at a fixed native instant.
 - **Witness:** `GRETIL_NUMBER_WORDS` (default) or `RANGANATHA_RECURRENCE`, separate
   declared jyā readings. `ayana_sign` is −1 (default, inherited V4 convention) or +1
   for the alternate literal libration sign. `zodiac` defaults to `nirayana`; explicit
@@ -99,6 +105,8 @@ no hosted computation endpoint is added to the static Pages dashboard.
 | star_conjunction | body, star, tolerance_deg; optional difference_deg = 0 | Longitude offset, not physical angular separation |
 | star_separation | body, star, separation_deg, tolerance_deg | Spherical geocentric separation with explicit ecliptic star latitude |
 | ecliptic_latitude | body, latitude_deg, tolerance_deg | SS II.56–57 signed vikṣepa |
+| declination | body, basis, declination_deg, tolerance_deg | Explicit SS_ADDITIVE (II.58) or SPHERICAL_GEOCENTRIC |
+| obliquity | obliquity_deg, tolerance_deg; optional basis | Date-independent compatibility with SS_TABULAR or SS_CONTINUOUS |
 | altitude | body, altitude_deg, tolerance_deg | Geocentric spherical horizon altitude at supplied location |
 | star_altitude | star, altitude_deg, tolerance_deg | Same geometry with explicit ecliptic star latitude |
 | local_time | hour, tolerance_minutes; optional basis | 24-hour mean local clock; basis LOCAL_MEAN (default) or OUTPUT_CLOCK |
@@ -194,7 +202,7 @@ Tests exercise both source witnesses, eras and calendar leap cases, the full
 blind synthetic recovery, partial multi-window recovery and pagination, angular
 wrap and clipped intervals, contradictory inputs, budget safety, threshold
 ownership, geometry cardinals, star-coordinate validation, local clock and
-all 14 constraint types, plus sampled derivative checks. Run:
+the original 14 constraint types, plus sampled derivative checks. The newer geometry audit adds declination and obliquity tests. Run:
 
 ```sh
 PYTHONPATH=optimized python -m unittest discover -s tests -p test_ss_birth_workflow.py -v

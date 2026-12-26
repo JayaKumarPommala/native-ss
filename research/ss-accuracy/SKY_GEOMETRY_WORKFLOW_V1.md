@@ -96,7 +96,9 @@ Use the **date-free geometry-only** operation:
 See [runnable generic example](../../examples/sky_geometry_observations.json).
 Geometry-only mode also accepts rāśi, nakṣatra/pāda and ecliptic-latitude
 observations, and optional caller-supplied `obliquity_deg` and `ayana_deg`.
-If obliquity is omitted, the native SS value is declared in the response.
+If obliquity is omitted, SS tabular interpolation derives 24°; the older
+continuous interpretation (23.9751819°) is available as `obliquity_mode: "SS_CONTINUOUS"`.
+An explicit legacy angle is preserved. See [geometry and frame audit](GEOMETRY_FRAME_AUDIT_V1.md).
 If ayana is omitted, no birth date/sign is assumed. No geographical location
 or historical date range is required. Missing coordinates remain unknown.
 
@@ -109,7 +111,9 @@ add one field:
 
 The [full 23-constraint synthetic birth example with geometry](../../examples/birth_workflow_geometry.json)
 runs the original search with the opt-in prefilter. Existing production
-requests without geometry retain their original computation and output.
+requests without geometry retain the original explicit-angle computation.
+Opt in to `"geometry":{"nearest_count":3,"source_trace":true}` for
+source kakṣā before search and per-candidate śīghra/projection traces.
 With geometry enabled, `observed_geometry` describes the pre-search rays,
 relative constraints, conditional star layer, adjacent grahas and possible
 sectors; `results[i].sky_geometry` describes the model candidate.

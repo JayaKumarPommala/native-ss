@@ -11,7 +11,7 @@ import logging
 import unicodedata
 import numpy as np
 from native_model import Native, ANG, MP, SP, AC, NODE_KALPA, RATE, D, mod, wrap
-from . import exact, planet_rules, ss_only, epoch_rules
+from . import exact, planet_rules, ss_only, epoch_rules, geometry_rules
 from .birth_diagnostics import IntervalTrace, finite
 from .birth_calendar import EPOCH_JD, REFERENCE_LONGITUDE_DEG, year_range, label
 from .birth_time import (location_clock, Output, OffsetSeries, parse_instant, primary_label,
@@ -149,8 +149,8 @@ class Star:
 
 class Config:
     def __init__(self,req):
-        obj(req,('mode','profile','search_window','location','obliquity_deg','witness','ayana_sign','constraints','stars','solver','zodiac','output','geometry'),
-            ('mode','search_window','location','obliquity_deg','constraints'),'birth request')
+        obj(req,('mode','profile','search_window','location','obliquity_deg','obliquity_mode','coordinate_origin','witness','ayana_sign','constraints','stars','solver','zodiac','output','geometry'),
+            ('mode','search_window','location','constraints'),'birth request')
         if req['mode']!='birth_workflow' or req.get('profile',PROFILE)!=PROFILE:raise ValueError('invalid birth workflow profile')
         self.witness=req.get('witness','GRETIL_NUMBER_WORDS')
         if self.witness not in TABLES:raise ValueError('explicit supported SS table witness required')
@@ -161,7 +161,8 @@ class Config:
         self.lb,self.bb,self.cb=bounds(self.m)
         loc=obj(req['location'],('latitude_deg','longitude_deg','utc_offset_minutes','timezone'),('latitude_deg','longitude_deg'),'location')
         self.lat=num(loc['latitude_deg'],'latitude',-90,90);self.lon=num(loc['longitude_deg'],'longitude',-180,180)
-        self.eps=num(req['obliquity_deg'],'obliquity',.001,89.999)
+        self.eps,self.obliquity=geometry_rules.resolve_obliquity(req,self.witness)
+        self.coordinate_system=geometry_rules.coordinate_origin(req)
         self.primary_zone=location_clock(loc)
         self.offset=float(self.primary_zone.fixed/86400) if self.primary_zone.fixed is not None else None
         self.clock=('IANA_TIME_ZONE' if self.offset is None else
@@ -307,6 +308,31 @@ class Config:
                 if star is None or star.mode!='FIXED_NIRAYANA_ECLIPTIC' or star.lat is None:raise ValueError('star altitude requires caller supplied nirayana ecliptic longitude AND latitude')
                 speed=self.theta_rate+AYA_RATE
             args=(b,);center=num(z['altitude_deg'],'altitude',-90,90);radius=num(z['tolerance_deg'],'tolerance',1e-7,180);circ=False
+        elif kind=='declination':
+            obj(z,{'id','kind','body','declination_deg','tolerance_deg','basis'},('body','declination_deg','tolerance_deg','basis'),'declination observation')
+            b=body(z['body']);basis=z['basis']
+            if b in ('Rahu','Ketu') or basis not in ('SS_ADDITIVE','SPHERICAL_GEOCENTRIC'):
+                raise ValueError('declination requires a physical graha and SS_ADDITIVE or SPHERICAL_GEOCENTRIC basis')
+            args=(b,basis);center=num(z['declination_deg'],'declination',-90,90)
+            radius=num(z['tolerance_deg'],'tolerance',1e-7,180);circ=False
+            if basis=='SS_ADDITIVE':
+                table=self.m.table/3438
+                # Derivative bound of tabular inverse restricted to II.28 domain.
+                inv_slope=float(np.max((np.diff(ANG)/np.diff(table))[table[:-1]<=geometry_rules.PARAMAKRANTI_JYA/3438]))
+                slope=float(np.max(np.diff(table)/np.diff(ANG)))
+                speed=(self.lb[b]+AYA_RATE)*slope*inv_slope*geometry_rules.PARAMAKRANTI_JYA/3438+self.bb[b]
+            else:speed=self.lb[b]+AYA_RATE+self.bb[b]
+            speed=speed*1.000001+1e-10
+        elif kind=='obliquity':
+            obj(z,{'id','kind','obliquity_deg','tolerance_deg','basis'},('obliquity_deg','tolerance_deg'),'obliquity observation')
+            basis=z.get('basis','SS_TABULAR')
+            if basis not in ('SS_TABULAR','SS_CONTINUOUS'):
+                raise ValueError('obliquity observation requires SS_TABULAR or SS_CONTINUOUS basis')
+            predicted=self.obliquity['ss_tabular_deg' if basis=='SS_TABULAR' else 'ss_continuous_deg']
+            args=(basis,predicted);center=num(z['obliquity_deg'],'observed obliquity',0,90)
+            radius=num(z['tolerance_deg'],'tolerance',1e-7,90);circ=False;speed=0.
+            LOG.info('FIXED_OBLIQUITY_CONSTRAINT id=%s basis=%s predicted=%g observed=%g tolerance=%g compatible=%s epoch_sensitive=false',
+                     id,basis,predicted,center,radius,abs(predicted-center)<=radius)
         elif kind=='local_time':
             obj(z,{'id','kind','hour','tolerance_minutes','basis'},('hour','tolerance_minutes'),'local clock constraint')
             basis=z.get('basis','LOCAL_MEAN')
@@ -387,6 +413,14 @@ class Evaluator:
         if k=='altitude':return self.altitude(self.lon(a[0],'tropical'),self.latitude(a[0]))
         if k=='star_altitude':
             s=self.cfg.stars[a[0]];return self.altitude(self.star_lon(s,'tropical'),s.lat)
+        if k=='declination':
+            b,basis=a;l=self.lon(b,'tropical');lat=self.latitude(b)
+            if basis=='SS_ADDITIVE':
+                return self.m.inv(self.m.sine(l)*geometry_rules.PARAMAKRANTI_JYA/3438)+lat
+            u=self.unit(l,lat);e=np.deg2rad(self.cfg.eps)
+            x,y,z=np.moveaxis(u,-1,0)
+            return np.rad2deg(np.arctan2(y*np.sin(e)+z*np.cos(e),np.hypot(x,y*np.cos(e)-z*np.sin(e))))
+        if k=='obliquity':return np.full_like(self.t,a[1])
         if k=='local_time':
             if a[0]=='LOCAL_MEAN':off=self.cfg.lon/360
             elif self.cfg.offset is not None:off=self.cfg.offset
@@ -441,8 +475,26 @@ def source_replay(cfg,t):
         compare(b,'longitude',abs(float(wrap(lon-ev.lon(b)[0]))))
         compare(b,'latitude',abs(lat-ev.latitude(b)[0]))
         ev._lon[b]=np.array([lon]);ev._lat[b]=np.array([lat])
-    aya=float(ss_only.ayanamsa(q,first_correction='ADD' if cfg.sign==1 else 'SUBTRACT')['ayanamsa_deg'])
+    aya_q=ss_only.ayanamsa(q,first_correction='ADD' if cfg.sign==1 else 'SUBTRACT')['ayanamsa_deg']
+    aya=float(aya_q)
     compare('frame','ayana',abs(aya-ev.aya()[0]));ev._aya=np.array([aya])
+    # Replay declared declination semantics independently of the candidate
+    # vector path. The source approximation and spherical rotation are
+    # deliberately not asserted equal.
+    for c in cfg.constraints:
+        if c.kind!='declination':continue
+        b,basis=c.args
+        st=ss_only.planet_state(q,b.upper(),cfg.witness,motion_radius='TRIJYA')
+        if basis=='SS_ADDITIVE':
+            ref=planet_rules.declination(st['true_longitude_deg'],aya_q,st['latitude_arcmin'],
+                                        ss_only.wkey(cfg.witness))['source_true_declination_deg']
+        else:
+            l,bt,e=map(math.radians,(float(st['true_longitude_deg']+aya_q),float(st['latitude_arcmin']/60),cfg.eps))
+            z=math.sin(bt)*math.cos(e)+math.cos(bt)*math.sin(e)*math.sin(l)
+            # Use a stable scalar spherical evaluation even at a pole.
+            xy=math.hypot(math.cos(bt)*math.cos(l),math.cos(bt)*math.sin(l)*math.cos(e)-math.sin(bt)*math.sin(e))
+            ref=math.degrees(math.atan2(z,xy))
+        compare(b,'declination_'+basis,abs(float(ref)-float(ev.value(c)[0])))
     # Local spherical geometry is evaluated on replayed source longitudes,
     # not claimed as independent authentication of horizon observations.
     maxdiff,body,field=max(diffs)
@@ -523,7 +575,7 @@ def _screen(cfg,telemetry=None):
                 d=np.abs(c.residual(values))
                 if derived:stats['geometry_prefilter']['evaluations'][c.id]+=len(seg)
                 else:stats['constraint_evaluations'][c.id]+=len(seg)
-                excursion=c.speed*half+NUMERIC_GUARD
+                excursion=np.zeros_like(half) if c.kind=='obliquity' else c.speed*half+NUMERIC_GUARD
                 dmin=dmax=d
                 if cfg.offset_series is not None and c.kind=='local_time' and c.args==('OUTPUT_CLOCK',):
                     # Bound every potentially active offset at a clock jump;
@@ -539,7 +591,7 @@ def _screen(cfg,telemetry=None):
                     alive &= ~rejected
                 else:
                     alive &= dmin-excursion<=c.radius
-                    inside &= dmax+excursion<c.radius
+                    inside &= (dmax<=c.radius if c.kind=='obliquity' else dmax+excursion<c.radius)
             valid=alive&inside
             if np.any(valid):accepted.append(seg[valid])
             ambiguous=alive&~inside
@@ -665,12 +717,17 @@ def solve(cfg,telemetry=None):
             'resolution_seconds':cfg.res*86400,'diagnostics':stats,
             'model':{'witness':cfg.witness,'ayana_sign':cfg.sign,'reference_longitude_deg':REFERENCE_LONGITUDE_DEG,
                      'latitude_deg':cfg.lat,'longitude_deg':cfg.lon,'fixed_obliquity_deg':cfg.eps,
-                     'obliquity_is_epoch_constraint':False,'clock':cfg.clock,'timezone':cfg.primary_zone.name,'offset_minutes':cfg.offset*1440 if cfg.offset is not None else None,
+                     'obliquity_is_epoch_constraint':False,'obliquity_derivation':cfg.obliquity,
+                     'coordinate_system':cfg.coordinate_system,'default_zodiac':cfg.default_frame,
+                     'obliquity_compatibility':[{'id':c.id,'basis':c.args[0],'model_deg':c.args[1],
+                         'observed_deg':c.center,'tolerance_deg':c.radius,'residual_deg':c.args[1]-c.center,
+                         'compatible_all_epochs':bool(passes(c,c.args[1]))} for c in cfg.constraints if c.kind=='obliquity'],
+                     'clock':cfg.clock,'timezone':cfg.primary_zone.name,'offset_minutes':cfg.offset*1440 if cfg.offset is not None else None,
                      'calendar':'PROLEPTIC_GREGORIAN_ASTRONOMICAL_YEAR','epoch_jd_zero_offset':EPOCH_JD,
                      'horizon':'GEOCENTRIC_SPHERICAL_GEOMETRY_NO_REFRACTION_OR_PARALLAX',
                      'stars':[vars(s) for s in cfg.stars.values()]},
             'qualifications':['Native SS mean-civil model only; no modern ephemeris, fitted rates or historical time correction.',
-              'Fixed obliquity is geometry, not an inferred epoch. Star coordinates are held fixed; SS VIII polar proxies are not ecliptic positions.',
+              'Fixed obliquity is geometry, not an inferred epoch. An obliquity observation is a model-compatibility check at all epochs. Star coordinates are held fixed; SS VIII polar proxies are not ecliptic positions.',
               'Sector ownership is half-open at representative points; boundary uncertainty is retained at the requested numerical resolution.',
               'Literal commutation retrograde is not the derivative of physical longitude. The interval search uses analytic speed bounds and a numeric guard.',
               'A unique feasible window is conditional on input, witness, model and search range; it is not a certified historical birth date.',

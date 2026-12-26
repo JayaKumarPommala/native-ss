@@ -86,7 +86,7 @@ PROFILES = (
      ["ε_adopted = 23°28′ = 84,480″"], []),
 )
 
-ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native")]
+ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms")]
 ITEMS += [("obliquity-"+p[0], p[1]) for p in PROFILES]
 ITEMS += [("obliquity-derived", "Derived historical law & Swiss"), ("obliquity-laskar", "Jacques Laskar — external models"),
           ("obliquity-evidence", "Evidence & outstanding work")]
@@ -141,7 +141,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
                  dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
                  R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
                 for key,name,period,rid,*_ in PROFILES],raw_first=True))
-    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
     overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
     generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
 
@@ -158,6 +158,29 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
        p("The source frequency of the lunar node is relevant to nutation, but SS does not quantify terrestrial torque or the amplitude of axial nutation. The 7,200-year ayana clock is a separate longitude quantity."))
     ss+=native_details
     generated.append(page("obliquity-ss","Sūrya Siddhānta — native obliquity",ss,"Original source constants, trigonometry, signed observations and the native epoch register.",GROUP))
+
+    # New source-only inverse, isolated from the earlier comparative pages.
+    report = root/"research/ss-accuracy/OBLIQUITY_INVERSE_V1.md"
+    result = json.loads((root/"research/ss-accuracy/OBLIQUITY_INVERSE_FIXTURE.json").read_text(encoding="utf-8"))
+    cell = result["feasible_cells"][0]
+    inv = '<div class="atlas-metrics">'+metric(cell["obliquity_deg"]["exact"][0]+"°","Recovered native synthetic tilt")+metric(cell["maximum_jya"]["exact"][0],"Recovered maximum jyā")+metric(cell["phase_argument_deg"]["exact"][0]+"°","Recovered ayana argument")+metric(result["phase_cells_checked"],"Native clock cells")+'</div>'
+    inv += callout("Source-only boundary","All results on this page use SS and its commentaries only. The sample is synthetic, and the reconstructed amplitude is not substituted for SS's original 1397.")
+    inv += panel("Inverse maximum declination",p("II.28 and III.13–19 separate observed declination from the longitude phase. At a known corrected longitude, recover maximum jyā directly; equinox observations constrain phase instead.")+equation("P = R × J(δ) / J(λ + a); ε = A(P)")+
+                 equation("R = 3438; J = native jyā; A = native inverse jyā"))
+    inv += panel("Independent observation channels",table(["Channel","Native reduction","Source"],
+         [("Noon shadow","z = A(R s / √(g²+s²)); δ = φ − z","III.8, 13–18"),
+          ("Opposite solstices","ε = (z_S − z_N)/2","III.13–18; XIV.7–10"),
+          ("Daylight","c = (D − 10800)/120; J(δ) = J(c) K(δ)/(R q)","II.60–63"),
+          ("Graha declination","δ_ecliptic = δ_graha − β","II.56–58")])+
+         p("Day D is expressed in native prāṇa, q is the signed equinoctial shadow ratio; graha latitude must be independently determined. The native additive rule is retained."))
+    inv += panel("Joint amplitude and phase solver",equation("θᵢ = (θ + 360 dᵢ / C) mod 360; C = CIVIL / 600")+
+         equation("aᵢ = σ × 0.3 × signed_bhuja(θᵢ)")+
+         equation("R J(δᵢ) = bᵢ P + mᵢ U; U = P θ")+
+         p("Partition the rotating clock at the source's turn points and 225-kalā jyā segments. Intersect all observation intervals by exact rational arithmetic; retain every feasible region. No assumed value for P, no external coefficients or data. The phase repeats every 7200 native solar years.")+
+         p("A phase modulo this period cannot establish an absolute date or unique birth time. Multiple authenticated epochs would be required for an observed tilt trend."))
+    inv += panel("Reproduce the native-only result","<p>"+link("examples/ss_obliquity_inverse.json","Input JSON")+" · "+link("data/OBLIQUITY_INVERSE_FIXTURE.json","Executed result JSON")+" · "+link("https://github.com/JayaKumarPommala/native-ss/blob/feature/native-ss-engine-optimization/optimized/ss_accuracy/obliquity_inverse.py","Standalone module")+"</p>")
+    inv += report_block(report,"Full native derivation, test coverage and SS references")
+    generated.append(page("obliquity-ss-inverse","SS-only inverse algorithms",inv,"Native shadow, daylight, jyā and ayana observations → maximum declination and seasonal-clock phase.",GROUP))
 
     for key,name,period,rid,source,derived,formulas,extra_refs in PROFILES:
         row=R.get(rid)

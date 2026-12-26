@@ -6,7 +6,7 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, thirteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, fourteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
 ## Chapter-wise Sanskrit and source references
 
@@ -25,6 +25,14 @@ Rotate the native graha needles, project the SS stellar catalogue, compare obliq
 [Source audit](research/ss-accuracy/OBLIQUITY_HISTORY_V1.md) · [Evidence register](research/ss-accuracy/OBLIQUITY_EVIDENCE_V1.csv) · [Input JSON](examples/ss_obliquity_history.json) · [Native obliquity](https://jayakumarpommala.github.io/native-ss/#obliquity-ss)
 
 Independent opposite-solstice signed shadows recover tilt and latitude without assuming the SS maximum, using III.8 and III.13–18. The 24° fixed value is independently confirmed textually by XII.68 (360°/15). The current kalpa's 11,945 native epoch boundaries and all 600,000 mathematical ayana cycles are covered; pre-creation boundaries have no sky inference. The 15-entry audit contains no qualified independently dated solstice observation, so no historical tilt law is introduced. All previous engine constants and baseline are unchanged.
+
+## SS-OBLIQUITY-INVERSE-01 — native-only amplitude and phase reconstruction
+
+[SS-only inverse atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-ss-inverse) · [Derivations](research/ss-accuracy/OBLIQUITY_INVERSE_V1.md) · [Input JSON](examples/ss_obliquity_inverse.json) · [Executed synthetic result](research/ss-accuracy/OBLIQUITY_INVERSE_FIXTURE.json)
+
+New research inversion of SS II.28, II.58, II.60–63 and III.8–20, based exclusively on the native source rules and their commentaries. Invert signed shadows, daylight, or independent graha declination/latitude; solve maximum-declination jyā jointly with the exact 7200-year native ayana clock using piecewise-linear table geometry and rational interval intersections. Recover all feasible amplitude/phase regions and flag conflicts; no fitted constants or external astronomical data. The independent observed tilt remains a separate candidate, not an engine constant or a physical secular law.
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.obliquity_inverse examples/ss_obliquity_inverse.json` or pass the same JSON to the opt-in `solver_v4.py` dispatcher. The original engine and baseline calculations are unchanged.
 
 ## SIDDHANTIC-OBLIQUITY-02 — historical observations and geometry
 

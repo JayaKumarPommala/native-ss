@@ -66,6 +66,10 @@ def test(out):
     for key,*_ in PROFILES:
         block=html.split(f'id="obliquity-{key}"',1)[1].split('</section>',1)[0]
         assert all(x in block for x in ("Research and source evidence","Derived calculations and interpretation","Documents and references")),key
+    assert 'obliquity-ss-inverse' in p.pages
+    inverse=json.loads((out/'data'/'OBLIQUITY_INVERSE_FIXTURE.json').read_text())
+    assert inverse['status']=='UNIQUE_NATIVE_GEOMETRY' and not inverse['authenticated']
+    assert inverse['physical_time_law'] is None and inverse['feasible_cells'][0]['maximum_jya']['exact']==['1397','1397']
     assert 'data/SIDDHANTIC_EVIDENCE.json' in html and 'data/SIDDHANTIC_ANNUAL_COMPARISON.csv' in html
     assert len(p.topics)==len(set(p.topics)), 'Duplicate topic links'
     assert p.formula_chapters==[(f'formulas-chapter-{n:02d}',n) for n in range(1,15)]
@@ -118,7 +122,7 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==13
+    assert len(examples)==14
     with (out/'data'/'OBLIQUITY_EPOCHS_V1.csv').open(encoding='utf-8') as f:
         epochs=list(csv.DictReader(f))
     assert len(epochs)==11945 and sum(r['status']=='PRE_CREATION_NO_SKY_INFERENCE' for r in epochs)==42

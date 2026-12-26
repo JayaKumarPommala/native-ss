@@ -1,0 +1,231 @@
+{
+  "profile": "SS_OBLIQUITY_INVERSE_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "evidence_kind": "SYNTHETIC",
+  "provenance": "Synthetic SS-only tabular fixture, not historical observations. Arbitrary longitude and offset samples.",
+  "authenticated": false,
+  "native_constants_changed": false,
+  "native_fixed_paramakranti_jya": 1397,
+  "physical_time_law": null,
+  "observations": [
+    {
+      "id": "0",
+      "kind": "DECLINATION",
+      "body": "SUN",
+      "elapsed_days_exact": "0",
+      "declination_deg": {
+        "exact": [
+          "-395351/191000",
+          "-395351/191000"
+        ],
+        "approx": [
+          -2.0699005235602095,
+          -2.0699005235602095
+        ]
+      },
+      "declination_jya": {
+        "exact": [
+          "-1186053/9550",
+          "-1186053/9550"
+        ],
+        "approx": [
+          -124.19403141361256,
+          -124.19403141361256
+        ]
+      }
+    },
+    {
+      "id": "1",
+      "kind": "NOON_SHADOW",
+      "body": "SUN",
+      "elapsed_days_exact": "31",
+      "declination_deg": {
+        "exact": [
+          "1839658243987038564622719973691562297738035/157445172904463908011492870010547088331448",
+          "233023377571872997070508201140648881788685/19943055234564952634629171999601693693768"
+        ],
+        "approx": [
+          11.684437255522111,
+          11.684437255531488
+        ]
+      },
+      "declination_jya": {
+        "exact": [
+          "27410068467376386721531936660933724356135379/39361293226115977002873217502636772082862",
+          "3471942005870323091450621838652079602042989/4985763808641238158657292999900423423442"
+        ],
+        "approx": [
+          696.3711357224913,
+          696.371135723039
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "kind": "DAY_LENGTH",
+      "body": "SUN",
+      "elapsed_days_exact": "79",
+      "declination_deg": {
+        "exact": [
+          "43416076872277969/1853501176660200",
+          "43416076872277969/1853501176660200"
+        ],
+        "approx": [
+          23.423819428325825,
+          23.423819428325825
+        ]
+      },
+      "declination_jya": {
+        "exact": [
+          "46298045165255719/33905509329150",
+          "46298045165255719/33905509329150"
+        ],
+        "approx": [
+          1365.5021287484783,
+          1365.5021287484783
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "kind": "GRAHA_DECLINATION",
+      "body": "MOON",
+      "elapsed_days_exact": "152",
+      "declination_deg": {
+        "exact": [
+          "26743210229764213/1980081744822360",
+          "26743210229764213/1980081744822360"
+        ],
+        "approx": [
+          13.506114229725116,
+          13.506114229725116
+        ]
+      },
+      "declination_jya": {
+        "exact": [
+          "27217887360372313/33905509329150",
+          "27217887360372313/33905509329150"
+        ],
+        "approx": [
+          802.7570710159467,
+          802.7570710159467
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "kind": "DECLINATION",
+      "body": "SUN",
+      "elapsed_days_exact": "219",
+      "declination_deg": {
+        "exact": [
+          "-3343997207474333/401441230457136",
+          "-3343997207474333/401441230457136"
+        ],
+        "approx": [
+          -8.329979468392919,
+          -8.329979468392919
+        ]
+      },
+      "declination_jya": {
+        "exact": [
+          "-3377902716803483/6781101865830",
+          "-3377902716803483/6781101865830"
+        ],
+        "approx": [
+          -498.1347845288608,
+          -498.1347845288608
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "kind": "DECLINATION",
+      "body": "SUN",
+      "elapsed_days_exact": "300",
+      "declination_deg": {
+        "exact": [
+          "-25449255229293059/1112100705996120",
+          "-25449255229293059/1112100705996120"
+        ],
+        "approx": [
+          -22.88394845186066,
+          -22.88394845186066
+        ]
+      },
+      "declination_jya": {
+        "exact": [
+          "-27178436205079709/20343305597490",
+          "-27178436205079709/20343305597490"
+        ],
+        "approx": [
+          -1335.9891820350495,
+          -1335.9891820350495
+        ]
+      }
+    }
+  ],
+  "status": "UNIQUE_NATIVE_GEOMETRY",
+  "ayana_sign": -1,
+  "phase_cells_checked": 185,
+  "feasible_cells": [
+    {
+      "phase_argument_deg": {
+        "exact": [
+          "123",
+          "123"
+        ],
+        "approx": [
+          123.0,
+          123.0
+        ]
+      },
+      "maximum_jya": {
+        "exact": [
+          "1397",
+          "1397"
+        ],
+        "approx": [
+          1397.0,
+          1397.0
+        ]
+      },
+      "obliquity_deg": {
+        "exact": [
+          "24",
+          "24"
+        ],
+        "approx": [
+          24.0,
+          24.0
+        ]
+      },
+      "native_day_modulo_cycle": {
+        "exact": [
+          "16173657737/18000",
+          "16173657737/18000"
+        ],
+        "approx": [
+          898536.5409444445,
+          898536.5409444445
+        ]
+      },
+      "vertices_P_U_exact": [
+        [
+          "1397",
+          "171831"
+        ]
+      ]
+    }
+  ],
+  "first_rejecting_observation_counts": {
+    "0": 138,
+    "1": 45,
+    "2": 1
+  },
+  "zero_tilt_degeneracy": false,
+  "cycle_days_exact": "394479457/150",
+  "cycle_native_solar_years": 7200,
+  "absolute_epoch_identified": false,
+  "qualification": "New inverse algebra of native jyā and ayana rules. Bounds conditional on caller measurement/model errors, independence, and a common campaign tilt. Graha viksepa addition is SS II.58's approximation. No observational certification or secular tilt law."
+}

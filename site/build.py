@@ -16,7 +16,7 @@ def main():
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'optimized'))
     from ss_accuracy.obliquity_history import write_epoch_csv
     write_epoch_csv(out/'data'/'OBLIQUITY_EPOCHS_V1.csv')
-    for name in ('OBLIQUITY_EVIDENCE_V1.csv','OBLIQUITY_HISTORY_V1.md'):
+    for name in ('OBLIQUITY_EVIDENCE_V1.csv','OBLIQUITY_HISTORY_V1.md','OBLIQUITY_INVERSE_V1.md','OBLIQUITY_INVERSE_FIXTURE.json'):
         shutil.copyfile(Path(__file__).resolve().parents[1]/'research'/'ss-accuracy'/name,out/'data'/name)
     # Publish external physical research separately; build needs no Swiss dependency.
     physical = Path(__file__).resolve().parents[1]/'research'/'physical-obliquity'

@@ -1,0 +1,71 @@
+{
+  "mode": "ss_obliquity_inverse",
+  "profile": "SS_OBLIQUITY_INVERSE_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "evidence_kind": "SYNTHETIC",
+  "provenance": "Synthetic SS-only tabular fixture, not historical observations. Arbitrary longitude and offset samples.",
+  "independent_inputs": true,
+  "constant_obliquity_campaign": true,
+  "ayana_sign": -1,
+  "observations": [
+    {
+      "id": "0",
+      "kind": "DECLINATION",
+      "body": "SUN",
+      "elapsed_days": "0",
+      "longitude_deg": "12",
+      "longitude_error_deg": "0",
+      "declination_deg": "-395351/191000"
+    },
+    {
+      "id": "1",
+      "kind": "NOON_SHADOW",
+      "body": "SUN",
+      "elapsed_days": "31",
+      "longitude_deg": "47",
+      "longitude_error_deg": "0",
+      "latitude_deg": "20",
+      "height": "12",
+      "signed_shadow": "1.75415818622621",
+      "shadow_error": "0.000000000001"
+    },
+    {
+      "id": "2",
+      "kind": "DAY_LENGTH",
+      "body": "SUN",
+      "elapsed_days": "79",
+      "longitude_deg": "95",
+      "longitude_error_deg": "0",
+      "day_prana": "1914422911154018963717325/162307029497338329743",
+      "equinox_shadow_ratio": "1/3"
+    },
+    {
+      "id": "3",
+      "kind": "GRAHA_DECLINATION",
+      "body": "MOON",
+      "elapsed_days": "152",
+      "longitude_deg": "162",
+      "longitude_error_deg": "0",
+      "declination_deg": "23773087612530673/1980081744822360",
+      "viksepa_deg": "-3/2"
+    },
+    {
+      "id": "4",
+      "kind": "DECLINATION",
+      "body": "SUN",
+      "elapsed_days": "219",
+      "longitude_deg": "218",
+      "longitude_error_deg": "0",
+      "declination_deg": "-3343997207474333/401441230457136"
+    },
+    {
+      "id": "5",
+      "kind": "DECLINATION",
+      "body": "SUN",
+      "elapsed_days": "300",
+      "longitude_deg": "304",
+      "longitude_error_deg": "0",
+      "declination_deg": "-25449255229293059/1112100705996120"
+    }
+  ]
+}

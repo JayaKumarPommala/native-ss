@@ -1,0 +1,13 @@
+sources	locator	date_or_epoch	classification	finding
+PS PT	III.11, PS 6447–6448 and PT 37	Kali 4533 under numeral reading	DERIVED_YEAR_VALUE	Positive 14 degrees by stated method. No shadow length, location, instant or separately recorded solar longitudes.
+KP KT	KP 3011 and KT 5 line 72	Śālivāhana 421	ERA_ARGUMENT	Argument about the sign of ayana. Vikrama numerals differ across extracts (566 and 556). No timed angle.
+N06	32r1–3	Saṃvat 1856	COPY_DATE	Closing statement dates writing.
+N08	19r8–11	Śaka 1747	COPY_DATE	Text attribution requires review. No event inferred.
+N12	Catalogue L47 and L107	NS 664 metadata versus saṃvat 665 colophon	COPY_DATE_CONFLICT	Āṣāḍha bright 14, Mūla, Brahma yoga, Tuesday. Do not silently select an era year.
+N13	138v7–9, catalogue L93	NS 805	COPY_DATE	Kārttika bright 3, Thursday. Date of copying after a worked correction.
+N14	95r, catalogue L110	Śaka 1750	COPY_DATE	First part colophon records writing.
+N15	Catalogue L136–144	VS 1859, Śaka 1724	COPY_DATE	Solar Pauṣa 16 days elapsed, bright fourth, Tuesday, two watches elapsed at midday. No measured sky quantity.
+N16	After 99v3–7, catalogue L130–146	VS 1861, Śaka 1726, elapsed Kali 4905	COPY_DATE	Solar Māgha 19 days elapsed, dark 14, Uttarāṣāḍhā, Vajra, uncertain vioṣṭī, Tuesday, 1.5 watches elapsed. Kāntipura writing location. No sighting claimed.
+N20	59v5–11	Undated	WORKED_EXAMPLE	Computed declinations and vaidhṛta arithmetic. No event time or independently observed pair.
+K	2714–2717	Undated	REPORTED_PERIOD	Year length attributed to observation. Endpoints and site missing. See V12 discrepancy.
+RT H R K	VIII.13, H 2613 and K 14295–14306	Undated	THRESHOLD	Cart coordinates enter the rule and cannot independently validate it.

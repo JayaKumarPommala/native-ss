@@ -1,0 +1,12 @@
+verse_id,reference_ids,reading,locator,assessment
+SS.1.3,N03 N04 N05 N06 N07 N18 N21,sudustaram,Opening excerpts verse 3,Normalize final nasal and remove layout markers only
+SS.1.3,N09 N10 N14 N19,suduścaram,Opening excerpts verse 3,Distinct from archive sudurścaram. Do not supply r silently
+SS.2.51,N03,vakragatir bhavet,7r6–8,Retrograde conclusion in incomplete copy
+SS.11.23,N14 N19,caritaṃ mahat,95r2–4 and 108v3–6,Same commentary tradition. Archive and Hall have hitam
+SS.12.1,N01 BL1,arkāṃśa,1v2–3 and 1v,Compare the missing nasal in the archived text
+SS.13.25,N05,chapter XIII closing marker,25r4,Boundary evidence only. No attestation of the preceding verse wording inferred
+SS.14.23,N05,divyacakṣur graharkṣāṇāṃ,26r6–11 verse 24,Substantive alternative to the archived opening. Preserve both
+SS.14.23,N05,śāśvataṃ,26r6–11 verse 24,Supports both palatals in the V11 choice
+SS.14.23,N18,sāśvataṃ,exposure 21b7–11,Initial dental s varies independently of the second sibilant
+SS.14.27,N04 N05 N07 N18,terminal verse 28,closing excerpts,Shared closing subject with different numbering. No missing verse inferred
+SS.14.27,N06 N09 N10,terminal verse 27,closing excerpts,Matches archive numbering. Does not establish textual identity

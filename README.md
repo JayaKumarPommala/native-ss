@@ -2,6 +2,12 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-ACCURACY-13
+
+[Audit report](research/ss-accuracy/ACCURACY13_REPORT.md) · [39 document and access references](research/ss-accuracy/REFERENCES_13.md) · [Evidence for each chapter](research/ss-accuracy/CHAPTER_EVIDENCE_13.csv)
+
+All 14 chapters were reviewed. The reader links catalogue variants to their sources. The dated comparison from Parameśvara on III.11 tests a calculation under explicit assumptions. Complete manuscript collation and independent observational certification remain open.
+
 ## SS-ACCURACY-12
 
 The [manuscript and observation audit](research/ss-accuracy/ACCURACY12_REPORT.md) links 29 selected passages in chapters I–IV to Penn manuscript images and records a further catalogue variant at XI.23. The [14-chapter matrix](research/ss-accuracy/CHAPTER_EVIDENCE_12.csv) distinguishes direct readings from missing observations. Full manuscript authentication and independent observational certification remain open in all chapters.

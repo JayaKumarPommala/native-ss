@@ -1,0 +1,15 @@
+﻿chapter,name,verses,direct_penn_passages,penn_folios,catalogue_note,manuscript_status,independent_events,observational_status,missing_comparison,reference_ids,full_folio_collation,qualified_new_observations,certified
+1,Madhyamādhikāra,70,12,2r 2v 3v 4r 4v 5r,,PARTIAL,0,INSUFFICIENT_EVIDENCE,Independently timed solar revolutions with endpoints and a civil-day convention,PENN N03 N04 N05 N06 N07 N09 N10 N18 N21,NO,0,NO
+2,Spaṣṭādhikāra,69,8,6v 7v 8r 8v,,PARTIAL,0,INSUFFICIENT_EVIDENCE,Dated planetary positions with reference origin and independent phase inputs,PENN N03 BL2 N12 N16,NO,0,NO
+3,Tripraśnādhikāra,51,5,9v 10r 11v,,PARTIAL,0,INSUFFICIENT_EVIDENCE,Measured shadow and gnomon lengths with latitude and local time,PENN PS PT KP KT,NO,0,NO
+4,Candragrahaṇādhikāra,26,4,11v,,PARTIAL,0,INSUFFICIENT_EVIDENCE,Timed lunar eclipse contacts with event identification,PENN,NO,0,NO
+5,Sūryagrahaṇādhikāra,17,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Local solar eclipse contacts with observer coordinates and clock reference,G H,NO,0,NO
+6,Parilekhādhikāra,24,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Recorded eclipse orientations or contact tracks with scale and direction,G H,NO,0,NO
+7,Grahayutyadhikāra,24,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Timed conjunction with independently measured separation,G H,NO,0,NO
+8,Nakṣatragrahayutyadhikāra,21,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Star and planet coordinates at a common epoch with a defined frame,RT H R K,NO,0,NO
+9,Udayāstādhikāra,18,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,First or last sightings with local horizon and observing conditions,G H,NO,0,NO
+10,Candraśṛṅgonnatyadhikāra,15,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Measured crescent orientation and limb extent with date and site,G H,NO,0,NO
+11,Pātādhikāra,23,0,,XI.23 two reported readings,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Separately observed declinations and times around a crossing,N14 N16 N19 N20,NO,0,NO
+12,Bhūgolādhyāya,90,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Day lengths at identified latitudes and seasons for testable geography,BL1 N01 N17,NO,0,NO
+13,Jyotiṣopaniṣadadhyāya,25,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Independent clock or instrument trials with calibration and repeat error,BL1 N05,NO,0,NO
+14,Mānādhyāya,27,0,,,NO_DIRECT_CHECK,0,INSUFFICIENT_EVIDENCE,Timed intervals for the observable measures with specified time scale,BL1 N01 N04 N05 N06 N07 N09 N10 N12 N18,NO,0,NO

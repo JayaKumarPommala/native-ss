@@ -1,0 +1,3 @@
+﻿source,kali_year,elapsed_mean_days,first_correction,commentary_deg,engine_deg,engine_minus_text_arcsec,independent_observation
+PS PT,4533,596058459527/360000,ADD,14,-2799/200,-100782,NO
+PS PT,4533,596058459527/360000,SUBTRACT,14,2799/200,-18,NO

@@ -1,0 +1,19 @@
+id	document	locator_note	url
+INDEX	NGMCP descriptive catalogue	Discovery index only. See N01–N21 for individual records.	https://indology.info/NGMCP-Descriptive-Catalogue/list.html
+BL1	Mackenzie II 40a, British Library, SS with Nalaṅkoḍa Māmā Bhaṭṭa	Catalogue only. 106 palm leaves. XII incipit 1v, chapter boundary 53v, closing statement 105v. Gaps noted.	https://searcharchives.bl.uk/catalog/032-003720604
+BL2	Mackenzie VIII 79b, British Library, Sphuṭādhyāya with Kāmadogdhrī	Catalogue only. Opening 1r and fragment at 72v.	https://searcharchives.bl.uk/catalog/032-003720637
+PENN	Penn Ms. Coll. 390 Item 1817, Sūryasiddhānta	Images 1v–11v reviewed in V12. See PENN_LINKS_12.csv for all 29 sampled passages.	https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1817.html
+G	GRETIL, Yano, Sūryasiddhānta, 2020	Numbered reference text I–XIV. See SS.3.9–12 and SS.14.23–27.	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm
+PS	Parameśvara, Sūryasiddhāntavivaraṇa, K. S. Shukla edition, 1957	III.11, numbered OCR 6439–6448, apparatus 6458–6476.	https://archive.org/details/suryasiddhanta-shukla
+PT	Parameśvara, Sūryasiddhāntavivaraṇa, Pramāṇa	Partial transcription, chapter 3 lines 35–38 and 55. Same commentary as PS.	https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!paramesvara
+RT	Raṅganātha, Gūḍhārthaprakāśaka, Pramāṇa	Partial transcription, chapter 8 lines 70 and 135 on the observation procedure.	https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha
+KT	Kamalākara, Sauravāsanā, Pramāṇa	Partial transcription, portal section 5 lines 72 and 78. Section numbers differ from the root text.	https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!kamalakara
+KP	Kamalākara, Sauravāsanā, 1991 print	III ayana discussion, numbered extract 2996–3011.	https://wilbourhall.org/pdfs/SuryaSiddhanta.pdf
+H	Hall 1854, SS with Raṅganātha, digital transcription	Preface 56–77, VIII lines 2603–2613 and XI.23 lines 3224–3225.	https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sUrya-siddhAntaH_saTIkaH_BI/
+R	Raṅganātha, Sanskrit Sansthan digital print	VIII lines 2285–2287, 2305 and 2312. Related to H.	https://www.sanskrit.nic.in/DigitalBook/S/suryasiddhanta.pdf
+K	Kapileśvara Śāstrī, Tattvāmṛta, Kāśī Sanskrit Series 144	OCR lines 2714–2717, 7340–7354, 14236–14306 and 17607.	https://archive.org/details/WaEz_surya-siddhanta-of-pt.-shri-kapileshwar-shastri-144-kashi-sanskrit-series
+EB	eBhāratī, SS text-only print	Prior V6–V11 reading evidence, including V.10 line 852.	https://www.ebharatisampat.in/pdfs/ebharati-pdf-1621407056Suryasidhanta-text-only.pdf
+ET	EB typed SS text	Prior V8 partial digital witness, related to EB.	https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/sUryasiddhAntaH/
+CSU	CSU Lucknow, Raṅganātha e-text	Prior V8 partial edition, related to R.	https://www.csu-lucknow.edu.in/e-books/suryasiddhant/index.html
+WS	Sanskrit Wikisource, Sūryasiddhānta	Prior V9 derivative comparison, not an independent manuscript.	https://sa.wikisource.org/wiki/सूर्यसिद्धान्तः
+ACCESS	Hamburg NGMCP, Accessing Microfilm	Repository access instructions only. No astronomical evidence.	https://www.aai.uni-hamburg.de/en/forschung/ngmcp/about/access.html

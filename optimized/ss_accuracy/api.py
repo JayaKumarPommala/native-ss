@@ -2,6 +2,8 @@
 from fractions import Fraction
 from dataclasses import is_dataclass, asdict
 import math
+import logging
+from . import diagnostics as diag
 import numpy as np
 from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, context_rules
 from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8, ss_v9
@@ -36,12 +38,22 @@ def _finite_inputs(value):
         for v in value:_finite_inputs(v)
 
 def run_accuracy_request(req):
+    if not diag.LOG.isEnabledFor(logging.INFO):
+        return _dispatch(req)
+    with diag.trace('request',stage='validation') as info:
+        return _dispatch(req,info)
+
+def _dispatch(req,info=None):
     if set(req)!={'mode','profile','operation','arguments'} or req['mode']!='source_accuracy':
         raise ValueError('explicit source accuracy request required')
     profile,op,args=req['profile'],req['operation'],req['arguments']
     if not isinstance(profile,str) or not isinstance(op,str) or not isinstance(args,dict):
         raise ValueError('profile, operation and argument object required')
+    if info is not None:
+        info.update(profile=profile[:80],operation=op[:80])
     _finite_inputs(args)
+    if info is not None:
+        info['stage']='dispatch'
     if profile==ss_v9.PROFILE and op in ss_v9.OPERATORS:
         ret=ss_v9.OPERATORS[op](**args)
     elif profile==ss_v8.PROFILE and op in ss_v8.OPERATORS:
@@ -66,6 +78,10 @@ def run_accuracy_request(req):
         from ss_recovered.classical_parallax import scalar_parallax
         ret=scalar_parallax(**args)
     else:raise ValueError('operation unavailable or requires a declared native dependency')
+    if info is not None:
+        info['stage']='serialization'
+        if op not in ('engine_execute','chapter_execute','chapter_manifest'):
+            info['markers']=list(diag.limit_paths(ret,ss_v9.LIMITS))
     return {'status':'SOURCE_ACCURACY_RESULT','profile':profile,'operation':op,
             'qualification':'Source-profile computation; not independently certified observational accuracy.',
             'result':_plain(ret)}

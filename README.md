@@ -2,6 +2,10 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS diagnostics
+
+[Run the logger and review findings](research/ss-accuracy/DIAGNOSTICS_15.md) · [Recorded trace](research/ss-accuracy/DIAGNOSTICS_15.jsonl)
+
 ## SS-ACCURACY-15
 
 [Midnight reconciliation](research/ss-accuracy/ACCURACY15_REPORT.md) · [47 sources](research/ss-accuracy/REFERENCES_15.md) · [Whish leaf sides](research/ss-accuracy/FOLIOS_15.csv) · [500 verse records](research/ss-accuracy/WHISH_VERSES_15.csv)

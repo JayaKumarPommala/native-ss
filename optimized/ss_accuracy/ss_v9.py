@@ -4,6 +4,8 @@ A group attempt is not a resolved group, and one operator is not all its
 alternative algorithms. The full manifest and dependency guards expose these
 differences; the archived V8 interface remains unchanged.
 """
+import logging
+from . import diagnostics as diag
 from . import ss_v8 as old
 from .chapter_registry import GROUPS,CHAPTERS
 PROFILE='SS_SOURCE_RULES_V9'
@@ -44,15 +46,31 @@ def _execute(steps,chapters):
         if isinstance(x,dict):return {k:resolve(v) for k,v in x.items()}
         if isinstance(x,list):return [resolve(v) for v in x]
         return x
-    for step in steps:
+    def execute_step(step,info=None):
         if not isinstance(step,dict) or set(step)!={'id','chapter','formula_id','operation','arguments'}:raise ValueError('explicit step id, chapter, formula, operation and arguments required')
         sid,n,f,op,args=(step[k] for k in ('id','chapter','formula_id','operation','arguments'))
         if not isinstance(sid,str) or not sid or sid in seen:raise ValueError('unique nonempty step ID required')
         if type(n) is not int or n not in chapters or not isinstance(f,str) or f not in GROUPS or n not in GROUPS[f]['chapters'] or not isinstance(op,str) or op not in GROUPS[f]['operations'] or not isinstance(args,dict):
             raise ValueError('formula and operation must be registered in declared chapter')
-        seen.add(sid);r=OPERATORS[op](**resolve(args));unknown=limited(r)
+        seen.add(sid)
+        if info is not None:
+            info.update(step_id=sid[:96],chapter=n,formula_id=f,operation=op,stage='dependency')
+        resolved_args=resolve(args)
+        if info is not None:
+            info['stage']='operation'
+        r=OPERATORS[op](**resolved_args)
+        unknown=limited(r)
+        if info is not None:
+            info.update(top_level_limit=unknown,markers=list(diag.limit_paths(r,LIMITS)))
         if not unknown:results[sid]=r
         records.append(dict(id=sid,chapter=n,formula_id=f,operation=op,execution_status='SOURCE_LIMIT_OR_UNKNOWN' if unknown else 'EXECUTED_DECLARED_OPERATION',result=r))
+    tracing=diag.LOG.isEnabledFor(logging.INFO)
+    for index,step in enumerate(steps):
+        if tracing:
+            with diag.trace('step',index=index,stage='validation') as info:
+                execute_step(step,info)
+        else:
+            execute_step(step)
     report=[]
     for n in chapters:
         required={f for f,g in GROUPS.items() if n in g['chapters']}

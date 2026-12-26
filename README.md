@@ -2,7 +2,13 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
-## SS-ACCURACY-10
+## SS-ACCURACY-11
+
+All 74 outstanding verses now have source-located working readings at 150 disputed sites. The other 426 records retain their earlier normalized agreements or edition decisions. These choices preserve the alternatives and do not establish a unique critical text. The numerical engine and baseline remain unchanged.
+
+[Report](research/ss-accuracy/ACCURACY11_REPORT.md) · [Verse decisions](research/ss-accuracy/VERSE_ADJUDICATION_11.csv) · [Individual variants](research/ss-accuracy/LOCUS_EVIDENCE_11.csv) · [Reading impact](research/ss-accuracy/READING_IMPACT_11.csv) · [Tests](research/ss-accuracy/VALIDATION_11.log)
+
+## SS-ACCURACY-10 (historical)
 
 The V9 engine passed the 14 new chapter boundary tests and the existing registered fixtures. All 76 outstanding verses were reviewed at 153 variant sites. SS I.33 and V.10 have new edition-level decisions. Of 500 records, 426 now have normalized agreement or an edition decision. The remaining 74 include 56 with competing or mixed readings and 18 with incomplete evidence. Critical authentication and independent observational certification remain open.
 

@@ -516,5 +516,32 @@
       "ss06/ebharati.txt": "93d53e380e76e0eb392a4e1fcf32f8234f93c5d3a15c44c4c9eacdee70604fe2",
       "native_ss_gretil_retrieved.txt": "0f1c376ecc025d6296f7470c003560669b200ed25979441ba7328e5999c8a175"
     }
+  },
+  "source_v11_text": {
+    "reviewed": 74,
+    "sites": 150,
+    "working_selections": 74,
+    "unselected": 0,
+    "critical_certified": 0,
+    "prior_incomplete_sites": 18,
+    "site_choices": {
+      "G": 78,
+      "A": 52,
+      "W": 20
+    },
+    "sources": {
+      "H": {
+        "path": "ss07/hall_print.txt",
+        "sha256": "cdd7e01e4e75504b11479a36a9c7ce9cd7aff75f90253147bae079360516eb9e"
+      },
+      "R": {
+        "path": "ss06/ranganatha_print.txt",
+        "sha256": "b5d7154904345de9ee980d0767ada3d7c70cc3023d3dc6e294d2d97d17e47677"
+      },
+      "G": {
+        "path": "native_ss_gretil_retrieved.txt",
+        "sha256": "0f1c376ecc025d6296f7470c003560669b200ed25979441ba7328e5999c8a175"
+      }
+    }
   }
 }

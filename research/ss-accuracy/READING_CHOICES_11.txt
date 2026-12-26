@@ -1,0 +1,74 @@
+1.18 H340:ihocyate H341:khyātas | Read the passive naming verb and the separate possessive at the junction.
+1.36 H470:sāvanāhāni H470:projjhya | Civil days are subtracted. Both the noun and absolutive are explicit.
+1.40 H496:tryarkṣacān H497:sahasraguṇ | Hall gives the stellar member of the day list with short a and the thousandfold multiplier.
+1.43 H511:manudasrā H512:ścabhṛgostathā | Preserve the number word and Hall's order for Venus.
+1.46 H524:ānāntri H525:projjhya | The first junction shows nasal assimilation. The subtraction verb agrees with I.36.
+1.49 H541:pṛthaksthā H541:māsaghnāḥ | Separate quantities are multiplied by intercalary months. Retain the multiplication marker.
+1.52 H562:ptandvi H562:ghnaṃrū H563:varṣapau | Preserve both nasal junctions and the dual ending for the two lords.
+1.58 H614:tulādigaḥ H615:tvaṅgat | Keep the first half's visarga and nasal before g.
+1.61 H635:grahebhyaḥpa H636:deśajāḥ | The source has an ablative plural and a final nominative plural.
+1.62 H645:devaukaḥ H646:rohītaka | Use the geographical name in Hall. The short vowel variant stays in the apparatus.
+2.3 H738:parāpakṛṣ H738:vidhām | The participle retains apa and the qualifier agrees with gatim.
+2.5 H753:uktamṛṇam H753:mukheṣutu | Hall pairs positive and negative directions and ends with tu. The alternate word order remains recorded.
+2.16 H828:caturviṃśajjyā | Hall joins the count of 24 to the half-chord term with doubled j.
+2.21 H865:āgnivah H866:ārṇavāg | Restore the fire and ocean number words in sequence.
+2.22 H869:projjhyot H869:piṇḍakāḥ | Read subtraction in reverse order and the plural tabular entries.
+2.35 H937:drayaḥkhā H938:dvyagā H938:gajābdhayaḥ | Keep the even and odd lists separate. The final number word includes dh.
+2.36 H942:īnāmataḥśaighryā H942:dasrakāḥ | Hall supplies the śīghra derivative and the paired number term in the even list.
+2.43 H991:endvorbhau H992:śaighraṃm H992:śaighrañc | Distinguish the luminaries from Mars onward. Preserve the same correction name in positions one and four.
+2.45 H1001:ajādike H1001:śaighre H1002:dāvṛṇam | Keep the Aries origin and the negative sign at Libra. Hall uses the shorter locative.
+2.49 G:kṣuṇṇā H1035:ṛtāḥkal H1036:karkādau | Use the doubled participial consonant in GRETIL and Hall's plural and Cancer boundary.
+2.50 H1041:projjhya H1042:cheṣaṃvivar | The subtraction leaves a remainder to multiply by the difference. MUM 444 agrees on that phrase.
+2.53 H1067:guṇāṣṭibhi H1068:raiśca H1068:bhūsutā | Keep the numerical compound and the Mars-first ordering.
+2.57 H1089:grahājjīvā H1089:ghrādbhṛg H1090:karṇāpt | Preserve the special reference for Venus and Mercury and the divisor.
+3.20 H1338:diksāmy H1338:manyath | Same directions give a sum and the other case a difference.
+3.21 G:koṭijyāśaṅkumānāṅgulāb | The GRETIL junction crosses a commentary break in Hall. Hall 1347 and MUM 606 support the gnomon length in fingers.
+3.24 H1363:tyāṃviś H1364:yāmyobha | Keep the locative ending and the southern arm before the verb.
+3.35 H1497:svāhor H1498:bhavecche | Hall numbers this 34. Keep the local day-night compound and joined consonants.
+3.50 G:asyacasampīṇḍyā | GRETIL gives the addition verb. Hall 1644 explains combining the elapsed and remaining parts.
+3.51 G:bhacakrārdhay H1648:adhikest | Use the half-circle term and a single k in the comparative. Hall numbers this 50.
+4.3 H1680:vārkaka H1681:liptikāḥ | Preserve the contracted solar orbit term and the plural angular measures.
+4.7 H1737:bhāgādikausamau | Hall 1736 uses the instrumental in the first half. Select the dual immediately before samau in the second half.
+4.10 H1755:likendu R1593:projjhya H1756:cchanna | Raṅganātha supplies the subtraction verb between instantaneous latitude and the covered remainder.
+4.13 H1777:ṣaṣṭyā | The instrumental specifies multiplication by sixty.
+4.24 H1856:jyākṣa H1857:ṃśāḥsau | Use the contracted latitude sine and plural deflection degrees.
+4.25 H1859:ntyaṃśa H1859:diksama H1860:arājjyā | Preserve the declination term, direction agreement and sine of the difference.
+5.7 H1962:jyāvargataśche | Hall 1981 explains the square of the one-sign sine in the divisor. Raṅganātha 1807 and 1819 support varga.
+5.14 H2024:yardhon H2024:tithyantāll | Keep half duration and the tithi endpoint as the two time references.
+5.16 H2030:pragrahaṇe | The short prefix identifies the beginning of the eclipse.
+6.4 H2111:vaddiś H2112:viparyayāt | The earlier direction construction applies with reversal for the Sun.
+6.23 H2229:ardhādūne H2229:dhūmraṃ H2229:hikambha H2230:tāmraṅkap | Read the half threshold and distinguish smoky, copper and tawny colour terms.
+7.6 H2283:samaliptau | Hall describes two bodies at equal minutes.
+7.16 H2404:śaṅkūya H2405:grahāntareṇa | Use the dual for the two rods and the separation of the planets.
+8.3 H2543:śūnyabāṇā | The arrow number word is spelled with b in this coordinate list.
+9.7 H2740:ayoṣṭā H2740:prāṅmahattayā G:bhṛgoḥ | The contrasts involve eight, apparent size and Venus. Use GRETIL for the genitive of Bhṛgu.
+9.14 H2796:sārpaṃrau H2797:hādvit | Keep the serpent designation and Hall's single d at the pair of Āṣāḍhās.
+9.18 H2820:budhnyamudakstha | Hall preserves the full star name followed by its northern position.
+10.6 H2895:endvoḥ H2895:diksāmy | Read the dual of Sun and Moon and the same-direction case.
+10.10 R2587:dattvā R2587:sañjñita R2587:nduntatobāhuṃsvadiṅmukh H2962:mukhīṅkoṭ | The drawing uses a named point, an arm in its direction and a westward perpendicular. Retain feminine agreement.
+10.11 H2964:ādbind H2965:diksidd | Use the point at the end of the construction and establish directions.
+11.1 H3120:ātāṃsūryācan | Hall and MUM 1314 both give the long vowel in the paired luminaries.
+11.2 H3125:rītāyan H3125:liptikāḥ | Opposite courses and equal declination minutes require the plural.
+11.8 H3062:ntirvik H3062:viśudhya | Follow Hall's explicit declination ending and single d before h.
+11.11 H3097:armaitad H3097:yāvatkrā | The operation repeats until the two declinations agree.
+11.23 H3225:rahasyaṃ H3225:cchrot | Preserve the noun for secret and infinitive of hearing at the chapter transition.
+12.4 H3276:viparyayāt+H3277:kimarthan | The question asks the reason for reversal. MUM 1420–1421 also preserves both terms.
+12.18 H3374:trayīmayo H3374:avānkāl H3374:kālakṛd | Keep the threefold epithet, nominative and maker of time.
+12.29 H3461:asyaivasampuṭaṅg | Hall and MUM 1510 retain eva and the enclosure of two bowls.
+12.31 R3040:ujenda R3041:siddhavi | Raṅganātha preserves the planetary sequence and the compound following it.
+12.32 H3477:bibhrāṇaḥ H3477:amāṃśak H3477:ātmikām | Read the bearing participle and the feminine qualifier of śakti.
+12.44 R3124:nākṣocchrayas | Hall 3559 explains absence of polar elevation at the horizon. Read the negative with akṣocchraya.
+12.49 H3591:karkādī G:raṃśtadvadahn H3592:adviṣām | Keep the Cancer boundary, GRETIL's comparison and the opposite group.
+12.53 H3615:ntekhe H3615:kvordhvaṅ H3615:avāpyadha | The paired question contrasts above and below in space.
+12.56 H3635:atastat H3635:inantri H3635:ikaṃśarvarīta H3636:āmaṃsur | Hall and MUM 1612 give night in parallel with day and the thirty nāḍikā measure.
+12.69 G:yoścchāyā | GRETIL keeps the dual junction before shadow. Hall 3742 explains the shadow between the two places.
+12.78 H3828:īyāścaprakīr | Keep the conjunction with the third-place rule for year lords.
+12.83 H3889:liptikāḥ | Use the plural for the resulting minutes of motion.
+12.84 H3894:grahoccaṃ | The verse concerns a planet's height after subtracting Earth's diameter and halving.
+12.89 H3930:pañcabāṇā G:ādryarkāḥ | Retain the arrow word and GRETIL's joined mountain and sun terms. No numerical calibration follows.
+12.90 H3941:sāgaraṣ R3427:sampuṭapa | Separate the ocean number word from the enclosing shell. Raṅganātha 3426 also has sāgara.
+13.16 H4066:bahiścāp H4067:tasrāv | Keep the exterior conjunction and the flow term without inferring a mechanism.
+13.18 H4081:hinnāra H4081:vivasvataḥ | Close the numbered verse here. Hall 4083 follows the marker and GRETIL XIII.19a carries the next half. Preserve the archive's longer division.
+13.23 R3587:tāmrap R3587:chidraṃn | Read copper vessel and aperture from the same line of Raṅganātha.
+14.3 R3632:ānaṃṣaḍ R3633:ivasaṅ | Retain the day-night measure and the junction before ingress.
+14.23 H4396:ñcārkṣa H4397:iśāśvat | The list includes the stellar measure. Hall preserves both palatals in the closing adjective.

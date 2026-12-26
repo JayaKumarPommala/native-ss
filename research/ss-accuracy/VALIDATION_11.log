@@ -1,0 +1,155 @@
+baseline numeric values 1572064 inverse cases 22
+optimized numeric values 1572064 inverse cases 22
+baseline seed [391, -1, 42692305] witnesses 2219 ms 7195.281943
+baseline seed [482, -1, 1337559802] witnesses 0 ms 26.024513
+baseline seed [524, 1, 170613231] witnesses 0 ms 16.372447
+baseline weekday seeds 285393 envelope 231 candidates 84 screen median ms 178.650855
+optimized seed [391, -1, 42692305] witnesses 2219 ms 830.639954
+optimized seed [482, -1, 1337559802] witnesses 0 ms 23.17997
+optimized seed [524, 1, 170613231] witnesses 0 ms 14.73559
+optimized weekday seeds 285393 envelope 231 candidates 84 screen median ms 119.937863
+baseline 167680 chart values 160 daylight days 32 cell cases
+optimized 167680 chart values 160 daylight days 32 cell cases
+PASS: 167,680 additional batched chart values, 160 daylight days, 32 exact cell probes.
+PASS: exact output parity; baseline source hash; unchanged Lagadha and solver constraint files.
+1,572,064 numeric values, 22 inverse cases, 2,000,000 generated seeds, 84 identical geometric candidates, 2,219 identical downstream witnesses.
+PASS: telemetry lifecycle, empty-directory guard, pickle restoration, stage partition, and exact forward chart.
+PASS: ordered multi-member gzip, empty task, exact JSONL bytes, group order/extrema/ties and shard cleanup
+test_e01_e02_mean_diameters (test_recovered_eclipse.SourceEclipse92.test_e01_e02_mean_diameters) ... ok
+test_e03_corrected (test_recovered_eclipse.SourceEclipse92.test_e03_corrected) ... ok
+test_e03_e04_e05_r91_geometry_parity (test_recovered_eclipse.SourceEclipse92.test_e03_e04_e05_r91_geometry_parity) ... ok
+test_e04_projection_variants (test_recovered_eclipse.SourceEclipse92.test_e04_projection_variants) ... ok
+test_e05_burgess_appendix_shadow (test_recovered_eclipse.SourceEclipse92.test_e05_burgess_appendix_shadow) ... ok
+test_e06_e07_phase_nodal_and_propagation (test_recovered_eclipse.SourceEclipse92.test_e06_e07_phase_nodal_and_propagation) ... ok
+test_e08_cause (test_recovered_eclipse.SourceEclipse92.test_e08_cause) ... ok
+test_e09_magnitude_and_tangencies (test_recovered_eclipse.SourceEclipse92.test_e09_magnitude_and_tangencies) ... ok
+test_e10_half_duration_boundary (test_recovered_eclipse.SourceEclipse92.test_e10_half_duration_boundary) ... ok
+test_e11_separate_latitude_iterations (test_recovered_eclipse.SourceEclipse92.test_e11_separate_latitude_iterations) ... ok
+test_e11_unavailable_nonconvergence (test_recovered_eclipse.SourceEclipse92.test_e11_unavailable_nonconvergence) ... ok
+test_e12_contacts_order (test_recovered_eclipse.SourceEclipse92.test_e12_contacts_order) ... ok
+test_e13_obscuration (test_recovered_eclipse.SourceEclipse92.test_e13_obscuration) ... ok
+test_e14_inverse_asymmetric_and_solar_ratio (test_recovered_eclipse.SourceEclipse92.test_e14_inverse_asymmetric_and_solar_ratio) ... ok
+test_e15_valana (test_recovered_eclipse.SourceEclipse92.test_e15_valana) ... ok
+test_e16_projection_scale (test_recovered_eclipse.SourceEclipse92.test_e16_projection_scale) ... ok
+test_guards (test_recovered_parallax.TestSourceRulesR92.test_guards) ... ok
+test_initial_classification (test_recovered_parallax.TestSourceRulesR92.test_initial_classification) ... ok
+test_registry_and_zero_conditions (test_recovered_parallax.TestSourceRulesR92.test_registry_and_zero_conditions) ... ok
+test_signed_hemisphere_rules (test_recovered_parallax.TestSourceRulesR92.test_signed_hemisphere_rules) ... ok
+test_source_scalar_parity (test_recovered_parallax.TestSourceRulesR92.test_source_scalar_parity) ... ok
+test_end_to_end_projection (test_recovered_projection.SSProjectionRules.test_end_to_end_projection) ... ok
+test_x01_circles (test_recovered_projection.SSProjectionRules.test_x01_circles) ... ok
+test_x02_directions (test_recovered_projection.SSProjectionRules.test_x02_directions) ... ok
+test_x03_contact_tangency (test_recovered_projection.SSProjectionRules.test_x03_contact_tangency) ... ok
+test_x04_middle_direction (test_recovered_projection.SSProjectionRules.test_x04_middle_direction) ... ok
+test_x05_overlap_area_and_linear (test_recovered_projection.SSProjectionRules.test_x05_overlap_area_and_linear) ... ok
+test_x06_viewpoint (test_recovered_projection.SSProjectionRules.test_x06_viewpoint) ... ok
+test_x07_sources_keep_disagreement (test_recovered_projection.SSProjectionRules.test_x07_sources_keep_disagreement) ... ok
+test_x08_circumcircle_and_degeneracy (test_recovered_projection.SSProjectionRules.test_x08_circumcircle_and_degeneracy) ... ok
+test_x09_circle_branch_and_magnitude (test_recovered_projection.SSProjectionRules.test_x09_circle_branch_and_magnitude) ... ok
+test_x10_internal_contact_tangent (test_recovered_projection.SSProjectionRules.test_x10_internal_contact_tangent) ... ok
+test_x11_colour_variants (test_recovered_projection.SSProjectionRules.test_x11_colour_variants) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.057s
+
+OK
+test_additional_source_arithmetic (test_ss_accuracy.AccuracyTests.test_additional_source_arithmetic) ... ok
+test_every_new_endpoint (test_ss_accuracy.AccuracyTests.test_every_new_endpoint) ... ok
+test_every_table_node_and_interpolation (test_ss_accuracy.AccuracyTests.test_every_table_node_and_interpolation) ... ok
+test_exact_identities (test_ss_accuracy.AccuracyTests.test_exact_identities) ... ok
+test_exact_profile_parameters (test_ss_accuracy.AccuracyTests.test_exact_profile_parameters) ... ok
+test_full_cycle_and_large_integer_floor (test_ss_accuracy.AccuracyTests.test_full_cycle_and_large_integer_floor) ... ok
+test_guard_and_ledger (test_ss_accuracy.AccuracyTests.test_guard_and_ledger) ... ok
+test_api_and_invalid_context (test_ss_accuracy03.Accuracy03.test_api_and_invalid_context) ... ok
+test_cardinal_geometry (test_ss_accuracy03.Accuracy03.test_cardinal_geometry) ... ok
+test_eclipse_pipeline (test_ss_accuracy03.Accuracy03.test_eclipse_pipeline) ... ok
+test_epoch_anchors (test_ss_accuracy03.Accuracy03.test_epoch_anchors) ... ok
+test_exact_phase_axes (test_ss_accuracy03.Accuracy03.test_exact_phase_axes) ... ok
+test_historical_ahargana (test_ss_accuracy03.Accuracy03.test_historical_ahargana) ... ok
+test_r94_callbacks (test_ss_accuracy03.Accuracy03.test_r94_callbacks) ... ok
+test_tabular_stages (test_ss_accuracy03.Accuracy03.test_tabular_stages) ... ok
+test_unlinked_context (test_ss_accuracy03.Accuracy03.test_unlinked_context) ... ok
+test_archived_ss_scalar_and_worked_count (test_ss_accuracy04.SourceOnly.test_archived_ss_scalar_and_worked_count) ... ok
+test_ayana (test_ss_accuracy04.SourceOnly.test_ayana) ... ok
+test_cara_and_rising (test_ss_accuracy04.SourceOnly.test_cara_and_rising) ... ok
+test_catalogue (test_ss_accuracy04.SourceOnly.test_catalogue) ... ok
+test_classes (test_ss_accuracy04.SourceOnly.test_classes) ... ok
+test_conjunction_refinement (test_ss_accuracy04.SourceOnly.test_conjunction_refinement) ... ok
+test_conjunction_sign_and_wrap (test_ss_accuracy04.SourceOnly.test_conjunction_sign_and_wrap) ... ok
+test_disks_and_duration (test_ss_accuracy04.SourceOnly.test_disks_and_duration) ... ok
+test_drkkarma (test_ss_accuracy04.SourceOnly.test_drkkarma) ... ok
+test_heliacal (test_ss_accuracy04.SourceOnly.test_heliacal) ... ok
+test_inverse (test_ss_accuracy04.SourceOnly.test_inverse) ... ok
+test_isolation (test_ss_accuracy04.SourceOnly.test_isolation) ... ok
+test_jya (test_ss_accuracy04.SourceOnly.test_jya) ... ok
+test_lagna_roundtrip (test_ss_accuracy04.SourceOnly.test_lagna_roundtrip) ... ok
+test_mahapata (test_ss_accuracy04.SourceOnly.test_mahapata) ... ok
+test_measures (test_ss_accuracy04.SourceOnly.test_measures) ... ok
+test_moon (test_ss_accuracy04.SourceOnly.test_moon) ... ok
+test_shadow_geometry (test_ss_accuracy04.SourceOnly.test_shadow_geometry) ... ok
+test_station_boundaries (test_ss_accuracy04.SourceOnly.test_station_boundaries) ... ok
+test_all_53_groups (test_ss_accuracy05.Accuracy05.test_all_53_groups) ... ok
+test_api (test_ss_accuracy05.Accuracy05.test_api) ... ok
+test_exact_circumcircle_nonconcentric (test_ss_accuracy05.Accuracy05.test_exact_circumcircle_nonconcentric) ... ok
+test_radicals (test_ss_accuracy05.Accuracy05.test_radicals) ... ok
+test_source_audit (test_ss_accuracy05.Accuracy05.test_source_audit) ... ok
+test_api (test_ss_accuracy06.Accuracy06.test_api) ... ok
+test_armillary (test_ss_accuracy06.Accuracy06.test_armillary) ... ok
+test_clocks (test_ss_accuracy06.Accuracy06.test_clocks) ... ok
+test_eclipse_colour (test_ss_accuracy06.Accuracy06.test_eclipse_colour) ... ok
+test_gnomon_demo (test_ss_accuracy06.Accuracy06.test_gnomon_demo) ... ok
+test_heliacal_rule (test_ss_accuracy06.Accuracy06.test_heliacal_rule) ... ok
+test_ledgers (test_ss_accuracy06.Accuracy06.test_ledgers) ... ok
+test_motion_class (test_ss_accuracy06.Accuracy06.test_motion_class) ... ok
+test_pata (test_ss_accuracy06.Accuracy06.test_pata) ... ok
+test_perceptible (test_ss_accuracy06.Accuracy06.test_perceptible) ... ok
+test_rohini_cart (test_ss_accuracy06.Accuracy06.test_rohini_cart) ... ok
+test_star_catalogue (test_ss_accuracy06.Accuracy06.test_star_catalogue) ... ok
+test_star_visibility (test_ss_accuracy06.Accuracy06.test_star_visibility) ... ok
+test_vyatipata (test_ss_accuracy06.Accuracy06.test_vyatipata) ... ok
+test_yuddha (test_ss_accuracy06.Accuracy06.test_yuddha) ... ok
+test_api (test_ss_accuracy07.Accuracy07.test_api) ... ok
+test_armillary (test_ss_accuracy07.Accuracy07.test_armillary) ... ok
+test_clocks (test_ss_accuracy07.Accuracy07.test_clocks) ... ok
+test_ledger (test_ss_accuracy07.Accuracy07.test_ledger) ... ok
+test_motion_class (test_ss_accuracy07.Accuracy07.test_motion_class) ... ok
+test_cross_chapter_dependency_and_partial (test_ss_accuracy08.Accuracy08.test_cross_chapter_dependency_and_partial) ... ok
+test_every_group_all_chapters (test_ss_accuracy08.Accuracy08.test_every_group_all_chapters) ... ok
+test_native_solar_contact_residuals (test_ss_accuracy08.Accuracy08.test_native_solar_contact_residuals) ... ok
+test_text_ledger (test_ss_accuracy08.Accuracy08.test_text_ledger) ... ok
+test_v7_unchanged_and_json (test_ss_accuracy08.Accuracy08.test_v7_unchanged_and_json) ... ok
+test_all_chapter_operation_links (test_ss_accuracy09.Accuracy09.test_all_chapter_operation_links) ... ok
+test_all_operators (test_ss_accuracy09.Accuracy09.test_all_operators) ... ok
+test_chapter_links (test_ss_accuracy09.Accuracy09.test_chapter_links) ... ok
+test_dependency_gate_and_profile_preservation (test_ss_accuracy09.Accuracy09.test_dependency_gate_and_profile_preservation) ... ok
+test_source_variants_and_edges (test_ss_accuracy09.Accuracy09.test_source_variants_and_edges) ... ok
+test_text_ledger (test_ss_accuracy09.Accuracy09.test_text_ledger) ... ok
+test_01_cycle (test_ss_accuracy10.SourceBoundaries.test_01_cycle) ... ok
+test_02_sine (test_ss_accuracy10.SourceBoundaries.test_02_sine) ... ok
+test_03_ascendant (test_ss_accuracy10.SourceBoundaries.test_03_ascendant) ... ok
+test_04_contacts (test_ss_accuracy10.SourceBoundaries.test_04_contacts) ... ok
+test_05_parallax (test_ss_accuracy10.SourceBoundaries.test_05_parallax) ... ok
+test_06_projection (test_ss_accuracy10.SourceBoundaries.test_06_projection) ... ok
+test_07_conjunction (test_ss_accuracy10.SourceBoundaries.test_07_conjunction) ... ok
+test_08_stars (test_ss_accuracy10.SourceBoundaries.test_08_stars) ... ok
+test_09_visibility (test_ss_accuracy10.SourceBoundaries.test_09_visibility) ... ok
+test_10_disc (test_ss_accuracy10.SourceBoundaries.test_10_disc) ... ok
+test_11_pata (test_ss_accuracy10.SourceBoundaries.test_11_pata) ... ok
+test_12_poles (test_ss_accuracy10.SourceBoundaries.test_12_poles) ... ok
+test_13_clock (test_ss_accuracy10.SourceBoundaries.test_13_clock) ... ok
+test_14_measures (test_ss_accuracy10.SourceBoundaries.test_14_measures) ... ok
+test_full_queue (test_ss_accuracy11.ReadingReview.test_full_queue) ... ok
+test_site_provenance (test_ss_accuracy11.ReadingReview.test_site_provenance) ... ok
+test_v7_square_of_one_sign_sine (test_ss_accuracy11.ReadingReview.test_v7_square_of_one_sign_sine) ... ok
+test_all_operations (test_ss_source_rules.SourceRules.test_all_operations) ... ok
+test_calendar_boundaries (test_ss_source_rules.SourceRules.test_calendar_boundaries) ... ok
+test_commentarial_recursion (test_ss_source_rules.SourceRules.test_commentarial_recursion) ... ok
+test_cosmography_and_diameter_variants (test_ss_source_rules.SourceRules.test_cosmography_and_diameter_variants) ... ok
+test_explicit_branches_and_invalid_inputs (test_ss_source_rules.SourceRules.test_explicit_branches_and_invalid_inputs) ... ok
+test_shadow_inverse_and_circle (test_ss_source_rules.SourceRules.test_shadow_inverse_and_circle) ... ok
+test_units_and_geometry (test_ss_source_rules.SourceRules.test_units_and_geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 95 tests in 15.339s
+
+OK

@@ -1,0 +1,38 @@
+{
+  "mode": "sky_geometry",
+  "profile": "SS_SKY_GEOMETRY_V1",
+  "zodiac": "tropical",
+  "constraints": [
+    {
+      "id": "sun",
+      "kind": "longitude",
+      "body": "Sun",
+      "longitude_deg": 124.0,
+      "tolerance_deg": 0.035
+    },
+    {
+      "id": "moon",
+      "kind": "longitude",
+      "body": "Moon",
+      "longitude_deg": 3.0,
+      "tolerance_deg": 0.035
+    },
+    {
+      "id": "jupiter",
+      "kind": "longitude",
+      "body": "Jupiter",
+      "longitude_deg": 359.0,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "saturn",
+      "kind": "longitude",
+      "body": "Saturn",
+      "longitude_deg": 40.0,
+      "tolerance_deg": 0.05
+    }
+  ],
+  "geometry": {
+    "nearest_count": 3
+  }
+}

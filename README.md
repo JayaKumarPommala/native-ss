@@ -2,6 +2,18 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-SKY-GEOMETRY-01 — geometry-first birth workflow
+
+[Three-shell workflow and references](research/ss-accuracy/SKY_GEOMETRY_WORKFLOW_V1.md) · [Date-free geometry JSON](examples/sky_geometry_observations.json) · [Full birth JSON with geometry](examples/birth_workflow_geometry.json)
+
+Earth-centered rays cross normalized Earth, graha and stellar shells.
+Observed neighbor relationships and angle bands provide conservative
+relative-longitude prefilters, while Sun/Moon directions yield conditional
+nakṣatra and reconstructed SS Chapter VIII star candidates. Missing grahas,
+lunar latitude and epoch remain unknown until evidence or a model candidate
+resolves them. Add `"geometry":{"nearest_count":3}` to an existing birth
+request, or use `mode: sky_geometry` for date-free projection.
+
 ## SS-BIRTH-WORKFLOW-02 — Gregorian, Julian and time-zone conversions
 
 [Conversion documentation](research/ss-accuracy/BIRTH_TIME_CONVERSIONS_V1.md) · [Complete 23-constraint request](examples/birth_workflow_complete_23_constraints.json) · [Birth request with all time zones](examples/birth_workflow_all_timezones.json) · [Standalone historical conversion](examples/time_conversion_historical.json)

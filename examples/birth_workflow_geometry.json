@@ -1,0 +1,220 @@
+{
+  "mode": "birth_workflow",
+  "profile": "SS_BIRTH_WORKFLOW_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "zodiac": "nirayana",
+  "ayana_sign": -1,
+  "search_window": {
+    "start_year": -4999,
+    "end_year": 2026,
+    "calendar": "GREGORIAN"
+  },
+  "location": {
+    "latitude_deg": 25.3,
+    "longitude_deg": 82.5,
+    "timezone": "LOCAL_MEAN_TIME"
+  },
+  "obliquity_deg": 24,
+  "stars": [
+    {
+      "name": "EXAMPLE_STAR",
+      "coordinate_mode": "FIXED_NIRAYANA_ECLIPTIC",
+      "longitude_deg": 1.75497006,
+      "latitude_deg": 1.5
+    }
+  ],
+  "constraints": [
+    {
+      "id": "sun",
+      "kind": "longitude",
+      "body": "Sun",
+      "longitude_deg": 172.3167404,
+      "tolerance_deg": 0.035
+    },
+    {
+      "id": "moon",
+      "kind": "longitude",
+      "body": "Moon",
+      "longitude_deg": 1.25497006,
+      "tolerance_deg": 0.035
+    },
+    {
+      "id": "mercury",
+      "kind": "longitude",
+      "body": "Mercury",
+      "longitude_deg": 161.07912218,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "venus",
+      "kind": "longitude",
+      "body": "Venus",
+      "longitude_deg": 188.37906496,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "mars",
+      "kind": "longitude",
+      "body": "Mars",
+      "longitude_deg": 173.21953835,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "jupiter",
+      "kind": "longitude",
+      "body": "Jupiter",
+      "longitude_deg": 150.31048086,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "saturn",
+      "kind": "longitude",
+      "body": "Saturn",
+      "longitude_deg": 199.10154677,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "rahu",
+      "kind": "longitude",
+      "body": "Rahu",
+      "longitude_deg": 80.89768857,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "ketu",
+      "kind": "longitude",
+      "body": "Ketu",
+      "longitude_deg": 260.89768857,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "ascendant",
+      "kind": "longitude",
+      "body": "Ascendant",
+      "longitude_deg": 159.44895418,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "sun_rasi",
+      "kind": "rasi",
+      "body": "Sun",
+      "name": "KANYA"
+    },
+    {
+      "id": "moon_nakshatra",
+      "kind": "nakshatra",
+      "body": "Moon",
+      "name": "ASVINI",
+      "pada": 1
+    },
+    {
+      "id": "birth_tithi",
+      "kind": "tithi",
+      "number": 16
+    },
+    {
+      "id": "birth_karana",
+      "kind": "karana",
+      "number": 32
+    },
+    {
+      "id": "birth_yoga",
+      "kind": "yoga",
+      "number": 14
+    },
+    {
+      "id": "sun_moon_elongation",
+      "kind": "relative_longitude",
+      "first": "Moon",
+      "second": "Sun",
+      "difference_deg": 188.93822967,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "moon_star_conjunction",
+      "kind": "star_conjunction",
+      "body": "Moon",
+      "star": "EXAMPLE_STAR",
+      "difference_deg": -0.5,
+      "tolerance_deg": 0.1
+    },
+    {
+      "id": "moon_star_separation",
+      "kind": "star_separation",
+      "body": "Moon",
+      "star": "EXAMPLE_STAR",
+      "separation_deg": 5.94368433,
+      "tolerance_deg": 0.1
+    },
+    {
+      "id": "moon_latitude",
+      "kind": "ecliptic_latitude",
+      "body": "Moon",
+      "latitude_deg": -4.42264881,
+      "tolerance_deg": 0.05
+    },
+    {
+      "id": "sun_altitude",
+      "kind": "altitude",
+      "body": "Sun",
+      "altitude_deg": -12.69341115,
+      "tolerance_deg": 0.15
+    },
+    {
+      "id": "star_altitude",
+      "kind": "star_altitude",
+      "star": "EXAMPLE_STAR",
+      "altitude_deg": 22.24859983,
+      "tolerance_deg": 0.15
+    },
+    {
+      "id": "birth_time",
+      "kind": "local_time",
+      "basis": "LOCAL_MEAN",
+      "hour": 4.616666666666667,
+      "tolerance_minutes": 5
+    },
+    {
+      "id": "mars_motion",
+      "kind": "commutation_motion",
+      "body": "Mars",
+      "state": "DIRECT"
+    }
+  ],
+  "solver": {
+    "resolution_seconds": 1,
+    "initial_cell_days": 32,
+    "max_nodes": 3000000,
+    "max_results": 20,
+    "result_offset": 0
+  },
+  "output": {
+    "calendars": [
+      "GREGORIAN",
+      "JULIAN",
+      "SS_AHARGANA"
+    ],
+    "timezones": [
+      "UTC",
+      "IST",
+      "EST",
+      "EDT",
+      "CST",
+      "CDT",
+      "MST",
+      "MDT",
+      "PST",
+      "PDT",
+      "Asia/Kolkata",
+      "America/New_York",
+      "America/Chicago",
+      "America/Denver",
+      "America/Los_Angeles",
+      "LOCAL_MEAN_TIME"
+    ],
+    "precision": 6
+  },
+  "geometry": {
+    "nearest_count": 3
+  }
+}

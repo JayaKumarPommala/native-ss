@@ -148,7 +148,7 @@ class Star:
 
 class Config:
     def __init__(self,req):
-        obj(req,('mode','profile','search_window','location','obliquity_deg','witness','ayana_sign','constraints','stars','solver','zodiac','output'),
+        obj(req,('mode','profile','search_window','location','obliquity_deg','witness','ayana_sign','constraints','stars','solver','zodiac','output','geometry'),
             ('mode','search_window','location','obliquity_deg','constraints'),'birth request')
         if req['mode']!='birth_workflow' or req.get('profile',PROFILE)!=PROFILE:raise ValueError('invalid birth workflow profile')
         self.witness=req.get('witness','GRETIL_NUMBER_WORDS')
@@ -223,6 +223,9 @@ class Config:
         used={a for c in self.constraints for a in c.args if isinstance(a,str) and a in self.stars}
         if set(self.stars)-used:raise ValueError('star supplied without an associated constraint: '+str(sorted(set(self.stars)-used)))
         self.offset_series=(OffsetSeries(self.primary_zone,self.start,self.end) if self.offset is None and any(c.kind=='local_time' and c.args==('OUTPUT_CLOCK',) for c in self.constraints) else None)
+        from .sky_geometry import options, derived_pairs
+        self.geometry=options(req.get('geometry'))
+        self.geometry_pairs=derived_pairs(self) if self.geometry else []
     def local_label(self,t):
         return label(t,self.offset) if self.offset is not None else primary_label(t,self.primary_zone)
     def lonrate(self,b,f):
@@ -444,7 +447,12 @@ def _screen(cfg,telemetry=None):
     stats={'initial_cells':n,'initial_cell_days_actual':(cfg.end-cfg.start)/n,
            'evaluated_intervals':0,'rejected_intervals':0,'confirmed_intervals':0,
            'boundary_intervals':0,'subdivided_intervals':0,'waves':0,'constraint_evaluations':{c.id:0 for c in cfg.constraints}}
-    order=sorted(cfg.constraints,key=lambda c:c.speed/max(c.radius,1e-10))
+    by_cost=lambda item:item[0].speed/max(item[0].radius,1e-10)
+    # Geometry relationships are tested first, then the original observations.
+    order=(sorted([(c,True) for c in cfg.geometry_pairs],key=by_cost)+
+           sorted([(c,False) for c in cfg.constraints],key=by_cost))
+    if cfg.geometry:
+        stats['geometry_prefilter']={'derived_constraints':len(cfg.geometry_pairs),'excluded_intervals':0,'evaluations':{c.id:0 for c in cfg.geometry_pairs}}
     while len(pending):
         stats['waves']+=1;nextlevel=[]
         LOG.debug('interval wave=%d pending=%d screened=%d budget=%d',stats['waves'],len(pending),stats['evaluated_intervals'],cfg.budget)
@@ -458,9 +466,11 @@ def _screen(cfg,telemetry=None):
             ev=Evaluator(cfg,mid);alive=np.ones(len(seg),dtype=bool);inside=np.ones(len(seg),dtype=bool)
             # Reuse evaluations on the whole chunk, skipping later constraints
             # only when every interval in that chunk has already been excluded.
-            for c in order:
+            for c,derived in order:
                 if not np.any(alive):break
-                d=np.abs(c.residual(ev.value(c)));stats['constraint_evaluations'][c.id]+=len(seg)
+                d=np.abs(c.residual(ev.value(c)))
+                if derived:stats['geometry_prefilter']['evaluations'][c.id]+=len(seg)
+                else:stats['constraint_evaluations'][c.id]+=len(seg)
                 excursion=c.speed*half+NUMERIC_GUARD
                 dmin=dmax=d
                 if cfg.offset_series is not None and c.kind=='local_time' and c.args==('OUTPUT_CLOCK',):
@@ -468,8 +478,13 @@ def _screen(cfg,telemetry=None):
                     # using just midpoint offset could lose a repeated hour.
                     dmin,dmax=cfg.offset_series.clock_distances(seg[:,0],seg[:,1],mid,c.center,d)
                 if c.circular and c.radius==180 and c.kind not in SECTORS:continue
-                alive &= dmin-excursion<=c.radius
-                inside &= dmax+excursion<c.radius
+                if derived:
+                    rejected=alive & (dmin-excursion>c.radius)
+                    stats['geometry_prefilter']['excluded_intervals']+=int(np.sum(rejected))
+                    alive &= ~rejected
+                else:
+                    alive &= dmin-excursion<=c.radius
+                    inside &= dmax+excursion<c.radius
             valid=alive&inside
             if np.any(valid):accepted.append(seg[valid])
             ambiguous=alive&~inside
@@ -508,6 +523,11 @@ def _rank(cfg,groups):
     return points,scores,sampled,sorted(range(len(groups)),key=lambda i:(not bool(groups[i]['confirmed']),not bool(sampled[i]),scores[i],points[i]))
 
 def solve(cfg,telemetry=None):
+    pregeometry=None
+    if cfg.geometry:
+        if telemetry:telemetry.mark('birth_observed_geometry')
+        from .sky_geometry import observed_geometry, candidate_geometry
+        pregeometry=observed_geometry(cfg)
     confirmed,boundary,pending,stats=_screen(cfg,telemetry)
     if telemetry:telemetry.mark('birth_candidate_ranking')
     groups=_groups(confirmed,boundary)
@@ -548,13 +568,14 @@ def solve(cfg,telemetry=None):
             'ayanamsa_deg':float(ev.aya()[0]),
             'tithi':int(mod(moon-sun)/12)+1,'karana':int(mod(moon-sun)/6)+1,
             'yoga':int(mod(moon+sun)/(360/27))+1})
+        if cfg.geometry:results[-1]['sky_geometry']=candidate_geometry(cfg,ev)
     proven=sum(bool(g['confirmed']) for g in groups)
     status=('SEARCH_BUDGET_EXHAUSTED' if pending else 'NO_MATCH_WITHIN_MODEL' if not groups else
             'FEASIBLE_UNIQUE_WINDOW' if len(groups)==1 and proven else
             'MULTIPLE_CANDIDATE_WINDOWS' if len(groups)>1 else 'BOUNDARY_UNRESOLVED')
     LOG.info('birth workflow status=%s nodes=%d confirmed_windows=%d boundary_only=%d unscreened_intervals=%d',status,stats['evaluated_intervals'],proven,len(groups)-proven,len(pending))
     if telemetry:telemetry.mark('birth_response')
-    return {'profile':PROFILE,'status':status,'search_complete':not pending,
+    out={'profile':PROFILE,'status':status,'search_complete':not pending,
             'candidate_window_count':len(groups),'confirmed_window_count':proven,
             'boundary_only_window_count':len(groups)-proven,'representative_sample_match_count':int(np.sum(sampled)),
             'search_window':interval(cfg,cfg.start,cfg.end,rich=True),'window_basis':cfg.window_basis,'window_calendar':cfg.window_calendar,
@@ -577,6 +598,8 @@ def solve(cfg,telemetry=None):
               'A unique feasible window is conditional on input, witness, model and search range; it is not a certified historical birth date.',
               'Calendar and clock labels are model conversions; modern IANA rules are not proof of historical civil time, and BCE named offsets are extrapolations. Representative and ranking are not probabilities.',
               'Independent source-path replay checks arithmetic, not real-sky observational accuracy.']}
+    if cfg.geometry:out['observed_geometry']=pregeometry
+    return out
 
 def run_birth_workflow(req,telemetry=None):
     if telemetry:telemetry.mark('birth_validate_input')

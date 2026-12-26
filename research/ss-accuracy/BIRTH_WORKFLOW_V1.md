@@ -30,6 +30,15 @@ python optimized/solver_v4.py --input examples/birth_workflow_complete_23_constr
 PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_birth_workflow_complete.py' -v
 ```
 
+## Geometry-first mode
+
+An opt-in [Earth–graha–star geometry workflow](SKY_GEOMETRY_WORKFLOW_V1.md)
+establishes observed neighbors, Sun/Moon rays and conditional SS star
+projections before the date search. Derived relative-angle constraints only
+reject incompatible regions and cannot increase evidence or alter the
+original tolerances. Use `"geometry":{"nearest_count":3}` in a birth request,
+or run the separate `sky_geometry` mode without date or birthplace.
+
 ## Run
 
 ```sh

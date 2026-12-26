@@ -1,0 +1,426 @@
+[
+  {
+    "step": "4:F.contacts:r94_eclipse_pipeline",
+    "evidence": {
+      "events": [
+        {
+          "inner_time": {
+            "status": "PROVEN_NO_TEMPORAL_INNER_CONTACT",
+            "half_window_days": {
+              "numerator": 1668901649,
+              "denominator": 50000000000
+            },
+            "inner_radius_arcmin": {
+              "numerator": 22746680676699627,
+              "denominator": 1000000000000000
+            },
+            "latitude_lower_bound_arcmin": {
+              "numerator": 34353212347893,
+              "denominator": 1000000000000
+            },
+            "angle_low_deg": {
+              "numerator": -94153461730539,
+              "denominator": 500000000000
+            },
+            "angle_high_deg": {
+              "numerator": -187309791750623,
+              "denominator": 1000000000000
+            },
+            "verse_ids": [
+              "SS.2.56",
+              "SS.4.12",
+              "SS.4.13",
+              "SS.4.14",
+              "SS.4.15"
+            ],
+            "qualification": "Bound for inherited R94 continuous lunar model and frozen supplied dimensions and motion."
+          },
+          "inner_drawing": {
+            "status": "NO_INNER_CONTACT_ON_CIRCUMCIRCLE",
+            "center": [
+              {
+                "numerator": 1195834463930733120112423968631931586150943181527,
+                "denominator": 2441403430179661292833437427094000000000000000
+              },
+              {
+                "numerator": 139350559477133954727940485234455636199115773049,
+                "denominator": 97656137207186451713337497083760000000000000
+              }
+            ],
+            "center_distance_squared": {
+              "numerator": 6783315790871704377723840157416160680690530791998823561211030732940590596657197247878269798401177,
+              "denominator": 2980225354446508146577927643268957609720172817888533282642418000000000000000000000000000000
+            },
+            "path_radius_squared": {
+              "numerator": 6890145063361656241554471866733655664513605364356880598968278476845796910011196878890709585406033,
+              "denominator": 2980225354446508146577927643268957609720172817888533282642418000000000000000000000000000000
+            },
+            "inner_contact_radius": {
+              "numerator": 3674927031865669,
+              "denominator": 500000000000000
+            },
+            "comparison_left": {
+              "numerator": 6836649930701227095677031062214519809917697584021186470920263415472804191294499722861693896098609,
+              "denominator": 1490112677223254073288963821634478804860086408944266641321209000000000000000000000000000000
+            },
+            "strict_squared_margin": {
+              "numerator": 29401556104401395228454219348243889916498954550090048999910518112653506821339294733164081586977345603720119247510843463483039339,
+              "denominator": 37252816930581351832224095540861970121502160223606666033030225000000000000000000000000000000000000000000000000000000000
+            },
+            "verse_ids": [
+              "SS.6.14",
+              "SS.6.15",
+              "SS.6.16",
+              "SS.6.20",
+              "SS.6.21",
+              "SS.6.22"
+            ],
+            "qualification": "Exact rational geometry of supplied drawing points; not a temporal or observed contact proof."
+          },
+          "daylight_exclusions": [
+            "egress"
+          ],
+          "commentary_colour": {
+            "ingress": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "NO_OBSCURATION",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 0,
+                "denominator": 1
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            },
+            "middle": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "BLACK",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 15999557207392783,
+                "denominator": 30007930365219956
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            },
+            "egress": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "SMOKY",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 265917621256051,
+                "denominator": 468873911956561812500000
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "step": "4:F.lunar_eclipse:r94_eclipse_pipeline",
+    "evidence": {
+      "events": [
+        {
+          "inner_time": {
+            "status": "PROVEN_NO_TEMPORAL_INNER_CONTACT",
+            "half_window_days": {
+              "numerator": 1668901649,
+              "denominator": 50000000000
+            },
+            "inner_radius_arcmin": {
+              "numerator": 22746680676699627,
+              "denominator": 1000000000000000
+            },
+            "latitude_lower_bound_arcmin": {
+              "numerator": 34353212347893,
+              "denominator": 1000000000000
+            },
+            "angle_low_deg": {
+              "numerator": -94153461730539,
+              "denominator": 500000000000
+            },
+            "angle_high_deg": {
+              "numerator": -187309791750623,
+              "denominator": 1000000000000
+            },
+            "verse_ids": [
+              "SS.2.56",
+              "SS.4.12",
+              "SS.4.13",
+              "SS.4.14",
+              "SS.4.15"
+            ],
+            "qualification": "Bound for inherited R94 continuous lunar model and frozen supplied dimensions and motion."
+          },
+          "inner_drawing": {
+            "status": "NO_INNER_CONTACT_ON_CIRCUMCIRCLE",
+            "center": [
+              {
+                "numerator": 1195834463930733120112423968631931586150943181527,
+                "denominator": 2441403430179661292833437427094000000000000000
+              },
+              {
+                "numerator": 139350559477133954727940485234455636199115773049,
+                "denominator": 97656137207186451713337497083760000000000000
+              }
+            ],
+            "center_distance_squared": {
+              "numerator": 6783315790871704377723840157416160680690530791998823561211030732940590596657197247878269798401177,
+              "denominator": 2980225354446508146577927643268957609720172817888533282642418000000000000000000000000000000
+            },
+            "path_radius_squared": {
+              "numerator": 6890145063361656241554471866733655664513605364356880598968278476845796910011196878890709585406033,
+              "denominator": 2980225354446508146577927643268957609720172817888533282642418000000000000000000000000000000
+            },
+            "inner_contact_radius": {
+              "numerator": 3674927031865669,
+              "denominator": 500000000000000
+            },
+            "comparison_left": {
+              "numerator": 6836649930701227095677031062214519809917697584021186470920263415472804191294499722861693896098609,
+              "denominator": 1490112677223254073288963821634478804860086408944266641321209000000000000000000000000000000
+            },
+            "strict_squared_margin": {
+              "numerator": 29401556104401395228454219348243889916498954550090048999910518112653506821339294733164081586977345603720119247510843463483039339,
+              "denominator": 37252816930581351832224095540861970121502160223606666033030225000000000000000000000000000000000000000000000000000000000
+            },
+            "verse_ids": [
+              "SS.6.14",
+              "SS.6.15",
+              "SS.6.16",
+              "SS.6.20",
+              "SS.6.21",
+              "SS.6.22"
+            ],
+            "qualification": "Exact rational geometry of supplied drawing points; not a temporal or observed contact proof."
+          },
+          "daylight_exclusions": [
+            "egress"
+          ],
+          "commentary_colour": {
+            "ingress": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "NO_OBSCURATION",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 0,
+                "denominator": 1
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            },
+            "middle": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "BLACK",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 15999557207392783,
+                "denominator": 30007930365219956
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            },
+            "egress": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "SMOKY",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 265917621256051,
+                "denominator": 468873911956561812500000
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "step": "5:F.solar_eclipse:r94_eclipse_pipeline",
+    "evidence": {
+      "events": [
+        {
+          "inner_drawing": {
+            "status": "NO_INNER_CONTACT_ON_CIRCUMCIRCLE",
+            "center": [
+              {
+                "numerator": -8150187379830160851092273622568611550870899659163,
+                "denominator": 292234714921315604407454420422856000000000000000
+              },
+              {
+                "numerator": 45904327631409213404701183021052696929735331932863,
+                "denominator": 1168938859685262417629817681691424000000000000000
+              }
+            ],
+            "center_distance_squared": {
+              "numerator": 3170016164513244566544583029311307682091745865651360728753438265637694916872505845313025708657145873,
+              "denominator": 1366418057682281618629145711444659384337506028994775882013555147776000000000000000000000000000000
+            },
+            "path_radius_squared": {
+              "numerator": 62304326122901106894145751909244728933232605307709055410502646226303006461517204148126621832020388521,
+              "denominator": 34160451442057040465728642786116484608437650724869397050338878694400000000000000000000000000000000
+            },
+            "inner_contact_radius": {
+              "numerator": 131588818566843,
+              "denominator": 500000000000000
+            },
+            "comparison_left": {
+              "numerator": 70776182099266936285628096382092416941864829929402259204528358519623811470286771669378532353922386473,
+              "denominator": 17080225721028520232864321393058242304218825362434698525169439347200000000000000000000000000000000
+            },
+            "strict_squared_margin": {
+              "numerator": 13104505046674882567670787838874786191497699180290810384625914879665743772509971555836272222144788136036498559642703172469172422449451,
+              "denominator": 53375705378214125727701004353307007200683829257608432891154497960000000000000000000000000000000000000000000000000000000000000000
+            },
+            "verse_ids": [
+              "SS.6.14",
+              "SS.6.15",
+              "SS.6.16",
+              "SS.6.20",
+              "SS.6.21",
+              "SS.6.22"
+            ],
+            "qualification": "Exact rational geometry of supplied drawing points; not a temporal or observed contact proof."
+          },
+          "daylight_exclusions": [],
+          "commentary_colour": {
+            "ingress": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "BLACK",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 5809476281437611,
+                "denominator": 162565608365416900
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            },
+            "middle": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "BLACK",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 2314116982101087,
+                "denominator": 6502624334616676
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            },
+            "egress": {
+              "verse_ids": [
+                "SS.6.23"
+              ],
+              "reading": "RANGANATHA",
+              "source_colour": "NO_OBSCURATION",
+              "actual_colour": "UNKNOWN",
+              "source_extent_fraction": {
+                "numerator": 0,
+                "denominator": 1
+              },
+              "boundary_note": "No explicit equality at one half; copper on egress subject to selected reading.",
+              "physical_prediction": false
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "step": "13:F.armillary:armillary_construction",
+    "evidence": {
+      "withheld_drive": {
+        "disposition": "EXPLICITLY_WITHHELD_BY_SS",
+        "verse_ids": [
+          "SS.13.17"
+        ],
+        "commentary": "Ranganatha, Gudharthaprakashaka, printed p.359"
+      }
+    }
+  },
+  {
+    "step": "13:F.armillary:armillary_layout",
+    "evidence": {
+      "withheld_drive": {
+        "disposition": "EXPLICITLY_WITHHELD_BY_SS",
+        "verse_ids": [
+          "SS.13.17"
+        ],
+        "commentary": "Ranganatha, Gudharthaprakashaka, printed p.359"
+      }
+    }
+  },
+  {
+    "step": "13:F.clocks:clock_instrument_model",
+    "evidence": {
+      "withheld_drive": {
+        "disposition": "EXPLICITLY_WITHHELD_BY_SS",
+        "verse_ids": [
+          "SS.13.17"
+        ],
+        "commentary": "Ranganatha, Gudharthaprakashaka, printed p.359"
+      },
+      "clock_recipe": {
+        "water_mass_per_full_sink_pala": 60,
+        "target_day_fraction": {
+          "numerator": 1,
+          "denominator": 60
+        },
+        "verse_ids": [
+          "SS.13.23"
+        ],
+        "volume_and_bore_unspecified": true
+      }
+    }
+  },
+  {
+    "step": "13:F.clocks:clock_register",
+    "evidence": {
+      "withheld_drive": {
+        "disposition": "EXPLICITLY_WITHHELD_BY_SS",
+        "verse_ids": [
+          "SS.13.17"
+        ],
+        "commentary": "Ranganatha, Gudharthaprakashaka, printed p.359"
+      },
+      "clock_recipe": {
+        "water_mass_per_full_sink_pala": 60,
+        "target_day_fraction": {
+          "numerator": 1,
+          "denominator": 60
+        },
+        "verse_ids": [
+          "SS.13.23"
+        ],
+        "volume_and_bore_unspecified": true
+      }
+    }
+  }
+]

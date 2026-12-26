@@ -2,6 +2,10 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-ACCURACY-18
+
+[Report](research/ss-accuracy/ACCURACY18_REPORT.md) · [Operation review](research/ss-accuracy/LINK_REVIEW_18.csv) · [Proofs](research/ss-accuracy/SOURCE_PROOFS_18.json) · [Whish inventory](research/ss-accuracy/WHISH_VERSES_18.csv)
+
 ## SS-ACCURACY-17
 
 [Results](research/ss-accuracy/ACCURACY17_REPORT.md) · [26-link disposition](research/ss-accuracy/LINK_REVIEW_17.csv) · [Whish authentication queue](research/ss-accuracy/WHISH_VERSES_17.csv)

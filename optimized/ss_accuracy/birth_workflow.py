@@ -195,7 +195,10 @@ class Config:
             self.window_calendar=None
         else:raise ValueError('provide exactly one complete search-window pair')
         if not 0<self.end-self.start<=3660000:raise ValueError('nonempty search window, at most about 10000 years')
-        opt=obj(req.get('solver',{}),('resolution_seconds','max_nodes','max_results','result_offset','initial_cell_days'),name='solver')
+        opt=obj(req.get('solver',{}),('resolution_seconds','max_nodes','max_results','result_offset','initial_cell_days','strategy','max_clock_windows'),name='solver')
+        self.strategy=opt.get('strategy','INTERVAL_SCREEN')
+        if self.strategy not in ('INTERVAL_SCREEN','SECTOR_CLOCK'):raise ValueError('solver strategy must be INTERVAL_SCREEN or SECTOR_CLOCK')
+        self.clock_budget=integer(opt.get('max_clock_windows',200000),'max clock windows',1,250000)
         self.res=num(opt.get('resolution_seconds',60),'resolution seconds',.1,86400)/86400
         self.budget=integer(opt.get('max_nodes',1000000),'max nodes',1,5000000)
         self.limit=integer(opt.get('max_results',100),'max results',1,1000)
@@ -440,13 +443,24 @@ def _screen(cfg,telemetry=None):
     """Interval branch and bound. No sampled-only exclusion, even across wrap."""
     if telemetry:telemetry.mark('birth_interval_screen')
     # Coarsen extreme user cell counts to avoid allocating an unbounded grid.
-    n=min(250000,max(1,math.ceil((cfg.end-cfg.start)/cfg.cell)))
-    edges=np.linspace(cfg.start,cfg.end,n+1)
-    pending=np.stack((edges[:-1],edges[1:]),axis=-1)
+    clock_diagnostic=None
+    if cfg.strategy=='SECTOR_CLOCK':
+        from .phase_clock import prepare, initial_cells
+        if telemetry:telemetry.mark('birth_phase_clock')
+        ranges,clock_diagnostic=prepare(cfg)
+        pending,cell_actual=initial_cells(ranges,cfg.cell)
+        n=len(pending)
+        if telemetry:telemetry.mark('birth_true_interval_refinement')
+    else:
+        n=min(250000,max(1,math.ceil((cfg.end-cfg.start)/cfg.cell)))
+        edges=np.linspace(cfg.start,cfg.end,n+1)
+        pending=np.stack((edges[:-1],edges[1:]),axis=-1)
+        cell_actual=(cfg.end-cfg.start)/n
     accepted=[];boundary=[];not_screened=[]
-    stats={'initial_cells':n,'initial_cell_days_actual':(cfg.end-cfg.start)/n,
+    stats={'initial_cells':n,'initial_cell_days_actual':cell_actual,
            'evaluated_intervals':0,'rejected_intervals':0,'confirmed_intervals':0,
            'boundary_intervals':0,'subdivided_intervals':0,'waves':0,'constraint_evaluations':{c.id:0 for c in cfg.constraints}}
+    if clock_diagnostic is not None:stats['phase_clock']=clock_diagnostic
     by_cost=lambda item:item[0].speed/max(item[0].radius,1e-10)
     # Geometry relationships are tested first, then the original observations.
     order=(sorted([(c,True) for c in cfg.geometry_pairs],key=by_cost)+
@@ -569,6 +583,9 @@ def solve(cfg,telemetry=None):
             'tithi':int(mod(moon-sun)/12)+1,'karana':int(mod(moon-sun)/6)+1,
             'yoga':int(mod(moon+sun)/(360/27))+1})
         if cfg.geometry:results[-1]['sky_geometry']=candidate_geometry(cfg,ev)
+        if cfg.strategy=='SECTOR_CLOCK':
+            from .phase_clock import candidate_clock
+            results[-1]['sector_clock']=candidate_clock(cfg,ev,t)
     proven=sum(bool(g['confirmed']) for g in groups)
     status=('SEARCH_BUDGET_EXHAUSTED' if pending else 'NO_MATCH_WITHIN_MODEL' if not groups else
             'FEASIBLE_UNIQUE_WINDOW' if len(groups)==1 and proven else
@@ -599,6 +616,7 @@ def solve(cfg,telemetry=None):
               'Calendar and clock labels are model conversions; modern IANA rules are not proof of historical civil time, and BCE named offsets are extrapolations. Representative and ranking are not probabilities.',
               'Independent source-path replay checks arithmetic, not real-sky observational accuracy.']}
     if cfg.geometry:out['observed_geometry']=pregeometry
+    if cfg.strategy=='SECTOR_CLOCK':out['solver_strategy']=cfg.strategy
     return out
 
 def run_birth_workflow(req,telemetry=None):

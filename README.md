@@ -2,6 +2,18 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-SECTOR-CLOCK-01 — coupled celestial clock inversion
+
+[Sector-clock algorithm, sources and validation](research/ss-accuracy/SECTOR_CLOCK_WORKFLOW_V1.md) · [Complete 23-constraint sector-clock JSON](examples/birth_workflow_sector_clock.json)
+
+An optional inverse strategy analytically intersects native mean-rotation
+families for the observed sectors before applying the existing true-position
+interval and source-replay checks. Nine graha needles, auxiliary mean motions,
+Earth's local clock and the stellar geometry share one native time variable.
+Enable with `"solver":{"strategy":"SECTOR_CLOCK"}` and `"geometry":true`.
+Multiple windows, unresolved boundaries and no matches are reported honestly;
+a date is not imposed. The original interval strategy remains the default.
+
 ## SS-SKY-GEOMETRY-01 — geometry-first birth workflow
 
 [Three-shell workflow and references](research/ss-accuracy/SKY_GEOMETRY_WORKFLOW_V1.md) · [Date-free geometry JSON](examples/sky_geometry_observations.json) · [Full birth JSON with geometry](examples/birth_workflow_geometry.json)

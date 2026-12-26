@@ -2,16 +2,18 @@
 from pathlib import Path
 import argparse,shutil
 from accuracy import build_accuracy
+from atlas import build_atlas
 def main():
     p=argparse.ArgumentParser();p.add_argument('--output',default='_site');args=p.parse_args()
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True);(out/'data').mkdir(exist_ok=True)
     shutil.copyfile(Path(__file__).with_name('style.css'),out/'style.css')
     content=build_accuracy(out)
     # Preserve all chapter pages and publish the independent browser clock.
-    for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js'):
+    for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'):
         shutil.copyfile(Path(__file__).with_name(name),out/name)
-    (out/'index.html').write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Native Sūrya Siddhānta</title><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap"><nav><a href="sector-clock.html">Interactive sector clock ↗</a><a href="https://github.com/JayaKumarPommala/native-ss/tree/feature/native-ss-engine-optimization">GitHub repository</a></nav><div class="hero"><h1>Native Sūrya Siddhānta</h1><p>SS-ACCURACY-20 · Source ledger and Sanskrit chapter reader</p><p><a style="color:#a7e8d9;font-weight:650" href="sector-clock.html">Open the interactive sector clock →</a></p></div></div></header><main class="wrap">{content}</main><footer class="wrap">500 verse records · 14 chapters</footer></body></html>',encoding='utf-8')
+    (out/'source-ledger.html').write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Native Sūrya Siddhānta</title><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap"><nav><a href="sector-clock.html">Interactive sector clock ↗</a><a href="https://github.com/JayaKumarPommala/native-ss/tree/feature/native-ss-engine-optimization">GitHub repository</a></nav><div class="hero"><h1>Native Sūrya Siddhānta</h1><p>SS-ACCURACY-20 · Source ledger and Sanskrit chapter reader</p><p><a style="color:#a7e8d9;font-weight:650" href="sector-clock.html">Open the interactive sector clock →</a></p></div></div></header><main class="wrap">{content}</main><footer class="wrap">500 verse records · 14 chapters</footer></body></html>',encoding='utf-8')
+    build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
-    assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js'))
+    assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))
 if __name__=='__main__':main()
 

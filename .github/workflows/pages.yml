@@ -29,6 +29,10 @@ jobs:
         run: node site/test_sector_clock.mjs
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
+      - name: Verify research atlas navigation and source coverage
+        run: |
+          node --check site/atlas.js
+          python site/test_atlas.py --output _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

@@ -5,6 +5,7 @@
   const pages = [...document.querySelectorAll('.atlas-page')];
   const topics = [...document.querySelectorAll('.atlas-nav a[data-topic]')];
   const groups = [...document.querySelectorAll('.nav-group')];
+  const formulaChapters = [...document.querySelectorAll('[data-formula-chapter]')];
   const mobile = matchMedia('(max-width: 840px)');
   let active = null, drawer = false, desktopCollapsed = false;
   document.documentElement.classList.add('atlas-ready');
@@ -25,6 +26,16 @@
   document.addEventListener('keydown', ev=>{if(ev.key==='Escape'&&drawer){drawer=false;updateMenu();$('nav-toggle').focus();}});
   mobile.addEventListener('change',()=>{drawer=false;updateMenu();});
   updateMenu();
+  // Native details[name] supplies the accordion semantics. Explicitly close
+  // siblings as well for browsers without the named-details implementation.
+  function openMenu(group) {
+    if(!group)return;
+    for(const other of groups)if(other!==group)other.open=false;
+    group.open=true;
+  }
+  for(const group of groups)group.addEventListener('toggle',()=>{
+    if(group.open)for(const other of groups)if(other!==group&&other.open)other.open=false;
+  });
   function route({focus=false}={}) {
     let hash;
     try { hash=decodeURIComponent(location.hash.slice(1)); } catch (_) {hash='overview';}
@@ -33,14 +44,31 @@
     const next=target.closest('.atlas-page')||$('overview');
     for(const p of pages) p.hidden=p!==next;
     active=next;
-    const label=next.dataset.title||'Overview',group=next.dataset.group||'Start here';
+    const formulaChapter=target.closest('[data-formula-chapter]');
+    const topicId=formulaChapter?.id||next.id;
+    const selectedTopic=topics.find(a=>a.getAttribute('href')==='#'+topicId);
+    const label=formulaChapter?'Formulas · '+selectedTopic.dataset.label:next.dataset.title||'Overview',group=next.dataset.group||'Start here';
     $('crumb-title').textContent=label;
     $('crumb-group').textContent=group;
     document.title=label+' | Native Sūrya Siddhānta';
     for(const a of topics){
-      const on=a.getAttribute('href')==='#'+next.id;
-      if(on){a.setAttribute('aria-current','page');a.closest('details').open=true;}
+      const on=a===selectedTopic;
+      if(on)a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
+    }
+    // Selecting a topic finishes the menu search and reveals its siblings.
+    if($('nav-search').value){
+      $('nav-search').value='';
+      for(const a of topics)a.hidden=false;
+      for(const g of groups)g.hidden=false;
+      $('nav-empty').hidden=true;
+    }
+    openMenu(selectedTopic?.closest('.nav-group'));
+    // A direct chapter or formula link must not disappear behind a stale filter.
+    if(formulaChapter){
+      const q=$('formula-records-query'), select=$('formula-records-select');
+      if(q.value||select.value){q.value='';select.value='';applyFilter('formula-records');}
+      for(const chapter of formulaChapters)chapter.open=chapter===formulaChapter;
     }
     for(const frame of next.querySelectorAll('iframe[data-src]')) {
       if(!frame.getAttribute('src')) frame.setAttribute('src',frame.dataset.src);
@@ -61,7 +89,6 @@
     if(!link)return;
     if(link.hash===location.hash){route({focus:link.closest('.atlas-nav')!==null});}
   });
-  route();
   const norm=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase();
   $('nav-search').addEventListener('input', ()=>{
     const q=norm($('nav-search').value.trim());
@@ -73,12 +100,15 @@
         a.hidden=!show;if(show){matches++;groupMatches++;}
       }
       group.hidden=!groupMatches;
-      if(q&&groupMatches)group.open=true;
     }
+    const expanded=groups.find(g=>g.open&&!g.hidden);
+    const selected=topics.find(a=>a.getAttribute('aria-current')==='page'&&!a.hidden)?.closest('.nav-group');
+    if(q)openMenu(expanded||selected||groups.find(g=>!g.hidden));
+    else if(!expanded)openMenu(selected||groups[0]);
     $('nav-empty').hidden=matches>0;
   });
   $('nav-search').addEventListener('keydown',ev=>{
-    if(ev.key==='Enter'){const a=topics.find(a=>!a.hidden&&!a.closest('.nav-group').hidden);if(a){ev.preventDefault();a.click();}}
+    if(ev.key==='Enter'){const a=topics.find(a=>!a.hidden&&!a.closest('.nav-group').hidden&&a.closest('.nav-group').open)||topics.find(a=>!a.hidden&&!a.closest('.nav-group').hidden);if(a){ev.preventDefault();a.click();}}
   });
   const filterCache=new Map();
   function applyFilter(id){
@@ -92,14 +122,26 @@
       filterCache.set(id,records);
     }
     const terms=norm(query.value.trim()).split(/\s+/).filter(Boolean);let visible=0;
+    const unique=new Set();
     for(const r of records){
       const show=terms.every(q=>r.text.includes(q))&&(!select?.value||r.chapters.includes(select.value));
-      r.node.hidden=!show;if(show)visible++;
+      r.node.hidden=!show;if(show){visible++;if(r.node.dataset.formulaId)unique.add(r.node.dataset.formulaId);}
     }
-    count.textContent=visible.toLocaleString()+' / '+records.length.toLocaleString()+' records';
+    if(id==='formula-records'){
+      const filtered=terms.length>0||!!select?.value;
+      for(const chapter of formulaChapters){
+        const matches=[...chapter.querySelectorAll('[data-record]')].filter(r=>!r.hidden).length;
+        chapter.hidden=matches===0;
+        chapter.querySelector('[data-chapter-count]').textContent=matches+' '+(matches===1?'formula':'formulas');
+        if(filtered)chapter.open=matches>0;
+      }
+      count.textContent=unique.size.toLocaleString()+' unique formulas · '+visible.toLocaleString()+' chapter links';
+    }else count.textContent=visible.toLocaleString()+' / '+records.length.toLocaleString()+' records';
   }
   document.querySelectorAll('[data-filter-for]').forEach(input=>input.addEventListener('input',()=>applyFilter(input.dataset.filterFor)));
   document.querySelectorAll('[data-chapter-for]').forEach(input=>input.addEventListener('change',()=>applyFilter(input.dataset.chapterFor)));
+  $('expand-formulas').addEventListener('click',()=>{for(const chapter of formulaChapters)if(!chapter.hidden)chapter.open=true;});
+  $('collapse-formulas').addEventListener('click',()=>{for(const chapter of formulaChapters)chapter.open=false;});
   for(const button of document.querySelectorAll('[data-copy]')){
     button.addEventListener('click',async ()=>{
       const src=$(button.dataset.copy);
@@ -108,4 +150,6 @@
       setTimeout(()=>{button.textContent='Copy JSON';},3500);
     });
   }
+  applyFilter('formula-records');
+  route();
 })();

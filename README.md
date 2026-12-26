@@ -6,7 +6,7 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable topic navigation for all 14 complete chapter records, 125 source formula groups, atomic rules, parameters, native epoch and geometry audits, birth workflows, eleven JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, eleven JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
 ## Interactive static sector clock
 

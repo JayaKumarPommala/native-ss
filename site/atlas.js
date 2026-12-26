@@ -70,6 +70,12 @@
       if(q.value||select.value){q.value='';select.value='';applyFilter('formula-records');}
       for(const chapter of formulaChapters)chapter.open=chapter===formulaChapter;
     }
+    // Following a verse, reference or formula cross-link restores filtered records.
+    const container=target.closest('[data-record]')?.closest('[id^="chapter-records-"], #reference-records');
+    if(container){
+      const q=document.querySelector('[data-filter-for="'+container.id+'"]');
+      if(q&&q.value){q.value='';applyFilter(container.id);}
+    }
     for(const frame of next.querySelectorAll('iframe[data-src]')) {
       if(!frame.getAttribute('src')) frame.setAttribute('src',frame.dataset.src);
     }
@@ -136,7 +142,14 @@
         if(filtered)chapter.open=matches>0;
       }
       count.textContent=unique.size.toLocaleString()+' unique formulas · '+visible.toLocaleString()+' chapter links';
-    }else count.textContent=visible.toLocaleString()+' / '+records.length.toLocaleString()+' records';
+    }else {
+      if(id==='reference-records'){
+        for(const group of parent.querySelectorAll('.reference-group')){
+          group.hidden=![...group.querySelectorAll('[data-record]')].some(node=>!node.hidden);
+        }
+      }
+      count.textContent=visible.toLocaleString()+' / '+records.length.toLocaleString()+' records';
+    }
   }
   document.querySelectorAll('[data-filter-for]').forEach(input=>input.addEventListener('input',()=>applyFilter(input.dataset.filterFor)));
   document.querySelectorAll('[data-chapter-for]').forEach(input=>input.addEventListener('change',()=>applyFilter(input.dataset.chapterFor)));

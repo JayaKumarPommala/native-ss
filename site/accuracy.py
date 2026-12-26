@@ -4,6 +4,7 @@ from html import escape
 import json
 from pathlib import Path
 import shutil
+from reader_data import (verse_context, translation_panel, formula_panel, commentary_panel, TRANSLATIONS)
 
 ROOT=Path(__file__).resolve().parents[1]/'research'/'ss-accuracy'
 
@@ -14,6 +15,9 @@ def build_accuracy(out):
     summary=json.loads((ROOT/'LEDGER_SUMMARY.json').read_text())
     chapters=rows('CHAPTER_STATUS.csv'); verses=rows('MASTER_VERSE_LEDGER.csv'); formulas=rows('MASTER_FORMULA_LEDGER.csv')
     assert len(chapters)==14 and len(verses)==500 and len(formulas)==125
+    translations,formula_index,chapter_evidence,reference_index,formula_context,whish,loci=verse_context()
+    shutil.copyfile(TRANSLATIONS,out/'data'/'verse_translations.csv')
+    shutil.copyfile(Path(__file__).with_name('VERSE_READER.md'),out/'data'/'VERSE_READER.md')
     desk=dict(ids=[v['verse_id'] for v in verses],sides=rows('SIDES_16.csv'),
               lines=rows('LINES_16.csv'),keys=[[r['key'],r['hint']] for r in rows('GRANTHA_KEYS_16.csv')])
     template=Path(__file__).with_name('whish.html').read_text(encoding='utf-8')
@@ -103,10 +107,16 @@ def build_accuracy(out):
                     sources=' · '.join(citation(k) for k in item['reference_ids'].split())
                     selection += (f'<p>Catalogue excerpt · {sources} · {escape(item["locator"])} · '
                                   f'{escape(item["reading"])} · {escape(item["assessment"])}</p>')
-            content.append(f'<article class="verse" id="{vid}"><h2>{vid} · {topic}</h2><p class="sanskrit" lang="sa-Deva">{deva}</p><p class="iast" lang="sa-Latn">{iast}</p><p class="footnote">{status} · {loc} · Prior edition decision {escape(v["accuracy10_selected_edition"])}</p>{selection}<p class="footnote">Formula register: {fs}</p>'+ (f'<p>Archive correction: <span lang="sa-Latn">{correction}</span></p>' if correction else '')+(f'<p class="footnote">{note}</p>' if note else '')+'</article>')
+            apparatus=(f'<p class="footnote">{status} · {loc} · Prior edition decision {escape(v["accuracy10_selected_edition"])}</p>{selection}'
+                       +(f'<p>Archive correction: <span lang="sa-Latn">{correction}</span></p>' if correction else '')
+                       +(f'<p class="footnote">{note}</p>' if note else ''))
+            content.append(f'<article class="verse" id="{vid}" data-verse-id="{vid}" data-chapters="{n}"><h2>{vid} · {topic}</h2>'
+                           f'<div class="verse-manuscript"><p class="sanskrit" lang="sa-Deva">{deva}</p><p class="iast" lang="sa-Latn">{iast}</p></div>'
+                           +translation_panel(translations[vid])+formula_panel(v,formula_index,formula_context)
+                           +commentary_panel(v,chapter_evidence,reference_index,whish,loci,apparatus)+'</article>')
         prev=f'<a href="ss-chapter-{n-1:02d}.html">Previous chapter</a>' if n>1 else ''
         nxt=f'<a href="ss-chapter-{n+1:02d}.html">Next chapter</a>' if n<14 else ''
-        doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{n}. {sname} · Native SS</title><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap"><nav><a href="index.html#accuracy">Source ledger</a><div>{prev}{nxt}</div></nav><div class="hero"><h1>{n}. {sname}</h1><p>{ename} · {ch['verses']} verses</p></div></div></header><main class="wrap reader"><p class="panel">Sanskrit IAST is the recovered corpus; Devanagari is mechanically transliterated. No chapter is critically certified. The full verse preserves the archive. The working readings below it show normalized excerpts at disputed sites. The apparatus retains the alternatives. <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm">Numbered text witness (GRETIL, Yano 2020)</a>.</p>{''.join(content)}<div class="chapter-nav">{prev}<a href="index.html#accuracy">All 14 chapters</a>{nxt}</div></main><footer><div class="wrap">Native SS · Precision and accuracy ledger</div></footer></body></html>'''
+        doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{n}. {sname} · Native SS</title><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap"><nav><a href="index.html#corpus">Sanskrit verses</a><div>{prev}{nxt}</div></nav><div class="hero"><h1>{n}. {sname}</h1><p>{ename} · {ch['verses']} verses</p></div></div></header><main class="wrap reader"><p class="panel">Sanskrit IAST is the recovered corpus; Devanagari is mechanically transliterated. No chapter is critically certified. The full verse preserves the archive. Every verse has an English reading, linked formula register and commentary evidence. Burgess OCR is provisional; scan-damaged locations use explicitly labeled working translations from the retained Sanskrit. The apparatus retains the alternatives. <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm">Numbered text witness (GRETIL, Yano 2020)</a>.</p>{''.join(content)}<div class="chapter-nav">{prev}<a href="index.html#corpus">All 14 chapters</a>{nxt}</div></main><footer><div class="wrap">Native SS · Precision and accuracy ledger</div></footer></body></html>'''
         (out/fname).write_text(doc,encoding='utf-8')
     dls=' · '.join(f'<a href="data/accuracy-{name}">{escape(label)}</a>' for name,label in downloads)
     independent=json.loads((ROOT/'SUMMARY_20.json').read_text())

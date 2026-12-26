@@ -12,6 +12,7 @@ class AtlasParser(HTMLParser):
     def __init__(self):
         super().__init__();self.ids=[];self.links=[];self.pages=[];self.topics=[];self.frames=[];self.verse_count=0
         self.formula_memberships=[];self.formula_chapters=[];self.current_formula_chapter=None;self.menu_names=[]
+        self.verse_ids=[];self.current_verse=None;self.verse_translations={};self.verse_formulas=[];self.verse_commentary=[];self.references={};self.verse_sections=Counter()
     def handle_starttag(self,tag,attrs):
         d=dict(attrs);classes=d.get('class','').split()
         if 'id' in d:self.ids.append(d['id'])
@@ -20,7 +21,23 @@ class AtlasParser(HTMLParser):
         if 'atlas-page' in classes:self.pages.append(d['id'])
         if 'data-topic' in d:self.topics.append(d['href'][1:])
         if tag=='iframe':self.frames.append(d['data-src'])
-        if 'verse' in classes and 'data-record' in d:self.verse_count+=1
+        if 'verse' in classes:
+            self.verse_count+=1
+            self.current_verse=d['data-verse-id']
+            self.verse_ids.append(self.current_verse)
+            assert d['id']==self.current_verse
+            assert int(d['data-chapters'])==int(self.current_verse.split('.')[1])
+        if 'data-translation-status' in d:
+            assert self.current_verse and self.current_verse not in self.verse_translations
+            self.verse_translations[self.current_verse]=d['data-translation-status']
+        if 'data-verse-formula' in d:
+            assert self.current_verse
+            self.verse_formulas.append((self.current_verse,d['data-verse-formula']))
+        if 'verse-formulas' in classes or 'verse-commentary' in classes:
+            assert self.current_verse
+            self.verse_sections[(self.current_verse,'formulas' if 'verse-formulas' in classes else 'commentary')]+=1
+        if 'verse-commentary' in classes:self.verse_commentary.append(self.current_verse)
+        if 'data-reference-status' in d:self.references[d['id'].removeprefix('ref-')]=d['data-reference-status']
         if 'nav-group' in classes:self.menu_names.append(d.get('name'))
         if 'data-formula-chapter' in d:
             assert self.current_formula_chapter is None
@@ -31,13 +48,14 @@ class AtlasParser(HTMLParser):
             self.formula_memberships.append((d['data-formula-id'],self.current_formula_chapter))
     def handle_endtag(self,tag):
         if tag=='details' and self.current_formula_chapter is not None:self.current_formula_chapter=None
+        if tag=='article' and self.current_verse:self.current_verse=None
 
 def test(out):
     p=AtlasParser();p.feed((out/'index.html').read_text(encoding='utf-8'))
     assert not [k for k,v in Counter(p.ids).items() if v>1],'Duplicate HTML ids'
     assert set(p.topics)==set(p.pages)|{k for k,n in p.formula_chapters},'Every menu topic must have a page or chapter formula section'
     assert len(p.menu_names)==6 and set(p.menu_names)=={'atlas-main-menu'},'Main menus must share one exclusive accordion'
-    assert len(p.pages)==33 and p.verse_count==500
+    assert len(p.pages)==35 and p.verse_count==500
     assert p.formula_chapters==[(f'formulas-chapter-{n:02d}',n) for n in range(1,15)]
     ledger=Path(__file__).resolve().parents[1]/'research'/'ss-accuracy'/'MASTER_FORMULA_LEDGER.csv'
     with ledger.open(encoding='utf-8-sig',newline='') as f:
@@ -47,6 +65,40 @@ def test(out):
     assert len({fid for fid,n in p.formula_memberships})==125
     assert len([v for v in p.pages if re.fullmatch(r'chapter-\d\d',v)])==14
     assert p.frames==['sector-clock.html','whish.html']
+    with (ledger.parent/'MASTER_VERSE_LEDGER.csv').open(encoding='utf-8-sig',newline='') as f:
+        verses=list(csv.DictReader(f))
+    with (ledger.parent/'UNLINKED_VERSE_REVIEW_03.csv').open(encoding='utf-8-sig',newline='') as f:
+        context=list(csv.DictReader(f))
+    with ledger.open(encoding='utf-8-sig',newline='') as f:
+        formula_data=list(csv.DictReader(f))
+    with (Path(__file__).with_name('verse_translations.csv')).open(encoding='utf-8-sig',newline='') as f:
+        translations=list(csv.DictReader(f))
+    source_ids={r['verse_id'] for r in verses}
+    assert len(p.verse_ids)==len(set(p.verse_ids))==500 and set(p.verse_ids)==source_ids
+    assert len(translations)==500 and all(r['translation_en'].strip() and r['pdf_pages'] and r['note'] for r in translations)
+    assert p.verse_translations=={r['verse_id']:r['status'] for r in translations}
+    assert Counter(p.verse_commentary)==Counter({vid:1 for vid in source_ids})
+    assert p.verse_sections==Counter({(vid,kind):1 for vid in source_ids for kind in ['formulas','commentary']})
+    expected_links={(r['verse_id'],fid) for r in verses for fid in r['formula_ids'].split(';') if fid}
+    expected_links|={(r['verse_id'],fid) for r in context for fid in r['supplemental_formula_ids'].split(';') if fid}
+    expected_links|={(vid,r['formula_id']) for r in formula_data for vid in r['verse_ids'].split(';') if vid}
+    assert len(p.verse_formulas)==len(set(p.verse_formulas)) and set(p.verse_formulas)==expected_links
+    from reader_data import reference_class
+    with (ledger.parent/'REFERENCES_15.csv').open(encoding='utf-8-sig',newline='') as f:
+        refs=list(csv.DictReader(f))
+    assert len(p.references)==47 and p.references=={r['id']:reference_class(r)[0] for r in refs}
+    assert Counter(p.references.values())['CATALOGUE_ONLY']==23
+    assert (out/'data'/'verse_translations.csv').read_bytes()==Path(__file__).with_name('verse_translations.csv').read_bytes()
+    for n in range(1,15):
+        standalone=AtlasParser();standalone.feed((out/f'ss-chapter-{n:02d}.html').read_text(encoding='utf-8'))
+        chapter_ids={vid for vid in source_ids if vid.startswith(f'SS.{n}.')}
+        assert set(standalone.verse_ids)==chapter_ids
+        assert set(standalone.verse_translations)==chapter_ids
+        assert set(standalone.verse_formulas)=={(vid,fid) for vid,fid in expected_links if vid in chapter_ids}
+        for href in standalone.links:
+            target=urlsplit(href)
+            if target.path=='index.html' and target.fragment:
+                assert unquote(target.fragment) in p.ids,href
     for href in p.links+p.frames:
         target=urlsplit(href)
         if target.scheme or target.netloc:continue
@@ -59,6 +111,7 @@ def test(out):
     archives=list((out/'benchmarks').glob('*-full-engine.json'))
     assert len(archives)==3
     for archive in archives:json.loads(archive.read_text())
+    print(f'Verse reader PASS: {len(p.verse_translations)} translations, {len(p.verse_formulas)} distinct verse-formula links, {len(p.verse_commentary)} commentary blocks, {len(p.references)} reference statuses.')
     print(f'Atlas links/IDs PASS: {len(p.pages)} topics, {p.verse_count} verses, 125 unique formula groups in 14 chapters with {len(p.formula_memberships)} chapter-formula links, {len(examples)} examples, {len(archives)} benchmark records, {len(p.links)} links/resources.')
 
 if __name__=='__main__':

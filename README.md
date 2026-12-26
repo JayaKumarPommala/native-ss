@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, eleven JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Chapter-wise Sanskrit and source references
+
+[500 verses](https://jayakumarpommala.github.io/native-ss/#corpus) · [Chapter-wise formulas](https://jayakumarpommala.github.io/native-ss/#formulas) · [Reference status](https://jayakumarpommala.github.io/native-ss/#library) · [Unavailable and incomplete documents](https://jayakumarpommala.github.io/native-ss/#reference-gaps) · [Translation and evidence provenance](site/VERSE_READER.md)
+
+All 500 numbered records display Devanagari, IAST, an English reading, direct or contextual formula links, commentary references and textual evidence status. The translation register includes 478 unproofread OCR drafts, 9 continuity-reviewed OCR readings and 13 working Sanskrit translations at scan-damaged loci; none claims critical textual certification. The 47-source reference register distinguishes audited or partial evidence, catalogue-only underlying manuscripts, and discovery tools. Source data and the frozen astronomical baseline are not modified.
+
 ## Interactive static sector clock
 
 [Live sector clock](https://jayakumarpommala.github.io/native-ss/sector-clock.html) · [14-chapter source reader](https://jayakumarpommala.github.io/native-ss/) · [Browser scope and validation](site/README-sector-clock.md)

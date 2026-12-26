@@ -208,3 +208,78 @@
 .formula-chapter-body h3{font-size:1.18rem;margin:0 0 8px}
 .formula-shared{padding:9px 12px;border-left:3px solid #82ab94;background:#eef6ee;color:#416552;font-size:.83rem;line-height:1.5;border-radius:4px}
 @media(max-width:560px){.formula-chapter>summary{gap:9px;padding:12px}.formula-chapter-title strong{font-size:.98rem}.formula-count{font-size:.72rem;padding:4px 6px}.formula-chapter-number{width:31px;height:31px}.formula-chapter-body{padding:8px}.formula-toolbar .action{min-height:36px;padding:7px 11px}}
+
+/* Accessible reading scale; long source text and math use the available width. */
+:root{--atlas-side-width:300px;--atlas-muted:#4d6159}
+.atlas-body{font-size:18px;line-height:1.68}
+.atlas-brand small,.sidebar-foot{font-size:.91rem}
+.nav-group summary{font-size:.91rem;letter-spacing:.035em;padding:15px 5px}
+.atlas-nav a{font-size:1rem;line-height:1.45;padding:9px 10px}
+#nav-search,.filter-bar input,.filter-bar select{font-size:1rem}
+.breadcrumb,.top-repo,.atlas-footer{font-size:.96rem}
+.atlas-body h2{font-size:clamp(1.35rem,2.5vw,1.8rem);line-height:1.28}
+.atlas-body h3{font-size:1.2rem;line-height:1.35}
+.atlas-panel h2,.formula-chapter-body h3{font-size:1.35rem}
+.page-heading p,.section-heading p,.topic-card p{font-size:1.06rem;line-height:1.7}
+.topic-card h3{font-size:1.22rem}
+.card-foot,.atlas-metric span,.atlas-callout,.muted,.record-fields,.record-id,.scope,.result-count,.filter-bar label{font-size:.99rem}
+.atlas-metric{padding:17px 18px}
+.atlas-metric strong{font-size:clamp(1.7rem,3vw,2.25rem)}
+.atlas-callout{line-height:1.7}
+.atlas-body .action{font-size:1rem}
+.atlas-body .equation{font-family:"Cambria Math","STIX Two Math","Noto Serif",Georgia,serif;font-size:1.19rem;line-height:1.8;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.atlas-body .equation-line{font:inherit;line-height:1.8}
+.atlas-body .record-fields{grid-template-columns:minmax(130px,190px) minmax(0,1fr);gap:9px 16px;line-height:1.65}
+.atlas-body .record-fields dt{font-weight:670}
+.atlas-body pre{font-size:.98rem}
+.atlas-body th,.atlas-body td{font-size:1rem;line-height:1.55}
+.formula-chapter-title strong{font-size:1.24rem}
+.formula-chapter-title small,.formula-shared,.formula-count{font-size:1rem}
+.formula-chapter-body{padding:15px}
+.verse-list{max-width:1080px}
+.verse-list .verse{padding:clamp(16px,2.7vw,30px)}
+.verse-list .verse h2{font-size:clamp(1.25rem,2.4vw,1.6rem)}
+.verse-list .verse h3{font-size:1.16rem}
+.verse-list .verse-manuscript .sanskrit{font-size:clamp(1.5rem,2.65vw,2rem);line-height:1.95;word-break:normal;overflow-wrap:break-word}
+.chapter-index{display:grid;gap:10px;margin:23px 0}
+.chapter-index-row{display:flex;align-items:center;gap:15px;border:1px solid var(--atlas-line);border-radius:10px;padding:17px 20px;background:#fff;text-decoration:none;min-width:0}
+.chapter-index-row:hover{border-color:var(--atlas-teal);background:#f1f6ee}
+.chapter-index-num{display:grid;place-items:center;flex:none;width:41px;height:41px;border-radius:8px;background:#e3efe4;font-weight:700;font-variant-numeric:tabular-nums}
+.chapter-index-title{display:flex;flex:1;flex-direction:column;min-width:0;overflow-wrap:break-word;line-height:1.5}
+.chapter-index-title strong{font-size:1.22rem;color:var(--atlas-dark)}
+.chapter-index-title small{font-size:1rem;color:var(--atlas-muted)}
+.chapter-index-count{white-space:nowrap;color:var(--atlas-muted);font-size:1rem}
+.reference-card{scroll-margin-top:90px}
+.reference-card .section-actions{margin-top:15px}
+.reference-card h3{overflow-wrap:break-word}
+.reference-gap{padding:12px 0;border-bottom:1px solid var(--atlas-line)}
+.reference-gap:last-child{border:0}
+.reference-gap p{margin:6px 0 0;color:var(--atlas-muted)}
+.reference-group .record-list{grid-template-columns:1fr}
+@media(max-width:1100px){.atlas-body .record-fields{grid-template-columns:minmax(115px,155px) minmax(0,1fr)}}
+@media(max-width:840px){.atlas-sidebar{width:min(90vw,340px)}.atlas-body{font-size:17px}.atlas-topbar{min-height:60px}}
+@media(max-width:680px){
+  .atlas-body .record-fields{grid-template-columns:minmax(0,1fr);gap:2px}
+  .atlas-body .record-fields dd{margin:0 0 10px}
+  .table-wrap table,.table-wrap tbody,.table-wrap tr,.table-wrap td{display:block;width:100%}
+  .table-wrap thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .table-wrap tr{padding:10px;border:1px solid var(--atlas-line);border-radius:7px;margin:8px 0}
+  .table-wrap td{display:grid;grid-template-columns:minmax(90px,.9fr) minmax(0,1.3fr);gap:8px;text-align:left!important;padding:6px 3px;border:0;font-size:1rem}
+  .table-wrap td:before{content:attr(data-label);font-weight:650;color:var(--atlas-muted)}
+  .atlas-body .equation{font-size:1.12rem}
+  .atlas-body .equation-block{padding:11px 12px}
+  .atlas-body .formula-chapter-body{padding:8px}
+  .formula-chapter>summary,.chapter-index-row{gap:9px;padding:12px;flex-wrap:wrap}
+  .formula-chapter-title,.chapter-index-title{flex:1 1 calc(100% - 92px)}
+  .formula-chapter-title strong,.chapter-index-title strong{font-size:1.11rem}
+  .formula-count,.chapter-index-count{font-size:.94rem;margin-left:43px}
+  .formula-chapter>summary::after{margin-left:auto}
+  .chapter-index-row>span:last-child{margin-left:auto}
+  .atlas-metric span{font-size:.95rem}
+  .atlas-body .scope,.atlas-body .record-id{font-size:.94rem}
+  .verse-list .verse-manuscript .sanskrit{font-size:1.5rem;line-height:1.95}
+  .verse-list .translation-text{font-size:1.075rem}
+  .verse-list .verse{padding:13px}
+  .atlas-body .source-caption{font-size:.96rem}
+  .atlas-body .result-count{white-space:normal}
+}

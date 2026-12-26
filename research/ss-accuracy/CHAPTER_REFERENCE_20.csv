@@ -1,0 +1,1489 @@
+chapter,verse,operation,error,tolerance,status
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,3.62227163153e-71,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,5.2160711494e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,7.10752013406e-61,1e-48,PASS
+2,II.56–57,MERCURY latitude,3.07689176475e-59,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,2.13918225394e-62,1e-48,PASS
+2,II.56–57,VENUS latitude,1.74436011396e-60,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,1.1693404808e-60,1e-48,PASS
+2,II.56–57,MARS latitude,8.77403524199e-60,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,1.73676072659e-63,1e-48,PASS
+2,II.56–57,JUPITER latitude,6.15153711926e-61,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,1.54272998992e-60,1e-48,PASS
+2,II.56–57,SATURN latitude,2.4555956554e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.04410683259e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.04410683259e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.40527100312e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.40527100312e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,4.22134423718e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,4.22134423718e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,7.75427803499e-62,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,7.75427803499e-62,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.68127276122e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.68127276122e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.08088971522e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.08088971522e-59,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,8.11388845463e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,4.88851013421e-61,1e-48,PASS
+2,II.56–57,MERCURY latitude,2.50309152912e-59,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,1.29230485663e-59,1e-48,PASS
+2,II.56–57,VENUS latitude,1.94122712282e-59,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,2.87168669368e-59,1e-48,PASS
+2,II.56–57,MARS latitude,3.98597267742e-59,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,4.47823717636e-60,1e-48,PASS
+2,II.56–57,JUPITER latitude,1.80979500233e-59,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,7.57792126399e-62,1e-48,PASS
+2,II.56–57,SATURN latitude,6.42783074875e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.88706264855e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.1623240171e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.61146357511e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,8.7116422892e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.10509606413e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.92099278955e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,3.0283704726e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.77847664508e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,7.41841230137e-68,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.2376155351e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,5.30881591339e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,2.31825384418e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,8.69293127121e-60,1e-48,PASS
+2,II.56–57,MERCURY latitude,1.59248230037e-60,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,3.21267506018e-60,1e-48,PASS
+2,II.56–57,VENUS latitude,6.72748777729e-61,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,3.29622126982e-59,1e-48,PASS
+2,II.56–57,MARS latitude,6.42589266628e-59,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,3.92625620219e-62,1e-48,PASS
+2,II.56–57,JUPITER latitude,3.37104576885e-61,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,7.82615543458e-60,1e-48,PASS
+2,II.56–57,SATURN latitude,7.45237210607e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,7.41841230137e-68,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,4.69949007626e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.73516317223e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,5.39208526626e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,6.00961433323e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,6.52609502868e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.06389704663e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.94584515268e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.73513067263e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.73990463868e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,7.41841230137e-68,1e-48,PASS
+3,III.33–36,noon shadow,1.73491900315e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.71834920123e-59,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,2.31825384418e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,1.76296982564e-59,1e-48,PASS
+2,II.56–57,MERCURY latitude,1.88843542859e-59,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,8.2240985113e-60,1e-48,PASS
+2,II.56–57,VENUS latitude,1.88960803707e-58,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,7.79471401307e-59,1e-48,PASS
+2,II.56–57,MARS latitude,3.73806414194e-58,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,3.38589905537e-60,1e-48,PASS
+2,II.56–57,JUPITER latitude,5.00955571253e-60,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,1.21917317867e-60,1e-48,PASS
+2,II.56–57,SATURN latitude,1.19937127699e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.58213608135e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.86507032563e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,2.24577737321e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.43299449217e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,7.05938799195e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.35840983675e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.98694477214e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,6.30766141141e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,5.9347298411e-67,1e-48,PASS
+12,XII.45–67,night complement,5.9347298411e-67,1e-48,PASS
+3,III.33–36,noon shadow,6.00593247401e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.50326637728e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,7.41841230137e-68,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.108773648e-59,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,2.31825384418e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,1.36076646462e-59,1e-48,PASS
+2,II.56–57,MERCURY latitude,1.59213032413e-58,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,1.76332729204e-60,1e-48,PASS
+2,II.56–57,VENUS latitude,1.15633410604e-60,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,1.40685973365e-59,1e-48,PASS
+2,II.56–57,MARS latitude,5.08390447022e-58,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,4.46503765215e-60,1e-48,PASS
+2,II.56–57,JUPITER latitude,8.99873341217e-59,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,6.24705271414e-60,1e-48,PASS
+2,II.56–57,SATURN latitude,2.06663146119e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,6.36509279705e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.18694596822e-66,1e-48,PASS
+12,XII.45–67,night complement,1.11276184521e-66,1e-48,PASS
+3,III.33–36,noon shadow,2.63106309151e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,4.45104738082e-67,1e-48,PASS
+12,XII.45–67,night complement,4.45104738082e-67,1e-48,PASS
+3,III.33–36,noon shadow,2.88384008082e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.64342968969e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,5.77869778691e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,6.1231716549e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,3.04935360828e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.25475836629e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,5.19288861096e-67,1e-48,PASS
+12,XII.45–67,night complement,4.45104738082e-67,1e-48,PASS
+3,III.33–36,noon shadow,5.61152143385e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,2.00123679747e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.11276184521e-66,1e-48,PASS
+12,XII.45–67,night complement,1.18694596822e-66,1e-48,PASS
+3,III.33–36,noon shadow,7.22097550849e-60,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,2.89781730522e-70,1e-48,PASS
+4,IV.1–5,umbra,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,2.89781730522e-70,1e-48,PASS
+4,IV.1–5,umbra,1.15912692209e-69,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,0.0,1e-48,PASS
+4,IV.1–5,umbra,1.15912692209e-69,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,2.89781730522e-70,1e-48,PASS
+4,IV.1–5,umbra,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya radius,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya radius,0.0,1e-48,PASS
+6,VI.14–22,matsya center,5.18225384784e-72,1e-48,PASS
+6,VI.14–22,matsya center,1.55290746703e-71,1e-48,PASS
+6,VI.14–22,matsya radius,1.7412345222e-61,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,X.2–5,moon horizon fixed-point residual,5.17715292781e-11,1e-8,PASS
+10,X.2–5,moon horizon fixed-point residual,8.02939776254e-11,1e-8,PASS
+10,X.2–5,moon horizon fixed-point residual,7.11299382227e-11,1e-8,PASS
+10,X.2–5,moon horizon fixed-point residual,8.02939776254e-11,1e-8,PASS
+10,X.6–8,horn base,2.89781730522e-70,1e-48,PASS
+10,X.6–8,horn hypotenuse,1.72913300012e-59,1e-48,PASS
+10,X.6–8,horn base,0.0,1e-48,PASS
+10,X.6–8,horn hypotenuse,3.74359471522e-59,1e-48,PASS
+10,X.6–8,horn base,0.0,1e-48,PASS
+10,X.6–8,horn hypotenuse,0.0,1e-48,PASS
+11,XI.14–15,pata half duration,0.0,1e-48,PASS
+11,XI.14–15,pata half duration,0.0,1e-48,PASS
+11,XI.14–15,pata half duration,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.11,solar disc ingress duration,0.0,1e-48,PASS
+14,XIV.11,solar disc ingress duration,0.0,1e-48,PASS
+14,XIV.11,solar disc ingress duration,0.0,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,3.62227163153e-71,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,5.2160711494e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,7.10752013406e-61,1e-48,PASS
+2,II.56–57,MERCURY latitude,3.07689176475e-59,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,7.90980761074e-61,1e-48,PASS
+2,II.56–57,VENUS latitude,6.44978238835e-59,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,2.68301194481e-60,1e-48,PASS
+2,II.56–57,MARS latitude,2.01317253093e-59,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,1.73676072659e-63,1e-48,PASS
+2,II.56–57,JUPITER latitude,6.15206481179e-61,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,1.23413936184e-60,1e-48,PASS
+2,II.56–57,SATURN latitude,1.96440548451e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.04410683259e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.04410683259e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.40527100312e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.40527100312e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,4.22134423718e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,4.22134423718e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.76364254833e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.76364254833e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.68127276122e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.68127276122e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.08088971522e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,1.81113581577e-71,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.08088971522e-59,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,8.11388845463e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,1.41133875262e-61,1e-48,PASS
+2,II.56–57,MERCURY latitude,6.81959803375e-60,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,2.56547530876e-60,1e-48,PASS
+2,II.56–57,VENUS latitude,3.81109900167e-60,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,5.84233067904e-59,1e-48,PASS
+2,II.56–57,MARS latitude,7.66320054196e-59,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,5.81190124477e-60,1e-48,PASS
+2,II.56–57,JUPITER latitude,2.31766101022e-59,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,3.83425629838e-61,1e-48,PASS
+2,II.56–57,SATURN latitude,2.6829654783e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.03493925366e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.1623240171e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.69696145084e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.04267140711e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,8.57257663251e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.92099278955e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.49746292266e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.77847664508e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,6.67657107124e-67,1e-48,PASS
+12,XII.45–67,night complement,7.41841230137e-67,1e-48,PASS
+3,III.33–36,noon shadow,8.47604435535e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,5.30881591339e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,2.31825384418e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,8.69293127121e-60,1e-48,PASS
+2,II.56–57,MERCURY latitude,1.59248230037e-60,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,1.51126062998e-60,1e-48,PASS
+2,II.56–57,VENUS latitude,3.51165778327e-61,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,2.97497086243e-59,1e-48,PASS
+2,II.56–57,MARS latitude,5.45488278536e-59,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,1.71569215862e-60,1e-48,PASS
+2,II.56–57,JUPITER latitude,4.25831368605e-59,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,7.58732280336e-60,1e-48,PASS
+2,II.56–57,SATURN latitude,7.1826829503e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,7.41841230137e-68,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,4.69949007626e-58,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.73516317223e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,5.39208526626e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.57489723362e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.07849269901e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.06389704663e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.94584515268e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.73513067263e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.73990463868e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,0.0,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,7.41841230137e-68,1e-48,PASS
+3,III.33–36,noon shadow,1.73491900315e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.71834920123e-59,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,6.95476153254e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,3.73736727186e-59,1e-48,PASS
+2,II.56–57,MERCURY latitude,4.00185352941e-59,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,2.7136237055e-60,1e-48,PASS
+2,II.56–57,VENUS latitude,5.86904446867e-59,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,7.71157650266e-59,1e-48,PASS
+2,II.56–57,MARS latitude,5.17175981304e-58,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,2.71892351488e-60,1e-48,PASS
+2,II.56–57,JUPITER latitude,3.98377926723e-60,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,3.22707157303e-61,1e-48,PASS
+2,II.56–57,SATURN latitude,2.9397359171e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.72398552719e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,7.41841230137e-68,1e-48,PASS
+3,III.33–36,noon shadow,2.86507032563e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.30511745736e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.43299449217e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,5.08956564897e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.99950464476e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.1048864123e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,6.30766141141e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,7.41841230137e-68,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,2.91320635661e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.50326637728e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,5.79563461045e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,9.108773648e-59,1e-48,PASS
+1,I.29–58,SUN mean phase,0.0,1e-48,PASS
+2,II.29–57,SUN longitude,0.0,1e-48,PASS
+2,II.56–57,SUN latitude,0.0,1e-48,PASS
+1,I.29–58,MOON mean phase,0.0,1e-48,PASS
+2,II.29–57,MOON longitude,0.0,1e-48,PASS
+2,II.56–57,MOON latitude,4.63650768836e-69,1e-48,PASS
+1,I.29–58,MERCURY mean phase,0.0,1e-48,PASS
+2,II.29–57,MERCURY longitude,2.42719647067e-59,1e-48,PASS
+2,II.56–57,MERCURY latitude,2.8365232337e-58,1e-48,PASS
+1,I.29–58,VENUS mean phase,0.0,1e-48,PASS
+2,II.29–57,VENUS longitude,9.22194927931e-59,1e-48,PASS
+2,II.56–57,VENUS latitude,6.8973816956e-59,1e-48,PASS
+1,I.29–58,MARS mean phase,0.0,1e-48,PASS
+2,II.29–57,MARS longitude,2.41374797249e-59,1e-48,PASS
+2,II.56–57,MARS latitude,8.18900079814e-58,1e-48,PASS
+1,I.29–58,JUPITER mean phase,0.0,1e-48,PASS
+2,II.29–57,JUPITER longitude,3.52103618576e-60,1e-48,PASS
+2,II.56–57,JUPITER latitude,7.04276969538e-59,1e-48,PASS
+1,I.29–58,SATURN mean phase,0.0,1e-48,PASS
+2,II.29–57,SATURN longitude,3.6026740872e-61,1e-48,PASS
+2,II.56–57,SATURN latitude,9.13524977592e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,9.45444936546e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.18694596822e-66,1e-48,PASS
+12,XII.45–67,night complement,1.18694596822e-66,1e-48,PASS
+3,III.33–36,noon shadow,2.63106309151e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,4.45104738082e-67,1e-48,PASS
+12,XII.45–67,night complement,4.45104738082e-67,1e-48,PASS
+3,III.33–36,noon shadow,2.98453560048e-61,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.64342968969e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,3.81396057452e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,2.13814491889e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.48368246027e-67,1e-48,PASS
+12,XII.45–67,night complement,1.48368246027e-67,1e-48,PASS
+3,III.33–36,noon shadow,1.94056158115e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.33–36,noon shadow,1.25475836629e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,6.67657107124e-67,1e-48,PASS
+12,XII.45–67,night complement,7.41841230137e-67,1e-48,PASS
+3,III.33–36,noon shadow,5.9375758696e-59,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,2.96736492055e-67,1e-48,PASS
+12,XII.45–67,night complement,2.96736492055e-67,1e-48,PASS
+3,III.33–36,noon shadow,2.00123679747e-60,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,2.89781730522e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,0.0,1e-48,PASS
+12,XII.45–67,night complement,0.0,1e-48,PASS
+3,III.9–10,ayanamsa,0.0,1e-48,PASS
+3,II.28; III.9–10,declination,7.24454326306e-70,1e-48,PASS
+3,II.60–63; III.33–36,daylight,1.11276184521e-66,1e-48,PASS
+12,XII.45–67,night complement,1.18694596822e-66,1e-48,PASS
+3,III.33–36,noon shadow,7.22097550849e-60,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+2,II.64–69,nakshatra index,0.0,1e-48,PASS
+2,II.64–69,nakshatra linear time,0.0,1e-48,PASS
+2,II.64–69,tithi index,0.0,1e-48,PASS
+2,II.64–69,tithi linear time,0.0,1e-48,PASS
+2,II.64–69,yoga index,0.0,1e-48,PASS
+2,II.64–69,yoga linear time,0.0,1e-48,PASS
+2,II.64–69,karana index,0.0,1e-48,PASS
+2,II.64–69,karana linear time,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,2.89781730522e-70,1e-48,PASS
+4,IV.1–5,umbra,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,2.89781730522e-70,1e-48,PASS
+4,IV.1–5,umbra,1.15912692209e-69,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,0.0,1e-48,PASS
+4,IV.1–5,umbra,1.15912692209e-69,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+4,IV.1–5,solar diameter,0.0,1e-48,PASS
+4,IV.1–5,lunar diameter,2.89781730522e-70,1e-48,PASS
+4,IV.1–5,umbra,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,1.00551254006e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,3.31075627122e-64,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+5,V.7–12,lambana,0.0,1e-48,PASS
+5,V.10–12,avanati,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya radius,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya center,0.0,1e-48,PASS
+6,VI.14–22,matsya radius,0.0,1e-48,PASS
+6,VI.14–22,matsya center,5.18225384784e-72,1e-48,PASS
+6,VI.14–22,matsya center,1.55290746703e-71,1e-48,PASS
+6,VI.14–22,matsya radius,1.7412345222e-61,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+7,VII.2–6,linear conjunction,0.0,1e-48,PASS
+7,VII.2–6,common longitude,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+8,VIII.1,dhruvaka,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+9,IX.2–11,ascensional elongation,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,"X.9,14–15",bright/dark drawing width,0.0,1e-48,PASS
+10,X.2–5,moon horizon fixed-point residual,5.17715292781e-11,1e-8,PASS
+10,X.2–5,moon horizon fixed-point residual,8.02939776254e-11,1e-8,PASS
+10,X.2–5,moon horizon fixed-point residual,7.11299382227e-11,1e-8,PASS
+10,X.2–5,moon horizon fixed-point residual,8.02939776254e-11,1e-8,PASS
+10,X.6–8,horn base,3.62227163153e-70,1e-48,PASS
+10,X.6–8,horn hypotenuse,4.85249190529e-59,1e-48,PASS
+10,X.6–8,horn base,0.0,1e-48,PASS
+10,X.6–8,horn hypotenuse,3.74359471522e-59,1e-48,PASS
+10,X.6–8,horn base,0.0,1e-48,PASS
+10,X.6–8,horn hypotenuse,0.0,1e-48,PASS
+11,XI.14–15,pata half duration,0.0,1e-48,PASS
+11,XI.14–15,pata half duration,0.0,1e-48,PASS
+11,XI.14–15,pata half duration,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+12,XII.42–44,pole altitude,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070918752e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847327364e-61,1e-48,PASS
+13,XIII.3–15,ring offset,1.44890865261e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017397348e-61,1e-48,PASS
+13,XIII.3–15,ring offset,0.0,1e-48,PASS
+13,XIII.3–15,ring radius,0.0,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,8.69345191567e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.06070917593e-61,1e-48,PASS
+13,XIII.3–15,ring offset,5.79563461045e-70,1e-48,PASS
+13,XIII.3–15,ring radius,1.83847326784e-61,1e-48,PASS
+13,XIII.3–15,ring offset,3.04270817049e-69,1e-48,PASS
+13,XIII.3–15,ring radius,1.67017396769e-61,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+13,XIII.23,water clock fraction,0.0,1e-48,PASS
+13,XIII.23,sidereal to civil native ratio,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.4–5,86-degree boundary,0.0,1e-48,PASS
+14,XIV.11,solar disc ingress duration,0.0,1e-48,PASS
+14,XIV.11,solar disc ingress duration,0.0,1e-48,PASS
+14,XIV.11,solar disc ingress duration,0.0,1e-48,PASS

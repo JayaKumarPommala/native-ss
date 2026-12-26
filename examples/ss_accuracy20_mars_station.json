@@ -1,0 +1,13 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_SOURCE_RULES_V20",
+  "operation": "station_crossings",
+  "arguments": {
+    "start_day": 1872265,
+    "end_day": 1872272,
+    "body": "MARS",
+    "witness": "RANGANATHA_RECURRENCE",
+    "step_days": "1/8",
+    "tolerance_days": "1/1000000000"
+  }
+}

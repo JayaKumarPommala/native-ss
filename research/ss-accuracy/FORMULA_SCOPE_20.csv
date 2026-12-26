@@ -1,0 +1,126 @@
+formula_id,chapters,scope,v20_evidence_scope,evidence,observational_certification,manuscript_critical_certification
+F.ahargana,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.altitude,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.amplitude,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.angle_units,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.angular_motion,1;12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.arc_from_sine,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent I–II reference and inverse table tests,OPEN,OPEN
+F.armillary,13,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent day-circle offset/radius; withheld drive remains open,OPEN,OPEN
+F.ayana_season,14,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.ayanamsa,3,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent triangular libration,OPEN,OPEN
+F.bhujantara,2,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.cara,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent tabular day length,OPEN,OPEN
+F.cities,12,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.clocks,13,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent source sink fractions; physical mechanism not certified,OPEN,OPEN
+F.conj_status,7,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Signed linear meeting,OPEN,OPEN
+F.conjunction,7,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Signed linear meeting and native phase crossing,OPEN,OPEN
+F.contacts,4,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Coupled source contact bracket checks,OPEN,OPEN
+F.corner_altitude,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.correction_sequence,2,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent position stages,OPEN,OPEN
+F.crescent,10,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.day_counts,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.decl_from_agra,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.declination,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent source solar declination,OPEN,OPEN
+F.desantara,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.diameters,4,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent IV.1–5 corrected fields,OPEN,OPEN
+F.digits,4,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.directions,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.drkkarma,7,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.earth_circumference,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.eclipse_colour,6,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.eclipse_condition,4,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Computed syzygy and source clearance,OPEN,OPEN
+F.eclipse_magnitude,4,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.elapsed,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.epoch,1,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Creation epoch reproduced by independent I–II reference,OPEN,OPEN
+F.equation_sign,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Signed stage sequence and independent longitude,OPEN,OPEN
+F.gandanta,11,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.geo_longitude,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.gnomon,3,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.gnomon_demo,7,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.grasa_at,4,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.half_duration,4,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Coupled contact diagnostics; staged procedure remains distinct,OPEN,OPEN
+F.height,12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.heliacal_days,9,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.heliacal_kalamsa,9;10,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent ascensional elongation,OPEN,OPEN
+F.heliacal_rule,9,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Ascensional elongation fixture comparisons; no photometry,OPEN,OPEN
+F.horn,10,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent source horn triangle,OPEN,OPEN
+F.hour_angle_from_shadow,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.jupiter_cycle,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.jupiter_year,14,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.kalamsa,9,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Ascensional elongation,OPEN,OPEN
+F.ksetramsa,9,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.lagna,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.lambana,5,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent V.7–9 parallax scalar,OPEN,OPEN
+F.latitude,1;2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent position latitude,OPEN,OPEN
+F.latitude_direction,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Signed latitude comparisons,OPEN,OPEN
+F.latitude_from_shadow,3,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.lords,12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.lunar_eclipse,4,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent anchored native lunar contact checks,OPEN,OPEN
+F.madhyalagna,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.manda,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent position stages,OPEN,OPEN
+F.mean_from_true,3,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.mean_longitude,1,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Mean phases at native samples,OPEN,OPEN
+F.measures,14,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.meeting_kind,7,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.month_names,14,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.moon_bright,10,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent linear drawing width,OPEN,OPEN
+F.moon_rise_set,10,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent fixed point residual on declared sunset geometry,OPEN,OPEN
+F.motion_class,2,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,"Motion context operator; sampled rates, no invented tie",OPEN,OPEN
+F.nati,5,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent V.10–12 signed latitude shifts,OPEN,OPEN
+F.noon_shadow,3,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent noon shadow triangle,OPEN,OPEN
+F.noon_shadow_dir,12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.observed_ayanamsa,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.orbit,12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.overhead_sun,12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.panchanga,2;14,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,All four angular divisions; native crossings,OPEN,OPEN
+F.panchanga_end,1;2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent linear boundary times and non-linear crossings,OPEN,OPEN
+F.parallax_full,5,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Scalar parallax and coupled local contact diagnostic; not full observer pipeline,OPEN,OPEN
+F.pata,11,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent XI equality residual and duration,OPEN,OPEN
+F.perceptible,6,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.phase_on_path,6,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent matsya geometry only,OPEN,OPEN
+F.pitr_day,12;14,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.pitr_paksa,14,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.planet_day,2,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.planet_diameters,7,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.polar_day,12,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent tabular day length and polar cases,OPEN,OPEN
+F.pole,12,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent signed pole altitude,OPEN,OPEN
+F.prime_vertical,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.projection,6,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent matsya center/radius,OPEN,OPEN
+F.punyakala,14,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent disc crossing duration,OPEN,OPEN
+F.retrogression,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,730-day sub-day station audit and independent secants,OPEN,OPEN
+F.revolutions,1,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,"Native mean phase rates, source constants",OPEN,OPEN
+F.rising_times,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.rohini_cart,8,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.sadasiti,14,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent 86-degree boundaries,OPEN,OPEN
+F.separation,7,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.shadow_base,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.shadow_from_altitude,3,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent noon shadow triangle,OPEN,OPEN
+F.shadow_path,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.shadow_tip,3,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.sighra,2,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent position stages,OPEN,OPEN
+F.sine_interp,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent I–II circular table,OPEN,OPEN
+F.sine_recursion,2,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.solar_eclipse,5,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Explicit local fixtures and native geocentric screening; actual observer geometry not inferred,OPEN,OPEN
+F.star_catalogue,8,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.star_conjunction,8,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.star_dhruvaka,8,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent polar longitude values,OPEN,OPEN
+F.star_orbit,12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.star_visibility,9,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.sun_from_shadow,3,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.sun_moon_true,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent positions,OPEN,OPEN
+F.tatkalika,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.third_vyatipata,11,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.time_chain,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.time_for_grasa,4,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.time_from_lagna,3,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.tropics,12,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.true_declination,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Solar declination and independent lunar equality samples,OPEN,OPEN
+F.true_motion,2,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,One-sided derivative and traditional rates kept distinct,OPEN,OPEN
+F.valana,4,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.variable_epicycle,2,EXACT_DECLARED_ARITHMETIC,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent position stages,OPEN,OPEN
+F.versine,2,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.vyatipata,11,DECLARED_PROCEDURE,REPRESENTATIVE_INDEPENDENT_ARITHMETIC_OR_ADDITIVE_DIAGNOSTIC,Independent XI equality residual and duration,OPEN,OPEN
+F.weekday,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.weekday_start,1,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.yuddha,7,DECLARED_PROCEDURE,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN
+F.yugas,1;14,EXACT_DECLARED_ARITHMETIC,PRIOR_SOURCE_FIXTURE_ONLY,Existing source bind and V9 fixture; no new independent comparison claimed,OPEN,OPEN

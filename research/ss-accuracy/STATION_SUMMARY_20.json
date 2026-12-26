@@ -1,0 +1,28 @@
+{
+  "transitions": 52,
+  "knot_sign_changes": 34,
+  "common_matches": 46,
+  "methods": {
+    "trijya": {
+      "matches": 48,
+      "mean_absolute_offset_days": 4.24108579448269,
+      "max_absolute_offset_days": 20.832925042137504,
+      "common_mean_days": 3.5446044708521147,
+      "common_max_days": 20.832925042137504
+    },
+    "ranganatha_cosine": {
+      "matches": 50,
+      "mean_absolute_offset_days": 1.3275591963529587,
+      "max_absolute_offset_days": 6.335811495780945,
+      "common_mean_days": 1.095134704960915,
+      "common_max_days": 6.335811495780945
+    },
+    "commutation": {
+      "matches": 48,
+      "mean_absolute_offset_days": 2.935560598891849,
+      "max_absolute_offset_days": 7.623717084527016,
+      "common_mean_days": 2.738111345178407,
+      "common_max_days": 7.416013575159013
+    }
+  }
+}

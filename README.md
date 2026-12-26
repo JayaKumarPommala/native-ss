@@ -2,6 +2,12 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-ACCURACY-20 — independent chapters and event consistency
+
+[Validation report](research/ss-accuracy/ACCURACY20_REPORT.md) · [Chapter assertions](research/ss-accuracy/CHAPTER_REFERENCE_20.csv) · [Station audit](research/ss-accuracy/STATION_AUDIT_20.csv) · [Native events](research/ss-accuracy/NATIVE_EVENTS_20.csv) · [Formula scope](research/ss-accuracy/FORMULA_SCOPE_20.csv)
+
+The new opt-in SS_SOURCE_RULES_V20 endpoint differentiates the existing position model, distinguishes knot sign changes, retains both traditional motion variants, computes native longitude-sector crossings and solves the coupled local contact geometry. Representative independent arithmetic spans 14 chapters; physical sky measurements and manuscript certification remain separate gates.
+
 ## SS-ACCURACY-19 — independent SS reference
 
 [Independent calculation report](research/ss-accuracy/INDEPENDENT_ACCURACY_19.md) · [Precision comparison](research/ss-accuracy/INDEPENDENT_ACCURACY_19.csv) · [Motion consistency](research/ss-accuracy/MOTION_CONSISTENCY_19.csv) · [Station comparisons](research/ss-accuracy/STATION_CONSISTENCY_19.csv)

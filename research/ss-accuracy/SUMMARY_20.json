@@ -1,0 +1,26 @@
+{
+  "chapter_reference_assertions": 1488,
+  "by_chapter": {
+    "1": 70,
+    "2": 236,
+    "3": 470,
+    "4": 24,
+    "5": 240,
+    "6": 18,
+    "7": 16,
+    "8": 10,
+    "9": 8,
+    "10": 34,
+    "11": 6,
+    "12": 130,
+    "13": 212,
+    "14": 14
+  },
+  "motion_samples": 4746,
+  "max_derivative_error_arcmin_day": 1.1032826754478084e-13,
+  "event_crossings": 370,
+  "contact_rows": 30,
+  "native_events": 58,
+  "empirical_observations": 0,
+  "qualifier": "Independent source arithmetic and sampled kinematic/event brackets only."
+}

@@ -2,6 +2,21 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-NATIVE-EPOCH-AUDIT-01 — native source-phase verification
+
+[Epoch, revolution, manda/śīghra audit and SS references](research/ss-accuracy/NATIVE_EPOCH_AUDIT_V1.md)
+
+The exact mean helper now preserves signed fractional civil days and the 90°
+Kali lunar apsis. An independent SS I–II source audit checks creation-derived
+rotors, epoch coordinates, epicycle parameters and every true-position
+correction stage for both source witnesses, including the uncorrected 1860
+SS worked arithmetic. This verifies source arithmetic, not observed-sky
+certification. It does not tune or replace any astronomical constant.
+
+```sh
+PYTHONPATH=optimized python -m ss_accuracy.native_epoch_audit --output /tmp/native_epoch_audit.json
+```
+
 ## SS-BIRTH-DIAGNOSTICS-01 — error and rejection tracing
 
 [Logger events, numerical guards and fault-injection tests](research/ss-accuracy/BIRTH_WORKFLOW_DIAGNOSTICS_V1.md)

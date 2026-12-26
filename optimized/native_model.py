@@ -66,7 +66,18 @@ def weekday_k(r,t,mid,rule):
     return sunrise_v(r) if rule!='midnight_date' else (local_midnight_day(r,t,mid)+5)%7
 def weekday_b(bday):return (int(bday)+5)%7
 def mean_exact(a,k):
-    return float((Fraction(int(a)*360*REV[k],D)+(180 if k=='Rahu' else 0))%360)
+    # SS I.53–58: retain signed fractional civil days and every native
+    # creation-derived initial phase, including the lunar apsis.
+    # Do not use MEAN0's rounded binary64 origin in the rational calculation.
+    if isinstance(a,(float,np.floating)):
+        t=Fraction.from_float(float(a))
+    elif isinstance(a,np.integer):
+        t=Fraction(int(a))
+    else:
+        t=Fraction(a)
+    rev=REV[k]
+    origin=Fraction(360*KALI_START_YEARS*rev,YUGA_YEARS)
+    return float((origin+t*Fraction(360*rev,D))%360)
 def combos(flags):
     flags=np.asarray(flags,dtype=bool)
     return tuple(name for name,idx in COMBOS.items() if flags.sum()==3 and np.all(flags[list(idx)]))

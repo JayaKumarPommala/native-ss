@@ -2,6 +2,25 @@
 
 Precision-first development branch. The immutable baseline and data trees remain unchanged; new source operations are opt-in.
 
+## SS-BIRTH-WORKFLOW-01 — inverse birth year and local time
+
+[Workflow documentation](research/ss-accuracy/BIRTH_WORKFLOW_V1.md) · [Full synthetic request](examples/birth_workflow_request.json) · [Partial-observation request](examples/birth_workflow_partial.json)
+
+Opt in with `mode: birth_workflow`. Supply any combination of graha longitudes,
+rāśi, nakṣatra/pāda, tithi, star references, relative positions, literal commutation
+states, horizon observations or local clock bands, with location, fixed obliquity
+and a historical search range. The engine returns all discovered candidate windows
+(with pagination), exact-source replay checks and diagnostic coverage. No missing
+input is invented, and ambiguous dates or budget exhaustion are explicitly reported.
+
+```sh
+python optimized/solver_v4.py --input examples/birth_workflow_request.json --output /tmp/birth.json
+```
+
+The 7,026-year synthetic blind search recovers the planted 1200 BCE local time in
+an approximately 86-second candidate window. This is numerical recovery within
+the source model, not independent physical astronomical or manuscript certification.
+
 ## SS-ACCURACY-20 — independent chapters and event consistency
 
 [Validation report](research/ss-accuracy/ACCURACY20_REPORT.md) · [Chapter assertions](research/ss-accuracy/CHAPTER_REFERENCE_20.csv) · [Station audit](research/ss-accuracy/STATION_AUDIT_20.csv) · [Native events](research/ss-accuracy/NATIVE_EVENTS_20.csv) · [Formula scope](research/ss-accuracy/FORMULA_SCOPE_20.csv)

@@ -169,6 +169,9 @@ def parse_time(value,ending=False):
     return b.datetime_to_native(d)
 
 def run_request(req,telemetry=None):
+    if req.get("mode") == "birth_workflow":
+        from ss_accuracy.birth_workflow import run_birth_workflow
+        return run_birth_workflow(req,telemetry)
     if req.get("mode") == "source_accuracy":
         if telemetry:telemetry.mark("source_accuracy")
         from ss_accuracy.api import run_accuracy_request

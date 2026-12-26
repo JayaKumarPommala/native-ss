@@ -1,0 +1,39 @@
+{
+  "mode": "birth_workflow",
+  "search_window": {
+    "start_year": -1203,
+    "end_year": -1195
+  },
+  "location": {
+    "latitude_deg": 25.3,
+    "longitude_deg": 82.5
+  },
+  "obliquity_deg": 24,
+  "constraints": [
+    {
+      "id": "sun-sign",
+      "kind": "rasi",
+      "body": "Sun",
+      "name": "KANYA"
+    },
+    {
+      "id": "moon-star",
+      "kind": "nakshatra",
+      "body": "Moon",
+      "name": "ASVINI"
+    },
+    {
+      "kind": "tithi",
+      "number": 16
+    },
+    {
+      "kind": "local_time",
+      "hour": 4.616666666666667,
+      "tolerance_minutes": 20
+    }
+  ],
+  "solver": {
+    "resolution_seconds": 60,
+    "max_results": 20
+  }
+}

@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-axes", "Evection & lunar inclination"),
          ("obliquity-lunar", "Lunar orbit & tithi"),
          ("obliquity-kapala", "Gold pin & water clock"),
          ("obliquity-instruments", "Laṅkā & instruments"),
@@ -165,6 +166,44 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def axes_page(root, page, panel, link, equation, callout, report_block):
+    report = json.loads((root/"benchmarks/ss-lunar-axes/summary.json").read_text())
+    periods = report["ss"]["candidate_periods_days"]
+    bands = report["fixed_frequency"]
+    body = panel("What the source clocks determine",
+        "<p>Chapter XII gives four circuit lengths. The Sun and its opposite shadow in Chapter IV define an axis. Because alignment repeats after a half-turn, we test twice the elongation against the lunar anomaly.</p>"+
+        equation("D = Moon − Sun     M = Moon − apogee − 180°")+
+        table(["Candidate","Angle","Period"],[
+            (name,angle,f'{periods[key]:.5f} days') for name,angle,key in (
+                ("Evection","2D − M","evection"),("Opposite combination","2D + M","mirror"),
+                ("Sun and node","2(Sun − node)","solar_node_axis"))])+
+        "<p>"+link("#SS.4.6","Sun and shadow")+" · "+link("#SS.12.83","Angular rates")+" · "+
+        link("#SS.13.12","Orbital circles")+"</p>")
+    body += callout("What remains unknown",
+        "The proposed periods follow from the chosen symmetries and the SS rates. The amplitudes below come from Swiss data. No measured coefficient enters the native calculation.")
+    rows = [(name,*(f'{bands[part][key]:.5f}°' for part in ("first","second","full")))
+            for name,key in [("Evection","mixed_evection_deg"),("Opposite combination","mixed_mirror_deg"),
+                             ("Mutual inclination","tilt_axis_deg")]]
+    body += panel("Swiss amplitudes at the proposed periods",
+        "<p>Four timed directions cancel uniform drift and terms that depend only on anomaly or only on the solar axis. We test the remaining signal on 7,305 daily samples.</p>"+
+        table(["Signal","2011–2020","2021–2030","Combined"],rows))
+    daily = report["daily_tilt"]
+    body += panel("Changing inclination from two observed arcs",
+        "<p>Two geocentric directions give a local plane for each body. We compare their mutual tilt with Swiss velocity vectors and with the lunar plane relative to the ecliptic of date.</p>"+
+        table(["Daily comparison","Result"],[
+            ("Mean error against velocity poles",f'{daily["mae_arcsec"]:.5f}″'),
+            ("Mean difference from ecliptic inclination",f'{daily["vs_ecliptic_mae_arcsec"]:.3f}″'),
+            ("Ecliptic inclination range",f'{daily["ecliptic_min_deg"]:.5f}° to {daily["ecliptic_max_deg"]:.5f}°'),
+            ("Mean error after one solar–node cycle",f'{bands["full"]["tilt_repeat_mae_arcmin"]:.4f}′')])+
+        "<p>The position and velocity channels share one ephemeris. This checks the geometry of a reconstruction from observations.</p>"+
+        "<p>"+link("examples/ss_lunar_axes.json","Example inputs")+" · "+link("data/axes-summary.json","Results")+
+        " · "+link("data/axes-daily.csv","Daily CSV")+" · "+link("data/axes-solstices.csv","Solstice CSV")+
+        " · "+link("data/LUNAR_AXES.md","Sources")+" · "+link("#obliquity-lunar","Lunar audit")+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_AXES.md","Derivation, limitations and references")
+    return page("obliquity-lunar-axes","Evection and lunar inclination",body,
+                "Test the lunar orbital periods implied by the Sun–shadow axis and the line of nodes.",GROUP)
 
 
 def lunar_page(root, page, panel, link, equation, callout, report_block):
@@ -500,6 +539,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(axes_page(root, page, panel, link, equation, callout, report_block))
     generated.append(lunar_page(root, page, panel, link, equation, callout, report_block))
     generated.append(kapala_page(root, page, panel, link, equation, callout, report_block))
     generated.append(instruments_page(root, page, panel, link, equation, callout, report_block))

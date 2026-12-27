@@ -122,7 +122,13 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==23
+    assert len(examples)==24
+    assert "obliquity-lunar-axes" in p.pages
+    axes=json.loads((out/"data/axes-summary.json").read_text())
+    assert axes["daily_tilt"]["count"]==7305 and axes["solstice_tilt"]["count"]==1062
+    assert axes["ss"]["source_evection_amplitude_deg"] is None and axes["ss"]["source_inclination_law"] is None
+    assert "data/axes-daily.csv" in p.links and "data/axes-solstices.csv" in p.links
+    assert "examples/ss_lunar_axes.json" in p.links and "data/LUNAR_AXES.md" in p.links
     assert "obliquity-lunar" in p.pages
     lunar=json.loads((out/"data/lunar-summary.json").read_text())
     for label in ("ranga","gretil"):

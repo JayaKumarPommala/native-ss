@@ -46,6 +46,9 @@ def main():
     shutil.copyfile(historical/"LUNAR_ORBIT.md", out/"data/LUNAR_ORBIT.md")
     for name in ("summary.json", "ranga.csv", "gretil.csv"):
         shutil.copyfile(root/"benchmarks/ss-lunar-orbit"/name, out/"data"/("lunar-"+name))
+    shutil.copyfile(historical/"LUNAR_AXES.md", out/"data/LUNAR_AXES.md")
+    for name in ("summary.json", "daily.csv", "solstices.csv"):
+        shutil.copyfile(root/"benchmarks/ss-lunar-axes"/name, out/"data"/("axes-"+name))
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

@@ -1,0 +1,120 @@
+{
+  "swiss": "2.10.03",
+  "longitude_flags": 84,
+  "vector_flags": 4212,
+  "velocity_flags": 4468,
+  "ecliptic_flags": 4436,
+  "half_span_days": 0.016666666666666666,
+  "ss": {
+    "profile": "SS_LUNAR_AXES_V1",
+    "status": "CONDITIONAL_GEOMETRY",
+    "rates_deg_day": {
+      "moon": 13.176352144444444,
+      "sun": 0.9856026999422832,
+      "apsis": 0.11138291028677262,
+      "node": -0.05298481253936809
+    },
+    "candidate_periods_days": {
+      "evection": 31.81187263056559,
+      "mirror": 9.613723751354991,
+      "solar_node_axis": 173.31230910903142
+    },
+    "sample_offsets_days": [
+      21.15994696703839,
+      6.394652936557173,
+      -6.394652936557173,
+      -21.15994696703839
+    ],
+    "source_evection_amplitude_deg": null,
+    "source_inclination_law": null,
+    "scope": "Conditional periods and observation reductions only. No ephemeris correction."
+  },
+  "daily_tilt": {
+    "ecliptic_min_deg": 4.984756513008039,
+    "ecliptic_max_deg": 5.303928983941052,
+    "ecliptic_mean_deg": 5.157125125673785,
+    "vs_ecliptic_mae_arcsec": 3.2729481906631777,
+    "count": 7305,
+    "min_deg": 4.984674021635599,
+    "max_deg": 5.3044869092077285,
+    "mean_deg": 5.157126764444702,
+    "mae_arcsec": 0.0025903374155762057,
+    "rms_arcsec": 0.003207571784561604,
+    "max_abs_arcsec": 0.009985022242631203
+  },
+  "solstice_tilt": {
+    "ecliptic_min_deg": 4.9870605289364915,
+    "ecliptic_max_deg": 5.303518802758852,
+    "ecliptic_mean_deg": 5.156744722405008,
+    "vs_ecliptic_mae_arcsec": 3.271427543646001,
+    "count": 1062,
+    "min_deg": 4.987205485067643,
+    "max_deg": 5.305397036734787,
+    "mean_deg": 5.156752183900011,
+    "mae_arcsec": 0.002584044430183087,
+    "rms_arcsec": 0.0033858688534829607,
+    "max_abs_arcsec": 0.011331792099866789
+  },
+  "fixed_frequency": {
+    "full": {
+      "count": 7305,
+      "mixed_repeat_mae_deg": 0.07772014046614174,
+      "tilt_repeat_mae_arcmin": 0.9640671737392931,
+      "ecliptic_axis_deg": 0.13518923183716378,
+      "mixed_evection_deg": 1.2743147321347317,
+      "mixed_mirror_deg": 0.05363481820477655,
+      "mixed_adjacent_deg": [
+        0.0005706747208140036,
+        0.0010335045954232968
+      ],
+      "advance_evection_deg": 1.315170020562591,
+      "advance_mirror_deg": 0.05428229672896564,
+      "tilt_axis_deg": 0.13518622179897333,
+      "tilt_axis_adjacent_deg": [
+        0.00026789964548430613,
+        0.0002496335408125955
+      ],
+      "velocity_axis_deg": 0.1351860209699895
+    },
+    "first": {
+      "count": 3653,
+      "mixed_repeat_mae_deg": 0.07802745343508723,
+      "tilt_repeat_mae_arcmin": 0.9645472374835872,
+      "ecliptic_axis_deg": 0.13532755614818595,
+      "mixed_evection_deg": 1.276349872561933,
+      "mixed_mirror_deg": 0.054473503370935775,
+      "mixed_adjacent_deg": [
+        0.0019778411574633927,
+        0.0028422392469458733
+      ],
+      "advance_evection_deg": 1.3716645497042308,
+      "advance_mirror_deg": 0.054883514399833924,
+      "tilt_axis_deg": 0.13532640966707582,
+      "tilt_axis_adjacent_deg": [
+        0.00028952094599100084,
+        0.00034909872017417046
+      ],
+      "velocity_axis_deg": 0.13532621831186084
+    },
+    "second": {
+      "count": 3652,
+      "mixed_repeat_mae_deg": 0.07741274334797146,
+      "tilt_repeat_mae_arcmin": 0.9635869785427141,
+      "ecliptic_axis_deg": 0.13504860867015814,
+      "mixed_evection_deg": 1.2722782722032315,
+      "mixed_mirror_deg": 0.052795646133849725,
+      "mixed_adjacent_deg": [
+        0.0022823247860234487,
+        0.0013696133646484033
+      ],
+      "advance_evection_deg": 1.260628248356948,
+      "advance_mirror_deg": 0.053686691788325525,
+      "tilt_axis_deg": 0.13504373696618835,
+      "tilt_axis_adjacent_deg": [
+        0.0003516151697404977,
+        0.00031853706542397535
+      ],
+      "velocity_axis_deg": 0.1350435264057495
+    }
+  }
+}

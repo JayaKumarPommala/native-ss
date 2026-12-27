@@ -1,0 +1,16 @@
+{
+  "mode": "ss_lunar_axes",
+  "profile": "SS_LUNAR_AXES_V1",
+  "mean_angles_deg": {"moon": 125, "sun": 35, "apsis": 260, "node": 5},
+  "elapsed_days": 0,
+  "signed_zenith_ratio": "1/2",
+  "geocentric_rays": {
+    "sun": [[1, 0, 0], [1, 1, 0]],
+    "moon": [[1, 0, 0], [1, 1, "1/12"]]
+  },
+  "lunar_projection": [
+    {"half_sum": 5, "obscuration": 0, "signed_latitude": 3, "side": "before"},
+    {"half_sum": 5, "obscuration": 3, "signed_latitude": 2, "side": "before"},
+    {"half_sum": 5, "obscuration": 0, "signed_latitude": 3, "side": "after"}
+  ]
+}

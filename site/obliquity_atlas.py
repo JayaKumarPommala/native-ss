@@ -97,7 +97,8 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
-         ("obliquity-attraction", "Earth’s pull & planetary motion")]
+         ("obliquity-attraction", "Earth’s pull & planetary motion"),
+         ("obliquity-dynamics", "Gravity, torque & tilt")]
 ITEMS += [("obliquity-"+p[0], p[1]) for p in PROFILES]
 ITEMS += [("obliquity-derived", "Derived historical law & Swiss"), ("obliquity-laskar", "Jacques Laskar — external models"),
           ("obliquity-evidence", "Evidence & outstanding work")]
@@ -152,12 +153,52 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
             ("Elapsed SS centuries","Compatible with both interior readings"),
             ("Solar anomaly jyā","Inconsistent"), ("Lunar anomaly jyā","Inconsistent"),
             ("Lunar node jyā","Inconsistent")]))
+    body += "<p>"+link("#obliquity-dynamics","Explore the force, torque and tilt derivations")+"</p>"
     body += panel("Run the experiment",
         "<p>Use independent readings to test a time trend and three separate phase hypotheses. Omitting all readings returns only the motion and direction calculations.</p>"+
         "<p>"+link("examples/ss_attraction.json","Input JSON")+" · "+link("data/attraction.json","Calculated results")+" · "+link("data/ATTRACTION.md","Methods and references")+"</p>")
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def dynamics_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"research/siddhantic-obliquity"
+    result = json.loads((folder/"DYNAMICS.json").read_text(encoding="utf-8"))
+    rows = result["epochs"]
+    counts = result["boundary_audit"]
+    circles = result["mean_circles"]
+    body = panel("Which angle changes?",
+        equation("ε_SS(t) = A(1397) = 360° / 15 = 24°")+
+        "<p>Ayana shifts the longitude of the solstice. The angle between equator and ecliptic stays fixed in the source calculation. The two expressions for 24° use the same traditional value.</p>"+
+        table(["SS years since Kali","Ayana","Northern solstice longitude","Maximum declination"],
+              [(str(year),r["ayana_deg_exact"]+"°",f"{r['north_solstice_native_longitude_deg']:g}°",
+                r["maximum_declination_deg_exact"]+"°") for year,r in zip((0,1800,3600,5400,7200),[rows[0],*rows[4:]])])+
+        f"<p>Both ayana signs agreed at all {counts['eligible']:,} eligible boundaries. The calculation excludes {counts['pre_creation_excluded']} earlier boundaries. These model checks do not measure historical tilt.</p>"+
+        "<p>"+link("#SS.2.28","SS II.28")+" · "+link("#SS.12.68","SS XII.68")+"</p>")
+    body += panel("What orbital travel tells us",
+        "<p>The Sun and Moon cover equal distances per day on different mean circles in the SS calculation. Take two equal time steps about one point. Their inward displacement gives a measure of the path’s bending.</p>"+
+        table(["Mean circle","Radius in yojanas","Short-step bending in yojanas/day²"],
+              [(b.title(),f"{v['radius_yojana']:,.3f}",f"{v['short_step_geometry']['yojana_day2']:,.6f}")
+               for b,v in circles.items()])+
+        "<p>The Moon’s value is 13.368828 times the Sun’s. That ratio follows from the revolution counts. No measured pull or body mass entered the calculation.</p>"+
+        "<h3>Solar calculation at shorter intervals</h3>"+
+        table(["Step in days","Complement","Half-chord","Right triangle"],
+              [(r["step_days"],*(f"{r[k+'_yojana_day2']:,.4f}" for k in ("complement","half_chord","triangle")))
+               for r in circles["SUN"]["centred_differences"]])+
+        "<p>All three columns use yojanas per civil day squared. Near zero, direct interpolation of the complement doubles the estimate each time the step halves. The other two methods approach a common value because they use the same first sine segment.</p>")
+    body += panel("How geometry enters torque",
+        equation("Moment of two polar samples = L_N F_N − L_S F_S")+
+        "<p>Assume a pull along each line from a terrestrial pole to the Sun or Moon. The perpendicular distance from Earth's centre to each line gives a lever arm in yojanas.</p>"+
+        table(["Kali day","Body","North arm","South arm"],
+              [(r["kali_day"],b.title(),f"{r[b]['north_arm_yojana']:.4f}",f"{r[b]['south_arm_yojana']:.4f}")
+               for r in rows[:4] for b in ("SUN","MOON")])+
+        "<p>The two sample points leave the pull strengths unknown. For a fully symmetric globe, equal pulls at reflected points cancel around each Earth-to-body line. A quantitative result for the actual Earth needs a rule for the external pulls and their distribution.</p>")
+    body += callout("Limits of the result","The physical force, solar and lunar torques, and secular evolution of tilt remain undetermined. The zero moment applies only under the stated symmetry assumption.")
+    body += "<p>"+link("examples/ss_dynamics.json","Input JSON")+" · "+link("data/DYNAMICS.json","All calculations")+" · "+link("data/DYNAMICS.md","Derivations and references")+"</p>"
+    body += report_block(folder/"DYNAMICS.md","Read the source analysis and derivations")
+    return page("obliquity-dynamics","Gravity, torque and tilt",body,
+                "A test of what can be calculated from the Siddhāntic circles, sine table and solar limits.",GROUP)
 
 
 def build_pages(root, page, panel, metric, link, callout, equation, report_block,
@@ -190,7 +231,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
                  dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
                  R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
                 for key,name,period,rid,*_ in PROFILES],raw_first=True))
-    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
     overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
     generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
 
@@ -232,6 +273,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
     generated.append(page("obliquity-ss-inverse","SS-only inverse algorithms",inv,"Native shadow, daylight, jyā and ayana observations → maximum declination and seasonal-clock phase.",GROUP))
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
     for key,name,period,rid,source,derived,formulas,extra_refs in PROFILES:
         row=R.get(rid)
         content='<div class="section-actions">'+link("#obliquity","← Obliquity chronology")+'</div>'

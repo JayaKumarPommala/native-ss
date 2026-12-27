@@ -36,6 +36,8 @@ def main():
     shutil.copyfile(historical/'ATTRACTION.md', out/'data/ATTRACTION.md')
     for name in ('summary.json', 'disagreements.csv'):
         shutil.copyfile(root/'benchmarks/ss-attraction'/name, out/'data'/('attraction-'+name))
+    for name in ("DYNAMICS.md", "DYNAMICS.json"):
+        shutil.copyfile(historical/name, out/"data"/name)
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

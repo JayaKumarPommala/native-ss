@@ -35,6 +35,12 @@ jobs:
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_obliquity_inverse.py'
       - name: Verify terrestrial direction, planetary motion and dated tilt diagnostics
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_attraction.py'
+      - name: Verify Siddhantic geometry and reproduce the dynamics audit
+        run: |
+          export PYTHONPATH=optimized
+          python -m unittest discover -s tests -p 'test_ss_dynamics.py'
+          python -m ss_accuracy.dynamics examples/ss_dynamics.json > /tmp/ss_dynamics.json
+          diff -u research/siddhantic-obliquity/DYNAMICS.json /tmp/ss_dynamics.json
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

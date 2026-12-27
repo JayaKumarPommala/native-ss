@@ -177,6 +177,10 @@ def run_request(req,telemetry=None):
         if telemetry:telemetry.mark("physical_obliquity_research")
         from physical_obliquity import run_physical_obliquity
         return run_physical_obliquity(req)
+    if req.get("mode") == "ss_dynamics":
+        if telemetry:telemetry.mark("ss_dynamics")
+        from ss_accuracy.dynamics import run
+        return run(req)
     if req.get("mode") == "ss_attraction":
         if telemetry:telemetry.mark("ss_attraction")
         from ss_accuracy.attraction import run

@@ -122,7 +122,13 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==15
+    assert len(examples)==16
+    assert "obliquity-dynamics" in p.pages
+    dyn=json.loads((out/"data/DYNAMICS.json").read_text())
+    assert dyn["physical"]["combined_torque"] is None
+    assert dyn["physical"]["time_dependent_obliquity"] is None
+    assert dyn["boundary_audit"]["sign_checks"] == 23806
+    assert all(row["maximum_declination_deg_exact"] == "24" for row in dyn["epochs"])
     assert 'obliquity-attraction' in p.pages
     trace=json.loads((out/'data/attraction.json').read_text())
     assert trace['evidence_kind']=='SYNTHETIC' and trace['physical_time_law'] is None

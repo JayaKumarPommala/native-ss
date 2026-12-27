@@ -1,0 +1,359 @@
+{
+  "profile": "SS_DYNAMICS_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "first_correction": "SUBTRACT",
+  "mean_circles": {
+    "SUN": {
+      "short_step_geometry": {
+        "sqrt10_factor": "363762851996160000000000/5676955866020136706369",
+        "yojana_day2": 202.62957254114278,
+        "half_chord_plateau_through_days_exact": "394479457/51840000",
+        "complement_interpolation_limit": "DIVERGES_AS_INVERSE_STEP"
+      },
+      "reflected_rays_cross_sqrt10_factors": [
+        "-173260008",
+        "173260008"
+      ],
+      "radius_sqrt10_factor": "21657501/100",
+      "radius_yojana": 684870.3158737434,
+      "centred_differences": [
+        {
+          "step_days": "1",
+          "angle_deg_exact": "388800000/394479457",
+          "complement_sqrt10_factor": "17464608806400/75345576287",
+          "half_chord_sqrt10_factor": "363762851996160000000000/5676955866020136706369",
+          "complement_yojana_day2": 732.9951537126619,
+          "half_chord_yojana_day2": 202.62957254114278,
+          "triangle_yojana_day2": 202.64456253916683,
+          "ratio_exact": "527419034009/145800000000"
+        },
+        {
+          "step_days": "1/2",
+          "angle_deg_exact": "194400000/394479457",
+          "complement_sqrt10_factor": "34929217612800/75345576287",
+          "half_chord_sqrt10_factor": "363762851996160000000000/5676955866020136706369",
+          "complement_yojana_day2": 1465.9903074253239,
+          "half_chord_yojana_day2": 202.62957254114278,
+          "triangle_yojana_day2": 202.6333196248306,
+          "ratio_exact": "527419034009/72900000000"
+        },
+        {
+          "step_days": "1/4",
+          "angle_deg_exact": "97200000/394479457",
+          "complement_sqrt10_factor": "69858435225600/75345576287",
+          "half_chord_sqrt10_factor": "363762851996160000000000/5676955866020136706369",
+          "complement_yojana_day2": 2931.9806148506477,
+          "half_chord_yojana_day2": 202.62957254114278,
+          "triangle_yojana_day2": 202.6305092860806,
+          "ratio_exact": "527419034009/36450000000"
+        },
+        {
+          "step_days": "1/8",
+          "angle_deg_exact": "48600000/394479457",
+          "complement_sqrt10_factor": "139716870451200/75345576287",
+          "half_chord_sqrt10_factor": "363762851996160000000000/5676955866020136706369",
+          "complement_yojana_day2": 5863.961229701295,
+          "half_chord_yojana_day2": 202.62957254114278,
+          "triangle_yojana_day2": 202.6298067257533,
+          "ratio_exact": "527419034009/18225000000"
+        },
+        {
+          "step_days": "1/16",
+          "angle_deg_exact": "24300000/394479457",
+          "complement_sqrt10_factor": "279433740902400/75345576287",
+          "half_chord_sqrt10_factor": "363762851996160000000000/5676955866020136706369",
+          "complement_yojana_day2": 11727.92245940259,
+          "half_chord_yojana_day2": 202.62957254114278,
+          "triangle_yojana_day2": 202.6296310871939,
+          "ratio_exact": "527419034009/9112500000"
+        }
+      ]
+    },
+    "MOON": {
+      "short_step_geometry": {
+        "sqrt10_factor": "4863082920289930368000000/5676955866020136706369",
+        "yojana_day2": 2708.919857987267,
+        "half_chord_plateau_through_days_exact": "394479457/693040032",
+        "complement_interpolation_limit": "DIVERGES_AS_INVERSE_STEP"
+      },
+      "reflected_rays_cross_sqrt10_factors": [
+        "-12960000",
+        "12960000"
+      ],
+      "radius_sqrt10_factor": "16200",
+      "radius_yojana": 51228.898094727745,
+      "centred_differences": [
+        {
+          "step_days": "1",
+          "angle_deg_exact": "5197800240/394479457",
+          "complement_sqrt10_factor": "65466666909000/75345576287",
+          "half_chord_sqrt10_factor": "4844478449232644778125000/5676955866020136706369",
+          "complement_yojana_day2": 2747.656709976412,
+          "half_chord_yojana_day2": 2698.5564687709,
+          "triangle_yojana_day2": 2696.0755752321165,
+          "ratio_exact": "4932623745847677986883/4844478449232644778125"
+        },
+        {
+          "step_days": "1/2",
+          "angle_deg_exact": "2598900120/394479457",
+          "complement_sqrt10_factor": "84370848832800/75345576287",
+          "half_chord_sqrt10_factor": "4863082920289930368000000/5676955866020136706369",
+          "complement_yojana_day2": 3541.071202602783,
+          "half_chord_yojana_day2": 2708.919857987267,
+          "triangle_yojana_day2": 2707.4998529327995,
+          "ratio_exact": "882912531545927403863/675428183373601440000"
+        },
+        {
+          "step_days": "1/4",
+          "angle_deg_exact": "1299450060/394479457",
+          "complement_sqrt10_factor": "69858435225600/75345576287",
+          "half_chord_sqrt10_factor": "4863082920289930368000000/5676955866020136706369",
+          "complement_yojana_day2": 2931.9806148506477,
+          "half_chord_yojana_day2": 2708.919857987267,
+          "triangle_yojana_day2": 2711.1617560971154,
+          "ratio_exact": "527419034009/487293772500"
+        },
+        {
+          "step_days": "1/8",
+          "angle_deg_exact": "649725030/394479457",
+          "complement_sqrt10_factor": "139716870451200/75345576287",
+          "half_chord_sqrt10_factor": "4863082920289930368000000/5676955866020136706369",
+          "complement_yojana_day2": 5863.961229701295,
+          "half_chord_yojana_day2": 2708.919857987267,
+          "triangle_yojana_day2": 2709.479637246515,
+          "ratio_exact": "527419034009/243646886250"
+        },
+        {
+          "step_days": "1/16",
+          "angle_deg_exact": "324862515/394479457",
+          "complement_sqrt10_factor": "279433740902400/75345576287",
+          "half_chord_sqrt10_factor": "4863082920289930368000000/5676955866020136706369",
+          "complement_yojana_day2": 11727.92245940259,
+          "half_chord_yojana_day2": 2708.919857987267,
+          "triangle_yojana_day2": 2709.059759432002,
+          "ratio_exact": "527419034009/121823443125"
+        }
+      ]
+    }
+  },
+  "short_step_moon_to_sun_geometry_ratio": "2406389/180000",
+  "epochs": [
+    {
+      "kali_day": "0",
+      "ayana_deg_exact": "0",
+      "north_solstice_native_longitude_deg": 90.0,
+      "south_solstice_native_longitude_deg": 270.0,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": 0.8618093208762199,
+        "north_arm_yojana": 799.9230185462742,
+        "south_arm_yojana": 799.8949119551226,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": 1.6522376543209876,
+        "north_arm_yojana": 799.9300576425707,
+        "south_arm_yojana": 799.2101552747919,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    },
+    {
+      "kali_day": "90",
+      "ayana_deg_exact": "-1458000/394479457",
+      "north_solstice_native_longitude_deg": 90.00369600995471,
+      "south_solstice_native_longitude_deg": 270.0036960099547,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": 23.975794958454347,
+        "north_arm_yojana": 731.460532609668,
+        "south_arm_yojana": 730.767146505703,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": 18.86037867002821,
+        "north_arm_yojana": 760.8195319130272,
+        "south_arm_yojana": 753.1796824867067,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    },
+    {
+      "kali_day": "180",
+      "ayana_deg_exact": "-2916000/394479457",
+      "north_solstice_native_longitude_deg": 90.00739201990942,
+      "south_solstice_native_longitude_deg": 270.0073920199094,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": 1.923488679250807,
+        "north_arm_yojana": 799.5799369352019,
+        "south_arm_yojana": 799.5172335598975,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": -7.881703717990287,
+        "north_arm_yojana": 790.6497743449764,
+        "south_arm_yojana": 794.0435358950019,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    },
+    {
+      "kali_day": "270",
+      "ayana_deg_exact": "-4374000/394479457",
+      "north_solstice_native_longitude_deg": 90.01108802986413,
+      "south_solstice_native_longitude_deg": 270.01108802986414,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": -23.95071920948301,
+        "north_arm_yojana": 730.9090278152843,
+        "south_arm_yojana": 731.601867056662,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": -13.407277805813523,
+        "north_arm_yojana": 775.3118070323186,
+        "south_arm_yojana": 780.9442930184065,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    },
+    {
+      "kali_day": "394479457/600",
+      "ayana_deg_exact": "-27",
+      "north_solstice_native_longitude_deg": 117.0,
+      "south_solstice_native_longitude_deg": 297.0,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": -9.834038116522395,
+        "north_arm_yojana": 788.0882551909278,
+        "south_arm_yojana": 788.4027650730278,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": -19.18492684157555,
+        "north_arm_yojana": 751.6681253642047,
+        "south_arm_yojana": 759.4179998893092,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    },
+    {
+      "kali_day": "394479457/300",
+      "ayana_deg_exact": "0",
+      "north_solstice_native_longitude_deg": 90.0,
+      "south_solstice_native_longitude_deg": 270.0,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": 0.8622058703061002,
+        "north_arm_yojana": 799.9229417129166,
+        "south_arm_yojana": 799.8948221918407,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": -27.071835510601332,
+        "north_arm_yojana": 707.3817772225624,
+        "south_arm_yojana": 717.4997351140032,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    },
+    {
+      "kali_day": "394479457/200",
+      "ayana_deg_exact": "27",
+      "north_solstice_native_longitude_deg": 63.0,
+      "south_solstice_native_longitude_deg": 243.0,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": 11.396839768704563,
+        "north_arm_yojana": 784.3961536029078,
+        "south_arm_yojana": 784.0340122954278,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": -22.559133374113753,
+        "north_arm_yojana": 734.382728254318,
+        "south_arm_yojana": 743.2284032238156,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    },
+    {
+      "kali_day": "394479457/150",
+      "ayana_deg_exact": "0",
+      "north_solstice_native_longitude_deg": 90.0,
+      "south_solstice_native_longitude_deg": 270.0,
+      "maximum_declination_deg_exact": "24",
+      "SUN": {
+        "declination_deg": 0.8626024106414161,
+        "north_arm_yojana": 799.9228648429918,
+        "south_arm_yojana": 799.8947323922924,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      },
+      "MOON": {
+        "declination_deg": -6.694538454915074,
+        "north_arm_yojana": 793.0035238738466,
+        "south_arm_yojana": 795.896089230868,
+        "north_pull": null,
+        "south_pull": null,
+        "physical_torque": null
+      }
+    }
+  ],
+  "native_envelope": {
+    "maximum_jya": 1397,
+    "inverse_jya_deg": "24",
+    "solstice_fraction_deg": "24",
+    "polar_boundary_deg": "66",
+    "change_arcsec_per_ss_century": 0
+  },
+  "conditional_symmetry": {
+    "net_moment_about_centre": 0,
+    "requires": "Matched material around each Earth-to-body axis, equal pulls at reflected points directed toward that body."
+  },
+  "physical": {
+    "earth_gravity_magnitude": null,
+    "sun_torque": null,
+    "moon_torque": null,
+    "combined_torque": null,
+    "time_dependent_obliquity": null,
+    "status": "UNDERDETERMINED",
+    "missing": [
+      "calibrated force or free-fall rule",
+      "external coupling and terrestrial mass distribution",
+      "spin and orbit pole response with initial state"
+    ]
+  },
+  "native_constants_changed": false,
+  "authenticated_observations": 0,
+  "qualification": "Mean-circle geometry and hypothetical lines of action only. Step-dependent differences are not force measurements. Native tilt is fixed.",
+  "boundary_audit": {
+    "pre_creation_excluded": 42,
+    "eligible": 11903,
+    "sign_checks": 23806,
+    "mismatches": 0
+  }
+}

@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, fifteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, sixteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Gravity, solar and lunar moments, and obliquity
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-dynamics) · [Derivations and primary references](research/siddhantic-obliquity/DYNAMICS.md) · [Example](examples/ss_dynamics.json) · [Results](research/siddhantic-obliquity/DYNAMICS.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.dynamics examples/ss_dynamics.json` or submit the example to the solver. This opt-in audit compares three geometric constructions, computes conditional lever arms and checks the 24° envelope across native epochs. The physical magnitudes and secular tilt law remain unknown.
 
 ## Earth’s attraction and planetary motion
 

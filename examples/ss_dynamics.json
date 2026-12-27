@@ -1,0 +1,9 @@
+{
+  "mode": "ss_dynamics",
+  "profile": "SS_DYNAMICS_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "first_correction": "SUBTRACT",
+  "kali_days": [0, 90, 180, 270, "394479457/600", "394479457/300", "394479457/200", "394479457/150"],
+  "steps_days": ["1", "1/2", "1/4", "1/8", "1/16"],
+  "all_boundaries": true
+}

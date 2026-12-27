@@ -177,6 +177,10 @@ def run_request(req,telemetry=None):
         if telemetry:telemetry.mark("physical_obliquity_research")
         from physical_obliquity import run_physical_obliquity
         return run_physical_obliquity(req)
+    if req.get("mode") == "ss_lunar_amplitudes":
+        if telemetry:telemetry.mark("ss_lunar_amplitudes")
+        from ss_accuracy.lunar_amplitudes import run
+        return run(req)
     if req.get("mode") == "ss_lunar_axes":
         if telemetry:telemetry.mark("ss_lunar_axes")
         from ss_accuracy.lunar_axes import run

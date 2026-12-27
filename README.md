@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 24 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 25 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Lunar amplitudes from eclipse geometry
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-amplitudes) · [Derivation and references](research/siddhantic-obliquity/LUNAR_AMPLITUDES.md) · [1860 example](examples/ss_lunar_amplitudes.json) · [Benchmark](benchmarks/ss-lunar-amplitudes/summary.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.lunar_amplitudes examples/ss_lunar_amplitudes.json`. The inverse uses SS IV.1–5, VI and their commentary. It reconstructs local inclination from contact geometry. Both independent amplitudes remain undetermined. The separate Swiss comparison covers 819 umbral eclipses and 7,305 daily samples.
 
 ## Evection and lunar inclination
 

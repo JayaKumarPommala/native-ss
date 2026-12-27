@@ -241,6 +241,7 @@ def build_atlas(out, accuracy_html):
         ('time_conversion_historical.json','Standalone historical conversion'),('birth_workflow_geometry.json','Birth request with geometry'),
         ('sky_geometry_observations.json','Date-free sky geometry'),('ss_geometry_trace.json','Standalone geometry trace'),
         ('ss_instruments_synthetic.json','Synthetic gnomon and water clock readings at two sites'),
+        ('ss_lunar_amplitudes.json','Lunar amplitudes and the 1860 eclipse projection'),
         ('ss_lunar_axes.json','Evection, solar and nodal phases, lunar inclination and eclipse projection'),
         ('ss_lunar_orbit.json','Moon, moving apsis, node, latitude and tithi timing'),
         ('ss_solar_clock.json','Solar clock, changing declination and Earth-centred relative motion'),

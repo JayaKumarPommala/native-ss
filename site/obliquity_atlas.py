@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-amplitudes", "Lunar amplitudes"),
          ("obliquity-lunar-axes", "Evection & lunar inclination"),
          ("obliquity-lunar", "Lunar orbit & tithi"),
          ("obliquity-kapala", "Gold pin & water clock"),
@@ -166,6 +167,43 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def amplitudes_page(root, page, panel, link, equation, callout, report_block):
+    data = json.loads((root/"benchmarks/ss-lunar-amplitudes/summary.json").read_text())
+    bands = data["spectra"]["full"]
+    events = data["eclipses"]
+    recent = data["recent_eclipses"]
+    daily = data["daily"]
+    body = callout("What can be determined",
+        "IV.1–5 and VI let us work backward from measured sizes and positions. Neither passage supplies the independent time series needed to determine both amplitudes. The native orbit remains unchanged.")
+    body += panel("Why the shadow cannot determine evection alone",
+        "<p>Let M be the Moon’s diameter, U the umbra diameter in arcminutes and s the solar true-to-mean speed ratio. Eliminating lunar speed from the disk and shadow equations gives</p>"+
+        equation("U = (1600 / 480) M − 32 (s − 1600 / 6500)")+
+        "<p>The shadow repeats the lunar speed information. For a measured disk component δM with period P and mean lunar speed n, the inferred longitude semiamplitude is</p>"+
+        equation("A = n P δM / (2π × 32)")+
+        "<p>"+link("#SS.4.2","Disk scaling")+" · "+link("#SS.4.5","Shadow taper")+" · "+
+        link("#SS.6.8","Signed latitude")+" · "+link("#SS.6.20","Internal contact")+"</p>")
+    body += panel("Daily comparison, 2011–2030",
+        table(["Component","From Swiss measurements","Swiss reference"],[
+            ("Evection",f'{bands["iv_proxy_deg"]:.6f}° via IV.2',f'{bands["swiss_longitude_deg"]:.6f}° longitude'),
+            ("Inclination",f'{bands["arc_inclination_deg"]:.6f}° via two directions',f'{bands["pole_inclination_deg"]:.6f}° pole')])+
+        "<p>Swiss supplied the test frequencies and observations. The disk method misses about half the evection amplitude. The daily inclination check compares two calculations on the same ephemeris.</p>")
+    rows = [(label,count,f'{events[key+"_mae_arcsec"]:.4f}″',f'{events[key+"_max_error_arcsec"]:.4f}″')
+            for label,count,key in [("Fixed radius",events["chord_count"],"chord"),
+                                    ("Signed offsets",events["n"],"signed"),
+                                    ("Offsets and timing",events["n"],"timed"),
+                                    ("Absolute positions control",events["n"],"tilt")]]
+    body += panel("Reconstructing local inclination at lunar eclipses, 1500–2030",
+        table(["Input","Events","Mean absolute error","Maximum error"],rows)+
+        f'<p>The fixed-radius assumption failed at {events["outside_radius"]+events["same_side"]} events. Signed offsets and elapsed time let us retain all events.</p>'+
+        f'<p>The {recent["n"]} eclipses in 2011–2030 sampled a tilt half-range of {recent["pole"]["half_range_deg"]:.5f}°. The daily half-range was {daily["pole"]["half_range_deg"]:.5f}°. Eclipse selection misses most of the variation.</p>'+
+        "<p>"+link("examples/ss_lunar_amplitudes.json","1860 example")+" · "+link("data/amplitude-summary.json","Results")+
+        " · "+link("data/amplitude-eclipses.csv","Eclipse CSV")+" · "+link("data/amplitude-daily.csv","Daily CSV")+
+        " · "+link("data/LUNAR_AMPLITUDES.md","Derivation and references")+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_AMPLITUDES.md","Methods, limitations and references")
+    return page("obliquity-lunar-amplitudes","Lunar amplitudes",body,
+                "How much of the Moon’s motion can we recover from an eclipse diagram?",GROUP)
 
 
 def axes_page(root, page, panel, link, equation, callout, report_block):
@@ -539,6 +577,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(amplitudes_page(root, page, panel, link, equation, callout, report_block))
     generated.append(axes_page(root, page, panel, link, equation, callout, report_block))
     generated.append(lunar_page(root, page, panel, link, equation, callout, report_block))
     generated.append(kapala_page(root, page, panel, link, equation, callout, report_block))

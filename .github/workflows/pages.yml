@@ -71,6 +71,8 @@ jobs:
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_orbit.py'
       - name: Verify SS evection periods and observed inclination geometry
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_axes.py'
+      - name: Verify SS lunar amplitude inversions
+        run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_amplitudes.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

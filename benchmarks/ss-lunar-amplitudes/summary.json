@@ -1,0 +1,132 @@
+{
+  "backend": "Swiss Ephemeris 2.10.03 / Moshier",
+  "flags": 340,
+  "dates": "UT, proleptic Gregorian. Daily 2011\u20132030. Umbral maxima 1500\u20132030.",
+  "source_only": {
+    "evection_deg": null,
+    "inclination_amplitude_deg": null
+  },
+  "spectra": {
+    "full": {
+      "n": 7305,
+      "evection_days": 31.811996553314348,
+      "inclination_days": 173.31030229050006,
+      "disk_semiamplitude_arcmin": 0.3115417497216065,
+      "iv_proxy_deg": 0.6494900884792589,
+      "swiss_longitude_deg": 1.2740085659327232,
+      "disk_vs_speed_phase_deg": -0.005796133722421634,
+      "swiss_speed_equivalent_deg": 1.2740043778711294,
+      "arc_inclination_deg": 0.13506804501408362,
+      "pole_inclination_deg": 0.1350668169398693,
+      "speed_mae_deg_day": 0.5230848711546272
+    },
+    "first": {
+      "n": 3653,
+      "evection_days": 31.81200818957819,
+      "inclination_days": 173.31015791353263,
+      "disk_semiamplitude_arcmin": 0.3114955930206935,
+      "iv_proxy_deg": 0.6493941003262381,
+      "swiss_longitude_deg": 1.273721137358191,
+      "disk_vs_speed_phase_deg": -0.008724328262344561,
+      "swiss_speed_equivalent_deg": 1.2736799187500396,
+      "arc_inclination_deg": 0.1351305682489001,
+      "pole_inclination_deg": 0.13512933758562334,
+      "speed_mae_deg_day": 0.5212440741199508
+    },
+    "second": {
+      "n": 3652,
+      "evection_days": 31.81198598260913,
+      "inclination_days": 173.31033113050523,
+      "disk_semiamplitude_arcmin": 0.3115900531396015,
+      "iv_proxy_deg": 0.6495905737106558,
+      "swiss_longitude_deg": 1.2741231006905709,
+      "disk_vs_speed_phase_deg": -0.006197659018877356,
+      "swiss_speed_equivalent_deg": 1.2741304666505309,
+      "arc_inclination_deg": 0.13500754632755937,
+      "pole_inclination_deg": 0.13500632295507894,
+      "speed_mae_deg_day": 0.5249261722410656
+    }
+  },
+  "daily": {
+    "n": 7305,
+    "arc": {
+      "min_deg": 4.984752734497928,
+      "max_deg": 5.303928773384952,
+      "half_range_deg": 0.15958801944351197
+    },
+    "pole": {
+      "min_deg": 4.984756513008039,
+      "max_deg": 5.303928983941052,
+      "half_range_deg": 0.15958623546650674
+    },
+    "tilt_mae_arcsec": 0.004682091326364113,
+    "tilt_max_error_arcsec": 0.01491433733953329
+  },
+  "eclipses": {
+    "timed_mae_arcsec": 19.08496764702,
+    "timed_max_error_arcsec": 48.09348126663586,
+    "signed_mae_arcsec": 64.70590460750968,
+    "signed_max_error_arcsec": 135.70653961821824,
+    "chord": {
+      "min_deg": 4.915408752588085,
+      "max_deg": 5.905596160823212,
+      "half_range_deg": 0.49509370411756315
+    },
+    "chord_count": 814,
+    "outside_radius": 1,
+    "same_side": 4,
+    "chord_mae_arcsec": 78.45186551943154,
+    "chord_max_error_arcsec": 2243.823963904938,
+    "n": 819,
+    "arc": {
+      "min_deg": 5.268439322437304,
+      "max_deg": 5.301412903601132,
+      "half_range_deg": 0.016486790581913713
+    },
+    "pole": {
+      "min_deg": 5.268439663522961,
+      "max_deg": 5.301413039683138,
+      "half_range_deg": 0.016486688080088463
+    },
+    "tilt_mae_arcsec": 0.002000789375678302,
+    "tilt_max_error_arcsec": 0.012094320655364754
+  },
+  "recent_eclipses": {
+    "timed_mae_arcsec": 17.693047593103653,
+    "timed_max_error_arcsec": 44.858180088733235,
+    "signed_mae_arcsec": 68.38324821324778,
+    "signed_max_error_arcsec": 130.07582504190722,
+    "chord": {
+      "min_deg": 5.233157841116185,
+      "max_deg": 5.905596160823212,
+      "half_range_deg": 0.33621915985351336
+    },
+    "chord_count": 29,
+    "outside_radius": 0,
+    "same_side": 0,
+    "chord_mae_arcsec": 142.623169090218,
+    "chord_max_error_arcsec": 2243.823963904938,
+    "n": 29,
+    "arc": {
+      "min_deg": 5.276929565624096,
+      "max_deg": 5.300204847750306,
+      "half_range_deg": 0.011637641063105164
+    },
+    "pole": {
+      "min_deg": 5.276930215914027,
+      "max_deg": 5.300204375235068,
+      "half_range_deg": 0.0116370796605203
+    },
+    "tilt_mae_arcsec": 0.0014534446423236456,
+    "tilt_max_error_arcsec": 0.0048831921546366175
+  },
+  "contacts": {
+    "total": 367,
+    "partial": 452,
+    "path_count": 819,
+    "total_disk_mae_arcmin": 0.0159311473516289,
+    "closure_mae_arcmin": 3.817813001521237,
+    "disk_speed_mae_deg_day": 0.6689702331013713,
+    "shadow_speed_mae_deg_day": 0.5064832132689265
+  }
+}

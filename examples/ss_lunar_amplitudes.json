@@ -1,0 +1,14 @@
+{
+  "mode": "ss_lunar_amplitudes",
+  "observations": [
+    {
+      "outer_arcmin": 62.59166666666667,
+      "inner_arcmin": 27.908333333333335,
+      "sun_arcmin": 33.416666666666664,
+      "plane": {
+        "ingress_y_arcmin": 11.233333333333333,
+        "egress_y_arcmin": 21.516666666666666
+      }
+    }
+  ]
+}

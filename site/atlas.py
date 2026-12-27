@@ -240,6 +240,7 @@ def build_atlas(out, accuracy_html):
         ('birth_workflow_source_geometry.json','Source geometry 24-constraint request'),('birth_workflow_all_timezones.json','All requested clock representations'),
         ('time_conversion_historical.json','Standalone historical conversion'),('birth_workflow_geometry.json','Birth request with geometry'),
         ('sky_geometry_observations.json','Date-free sky geometry'),('ss_geometry_trace.json','Standalone geometry trace'),
+        ('ss_inference.json','SS-only motion, latitude, apparent disks and inverse rising times'),
         ('ss_gati.json','Eight motions, orbital inclination and the lunar declination envelope'),
         ('ss_dynamics.json','Mean-circle geometry, solar and lunar moments and the tilt envelope'),
         ('ss_attraction.json','Earth attraction, planetary motion and multi-epoch tilt tests'),

@@ -1,0 +1,1119 @@
+{
+  "profile": "SS_INFERENCE_V1",
+  "source_scope": "SURYA_SIDDHANTA_AND_SS_COMMENTARIES",
+  "request": {
+    "mode": "ss_inference",
+    "profile": "SS_INFERENCE_V1",
+    "witness": "GRETIL_NUMBER_WORDS",
+    "first_correction": "SUBTRACT",
+    "motion_radius": "TRIJYA",
+    "start_kali_day": 0,
+    "days": 365,
+    "pole_days": [
+      0,
+      90,
+      180,
+      270,
+      364
+    ]
+  },
+  "planet_days": 1825,
+  "scans": [
+    {
+      "body": "MERCURY",
+      "scale_arcmin": 120,
+      "classes": {
+        "UNRESOLVED": 26,
+        "ŚĪGHRĀ": 107,
+        "MANDATARĀ": 35,
+        "ATIVAKRĀ": 34,
+        "VAKRĀ": 35,
+        "MANDĀ": 36,
+        "ŚĪGHRATARĀ": 92
+      },
+      "identified_classes_recovered_from_latitude": 339,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "unresolved": 75,
+        "same": 268,
+        "different": 22
+      },
+      "threshold_sign_disagreements": 8,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            46,
+            47
+          ],
+          "latitude_change_arcmin": -10.986367603185764,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            70,
+            71
+          ],
+          "latitude_change_arcmin": 3.3867748366531942,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            161,
+            162
+          ],
+          "latitude_change_arcmin": -0.8723655839558072,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            188,
+            189
+          ],
+          "latitude_change_arcmin": 7.188031530379622,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            274,
+            275
+          ],
+          "latitude_change_arcmin": 11.516397142808282,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            301,
+            302
+          ],
+          "latitude_change_arcmin": -9.817703520647981,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "UNRESOLVED": {
+          "day": 0,
+          "rate_arcmin_day": 111.86957523601971,
+          "latitude_arcmin": -35.5116068531747,
+          "disc_ratio": 0.8442994944056952,
+          "secant_class": null
+        },
+        "ŚĪGHRĀ": {
+          "day": 1,
+          "rate_arcmin_day": 111.84439079414933,
+          "latitude_arcmin": -29.637741127057563,
+          "disc_ratio": 0.8449628101000637,
+          "secant_class": null
+        },
+        "MANDATARĀ": {
+          "day": 34,
+          "rate_arcmin_day": 58.41832995497908,
+          "latitude_arcmin": 108.57986114002576,
+          "disc_ratio": 1.0151930396171944,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 48,
+          "rate_arcmin_day": -8.454631587110223,
+          "latitude_arcmin": 9.39627898800953,
+          "disc_ratio": 1.165722452192975,
+          "secant_class": null
+        },
+        "VAKRĀ": {
+          "day": 59,
+          "rate_arcmin_day": -42.491847417593654,
+          "latitude_arcmin": -127.12935351796489,
+          "disc_ratio": 1.2261345219563111,
+          "secant_class": "VAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 72,
+          "rate_arcmin_day": 8.375124110332113,
+          "latitude_arcmin": -155.48458390448897,
+          "disc_ratio": 1.131826214784442,
+          "secant_class": "MANDĀ"
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 84,
+          "rate_arcmin_day": 62.018397873327764,
+          "latitude_arcmin": -68.55655601680124,
+          "disc_ratio": 1.0031388568716046,
+          "secant_class": "ŚĪGHRATARĀ"
+        }
+      }
+    },
+    {
+      "body": "VENUS",
+      "scale_arcmin": 120,
+      "classes": {
+        "UNRESOLVED": 27,
+        "ŚĪGHRATARĀ": 1,
+        "ŚĪGHRĀ": 159,
+        "MANDATARĀ": 84,
+        "ATIVAKRĀ": 25,
+        "VAKRĀ": 26,
+        "MANDĀ": 43
+      },
+      "identified_classes_recovered_from_latitude": 338,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "unresolved": 116,
+        "different": 117,
+        "same": 132
+      },
+      "threshold_sign_disagreements": 2,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            266,
+            267
+          ],
+          "latitude_change_arcmin": 9.8926300476793,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            320,
+            321
+          ],
+          "latitude_change_arcmin": -6.5088997876186685,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "UNRESOLVED": {
+          "day": 0,
+          "rate_arcmin_day": 74.57439741103981,
+          "latitude_arcmin": -59.10119952574208,
+          "disc_ratio": 0.7333879811162003,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 2,
+          "rate_arcmin_day": 74.4778222606488,
+          "latitude_arcmin": -56.966004059056786,
+          "disc_ratio": 0.7332573508906435,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ŚĪGHRĀ": {
+          "day": 4,
+          "rate_arcmin_day": 74.41066935982916,
+          "latitude_arcmin": -54.68247108375697,
+          "disc_ratio": 0.7332925376264061,
+          "secant_class": null
+        },
+        "MANDATARĀ": {
+          "day": 182,
+          "rate_arcmin_day": 58.98927140961274,
+          "latitude_arcmin": -94.77470835524673,
+          "disc_ratio": 1.0152317385644618,
+          "secant_class": "ŚĪGHRATARĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 268,
+          "rate_arcmin_day": -2.5552286934660597,
+          "latitude_arcmin": 58.41807707310955,
+          "disc_ratio": 1.4740930885196646,
+          "secant_class": "MANDATARĀ"
+        },
+        "VAKRĀ": {
+          "day": 294,
+          "rate_arcmin_day": -33.50650055306522,
+          "latitude_arcmin": 346.4859663709161,
+          "disc_ratio": 1.5717692707435946,
+          "secant_class": "VAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 322,
+          "rate_arcmin_day": 1.5628524183184649,
+          "latitude_arcmin": 316.12956396176827,
+          "disc_ratio": 1.453565426507094,
+          "secant_class": "MANDĀ"
+        }
+      }
+    },
+    {
+      "body": "MARS",
+      "scale_arcmin": 90,
+      "classes": {
+        "ŚĪGHRATARĀ": 15,
+        "UNRESOLVED": 33,
+        "ŚĪGHRĀ": 164,
+        "MANDATARĀ": 106,
+        "ATIVAKRĀ": 47
+      },
+      "identified_classes_recovered_from_latitude": 332,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "different": 147,
+        "unresolved": 136,
+        "same": 82
+      },
+      "threshold_sign_disagreements": 27,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            307,
+            308
+          ],
+          "latitude_change_arcmin": 0.9882693652441036,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "ŚĪGHRATARĀ": {
+          "day": 0,
+          "rate_arcmin_day": 44.543464572692045,
+          "latitude_arcmin": -27.922427876194266,
+          "disc_ratio": 0.7561349046348191,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "UNRESOLVED": {
+          "day": 2,
+          "rate_arcmin_day": 44.54844389228424,
+          "latitude_arcmin": -26.922828192613355,
+          "disc_ratio": 0.7559347140522424,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ŚĪGHRĀ": {
+          "day": 24,
+          "rate_arcmin_day": 43.68381495855767,
+          "latitude_arcmin": -15.645909412766638,
+          "disc_ratio": 0.7539573516102128,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "MANDATARĀ": {
+          "day": 192,
+          "rate_arcmin_day": 31.367710017934495,
+          "latitude_arcmin": 65.38338339146858,
+          "disc_ratio": 0.8988466625189906,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 309,
+          "rate_arcmin_day": -0.9218142156756091,
+          "latitude_arcmin": 154.97664572377158,
+          "disc_ratio": 1.3041156492223869,
+          "secant_class": "MANDATARĀ"
+        }
+      }
+    },
+    {
+      "body": "JUPITER",
+      "scale_arcmin": 60,
+      "classes": {
+        "UNRESOLVED": 9,
+        "ŚĪGHRATARĀ": 73,
+        "ŚĪGHRĀ": 105,
+        "MANDATARĀ": 27,
+        "ATIVAKRĀ": 62,
+        "VAKRĀ": 62,
+        "MANDĀ": 27
+      },
+      "identified_classes_recovered_from_latitude": 356,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "unresolved": 113,
+        "same": 186,
+        "different": 66
+      },
+      "threshold_sign_disagreements": 16,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            138,
+            139
+          ],
+          "latitude_change_arcmin": -0.1502080125787782,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            265,
+            266
+          ],
+          "latitude_change_arcmin": 0.23151064726857876,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "UNRESOLVED": {
+          "day": 0,
+          "rate_arcmin_day": 14.17647024950523,
+          "latitude_arcmin": -49.28371889826106,
+          "disc_ratio": 0.9113940164752788,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 3,
+          "rate_arcmin_day": 14.176521160190623,
+          "latitude_arcmin": -49.236912424177284,
+          "disc_ratio": 0.9113923874910751,
+          "secant_class": "ŚĪGHRATARĀ"
+        },
+        "ŚĪGHRĀ": {
+          "day": 6,
+          "rate_arcmin_day": 14.169102760378752,
+          "latitude_arcmin": -49.186651698340036,
+          "disc_ratio": 0.9114731666286888,
+          "secant_class": null
+        },
+        "MANDATARĀ": {
+          "day": 111,
+          "rate_arcmin_day": 4.968162354536434,
+          "latitude_arcmin": -56.220181168759524,
+          "disc_ratio": 1.0039727473287705,
+          "secant_class": null
+        },
+        "ATIVAKRĀ": {
+          "day": 140,
+          "rate_arcmin_day": -0.33183059497600204,
+          "latitude_arcmin": -60.5307508818765,
+          "disc_ratio": 1.0504884738972708,
+          "secant_class": null
+        },
+        "VAKRĀ": {
+          "day": 203,
+          "rate_arcmin_day": -7.58890793252026,
+          "latitude_arcmin": -64.85469983156935,
+          "disc_ratio": 1.107684094147426,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 267,
+          "rate_arcmin_day": 0.22030148511435785,
+          "latitude_arcmin": -53.99699222354125,
+          "disc_ratio": 1.0458354414120892,
+          "secant_class": "MANDĀ"
+        }
+      }
+    },
+    {
+      "body": "SATURN",
+      "scale_arcmin": 120,
+      "classes": {
+        "ŚĪGHRĀ": 93,
+        "MANDATARĀ": 18,
+        "UNRESOLVED": 5,
+        "ATIVAKRĀ": 70,
+        "VAKRĀ": 69,
+        "MANDĀ": 18,
+        "ŚĪGHRATARĀ": 92
+      },
+      "identified_classes_recovered_from_latitude": 360,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "unresolved": 122,
+        "same": 193,
+        "different": 50
+      },
+      "threshold_sign_disagreements": 6,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            111,
+            112
+          ],
+          "latitude_change_arcmin": -0.23930170725067185,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            253,
+            254
+          ],
+          "latitude_change_arcmin": 0.2151919919687419,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "ŚĪGHRĀ": {
+          "day": 0,
+          "rate_arcmin_day": 7.692559354768685,
+          "latitude_arcmin": -103.4065611280033,
+          "disc_ratio": 0.9488680387394971,
+          "secant_class": null
+        },
+        "MANDATARĀ": {
+          "day": 93,
+          "rate_arcmin_day": 1.9929890287247818,
+          "latitude_arcmin": -116.89461041525324,
+          "disc_ratio": 1.0014876544276394,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "UNRESOLVED": {
+          "day": 111,
+          "rate_arcmin_day": 0.05680271673824465,
+          "latitude_arcmin": -121.17483617024607,
+          "disc_ratio": 1.0181466845415597,
+          "secant_class": "MANDATARĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 113,
+          "rate_arcmin_day": -0.15873039450927032,
+          "latitude_arcmin": -121.65178554363861,
+          "disc_ratio": 1.0199668158246935,
+          "secant_class": null
+        },
+        "VAKRĀ": {
+          "day": 184,
+          "rate_arcmin_day": -4.757981059752624,
+          "latitude_arcmin": -132.18600956633807,
+          "disc_ratio": 1.0572588990485015,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 255,
+          "rate_arcmin_day": 0.15041602627691522,
+          "latitude_arcmin": -122.67507222515209,
+          "disc_ratio": 1.0173536498397258,
+          "secant_class": "MANDĀ"
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 273,
+          "rate_arcmin_day": 2.086349778896773,
+          "latitude_arcmin": -118.81993127600637,
+          "disc_ratio": 1.0006699897674671,
+          "secant_class": "ŚĪGHRATARĀ"
+        }
+      }
+    }
+  ],
+  "alternate_motion_radius": "COSINE_FINAL_SIGHRA",
+  "alternate_scans": [
+    {
+      "body": "MERCURY",
+      "scale_arcmin": 120,
+      "classes": {
+        "ŚĪGHRATARĀ": 101,
+        "UNRESOLVED": 33,
+        "ŚĪGHRĀ": 114,
+        "MANDATARĀ": 30,
+        "ATIVAKRĀ": 28,
+        "VAKRĀ": 29,
+        "MANDĀ": 30
+      },
+      "identified_classes_recovered_from_latitude": 332,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "unresolved": 73,
+        "same": 292
+      },
+      "threshold_sign_disagreements": 4,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            48,
+            49
+          ],
+          "latitude_change_arcmin": -12.123830452177017,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            68,
+            69
+          ],
+          "latitude_change_arcmin": 1.8223393988010834,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            163,
+            164
+          ],
+          "latitude_change_arcmin": 0.9300596439453338,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            186,
+            187
+          ],
+          "latitude_change_arcmin": 8.887406875753975,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            276,
+            277
+          ],
+          "latitude_change_arcmin": 11.901215742080458,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            299,
+            300
+          ],
+          "latitude_change_arcmin": -9.046408090558463,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "ŚĪGHRATARĀ": {
+          "day": 0,
+          "rate_arcmin_day": 111.92910983739894,
+          "latitude_arcmin": -35.5116068531747,
+          "disc_ratio": 0.8442994944056952,
+          "secant_class": null
+        },
+        "UNRESOLVED": {
+          "day": 1,
+          "rate_arcmin_day": 111.96306252264004,
+          "latitude_arcmin": -29.637741127057563,
+          "disc_ratio": 0.8449628101000637,
+          "secant_class": null
+        },
+        "ŚĪGHRĀ": {
+          "day": 2,
+          "rate_arcmin_day": 111.8294089762245,
+          "latitude_arcmin": -23.590516818569096,
+          "disc_ratio": 0.8456792998379296,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "MANDATARĀ": {
+          "day": 38,
+          "rate_arcmin_day": 56.17209698318682,
+          "latitude_arcmin": 94.52142181905991,
+          "disc_ratio": 1.0565936035908137,
+          "secant_class": "MANDATARĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 50,
+          "rate_arcmin_day": -11.192399203991702,
+          "latitude_arcmin": -15.304885150010051,
+          "disc_ratio": 1.18480916553381,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "VAKRĀ": {
+          "day": 59,
+          "rate_arcmin_day": -42.319218222016175,
+          "latitude_arcmin": -127.12935351796489,
+          "disc_ratio": 1.2261345219563111,
+          "secant_class": "VAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 70,
+          "rate_arcmin_day": 8.740029819868116,
+          "latitude_arcmin": -163.21549878469534,
+          "disc_ratio": 1.1533240861801881,
+          "secant_class": null
+        }
+      }
+    },
+    {
+      "body": "VENUS",
+      "scale_arcmin": 120,
+      "classes": {
+        "ŚĪGHRĀ": 162,
+        "UNRESOLVED": 65,
+        "ŚĪGHRATARĀ": 3,
+        "MANDATARĀ": 48,
+        "ATIVAKRĀ": 18,
+        "VAKRĀ": 19,
+        "MANDĀ": 50
+      },
+      "identified_classes_recovered_from_latitude": 300,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "same": 146,
+        "unresolved": 140,
+        "different": 79
+      },
+      "threshold_sign_disagreements": 16,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            273,
+            274
+          ],
+          "latitude_change_arcmin": 11.561873009304446,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            313,
+            314
+          ],
+          "latitude_change_arcmin": -4.215576030330297,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "ŚĪGHRĀ": {
+          "day": 0,
+          "rate_arcmin_day": 74.58287953247732,
+          "latitude_arcmin": -59.10119952574208,
+          "disc_ratio": 0.7333879811162003,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "UNRESOLVED": {
+          "day": 1,
+          "rate_arcmin_day": 74.48007710598918,
+          "latitude_arcmin": -58.070586628843124,
+          "disc_ratio": 0.733327551179113,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 2,
+          "rate_arcmin_day": 74.4801660147262,
+          "latitude_arcmin": -56.966004059056786,
+          "disc_ratio": 0.7332573508906435,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "MANDATARĀ": {
+          "day": 225,
+          "rate_arcmin_day": 59.08977006790766,
+          "latitude_arcmin": -158.9316803763157,
+          "disc_ratio": 1.2090456898527475,
+          "secant_class": "MANDATARĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 275,
+          "rate_arcmin_day": -2.731085781913153,
+          "latitude_arcmin": 136.1745309869008,
+          "disc_ratio": 1.5151032392270918,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "VAKRĀ": {
+          "day": 294,
+          "rate_arcmin_day": -33.43520740737612,
+          "latitude_arcmin": 346.4859663709161,
+          "disc_ratio": 1.5717692707435946,
+          "secant_class": "VAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 315,
+          "rate_arcmin_day": 4.284770707896634,
+          "latitude_arcmin": 355.66683379857034,
+          "disc_ratio": 1.4966897313932765,
+          "secant_class": "MANDĀ"
+        }
+      }
+    },
+    {
+      "body": "MARS",
+      "scale_arcmin": 90,
+      "classes": {
+        "UNRESOLVED": 34,
+        "ŚĪGHRATARĀ": 14,
+        "ŚĪGHRĀ": 207,
+        "MANDATARĀ": 75,
+        "ATIVAKRĀ": 35
+      },
+      "identified_classes_recovered_from_latitude": 331,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "unresolved": 137,
+        "different": 127,
+        "same": 101
+      },
+      "threshold_sign_disagreements": 10,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            324,
+            325
+          ],
+          "latitude_change_arcmin": 0.7964877261963179,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "UNRESOLVED": {
+          "day": 0,
+          "rate_arcmin_day": 44.57294889734892,
+          "latitude_arcmin": -27.922427876194266,
+          "disc_ratio": 0.7561349046348191,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 1,
+          "rate_arcmin_day": 44.574182983509466,
+          "latitude_arcmin": -27.43105732393208,
+          "disc_ratio": 0.7560364576866846,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ŚĪGHRĀ": {
+          "day": 15,
+          "rate_arcmin_day": 43.99232039882241,
+          "latitude_arcmin": -20.275523947028784,
+          "disc_ratio": 0.7542869799435487,
+          "secant_class": null
+        },
+        "MANDATARĀ": {
+          "day": 238,
+          "rate_arcmin_day": 31.421849981110537,
+          "latitude_arcmin": 92.43898532337298,
+          "disc_ratio": 1.0192778681560577,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 326,
+          "rate_arcmin_day": -1.45231941331172,
+          "latitude_arcmin": 171.06234237026354,
+          "disc_ratio": 1.3798714056819017,
+          "secant_class": null
+        }
+      }
+    },
+    {
+      "body": "JUPITER",
+      "scale_arcmin": 60,
+      "classes": {
+        "ŚĪGHRĀ": 113,
+        "UNRESOLVED": 7,
+        "ŚĪGHRATARĀ": 81,
+        "MANDATARĀ": 25,
+        "ATIVAKRĀ": 57,
+        "VAKRĀ": 57,
+        "MANDĀ": 25
+      },
+      "identified_classes_recovered_from_latitude": 358,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "same": 191,
+        "unresolved": 111,
+        "different": 63
+      },
+      "threshold_sign_disagreements": 6,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            143,
+            144
+          ],
+          "latitude_change_arcmin": -0.1479807429734114,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            260,
+            261
+          ],
+          "latitude_change_arcmin": 0.2314778986310669,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "ŚĪGHRĀ": {
+          "day": 0,
+          "rate_arcmin_day": 14.179866846696859,
+          "latitude_arcmin": -49.28371889826106,
+          "disc_ratio": 0.9113940164752788,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "UNRESOLVED": {
+          "day": 1,
+          "rate_arcmin_day": 14.176706493521667,
+          "latitude_arcmin": -49.27252607563647,
+          "disc_ratio": 0.9113925227186237,
+          "secant_class": null
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 2,
+          "rate_arcmin_day": 14.180068429997466,
+          "latitude_arcmin": -49.256498869009675,
+          "disc_ratio": 0.9113940203872203,
+          "secant_class": "ŚĪGHRATARĀ"
+        },
+        "MANDATARĀ": {
+          "day": 118,
+          "rate_arcmin_day": 4.871855399624638,
+          "latitude_arcmin": -57.24964142914151,
+          "disc_ratio": 1.015069463404931,
+          "secant_class": "MANDATARĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 145,
+          "rate_arcmin_day": -0.26270225282277837,
+          "latitude_arcmin": -61.26321179029513,
+          "disc_ratio": 1.0582171065968191,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "VAKRĀ": {
+          "day": 203,
+          "rate_arcmin_day": -7.58111772587656,
+          "latitude_arcmin": -64.85469983156935,
+          "disc_ratio": 1.107684094147426,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 262,
+          "rate_arcmin_day": 0.31117072109231503,
+          "latitude_arcmin": -55.149533044763906,
+          "disc_ratio": 1.0536912044624531,
+          "secant_class": "VAKRĀ"
+        }
+      }
+    },
+    {
+      "body": "SATURN",
+      "scale_arcmin": 120,
+      "classes": {
+        "ŚĪGHRĀ": 98,
+        "MANDATARĀ": 17,
+        "UNRESOLVED": 5,
+        "ATIVAKRĀ": 66,
+        "VAKRĀ": 65,
+        "MANDĀ": 17,
+        "ŚĪGHRATARĀ": 97
+      },
+      "identified_classes_recovered_from_latitude": 360,
+      "windows_at_node": 0,
+      "longitude_secant_comparison": {
+        "unresolved": 125,
+        "same": 187,
+        "different": 53
+      },
+      "threshold_sign_disagreements": 2,
+      "reversal_brackets": [
+        {
+          "kali_days": [
+            115,
+            116
+          ],
+          "latitude_change_arcmin": -0.23814149245743113,
+          "exact_station_certified": false
+        },
+        {
+          "kali_days": [
+            249,
+            250
+          ],
+          "latitude_change_arcmin": 0.2135602716992794,
+          "exact_station_certified": false
+        }
+      ],
+      "examples": {
+        "ŚĪGHRĀ": {
+          "day": 0,
+          "rate_arcmin_day": 7.710705041727687,
+          "latitude_arcmin": -103.4065611280033,
+          "disc_ratio": 0.9488680387394971,
+          "secant_class": null
+        },
+        "MANDATARĀ": {
+          "day": 98,
+          "rate_arcmin_day": 1.9279146784014087,
+          "latitude_arcmin": -118.07136023917928,
+          "disc_ratio": 1.0061239003717013,
+          "secant_class": "ŚĪGHRĀ"
+        },
+        "UNRESOLVED": {
+          "day": 115,
+          "rate_arcmin_day": 0.05723962414587145,
+          "latitude_arcmin": -122.12923813875241,
+          "disc_ratio": 1.021781652192527,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "ATIVAKRĀ": {
+          "day": 117,
+          "rate_arcmin_day": -0.16626514521685273,
+          "latitude_arcmin": -122.60272775501491,
+          "disc_ratio": 1.0235732341201138,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "VAKRĀ": {
+          "day": 184,
+          "rate_arcmin_day": -4.752311881861864,
+          "latitude_arcmin": -132.18600956633807,
+          "disc_ratio": 1.0572588990485015,
+          "secant_class": "ATIVAKRĀ"
+        },
+        "MANDĀ": {
+          "day": 251,
+          "rate_arcmin_day": 0.15390478515592096,
+          "latitude_arcmin": -123.53463718184412,
+          "disc_ratio": 1.0209998843996668,
+          "secant_class": "VAKRĀ"
+        },
+        "ŚĪGHRATARĀ": {
+          "day": 268,
+          "rate_arcmin_day": 2.0211230227909054,
+          "latitude_arcmin": -119.87923550684825,
+          "disc_ratio": 1.0053108427567634,
+          "secant_class": null
+        }
+      }
+    }
+  ],
+  "conditional_circle_projection": [
+    {
+      "body": "MERCURY",
+      "native_scale_arcmin": 120,
+      "sighra_endpoints_deg": [
+        132,
+        133
+      ],
+      "equivalent_arcmin_exact": [
+        "43200/133",
+        "3600/11"
+      ],
+      "equivalent_deg": [
+        5.413533834586466,
+        5.454545454545454
+      ],
+      "physical_inclination": null
+    },
+    {
+      "body": "VENUS",
+      "native_scale_arcmin": 120,
+      "sighra_endpoints_deg": [
+        260,
+        262
+      ],
+      "equivalent_arcmin_exact": [
+        "21600/131",
+        "2160/13"
+      ],
+      "equivalent_deg": [
+        2.7480916030534353,
+        2.769230769230769
+      ],
+      "physical_inclination": null
+    }
+  ],
+  "polar_geometry": [
+    {
+      "kali_day": 0,
+      "signed_triple_product": 0.04941968975433645,
+      "moment_directions_independent": true,
+      "moment_magnitudes": null
+    },
+    {
+      "kali_day": 90,
+      "signed_triple_product": 0.2684937872944806,
+      "moment_directions_independent": true,
+      "moment_magnitudes": null
+    },
+    {
+      "kali_day": 180,
+      "signed_triple_product": 0.4953196720733532,
+      "moment_directions_independent": true,
+      "moment_magnitudes": null
+    },
+    {
+      "kali_day": 270,
+      "signed_triple_product": 0.7266309109500917,
+      "moment_directions_independent": true,
+      "moment_magnitudes": null
+    },
+    {
+      "kali_day": 364,
+      "signed_triple_product": 0.8371549608642437,
+      "moment_directions_independent": true,
+      "moment_magnitudes": null
+    }
+  ],
+  "lanka": [
+    {
+      "witness": "GRETIL_NUMBER_WORDS",
+      "boundary_inverses": [
+        {
+          "longitude_deg": 30,
+          "cumulative_prana": 1670,
+          "roots": [
+            {
+              "jya_exact": "229728148874/164272613",
+              "tilt_deg": 24.026648354038173
+            }
+          ]
+        },
+        {
+          "longitude_deg": 60,
+          "cumulative_prana": 3465,
+          "roots": [
+            {
+              "jya_exact": "6768934740855/4830192413",
+              "tilt_deg": 24.080120804185444
+            }
+          ]
+        }
+      ],
+      "half_prana_test": {
+        "outer_jya_intervals": [
+          [
+            1396.0161498947111,
+            1400.896991368005
+          ],
+          [
+            1399.5181610773861,
+            1403.241029146798
+          ]
+        ],
+        "middle_lower_bound_prana": 1795.5943999132542,
+        "status": "MIDDLE_TOO_LONG"
+      },
+      "ii_28_forward_prana": [
+        1670.2984533066306,
+        1795.8775335024525,
+        1933.8240131909167
+      ],
+      "residual_prana": [
+        0.29845330663067526,
+        0.8775335024525097,
+        -1.1759868090831849
+      ],
+      "within_half_of_five_prana": true
+    },
+    {
+      "witness": "RANGANATHA_RECURRENCE",
+      "boundary_inverses": [
+        {
+          "longitude_deg": 30,
+          "cumulative_prana": 1670,
+          "roots": [
+            {
+              "jya_exact": "222861500234/159755081",
+              "tilt_deg": 23.963776724885513
+            }
+          ]
+        },
+        {
+          "longitude_deg": 60,
+          "cumulative_prana": 3465,
+          "roots": [
+            {
+              "jya_exact": "41850817808715/29886840217",
+              "tilt_deg": 24.06053444865245
+            }
+          ]
+        }
+      ],
+      "half_prana_test": {
+        "outer_jya_intervals": [
+          [
+            1392.5098473702753,
+            1397.5293054164274
+          ],
+          [
+            1398.2033547565054,
+            1402.4141798391613
+          ]
+        ],
+        "status": "OUTER_INTERVALS_DISJOINT"
+      },
+      "ii_28_forward_prana": [
+        1669.60546709149,
+        1796.1801526357008,
+        1934.2143802728092
+      ],
+      "residual_prana": [
+        -0.39453290851001294,
+        1.1801526357008296,
+        -0.7856197271908169
+      ],
+      "within_half_of_five_prana": true
+    }
+  ],
+  "ss_tilt_deg": 24.0,
+  "physical": {
+    "earth_force": null,
+    "solar_lunar_torque": null,
+    "tilt_law": null,
+    "status": "UNDERDETERMINED"
+  },
+  "native_constants_changed": false,
+  "scope": "Native model arithmetic only. Disc and latitude inverses share a distance. Polar rays are conditional. Rising times have no observation dates."
+}

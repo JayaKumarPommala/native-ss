@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-ss-inference", "SS motion, force & tilt"),
          ("obliquity-attraction", "Earth’s pull & planetary motion"),
          ("obliquity-dynamics", "Gravity, torque & tilt"),
          ("obliquity-gati", "Motion & orbital inclination")]
@@ -161,6 +162,51 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def inference_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"research/siddhantic-obliquity"
+    result = json.loads((folder/"SS_INFERENCE.json").read_text(encoding="utf-8"))
+    rows = []
+    for name, scans in (("Trijyā", result["scans"]), ("Final cosine", result["alternate_scans"])):
+        totals = [sum(s["longitude_secant_comparison"].get(k,0) for s in scans)
+                  for k in ("same","different","unresolved")]
+        rows.append((name, sum(s["identified_classes_recovered_from_latitude"] for s in scans), *totals))
+    body = panel("What can the eight motions tell us?",
+        "<p>SS II.50–57 uses the same final distance H for speed and latitude. For a fixed planetary phase, a speed gives a predicted latitude. Away from the nodes the calculation also works in reverse.</p>"+
+        equation("H = R* (u − m) / (u − v)")+
+        equation("β = B J(argument) / H")+
+        "<p>Here u is the śīghrocca rate, m the manda-corrected rate and v the signed daily motion. R* is the selected radius. B is the latitude scale. The apparent disk gives a third check on H.</p>"+
+        f"<h3>{result['planet_days']:,} planet-days per reading</h3>"+
+        "<p>The second column counts labels recovered through latitude. The last three compare the daily motion rule with a second calculation using differences of longitude.</p>"+
+        table(["Radius","Recovered","Agree","Differ","Unresolved"],rows)+
+        "<p>Six classes occur on this daily grid. The two exact cases, vikalā and samā, have separate arithmetic tests. A change of sign between dates cannot establish the precise instant of a station.</p>"+
+        "<p>"+link("#SS.2.13","SS II.13")+" · "+link("#SS.2.50","SS II.50")+" · "+link("#SS.2.57","SS II.57")+" · "+link("#SS.7.14","SS VII.14")+"</p>")
+    body += panel("Changing the reference circle",
+        "<p>As a geometric test, hold the transverse arc fixed and express it on the smaller śīghra circle. All inputs come from SS I.68–70 and II.36–38.</p>"+
+        table(["Planet","SS scale","Circle endpoints","Equivalent angle"],
+              [(r["body"].title(),str(r["native_scale_arcmin"])+"′",
+                "–".join(map(str,r["sighra_endpoints_deg"]))+"°",
+                "–".join(f"{v:.4f}" for v in r["equivalent_deg"])+"°")
+               for r in result["conditional_circle_projection"]])+
+        "<p>These conditional angles describe a change of scale. The native latitude coefficients remain in use.</p>")
+    body += panel("Recovering tilt from Laṅkā rising times",
+        "<p>Withhold the 24° value. Invert the first two cumulative rising times separately using each SS sine table. Both boundaries would yield the same angle if the tabular construction were exact at the stated times.</p>"+
+        table(["Table","From 1,670 prāṇas","From 3,465 prāṇas","Largest time residual at 24°"],
+              [(title,*(f"{v['roots'][0]['tilt_deg']:.5f}°" for v in r["boundary_inverses"]),
+                f"{max(map(abs,r['residual_prana'])):.3f} prāṇas")
+               for title,r in zip(("Number words","Raṅganātha recurrence"),result["lanka"])])+
+        "<p>Neither table fits all three durations within half a prāṇa. Rounding to the nearest five prāṇas would explain the difference. The timings have no observation dates, so the spread supplies no rate of change.</p>"+
+        "<p>"+link("#SS.3.42","SS III.42")+" · "+link("#SS.3.43","SS III.43")+" · "+link("#SS.3.44","SS III.44")+"</p>")
+    independent = sum(r["moment_directions_independent"] for r in result["polar_geometry"])
+    body += panel("Can the Sun and Moon cancel each other’s turning effects?",
+        f"<p>In a hypothetical model with pulls at Earth’s poles, the solar and lunar moment directions were independent at {independent} of {len(result['polar_geometry'])} selected epochs. Two nonzero moments along those directions cannot cancel each other. The test supplies neither strength.</p>")
+    body += callout("Three quantities remain open",
+        "The SS rules tested here leave the magnitude of terrestrial attraction, the net solar and lunar torque, and the physical time law of Earth’s tilt undetermined.")
+    body += "<p>"+link("examples/ss_inference.json","Input JSON")+" · "+link("data/SS_INFERENCE.json","Calculations")+" · "+link("data/SS_INFERENCE.md","Methods and references")+"</p>"
+    body += report_block(folder/"SS_INFERENCE.md","Read the SS evidence and proofs")
+    return page("obliquity-ss-inference","Motion, inclination and Earth’s tilt",body,
+                "A test using only the Sūrya Siddhānta and its commentaries.",GROUP)
 
 
 def gati_page(root, page, panel, link, equation, callout, report_block):
@@ -272,7 +318,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
                  dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
                  R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
                 for key,name,period,rid,*_ in PROFILES],raw_first=True))
-    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-gati","Motion and orbital inclination")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-ss-inference","SS motion, force and tilt")+" · "+link("#obliquity-gati","Comparative orbital inclinations")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
     overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
     generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
 
@@ -315,6 +361,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(inference_page(root, page, panel, link, equation, callout, report_block))
     generated.append(gati_page(root, page, panel, link, equation, callout, report_block))
     for key,name,period,rid,source,derived,formulas,extra_refs in PROFILES:
         row=R.get(rid)

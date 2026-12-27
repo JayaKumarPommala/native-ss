@@ -47,6 +47,12 @@ jobs:
           python -m unittest discover -s tests -p 'test_ss_gati.py'
           python -m ss_accuracy.gati examples/ss_gati.json > /tmp/ss_gati.json
           diff -u research/siddhantic-obliquity/GATI.json /tmp/ss_gati.json
+      - name: Check SS-only motion, geometry and rising-time inversions
+        run: |
+          export PYTHONPATH=optimized
+          python -m unittest discover -s tests -p 'test_ss_inference.py'
+          python -m ss_accuracy.ss_inference examples/ss_inference.json > /tmp/ss_inference.json
+          diff -u research/siddhantic-obliquity/SS_INFERENCE.json /tmp/ss_inference.json
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

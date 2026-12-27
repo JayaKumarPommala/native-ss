@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, seventeen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, eighteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## SS-only motion, force and tilt
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-ss-inference) · [SS derivations and commentary references](research/siddhantic-obliquity/SS_INFERENCE.md) · [Input](examples/ss_inference.json) · [Results](research/siddhantic-obliquity/SS_INFERENCE.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.ss_inference examples/ss_inference.json` or use the solver. The calculation tests the eight motion classes against latitude and apparent disk size, compares two SS radius readings, checks conditional solar and lunar moment directions, and independently inverts Laṅkā rising times. Physical force, torque and secular tilt remain undetermined.
 
 ## Planetary motion, orbital inclination and the lunar limit
 

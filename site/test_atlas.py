@@ -122,7 +122,15 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==17
+    assert len(examples)==18
+    assert "obliquity-ss-inference" in p.pages
+    audit=json.loads((out/"data/SS_INFERENCE.json").read_text())
+    assert (out/"data/SS_INFERENCE.md").is_file() and (out/"examples/ss_inference.json").is_file()
+    assert audit["physical"]["status"]=="UNDERDETERMINED"
+    assert all(v is None for k,v in audit["physical"].items() if k!="status")
+    for key in ("scans","alternate_scans"):
+        assert sum(sum(s["classes"].values()) for s in audit[key])==audit["planet_days"]==1825
+    assert all(len(r["boundary_inverses"])==2 for r in audit["lanka"])
     assert "obliquity-gati" in p.pages
     gati=json.loads((out/"data/GATI.json").read_text())
     assert all(r["paired_half_sum_deg"]==24 for r in gati["node_sweep"])

@@ -1,0 +1,10 @@
+{
+  "mode": "ss_inference",
+  "profile": "SS_INFERENCE_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "first_correction": "SUBTRACT",
+  "motion_radius": "TRIJYA",
+  "start_kali_day": 0,
+  "days": 365,
+  "pole_days": [0, 90, 180, 270, 364]
+}

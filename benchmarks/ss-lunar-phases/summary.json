@@ -86,7 +86,10 @@
           "expanded": {
             "samples": 990,
             "evection": null,
-            "inclination": null
+            "inclination": {
+              "amplitude_deg": 0.00010906749397652058,
+              "residual_rms_deg": 0.00558995662226763
+            }
           }
         },
         "eight": {
@@ -194,7 +197,10 @@
           "expanded": {
             "samples": 990,
             "evection": null,
-            "inclination": null
+            "inclination": {
+              "amplitude_deg": 0.1350566771426716,
+              "residual_rms_deg": 0.01381397941773148
+            }
           }
         },
         "eight": {
@@ -304,7 +310,10 @@
           "expanded": {
             "samples": 990,
             "evection": null,
-            "inclination": null
+            "inclination": {
+              "amplitude_deg": 5.7267227177234536e-05,
+              "residual_rms_deg": 0.005513356634932827
+            }
           }
         },
         "eight": {
@@ -412,7 +421,10 @@
           "expanded": {
             "samples": 990,
             "evection": null,
-            "inclination": null
+            "inclination": {
+              "amplitude_deg": 0.1351163417576122,
+              "residual_rms_deg": 0.013834445022801983
+            }
           }
         },
         "eight": {
@@ -522,7 +534,10 @@
           "expanded": {
             "samples": 989,
             "evection": null,
-            "inclination": null
+            "inclination": {
+              "amplitude_deg": 8.395445662594166e-05,
+              "residual_rms_deg": 0.005596237762123156
+            }
           }
         },
         "eight": {
@@ -630,7 +645,10 @@
           "expanded": {
             "samples": 989,
             "evection": null,
-            "inclination": null
+            "inclination": {
+              "amplitude_deg": 0.13523674073012162,
+              "residual_rms_deg": 0.0137731689069363
+            }
           }
         },
         "eight": {

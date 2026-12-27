@@ -207,6 +207,8 @@ def karna_page(root, page, panel, link, equation, callout, report_block):
         "<p>At exact mean quadrature the evection term coincides with the main anomaly term. The solar-node term also overlaps a latitude term. In the Swiss test, measurements at 45° intervals separated the signals.</p>"+
         table(["UT years","Quarter samples","Eight-phase samples","Swiss evection","Swiss tilt variation"],results)+
         "<p>The table uses synthetic directions at SS-selected times. Independent historical amplitudes remain unknown.</p>"+
+        "<p>With four phases, the expanded model can still measure tilt variation. Two background terms coincide, but the tilt signal remains distinct. Evection overlaps a background term and needs more phase coverage.</p>"+
+        "<p>"+link("data/phases-diagnostics.csv","Download all 96 fit decisions")+"</p>"+
         "<p>"+link("#SS.10.9","Disk rule")+" · "+link("data/phases-evidence.csv","Source checks")+
         " · "+link("data/phases-centers.csv","Comparison data")+" · "+link("data/phases-summary.json","Results")+
         " · "+link("data/LUNAR_PHASES.md","Phase analysis and references")+"</p>")

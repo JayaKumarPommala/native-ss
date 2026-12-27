@@ -126,8 +126,11 @@ def test(out):
     phases=json.loads((out/"data/phases-summary.json").read_text())
     assert phases["historical_amplitudes_deg"] is None and phases["eligible_observations"]==0
     assert sum(w["ss"]["eight"]["expanded"]["samples"] for w in phases["windows"].values())==5937
-    assert all("data/phases-"+name in p.links for name in ("summary.json","centers.csv","evidence.csv"))
+    assert all("data/phases-"+name in p.links for name in ("summary.json","centers.csv","evidence.csv","diagnostics.csv"))
     assert "data/LUNAR_PHASES.md" in p.links
+    with (out/"data/phases-diagnostics.csv").open() as f:
+        counts=Counter(row["status"] for row in csv.DictReader(f))
+    assert counts=={"OK":36,"REDUNDANT_BACKGROUND":6,"TARGET_ALIASED":54}
     assert "obliquity-manda-karna" in p.pages
     karna=json.loads((out/"data/karna-summary.json").read_text())
     assert karna["source"]["historical_amplitudes_deg"] is None

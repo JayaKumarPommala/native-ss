@@ -10,9 +10,11 @@ The static homepage gives searchable, mutually exclusive main-menu navigation fo
 
 ## Can the historical record separate lunar evection and tilt variation?
 
-[Source review and phase analysis](research/siddhantic-obliquity/LUNAR_PHASES.md) · [14 evidence checks](benchmarks/ss-lunar-phases/evidence.csv) · [Swiss comparison](benchmarks/ss-lunar-phases/summary.json)
+[Source review and phase analysis](research/siddhantic-obliquity/LUNAR_PHASES.md) · [14 evidence checks](benchmarks/ss-lunar-phases/evidence.csv) · [96 fit decisions](benchmarks/ss-lunar-phases/diagnostics.csv) · [Swiss comparison](benchmarks/ss-lunar-phases/summary.json)
 
 The historical amplitudes remain unknown. An experiment with 5,937 SS-selected times shows why quarter phases alone cannot identify both signals. The eight-phase control separates the tested terms. Run `PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_phases.py'` for offline replay.
+
+For a diagnostic run with pyswisseph installed, use `PYTHONPATH=optimized python benchmarks/ss-lunar-phases/compare.py --log-level DEBUG --log-file lunar-phases.log`. The four-phase expanded fit now reports inclination independently of the ambiguous evection signal. [Log fields and results](research/siddhantic-obliquity/LUNAR_PHASES.md#diagnosing-a-fit)
 
 ## Parameśvara’s manda-karṇa and the Moon
 

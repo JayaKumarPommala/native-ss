@@ -122,8 +122,11 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==21
+    assert len(examples)==22
     assert "obliquity-kapala" in p.pages
+    solar=json.loads((out/"data/solar-clock-summary.json").read_text())
+    assert solar["count"]==1062 and "data/solar-clock-solstices.csv" in p.links
+    assert (out/"data/SOLAR_CLOCK.md").is_file() and (out/"examples/ss_solar_clock.json").is_file()
     kapala=json.loads((out/"data/KAPALA.json").read_text())
     assert (out/"data/KAPALA.md").is_file() and (out/"examples/ss_kapala.json").is_file()
     assert kapala["physical"]["status"]=="UNDERDETERMINED"

@@ -1,0 +1,13 @@
+{
+  "mode": "ss_solar_clock",
+  "profile": "SS_SOLAR_CLOCK_V1",
+  "witness": "RANGANATHA_RECURRENCE",
+  "kali_day": 0,
+  "turn_after_rise_days": "1/4",
+  "rise_span_days": "1",
+  "latitude_deg": 24,
+  "day_cycles": "33.75",
+  "night_cycles": "26.25",
+  "cycle_error": "1/120",
+  "shadow_error_angula": "1/100"
+}

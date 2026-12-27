@@ -241,6 +241,7 @@ def build_atlas(out, accuracy_html):
         ('time_conversion_historical.json','Standalone historical conversion'),('birth_workflow_geometry.json','Birth request with geometry'),
         ('sky_geometry_observations.json','Date-free sky geometry'),('ss_geometry_trace.json','Standalone geometry trace'),
         ('ss_instruments_synthetic.json','Synthetic gnomon and water clock readings at two sites'),
+        ('ss_solar_clock.json','Solar clock, changing declination and Earth-centred relative motion'),
         ('ss_kapala.json','Gold pin, bowl throughput and day/night count ratios'),
         ('ss_instruments.json','Laṅkā rising times, gnomon readings, globe and water clock'),
         ('ss_inference.json','SS-only motion, latitude, apparent disks and inverse rising times'),

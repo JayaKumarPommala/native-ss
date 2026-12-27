@@ -40,6 +40,9 @@ def main():
                  "SS_INFERENCE.md", "SS_INFERENCE.json",
                  "INSTRUMENTS.md", "INSTRUMENTS.json", "KAPALA.md", "KAPALA.json"):
         shutil.copyfile(historical/name, out/"data"/name)
+    shutil.copyfile(historical/"SOLAR_CLOCK.md", out/"data/SOLAR_CLOCK.md")
+    for name in ("summary.json", "solstices.csv"):
+        shutil.copyfile(root/"benchmarks/ss-solar-clock"/name, out/"data"/("solar-clock-"+name))
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

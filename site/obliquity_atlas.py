@@ -198,6 +198,19 @@ def kapala_page(root, page, panel, link, equation, callout, report_block):
     body += callout("What remains unknown",
         "The source gives no calibrated relation from filling time to gravitational strength, no external moment weights and no dated sequence establishing a change in tilt.")
     body += "<p>"+link("examples/ss_kapala.json","Input JSON")+" · "+link("data/KAPALA.json","Calculations")+" · "+link("data/KAPALA.md","Sources and derivation")+"</p>"
+    audit = json.loads((root/"benchmarks/ss-solar-clock/summary.json").read_text())
+    metrics = audit["metrics"]
+    stages = [("Original clock","ranga_previous"),("Daily solar motion","ranga_own_period"),
+              ("Relative turn","ranga_turn_table"),("Geometric shadow","ranga_turn_shadow"),
+              ("Chord inversion","relative_turn"),("Moving Sun with turning time","ranga_moving")]
+    errors = [(title, f'{metrics[key+"_error_arcsec"]["mae"]:.4f}″') for title,key in stages]
+    body += panel("Solar motion between sunrise and sunset",
+        "<p>We tested both solstices in every year from 1500 through 2030 at 24° N, 0° longitude. Swiss Ephemeris supplies ideal times. This measures how accurately the clock recovers tilt from those inputs.</p>"+
+        table(["Raṅganātha comparison","Mean absolute error"], errors)+
+        "<p>The moving calculation requires the turning time and sunrise interval. Each horizon crossing then has its own declination. The original SS tables and the fixed tilt remain unchanged.</p>"+
+        f'<p>The separate Moon–Sun elongation error averages {metrics["ranga_elongation_error_deg"]["mae"]:.3f}°. Lunar motion enters the relative orbital calculation separately from the solar clock.</p>'+
+        link("examples/ss_solar_clock.json","Input JSON")+" · "+link("data/solar-clock-solstices.csv","All solstices")+" · "+link("data/solar-clock-summary.json","Error metrics")+" · "+link("data/SOLAR_CLOCK.md","Derivation"))
+    body += report_block(folder/"SOLAR_CLOCK.md","Read the orbital and solar clock analysis")
     body += report_block(folder/"KAPALA.md","Read the derivation and uncertainty checks")
     return page("obliquity-kapala","Gold pin and water clock",body,
                 "How the pin constrains flow and which clock errors cancel in a solstice measurement.",GROUP)

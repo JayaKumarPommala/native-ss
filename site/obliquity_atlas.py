@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-turns", "Two lunar rotations"),
          ("obliquity-lunar-reflection", "Lunar epicycle test"),
          ("obliquity-lunar-inverse", "Lunar reverse engineering"),
          ("obliquity-lunar-coupling", "Sun–Moon coupling"),
@@ -172,6 +173,53 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def turns_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-lunar-turns"
+    def read(name):
+        return json.loads((folder/name).read_text())
+    native = read("ss.json")
+    comparison = read("comparison.json")
+    replay = read("replay.json")
+    witness = "RANGANATHA_RECURRENCE"
+    bound = read("limits.json")[witness]["each_turn_upper"]
+    lunar = native["lunar"][witness]["960"]
+    reflection = native["reflection"][witness]["192"]
+    body = callout("Two rotations at the ordinary manda period",
+        "The lunar manda correction and reconstructed distance produce two rotations at the anomaly period. At the evection period both cancel. Even assigning the epicycle size by speed class would leave a large shortfall.")
+    rows = [("SS at ordinary anomaly", *(f'{lunar["M"]["combined"][k+"_size"]:.9f}' for k in ("positive","negative"))),
+            ("SS at evection","0","0"),
+            ("Experimental B and C at evection", *(f'{reflection["both"][k+"_size"]:.9f}' for k in ("positive","negative"))),
+            ("Swiss at evection", *(f'{comparison["swiss"][k]["mean"]:.9f}' for k in ("positive","negative")))]
+    body += panel("Which period is present?",
+        "<p>Plot log distance on the horizontal axis and the longitude correction in radians on the vertical axis. At each frequency the motion separates into two rotations in opposite directions. The table gives their dimensionless magnitudes.</p>"+
+        table(["Series","Positive rotation","Negative rotation"],rows)+
+        f'<p>The SS results average over independent angles. The Swiss means cover {replay["daily_samples"]:,} dates in {replay["decades"]} decades. Varying only the size within the SS range bounds each evection rotation by {bound:.9f}.</p>'+
+        "<p>"+link("#SS.2.39","Epicycle components")+" · "+link("#SS.2.43","Order of correction")+" · "+link("#obliquity-lunar-reflection","Earlier projection")+"</p>")
+    labels = ("Vakrā","Ativakrā","Vikalā","Mandā","Mandatarā","Samā","Śīghratarā","Śīghrā","Unresolved")
+    counts = [(name, *(native["lunar"][w]["960"]["by_class"][name.upper()]["anomalies"]
+                       for w in (witness,"GRETIL_NUMBER_WORDS"))) for name in labels]
+    body += panel("Speed classes and the śīghra correction",
+        "<p>At a fixed lunar anomaly the SS speed label stays the same when the solar direction changes. The cancellation holds separately in every populated group. Each column counts 960 equally spaced anomaly samples.</p>"+
+        table(["Class","Raṅganātha","GRETIL"],counts)+
+        "<p>Unresolved samples lack a stable label at the two sampling intervals. We kept them in the total. Śīghrā denotes a fast direct speed. SS II.43 assigns the separate śīghra operation to the five planets.</p>"+
+        "<p>"+link("#SS.2.12","Eight motions")+" · "+link("#obliquity-gati","How speeds are classified")+"</p>"+
+        '<details class="report"><summary>Four-stage planetary controls</summary><p>Each planet uses its own conjunction angle and final hypotenuse. These values test the mixing of two angles in the planetary rule.</p>'+
+        table(["Planet","Positive rotation","Negative rotation"],
+              [(body.title(), *(f'{v["96"]["combined"][k+"_size"]:.8f}' for k in ("positive","negative")))
+               for body,v in native["planets"].items()])+"</details>")
+    body += panel("Why the positive rotation nearly cancels",
+        "<p>The experimental solar reflection changes bhujaphala (B) and koṭiphala (C). The signed contributions oppose each other in the first column and reinforce each other in the second.</p>"+
+        table(["Change","Signed positive term","Signed negative term"],
+              [(label, *(f'{reflection[k][sign][0]:+.9f}' for sign in ("positive","negative")))
+               for k,label in (("B_only","B alone"),("C_only","C alone"),("both","Both"),("projected_arc","Projected arc"))])+
+        "<p>"+link("data/LUNAR_TURNS.md","Derivation and sources")+" · "+
+        " · ".join(link("data/turns-"+k+".json",v) for k,v in
+                  (("ss","SS grids"),("limits","Size bound"),("comparison","Paired results"),("replay","Swiss replay")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_TURNS.md","Equations, evidence and tests")
+    return page("obliquity-lunar-turns","Two lunar rotations",body,
+                "Separate the ordinary manda oscillation from the effect of the solar direction.",GROUP)
 
 
 def reflection_page(root, page, panel, link, equation, callout, report_block):
@@ -809,6 +857,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(turns_page(root, page, panel, link, equation, callout, report_block))
     generated.append(reflection_page(root, page, panel, link, equation, callout, report_block))
     generated.append(inverse_page(root, page, panel, link, equation, callout, report_block))
     generated.append(coupling_page(root, page, panel, link, equation, callout, report_block))

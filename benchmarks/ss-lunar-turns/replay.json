@@ -1,0 +1,9 @@
+{
+  "swiss": "2.10.03",
+  "backend": "Moshier",
+  "flags": 84,
+  "decades": 52,
+  "daily_samples": 189926,
+  "complex_coefficients": 104,
+  "max_abs_error": 1.2842886160614344e-16
+}

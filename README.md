@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Two rotations in the lunar epicycle
+
+[Source rules and derivation](research/siddhantic-obliquity/LUNAR_TURNS.md) · [Swiss comparison](benchmarks/ss-lunar-turns/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-turns)
+
+The received lunar calculation produces both rotations at the ordinary anomaly period. At the evection period they cancel within each motion class. The independent size bound, separate five-planet controls and fresh Swiss replay explain what the tested rules can recover.
+
 ## Can a solar projection explain both lunar signals?
 
 [Derivation and source limits](research/siddhantic-obliquity/LUNAR_REFLECTION.md) · [Paired tests](benchmarks/ss-lunar-reflection/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-reflection)

@@ -1,0 +1,26 @@
+{
+  "GRETIL_NUMBER_WORDS": {
+    "rho_min": "19/216",
+    "rho_max": "4/45",
+    "half_span": "1/2160",
+    "inverse_slope_rad": 1.0045382759525399,
+    "max_log_radius_change": 0.0007186044524253533,
+    "max_angle_change_deg": 0.02664620535714286,
+    "each_turn_upper": 0.0008559654774716318,
+    "angle_semiamplitude_upper_deg": 0.05329241071428572,
+    "raw_continuous_positive": -0.00019648758406406834,
+    "raw_continuous_negative": -0.08829942613669668
+  },
+  "RANGANATHA_RECURRENCE": {
+    "rho_min": "19/216",
+    "rho_max": "4/45",
+    "half_span": "1/2160",
+    "inverse_slope_rad": 1.0045382759525399,
+    "max_log_radius_change": 0.0007186044524253533,
+    "max_angle_change_deg": 0.02664620535714286,
+    "each_turn_upper": 0.0008559654774716318,
+    "angle_semiamplitude_upper_deg": 0.05329241071428572,
+    "raw_continuous_positive": -0.00019648758406406834,
+    "raw_continuous_negative": -0.08829942613669668
+  }
+}

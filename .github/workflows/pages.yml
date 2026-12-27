@@ -87,6 +87,8 @@ jobs:
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_inverse.py'
       - name: Verify the SS epicycle hypothesis and angular phase controls
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_reflection.py'
+      - name: Verify lunar rotations, speed classes and planetary controls
+        run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_turns.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

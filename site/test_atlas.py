@@ -137,6 +137,12 @@ def test(out):
     assert all("data/phases-resampled-"+y+".csv" in p.links for y in rerun["windows"])
     assert all("data/"+x in p.links for x in ("phases-refits.csv","phases-resampling.json","LUNAR_RESAMPLING.md"))
     assert len({x for x in p.links if "refits.csv?plain=1#L" in x})==54
+    assert "obliquity-lunar-turns" in p.pages and "data/LUNAR_TURNS.md" in p.links
+    assert all("data/turns-"+name+".json" in p.links for name in
+               ("ss","limits","comparison","replay"))
+    turns=json.loads((out/"data/turns-ss.json").read_text())
+    assert len(turns["planets"])==5 and "MOON" not in turns["planets"]
+    assert json.loads((out/"data/turns-replay.json").read_text())["daily_samples"]==189926
     assert "obliquity-lunar-reflection" in p.pages and "data/LUNAR_REFLECTION.md" in p.links
     assert all("data/reflection-"+name in p.links for name in
                ("ss.json","carrier.json","comparison.json","turns.csv"))

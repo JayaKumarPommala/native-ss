@@ -59,6 +59,12 @@ jobs:
           python -m unittest discover -s tests -p 'test_ss_instruments.py'
           python -m ss_accuracy.instruments examples/ss_instruments.json > /tmp/ss_instruments.json
           diff -u research/siddhantic-obliquity/INSTRUMENTS.json /tmp/ss_instruments.json
+      - name: Verify the SS gold pin and kapāla timing ratios
+        run: |
+          export PYTHONPATH=optimized
+          python -m unittest discover -s tests -p 'test_ss_kapala.py'
+          python -m ss_accuracy.kapala examples/ss_kapala.json > /tmp/ss_kapala.json
+          diff -u research/siddhantic-obliquity/KAPALA.json /tmp/ss_kapala.json
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

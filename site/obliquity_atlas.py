@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-kapala", "Gold pin & water clock"),
          ("obliquity-instruments", "Laṅkā & instruments"),
          ("obliquity-ss-inference", "SS motion, force & tilt"),
          ("obliquity-attraction", "Earth’s pull & planetary motion"),
@@ -163,6 +164,43 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def kapala_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"research/siddhantic-obliquity"
+    result = json.loads((folder/"KAPALA.json").read_text(encoding="utf-8"))
+    gauge = result["gauge"]
+    geom = gauge["conditional_hemisphere"]
+    body = panel("What the gold pin fixes",
+        "<p>SS XIII.23 gives the bowl’s timing. The commentary specifies the gold pin by weight and length. Those two measurements give its weight per unit length. Turning that value into an aperture needs additional information about the pin.</p>"+
+        table(["Quantity","Value"],[
+            ("Gold pin","10/3 māṣas over 4 aṅgulas"),
+            ("Weight per unit length",gauge["pin_linear_weight_masha_per_angula"]+" māṣa per aṅgula"),
+            ("Nominal water throughput",gauge["nominal_water_pala_per_prana"]+" pala per prāṇa"),
+            ("Water at half depth, ideal hemisphere",geom["water_at_half_depth_pala"]+" palas")])+
+        "<p>"+link("#SS.13.23","SS XIII.23")+" · "+link("#obliquity-instruments","Clock and gnomon")+"</p>")
+    body += panel("One constraint on aperture and speed",
+        equation("d² × v = "+geom["diameter_squared_times_mean_speed_angula3_per_prana"]+" cubic aṅgulas per prāṇa")+
+        "<p>Assume a full hemispherical interior of radius 6 aṅgulas, a circular hole and a 360-prāṇa fill. Dividing the bowl volume by the hole area cancels the circle factor. A smaller aperture requires a higher mean speed for the same filling time.</p>"+
+        "<p>The pin calculation gives exactly this same constraint when the unknown material scales are eliminated. The two routes share the bowl capacity and period. They give no separate gravity measurement.</p>")
+    rows = []
+    for title,r in zip(("Number words","Raṅganātha recurrence"),result["results"]):
+        check = r["synthetic_check"]
+        lo,hi = check["clock_tilt_deg"]
+        low,high = check["conditional_balance_ratio"]
+        rows.append((title,f"{lo:.6f}° to {hi:.6f}°",f"{low:.6f} to {high:.6f}"))
+    body += panel("A clock test that cancels the common rate",
+        equation("Time asymmetry = (day count − night count) / (day count + night count)")+
+        "<p>The same factor multiplying both counts leaves this ratio unchanged. If the clock runs differently at night, the cancellation fails. At the equator equal day and night counts cannot distinguish different tilts.</p>"+
+        "<h3>Synthetic test using a 24° input</h3>"+
+        table(["Sine table","Recovered tilt interval","Required lunar / solar weight"],rows)+
+        "<p>These intervals use exact simulated counts and the SS solar-day bounds. Doubling both counts leaves the inferred tilt unchanged and doubles the inferred flow. The last column shows what would balance opposed polar moments under the assumed geometry.</p>")
+    body += callout("What remains unknown",
+        "The source gives no calibrated relation from filling time to gravitational strength, no external moment weights and no dated sequence establishing a change in tilt.")
+    body += "<p>"+link("examples/ss_kapala.json","Input JSON")+" · "+link("data/KAPALA.json","Calculations")+" · "+link("data/KAPALA.md","Sources and derivation")+"</p>"
+    body += report_block(folder/"KAPALA.md","Read the derivation and uncertainty checks")
+    return page("obliquity-kapala","Gold pin and water clock",body,
+                "How the pin constrains flow and which clock errors cancel in a solstice measurement.",GROUP)
 
 
 def instruments_page(root, page, panel, link, equation, callout, report_block):
@@ -367,7 +405,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
                  dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
                  R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
                 for key,name,period,rid,*_ in PROFILES],raw_first=True))
-    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-instruments","Laṅkā, shadows and instruments")+" · "+link("#obliquity-ss-inference","SS motion, force and tilt")+" · "+link("#obliquity-gati","Comparative orbital inclinations")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-kapala","Gold pin and water clock")+" · "+link("#obliquity-instruments","Laṅkā, shadows and instruments")+" · "+link("#obliquity-ss-inference","SS motion, force and tilt")+" · "+link("#obliquity-gati","Comparative orbital inclinations")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
     overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
     generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
 
@@ -410,6 +448,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(kapala_page(root, page, panel, link, equation, callout, report_block))
     generated.append(instruments_page(root, page, panel, link, equation, callout, report_block))
     generated.append(inference_page(root, page, panel, link, equation, callout, report_block))
     generated.append(gati_page(root, page, panel, link, equation, callout, report_block))

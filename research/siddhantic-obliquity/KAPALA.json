@@ -1,0 +1,126 @@
+{
+  "profile": "SS_KAPALA_V1",
+  "gauge": {
+    "commentary": {
+      "copper_pala": 10,
+      "height_angula": 6,
+      "mouth_angula": 12,
+      "capacity_water_pala": 60,
+      "pin_angula": 4,
+      "pin_masha": "10/3"
+    },
+    "period_prana": 360,
+    "pin_linear_weight_masha_per_angula": "5/6",
+    "nominal_water_pala_per_prana": "1/6",
+    "conditional_hemisphere": {
+      "radius_angula": 6,
+      "volume_over_circle_factor": "144",
+      "volume_rate_over_circle_factor": "2/5",
+      "water_at_half_depth_pala": "75/4",
+      "diameter_squared_times_U_S": "8",
+      "mean_speed_over_U_S": "1/5",
+      "diameter_squared_times_mean_speed_angula3_per_prana": "8/5",
+      "diameter_angula": null,
+      "mean_speed_angula_per_prana": null,
+      "scaling_check": "For any positive k, replacing U S by k times U S divides diameter squared by k and multiplies mean speed by k."
+    },
+    "conditions": "Full fill with negligible reset time. Geometry additionally assumes an inner hemisphere and a cylindrical pin fitting a circular hole exactly."
+  },
+  "results": [
+    {
+      "witness": "GRETIL_NUMBER_WORDS",
+      "synthetic_check": {
+        "source": "SYNTHETIC_XII_68",
+        "day_cycles": 33.8896821473927,
+        "night_cycles": 26.28690499488782,
+        "clock_tilt_deg": [
+          23.997631803390174,
+          24.00236810614634
+        ],
+        "implied_prana_per_cycle": [
+          359.9589172449065,
+          360.0410827550935
+        ],
+        "conditional_full_fill": {
+          "mean_water_pala_per_prana": [
+            0.16664764904290963,
+            0.16668568863145453
+          ],
+          "diameter_squared_times_mean_speed": [
+            1.5998174308119324,
+            1.6001826108619635
+          ]
+        },
+        "doubling_both_counts_preserves_tilt": true,
+        "doubled_count_flow": {
+          "mean_water_pala_per_prana": [
+            0.33329529808581926,
+            0.33337137726290905
+          ],
+          "diameter_squared_times_mean_speed": [
+            3.199634861623865,
+            3.200365221723927
+          ]
+        },
+        "conditional_balance_ratio": [
+          0.9692609820410664,
+          1.039931671106326
+        ]
+      },
+      "unverified_campaigns": [],
+      "unverified_changes": []
+    },
+    {
+      "witness": "RANGANATHA_RECURRENCE",
+      "synthetic_check": {
+        "source": "SYNTHETIC_XII_68",
+        "day_cycles": 33.8911655401892,
+        "night_cycles": 26.285421602091315,
+        "clock_tilt_deg": [
+          23.99762338690118,
+          24.002376523875093
+        ],
+        "implied_prana_per_cycle": [
+          359.9589172449065,
+          360.0410827550935
+        ],
+        "conditional_full_fill": {
+          "mean_water_pala_per_prana": [
+            0.16664764904290963,
+            0.16668568863145453
+          ],
+          "diameter_squared_times_mean_speed": [
+            1.5998174308119324,
+            1.6001826108619635
+          ]
+        },
+        "doubling_both_counts_preserves_tilt": true,
+        "doubled_count_flow": {
+          "mean_water_pala_per_prana": [
+            0.33329529808581926,
+            0.33337137726290905
+          ],
+          "diameter_squared_times_mean_speed": [
+            3.199634861623865,
+            3.200365221723927
+          ]
+        },
+        "conditional_balance_ratio": [
+          0.9690110413457392,
+          1.0395347948687652
+        ]
+      },
+      "unverified_campaigns": [],
+      "unverified_changes": []
+    }
+  ],
+  "physical": {
+    "earth_gravity_magnitude": null,
+    "solar_lunar_torque": null,
+    "time_dependent_obliquity": null,
+    "status": "UNDERDETERMINED"
+  },
+  "native_constants_changed": false,
+  "authenticated_campaigns": 0,
+  "scope": "SS and its commentaries. Each day/night pair assumes a common cycle duration. Calibration checks do not certify observations or measure forces."
+}

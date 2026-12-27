@@ -177,6 +177,10 @@ def run_request(req,telemetry=None):
         if telemetry:telemetry.mark("physical_obliquity_research")
         from physical_obliquity import run_physical_obliquity
         return run_physical_obliquity(req)
+    if req.get("mode") == "ss_kapala":
+        if telemetry:telemetry.mark("ss_kapala")
+        from ss_accuracy.kapala import run
+        return run(req)
     if req.get("mode") == "ss_instruments":
         if telemetry:telemetry.mark("ss_instruments")
         from ss_accuracy.instruments import run

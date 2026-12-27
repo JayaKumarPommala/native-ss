@@ -122,7 +122,14 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==20
+    assert len(examples)==21
+    assert "obliquity-kapala" in p.pages
+    kapala=json.loads((out/"data/KAPALA.json").read_text())
+    assert (out/"data/KAPALA.md").is_file() and (out/"examples/ss_kapala.json").is_file()
+    assert kapala["physical"]["status"]=="UNDERDETERMINED"
+    assert kapala["gauge"]["conditional_hemisphere"]["diameter_squared_times_mean_speed_angula3_per_prana"]=="8/5"
+    for row in kapala["results"]:
+        assert row["synthetic_check"]["doubling_both_counts_preserves_tilt"]
     assert (out/"examples/ss_instruments_synthetic.json").is_file()
     assert "obliquity-instruments" in p.pages
     instruments=json.loads((out/"data/INSTRUMENTS.json").read_text())

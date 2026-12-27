@@ -1,0 +1,76 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "compare"}
+{"event": "START", "level": "INFO", "stage": "decades"}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016029729401285157, "positive": 0.0062109731741937305, "year": 1500}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016025660073317058, "positive": 0.006209944714434334, "year": 1510}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.01602184135567828, "positive": 0.006208188916814024, "year": 1520}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.01602639503562093, "positive": 0.006210108028850616, "year": 1530}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016027845647070715, "positive": 0.006210244997212361, "year": 1540}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016023956641766045, "positive": 0.0062091063191537284, "year": 1550}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.01602290895329091, "positive": 0.006208848859091083, "year": 1560}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016027610938032642, "positive": 0.006210150173819188, "year": 1570}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.01602956540066773, "positive": 0.0062112406047889444, "year": 1580}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016023345736341697, "positive": 0.006208669242566504, "year": 1590}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016022810067014476, "positive": 0.006208854282782062, "year": 1600}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016027454734904082, "positive": 0.006210146610483647, "year": 1610}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016027304085548828, "positive": 0.006210191161877809, "year": 1620}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016022622984984306, "positive": 0.006208756354345017, "year": 1630}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.01602395973226461, "positive": 0.006208963948650913, "year": 1640}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.01602986740471944, "positive": 0.006211404094358291, "year": 1650}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016027301659421785, "positive": 0.00621007378705131, "year": 1660}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016022939245649456, "positive": 0.006209023300037074, "year": 1670}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016024155341731044, "positive": 0.0062091733171358585, "year": 1680}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016028314732555515, "positive": 0.006210592150766474, "year": 1690}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016026281725206638, "positive": 0.006210138858969559, "year": 1700}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016022047097792088, "positive": 0.0062084058079104, "year": 1710}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016026463376333427, "positive": 0.006210353340102077, "year": 1720}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016029975886212265, "positive": 0.006211135473590689, "year": 1730}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.01602632294965015, "positive": 0.006210259003720229, "year": 1740}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016022133329030738, "positive": 0.0062086146992893256, "year": 1750}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016026215333181368, "positive": 0.006209986555435565, "year": 1760}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016028917629582015, "positive": 0.006211087113008499, "year": 1770}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016023876224390454, "positive": 0.0062090192168014115, "year": 1780}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.01602335562447111, "positive": 0.006209351196616171, "year": 1790}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.01602793256011824, "positive": 0.006210447532587252, "year": 1800}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.01602961523738588, "positive": 0.0062113232962131525, "year": 1810}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016024260838647313, "positive": 0.006209365483017632, "year": 1820}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016022828975330566, "positive": 0.006208772786847135, "year": 1830}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016027730657433098, "positive": 0.006210617972532325, "year": 1840}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.01602739463701849, "positive": 0.00621011530866188, "year": 1850}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016023201401786306, "positive": 0.0062091561749321655, "year": 1860}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016023610663733912, "positive": 0.00620886535288197, "year": 1870}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016029724849346942, "positive": 0.006211245327265329, "year": 1880}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.0160280133194329, "positive": 0.006210527264831216, "year": 1890}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.01602232657192985, "positive": 0.006208467011460879, "year": 1900}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016024617604404694, "positive": 0.0062095147642232595, "year": 1910}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.01602801352168509, "positive": 0.0062101955828515985, "year": 1920}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016026019828004764, "positive": 0.006209971745707709, "year": 1930}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016022026163794313, "positive": 0.0062082769171368625, "year": 1940}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016025992777255985, "positive": 0.006209884249636889, "year": 1950}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016029770194341524, "positive": 0.006211086060075288, "year": 1960}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.0160259934396527, "positive": 0.006209696685752554, "year": 1970}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016022529946987767, "positive": 0.006208824825905087, "year": 1980}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016025359271715674, "positive": 0.006209307855446682, "year": 1990}
+{"count": 3653, "event": "REPLAY", "level": "INFO", "negative": 0.016028927941511093, "positive": 0.006210992490808178, "year": 2000}
+{"count": 3652, "event": "REPLAY", "level": "INFO", "negative": 0.016027291015864212, "positive": 0.0062103516033541065, "year": 2021}
+{"decades": 52, "event": "JOINT_BOUNDS", "level": "WARNING", "max_replay_error": 1.2842886160614344e-16, "mean_longitude_deg": 1.2740095284027524, "mean_negative": 0.016025853072405696, "mean_positive": 0.006209807915307424, "min_pair_norm": 0.017182578678806487, "min_positive": 0.006208188916814024, "reference_excluded": true, "required_rms_deg": 5.692371661606941, "samples": 189926, "solar_only_excluded": true}
+{"event": "PASS", "level": "INFO", "stage": "decades"}
+{"event": "START", "level": "INFO", "stage": "paired", "year": "1500"}
+{"event": "SWISS_REPLAY", "level": "INFO", "max_error": 0.0, "samples": 4947, "year": 1500}
+{"event": "SWISS_MAXIMA", "level": "INFO", "log_radius": 0.002818685147755278, "log_radius_cos": 0.002812004192505189, "offset_deg": 4.529719027474079, "offset_sin_deg": -4.518598816830047, "samples": 265, "year": "1500"}
+{"event": "DISTANCE_SIGN", "level": "WARNING", "model": -0.004850545590171407, "negative_phase_error_deg": 177.8753597704634, "swiss": 0.002812004192505189, "trial": "lunar_axis_joint", "year": "1500"}
+{"event": "PASS", "level": "INFO", "stage": "paired", "year": "1500"}
+{"event": "START", "level": "INFO", "stage": "paired", "year": "1800"}
+{"event": "SWISS_REPLAY", "level": "INFO", "max_error": 0.0, "samples": 4947, "year": 1800}
+{"event": "SWISS_MAXIMA", "level": "INFO", "log_radius": 0.0028177413927746803, "log_radius_cos": 0.002784364396102785, "offset_deg": 4.525340951548819, "offset_sin_deg": -4.472642192363127, "samples": 265, "year": "1800"}
+{"event": "DISTANCE_SIGN", "level": "WARNING", "model": -0.004848088960317862, "negative_phase_error_deg": 175.42740466936016, "swiss": 0.002784364396102785, "trial": "lunar_axis_joint", "year": "1800"}
+{"event": "PASS", "level": "INFO", "stage": "paired", "year": "1800"}
+{"event": "START", "level": "INFO", "stage": "paired", "year": "2011"}
+{"event": "SWISS_REPLAY", "level": "INFO", "max_error": 0.0, "samples": 4947, "year": 2011}
+{"event": "SWISS_MAXIMA", "level": "INFO", "log_radius": 0.002819678711046961, "log_radius_cos": 0.0027529288337689393, "offset_deg": 4.530123732528134, "offset_sin_deg": -4.425748254439708, "samples": 265, "year": "2011"}
+{"event": "DISTANCE_SIGN", "level": "WARNING", "model": -0.004853841390762349, "negative_phase_error_deg": 173.6035384240819, "swiss": 0.0027529288337689393, "trial": "lunar_axis_joint", "year": "2011"}
+{"event": "PASS", "level": "INFO", "stage": "paired", "year": "2011"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "compare"}

@@ -1,0 +1,314 @@
+{
+  "base": "e457895a85c7fe84b3a07ab0ba0360029877ff64",
+  "swiss": "2.10.03",
+  "backend": "Moshier",
+  "daily": {
+    "mean_positive": 0.006209807915307424,
+    "mean_negative": 0.016025853072405696,
+    "min_positive": 0.006208188916814024,
+    "min_pair_norm": 0.017182578678806487,
+    "required_rms_deg": 5.692371661606941,
+    "solar_only_excluded": true,
+    "reference_excluded": true,
+    "max_replay_error": 1.2842886160614344e-16,
+    "decades": 52,
+    "mean_longitude_deg": 1.2740095284027524,
+    "samples": 189926
+  },
+  "paired": {
+    "1500": {
+      "swiss": {
+        "positive": [
+          0.006205581310055687,
+          -0.00022968957101861465
+        ],
+        "negative": [
+          -0.01601507014145549,
+          -0.0005924466949158056
+        ],
+        "positive_size": 0.006209830649441832,
+        "negative_size": 0.01602602460755804,
+        "longitude_deg": 1.2740206600371333,
+        "log_range": 0.009816193960201459,
+        "max_input_discrepancy": 0.0
+      },
+      "apogees": {
+        "samples": 265,
+        "offset_deg": 4.529719027474079,
+        "offset_sin_deg": -4.518598816830047,
+        "log_radius": 0.002818685147755278,
+        "log_radius_cos": 0.002812004192505189
+      },
+      "trials": {
+        "received": {
+          "positive": {
+            "fraction": 1.2725499242136144e-06,
+            "vector_error": 0.006209838542300303,
+            "phase_deg": null
+          },
+          "negative": {
+            "fraction": 3.933350136529962e-05,
+            "vector_error": 0.01602564285108715,
+            "phase_deg": null
+          }
+        },
+        "angle": {
+          "positive": {
+            "fraction": 0.000794287249808877,
+            "vector_error": 0.006204901664206037,
+            "phase_deg": 2.1279471281545272
+          },
+          "negative": {
+            "fraction": 0.1650570624133937,
+            "vector_error": 0.018669664888797,
+            "phase_deg": 177.87035825833985
+          }
+        },
+        "radial": {
+          "positive": {
+            "fraction": 0.00020220574148926583,
+            "vector_error": 0.00620857588012382,
+            "phase_deg": 2.1620922699419443
+          },
+          "negative": {
+            "fraction": 0.16514448252029518,
+            "vector_error": 0.018671065001521873,
+            "phase_deg": 177.87024209490102
+          }
+        },
+        "joint": {
+          "positive": {
+            "fraction": 0.0009974477886649303,
+            "vector_error": 0.006203640925432784,
+            "phase_deg": 2.1235161889057674
+          },
+          "negative": {
+            "fraction": 0.3302242456839716,
+            "vector_error": 0.0213154726702497,
+            "phase_deg": 177.8758804622369
+          }
+        },
+        "lunar_axis_ss": {
+          "positive": {
+            "fraction": 0.0007907056078879016,
+            "vector_error": 0.0062049243984994866,
+            "phase_deg": 2.2819768007557104
+          },
+          "negative": {
+            "fraction": 0.16412410983190115,
+            "vector_error": 0.01865471972659607,
+            "phase_deg": 177.86950140566955
+          }
+        },
+        "lunar_axis_joint": {
+          "positive": {
+            "fraction": 0.0010032940789872333,
+            "vector_error": 0.006203604922091181,
+            "phase_deg": 2.19091551596641
+          },
+          "negative": {
+            "fraction": 0.3283606393752096,
+            "vector_error": 0.021285616749964372,
+            "phase_deg": 177.8753597704634
+          }
+        }
+      }
+    },
+    "1800": {
+      "swiss": {
+        "positive": [
+          0.006190356364260272,
+          -0.0004953269992580424
+        ],
+        "negative": [
+          -0.015975468116685324,
+          -0.0012781573712195612
+        ],
+        "positive_size": 0.006210141765912565,
+        "negative_size": 0.0160265176446049,
+        "longitude_deg": 1.2740667346835755,
+        "log_range": 0.009816375879045804,
+        "max_input_discrepancy": 0.0
+      },
+      "apogees": {
+        "samples": 265,
+        "offset_deg": 4.525340951548819,
+        "offset_sin_deg": -4.472642192363127,
+        "log_radius": 0.0028177413927746803,
+        "log_radius_cos": 0.002784364396102785
+      },
+      "trials": {
+        "received": {
+          "positive": {
+            "fraction": 1.166428165551557e-06,
+            "vector_error": 0.006210142382491438,
+            "phase_deg": null
+          },
+          "negative": {
+            "fraction": 3.9097147009760846e-05,
+            "vector_error": 0.016025902983230447,
+            "phase_deg": null
+          }
+        },
+        "angle": {
+          "positive": {
+            "fraction": 0.0007940025739149499,
+            "vector_error": 0.006205226718149176,
+            "phase_deg": 4.589166299167364
+          },
+          "negative": {
+            "fraction": 0.1650358156417338,
+            "vector_error": 0.018664239478050626,
+            "phase_deg": 175.42734742588218
+          }
+        },
+        "radial": {
+          "positive": {
+            "fraction": 0.00020343998723946485,
+            "vector_error": 0.006208882954239435,
+            "phase_deg": 4.879376640587499
+          },
+          "negative": {
+            "fraction": 0.1651231727380571,
+            "vector_error": 0.018665635784120577,
+            "phase_deg": 175.42720828432326
+          }
+        },
+        "joint": {
+          "positive": {
+            "fraction": 0.0009970989875805489,
+            "vector_error": 0.0062039695494445265,
+            "phase_deg": 4.593556250133325
+          },
+          "negative": {
+            "fraction": 0.3301978640795323,
+            "vector_error": 0.021305768378327268,
+            "phase_deg": 175.4265070989149
+          }
+        },
+        "lunar_axis_ss": {
+          "positive": {
+            "fraction": 0.0007963475109362668,
+            "vector_error": 0.006205212008342351,
+            "phase_deg": 4.560985329003967
+          },
+          "negative": {
+            "fraction": 0.16410578645345697,
+            "vector_error": 0.018649373706753708,
+            "phase_deg": 175.4287353965228
+          }
+        },
+        "lunar_axis_joint": {
+          "positive": {
+            "fraction": 0.0010086863842481315,
+            "vector_error": 0.006203898592547402,
+            "phase_deg": 4.680684706672848
+          },
+          "negative": {
+            "fraction": 0.3283377930104578,
+            "vector_error": 0.021276016613741212,
+            "phase_deg": 175.42740466936016
+          }
+        }
+      }
+    },
+    "2011": {
+      "swiss": {
+        "positive": [
+          0.006171262172293516,
+          -0.0006917886656617161
+        ],
+        "negative": [
+          -0.01592578453965161,
+          -0.0017869460449331425
+        ],
+        "positive_size": 0.006209915326082869,
+        "negative_size": 0.016025722740984523,
+        "longitude_deg": 1.2740082146136202,
+        "log_range": 0.009815807470639488,
+        "max_input_discrepancy": 0.0
+      },
+      "apogees": {
+        "samples": 265,
+        "offset_deg": 4.530123732528134,
+        "offset_sin_deg": -4.425748254439708,
+        "log_radius": 0.002819678711046961,
+        "log_radius_cos": 0.0027529288337689393
+      },
+      "trials": {
+        "received": {
+          "positive": {
+            "fraction": 1.0519854578183549e-06,
+            "vector_error": 0.006209910456878102,
+            "phase_deg": null
+          },
+          "negative": {
+            "fraction": 3.944260314647111e-05,
+            "vector_error": 0.01602602497002824,
+            "phase_deg": null
+          }
+        },
+        "angle": {
+          "positive": {
+            "fraction": 0.0007945957161978129,
+            "vector_error": 0.006205011577228359,
+            "phase_deg": 6.384104840130441
+          },
+          "negative": {
+            "fraction": 0.1650973646381136,
+            "vector_error": 0.018657416043758746,
+            "phase_deg": 173.61051021960128
+          }
+        },
+        "radial": {
+          "positive": {
+            "fraction": 0.00020412109156588623,
+            "vector_error": 0.006208655098913897,
+            "phase_deg": 6.171449458445885
+          },
+          "negative": {
+            "fraction": 0.16518516978988945,
+            "vector_error": 0.018658817163695895,
+            "phase_deg": 173.61060576269506
+          }
+        },
+        "joint": {
+          "positive": {
+            "fraction": 0.0009977177310303267,
+            "vector_error": 0.006203758106461453,
+            "phase_deg": 6.389399017366143
+          },
+          "negative": {
+            "fraction": 0.3302677144346735,
+            "vector_error": 0.021293724019010845,
+            "phase_deg": 173.6042174574426
+          }
+        },
+        "lunar_axis_ss": {
+          "positive": {
+            "fraction": 0.0007987709784336509,
+            "vector_error": 0.006204986872639138,
+            "phase_deg": 6.493447546746863
+          },
+          "negative": {
+            "fraction": 0.16416744307071857,
+            "vector_error": 0.018642577279324953,
+            "phase_deg": 173.60950978175885
+          }
+        },
+        "lunar_axis_joint": {
+          "positive": {
+            "fraction": 0.0010109621971470235,
+            "vector_error": 0.0062036762927695326,
+            "phase_deg": 6.38295806187471
+          },
+          "negative": {
+            "fraction": 0.3284073140082514,
+            "vector_error": 0.021264009628911725,
+            "phase_deg": 173.6035384240819
+          }
+        }
+      }
+    }
+  }
+}

@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-joint-apsis", "Apogee angle and distance"),
          ("obliquity-mandocca", "Moving lunar apogee"),
          ("obliquity-lunar-turns", "Two lunar rotations"),
          ("obliquity-lunar-reflection", "Lunar epicycle test"),
@@ -204,6 +205,51 @@ def apogee_plot(folder, h):
         path.append(f"{x:.2f},{y:.2f}")
     svg.append('<polyline points="'+" ".join(path)+'" fill="none" stroke="#115d56" stroke-width="3"/></g></svg>')
     return "".join(svg)
+
+
+def joint_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-joint-apsis"
+    native = json.loads((folder/"native.json").read_text())
+    peaks = json.loads((folder/"peaks.json").read_text())["windows"]
+    scores = json.loads((folder/"comparison.json").read_text())
+    daily = scores["daily"]
+    bounds = native["bounds"]["RANGANATHA_RECURRENCE"]
+    grid = native["grids"]["RANGANATHA_RECURRENCE_REPOSITORY"]["384"]
+    body = callout("Does a longer or shorter mandocca vector help?",
+        "The full displacement roughly doubles the trial longitude signal. It exceeds the allowed size range for most phases and reverses the main distance variation at lunar apogee.")
+    rows = []
+    for key,label in (("received","Received SS"),("angle","Angle only"),("radial","Length only"),
+                      ("joint","Both, Earth axis"),("lunar_axis_ss","Moon axis, SS size"),
+                      ("lunar_axis_joint","Both, Moon axis")):
+        r = grid[key]
+        rows.append((label,f'{r["positive_size"]:.9f}',f'{r["negative_size"]:.9f}',
+                     f'{r["longitude_deg"]:.5f}°',f'{r["outside"]/r["samples"]:.1%}'))
+    rows.append(("Swiss, 52 decades",f'{daily["mean_positive"]:.9f}',f'{daily["mean_negative"]:.9f}',
+                 f'{daily["mean_longitude_deg"]:.5f}°',"—"))
+    body += panel("Two rotations at evection",
+        "<p>The first two columns measure positive and negative rotation of the combined log-distance and angular signal. The last column counts phases outside the SS epicycle interval of 31°40′ to 32°. Only the received row represents the unmodified rule.</p>"+
+        table(["Trial","Positive","Negative","Longitude","Outside range"],rows)+
+        "<p>"+link("#SS.2.38","Corrected epicycle size")+" · "+link("#obliquity-mandocca","Angle-only test")+" · "+
+        link("#obliquity-lunar-turns","Rotation definitions")+"</p>")
+    events = []
+    for year,sample in scores["paired"].items():
+        a,b = peaks[year]["lunar_axis_joint"],sample["apogees"]
+        events.append((year+"–"+str(int(year)+19),f'{a["offset_sin_deg"]:+.4f}°',f'{b["offset_sin_deg"]:+.4f}°',
+                       f'{a["log_radius_cos"]:+.6f}',f'{b["log_radius_cos"]:+.6f}'))
+    body += panel("What changes at maximum distance?",
+        "<p>Each window contains 265 maxima in each series. The angular sine terms have the same sign. The log-distance cosine terms have opposite signs. These coefficients use twice the angle from the mean lunar apogee to the mean Sun.</p>"+
+        table(["UT years","Trial angle","Swiss angle","Trial distance","Swiss distance"],events)+
+        "<p>The comparison uses the full Moon-axis hypothesis. Swiss supplies modeled positions for comparison only.</p>")
+    body += panel("Limit inside the SS size interval",
+        equation(f'Combined magnitude ≤ {bounds["reference_joint_norm_limit"]:.6f} · Swiss minimum {daily["min_pair_norm"]:.6f}')+
+        "<p>This bound allows any size variation in the interval and any shift up to the reflected vector’s peak. The derivation assumes the reconstructed manda triangle and independent phases.</p><p>"+
+        link("data/JOINT_APSIS.md","Derivation and references")+" · "+
+        " · ".join(link("data/joint-"+name,label) for name,label in
+            (("native.json","SS projections"),("peaks.json","Maxima"),("comparison.json","Swiss comparison"),
+             ("native.jsonl","SS log"),("peaks.jsonl","Maximum log"),("comparison.jsonl","Comparison log")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/JOINT_APSIS.md","Methods and reproduction")
+    return page("obliquity-joint-apsis","Apogee angle and distance",body,
+                "Simultaneous angular and radial displacement of the lunar mandocca.",GROUP)
 
 
 def mandocca_page(root, page, panel, link, equation, callout, report_block):
@@ -931,6 +977,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(joint_page(root, page, panel, link, equation, callout, report_block))
     generated.append(mandocca_page(root, page, panel, link, equation, callout, report_block))
     generated.append(turns_page(root, page, panel, link, equation, callout, report_block))
     generated.append(reflection_page(root, page, panel, link, equation, callout, report_block))

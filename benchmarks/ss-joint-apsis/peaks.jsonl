@@ -1,0 +1,60 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "simulate"}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "received", "year": 1500}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 9.872662790147371e-09, "level": "INFO", "log_radius": 0.0, "log_radius_cos": 0.0, "offset_deg": 0.0, "offset_sin_deg": 0.0, "samples": 265, "trial": "received", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "received", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "angle", "year": 1500}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 2.7100282324767598e-08, "level": "INFO", "log_radius": 9.269392517603398e-14, "log_radius_cos": -7.145772205098884e-14, "offset_deg": 3.4313794638977733, "offset_sin_deg": -3.4313794439313465, "samples": 265, "trial": "angle", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "angle", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "radial", "year": 1500}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 1.7345130473286326e-08, "level": "INFO", "log_radius": 0.004885837707623925, "log_radius_cos": -0.004885837654284826, "offset_deg": 1.108165628615492e-08, "offset_sin_deg": 1.1081484695211163e-08, "samples": 265, "trial": "radial", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "radial", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "joint", "year": 1500}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 3.202107909047122e-08, "level": "INFO", "log_radius": 0.004886154574489368, "log_radius_cos": -0.0048861545209430484, "offset_deg": 3.4313794584067066, "offset_sin_deg": -3.431379438440363, "samples": 265, "trial": "joint", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "joint", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_ss", "year": 1500}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 2.7342114209695335e-08, "level": "INFO", "log_radius": 5.158470091276994e-14, "log_radius_cos": 2.463689836037337e-14, "offset_deg": 3.408676534423104, "offset_sin_deg": -3.4086764993266385, "samples": 265, "trial": "lunar_axis_ss", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_ss", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_joint", "year": 1500}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 3.567006745569802e-08, "level": "INFO", "log_radius": 0.004850549471768683, "log_radius_cos": -0.004850545590171407, "offset_deg": 3.4085073113661113, "offset_sin_deg": -3.4085072761515267, "samples": 265, "trial": "lunar_axis_joint", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_joint", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "received", "year": 1800}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 9.872662790147371e-09, "level": "INFO", "log_radius": 0.0, "log_radius_cos": 0.0, "offset_deg": 0.0, "offset_sin_deg": 0.0, "samples": 265, "trial": "received", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "received", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "angle", "year": 1800}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 2.7025528555381155e-08, "level": "INFO", "log_radius": 1.48152007451644e-14, "log_radius_cos": -5.644505715334418e-15, "offset_deg": 3.430546078406854, "offset_sin_deg": -3.430546078292994, "samples": 265, "trial": "angle", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "angle", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "radial", "year": 1800}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 1.7345263273572543e-08, "level": "INFO", "log_radius": 0.004886095825378857, "log_radius_cos": -0.004886095817436997, "offset_deg": 1.1020376793109532e-08, "offset_sin_deg": 1.1019498396070168e-08, "samples": 265, "trial": "radial", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "radial", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "joint", "year": 1800}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 3.085679609967997e-08, "level": "INFO", "log_radius": 0.004886415134005359, "log_radius_cos": -0.004886415125965614, "offset_deg": 3.430546072085896, "offset_sin_deg": -3.4305460719720444, "samples": 265, "trial": "joint", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "joint", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_ss", "year": 1800}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 2.6993191060796045e-08, "level": "INFO", "log_radius": 9.187229012583396e-14, "log_radius_cos": 8.723911237036252e-14, "offset_deg": 3.4096585767364123, "offset_sin_deg": -3.40965857664958, "samples": 265, "trial": "lunar_axis_ss", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_ss", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_joint", "year": 1800}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 3.524015466238995e-08, "level": "INFO", "log_radius": 0.0048480892680427875, "log_radius_cos": -0.004848088960317862, "offset_deg": 3.4094899948175206, "offset_sin_deg": -3.409489994730933, "samples": 265, "trial": "lunar_axis_joint", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_joint", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "received", "year": 2011}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 9.872662790147371e-09, "level": "INFO", "log_radius": 0.0, "log_radius_cos": 0.0, "offset_deg": 0.0, "offset_sin_deg": 0.0, "samples": 265, "trial": "received", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "received", "year": 2011}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "angle", "year": 2011}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 2.7130506340766875e-08, "level": "INFO", "log_radius": 3.310338143450348e-14, "log_radius_cos": 6.924989947767672e-15, "offset_deg": 3.431767754191495, "offset_sin_deg": -3.4317675314202267, "samples": 265, "trial": "angle", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "angle", "year": 2011}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "radial", "year": 2011}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 1.734448271189583e-08, "level": "INFO", "log_radius": 0.004886884334087389, "log_radius_cos": -0.004886884311458018, "offset_deg": 1.0792706411824378e-08, "offset_sin_deg": 1.0791374940980783e-08, "samples": 265, "trial": "radial", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "radial", "year": 2011}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "joint", "year": 2011}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 3.157845282496266e-08, "level": "INFO", "log_radius": 0.004887203934763336, "log_radius_cos": -0.004887203912046228, "offset_deg": 3.4317677478148463, "offset_sin_deg": -3.431767525043187, "samples": 265, "trial": "joint", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "joint", "year": 2011}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_ss", "year": 2011}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 2.6949109765618966e-08, "level": "INFO", "log_radius": 4.1552898650346926e-14, "log_radius_cos": -2.1309301436684265e-14, "offset_deg": 3.4078661173656117, "offset_sin_deg": -3.4078626197500324, "samples": 265, "trial": "lunar_axis_ss", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_ss", "year": 2011}
+{"event": "START", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_joint", "year": 2011}
+{"event": "PEAKS", "largest_peak_direction_difference_deg": 3.4833557322743674e-08, "level": "INFO", "log_radius": 0.004853846851210607, "log_radius_cos": -0.004853841390762349, "offset_deg": 3.407695391154195, "offset_sin_deg": -3.4076918690779308, "samples": 265, "trial": "lunar_axis_joint", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "maxima", "trial": "lunar_axis_joint", "year": 2011}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "simulate"}

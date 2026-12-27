@@ -137,6 +137,12 @@ def test(out):
     assert all("data/phases-resampled-"+y+".csv" in p.links for y in rerun["windows"])
     assert all("data/"+x in p.links for x in ("phases-refits.csv","phases-resampling.json","LUNAR_RESAMPLING.md"))
     assert len({x for x in p.links if "refits.csv?plain=1#L" in x})==54
+    assert "obliquity-joint-apsis" in p.pages and "data/JOINT_APSIS.md" in p.links
+    assert all("data/joint-"+name in p.links for name in
+               ("native.json","peaks.json","comparison.json","native.jsonl","peaks.jsonl","comparison.jsonl"))
+    joint = json.loads((out/"data/joint-comparison.json").read_text())
+    assert joint["daily"]["samples"]==189926 and joint["daily"]["reference_excluded"]
+    assert sum(w["apogees"]["samples"] for w in joint["paired"].values())==795
     assert "obliquity-mandocca" in p.pages and "data/MANDOCCA.md" in p.links
     assert all("data/mandocca-"+name in p.links for name in
                ("freeze.json","native.json","comparison.json","native.jsonl","comparison.jsonl","apogees.csv"))

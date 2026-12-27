@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Joint angular and radial displacement of mandocca
+
+[Derivation and source references](research/siddhantic-obliquity/JOINT_APSIS.md) · [Native trials](benchmarks/ss-joint-apsis/native.json) · [Swiss comparison](benchmarks/ss-joint-apsis/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-joint-apsis)
+
+The full Moon-axis experiment predicts 0.30117° of lunar evection, compared with 1.27401° in Swiss. It violates the SS size interval in 94.4% of the phase grid and reverses the distance variation at apogee. The received rules and engine remain unchanged.
+
 ## Variable mandocca relative to the Sun
 
 [Proof and source references](research/siddhantic-obliquity/MANDOCCA.md) · [Frozen inputs](benchmarks/ss-mandocca/freeze.json) · [795 modeled apogees](benchmarks/ss-mandocca/apogees.csv) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-mandocca)

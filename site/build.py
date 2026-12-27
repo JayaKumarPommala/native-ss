@@ -79,6 +79,9 @@ def main():
     shutil.copyfile(historical/"MANDOCCA.md", out/"data/MANDOCCA.md")
     for name in ("freeze.json","native.json","comparison.json","native.jsonl","comparison.jsonl","apogees.csv"):
         shutil.copyfile(root/"benchmarks/ss-mandocca"/name, out/"data"/("mandocca-"+name))
+    shutil.copyfile(historical/"JOINT_APSIS.md", out/"data/JOINT_APSIS.md")
+    for name in ("native.json","peaks.json","comparison.json","native.jsonl","peaks.jsonl","comparison.jsonl"):
+        shutil.copyfile(root/"benchmarks/ss-joint-apsis"/name, out/"data"/("joint-"+name))
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

@@ -1,0 +1,54 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "predict"}
+{"event": "START", "level": "INFO", "stage": "bounds", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "PASS", "level": "INFO", "stage": "bounds", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "START", "level": "INFO", "profile": "SHUKLA_1957", "stage": "balanced", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 96, "profile": "SHUKLA_1957", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 192, "profile": "SHUKLA_1957", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "PASS", "level": "INFO", "profile": "SHUKLA_1957", "stage": "balanced", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "START", "level": "INFO", "profile": "REPOSITORY", "stage": "balanced", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 96, "profile": "REPOSITORY", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 192, "profile": "REPOSITORY", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "PASS", "level": "INFO", "profile": "REPOSITORY", "stage": "balanced", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "START", "level": "INFO", "stage": "bounds", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "PASS", "level": "INFO", "stage": "bounds", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "START", "level": "INFO", "profile": "SHUKLA_1957", "stage": "balanced", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 96, "profile": "SHUKLA_1957", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 192, "profile": "SHUKLA_1957", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "PASS", "level": "INFO", "profile": "SHUKLA_1957", "stage": "balanced", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "START", "level": "INFO", "profile": "REPOSITORY", "stage": "balanced", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 96, "profile": "REPOSITORY", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 192, "profile": "REPOSITORY", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "GRID", "level": "INFO", "max_iterations": 5, "n": 384, "profile": "REPOSITORY", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "PASS", "level": "INFO", "profile": "REPOSITORY", "stage": "balanced", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "START", "level": "INFO", "stage": "dated", "year": 1500}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 6.303596607817095e-07, "outside": 0, "positive": 7.902319522326584e-09, "samples": 4947, "trial": "received", "year": 1500}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.0026452085438882908, "outside": 0, "positive": 4.932389308324026e-06, "samples": 4947, "trial": "angle", "year": 1500}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.002646609540672689, "outside": 4662, "positive": 1.2556634109931548e-06, "samples": 4947, "trial": "radial", "year": 1500}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.0052921818873436196, "outside": 4666, "positive": 6.193981849269463e-06, "samples": 4947, "trial": "joint", "year": 1500}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.0026302570228596066, "outside": 0, "positive": 4.910147918547827e-06, "samples": 4947, "trial": "lunar_axis_ss", "year": 1500}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.0052623156867806, "outside": 4669, "positive": 6.230286322098436e-06, "samples": 4947, "trial": "lunar_axis_joint", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "dated", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "dated", "year": 1800}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 6.265911164056439e-07, "outside": 0, "positive": 7.2436842678285005e-09, "samples": 4947, "trial": "received", "year": 1800}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.0026449494113740084, "outside": 0, "positive": 4.9308685465113094e-06, "samples": 4947, "trial": "angle", "year": 1800}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.002646349441419615, "outside": 4673, "positive": 1.2633911616125199e-06, "samples": 4947, "trial": "radial", "year": 1800}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.005291921894881474, "outside": 4675, "positive": 6.1921260675231015e-06, "samples": 4947, "trial": "joint", "year": 1800}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.002630044282178092, "outside": 0, "positive": 4.945430937845824e-06, "samples": 4947, "trial": "lunar_axis_ss", "year": 1800}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.005262111433072733, "outside": 4677, "positive": 6.264085443526653e-06, "samples": 4947, "trial": "lunar_axis_joint", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "dated", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "dated", "year": 2011}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 6.320962222080296e-07, "outside": 0, "positive": 6.532740617322504e-09, "samples": 4947, "trial": "received", "year": 2011}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.002645804590957631, "outside": 0, "positive": 4.934372116056591e-06, "samples": 4947, "trial": "angle", "year": 2011}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.002647211731975221, "outside": 4674, "positive": 1.2675746948917612e-06, "samples": 4947, "trial": "radial", "year": 2011}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.00529277882182873, "outside": 4669, "positive": 6.1957426290298505e-06, "samples": 4947, "trial": "joint", "year": 2011}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.002630901925747697, "outside": 0, "positive": 4.9603001410053365e-06, "samples": 4947, "trial": "lunar_axis_ss", "year": 2011}
+{"event": "SS_WINDOW", "level": "INFO", "negative": 0.005262964560407679, "outside": 4671, "positive": 6.27798964215371e-06, "samples": 4947, "trial": "lunar_axis_joint", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "dated", "year": 2011}
+{"event": "EXPERIMENT_ONLY", "level": "WARNING", "outside": 139160, "samples": 147456, "trial": "radial"}
+{"event": "EXPERIMENT_ONLY", "level": "WARNING", "outside": 139168, "samples": 147456, "trial": "joint"}
+{"event": "EXPERIMENT_ONLY", "level": "WARNING", "outside": 139200, "samples": 147456, "trial": "lunar_axis_joint"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "predict"}

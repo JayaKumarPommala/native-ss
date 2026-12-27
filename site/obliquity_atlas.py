@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-coupling", "Sun–Moon coupling"),
          ("obliquity-manda-karna", "Parameśvara’s manda-karṇa"),
          ("obliquity-lunar-reverse", "Evection error analysis"),
          ("obliquity-lunar-amplitudes", "Lunar amplitudes"),
@@ -169,6 +170,45 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def coupling_page(root, page, panel, link, equation, callout, report_block):
+    data = json.loads((root/"benchmarks/ss-lunar-coupling/summary.json").read_text())
+    controls = data["phase_averages"]["RANGANATHA_RECURRENCE"]["projected"]
+    body = callout("Where the two periods appear",
+        "Distance and the manda correction reinforce each other at the evection period. Lunar latitude introduces the solar-node period. Both appear in the Moon’s squared distance from the Sun–Earth line. Recovering the orbital angles removes the distance factor.")
+    rows = []
+    for key, label in (("full","Full geometry"), ("constant_radius","Fixed distance"),
+                       ("no_manda_angle","Distance without the manda angle"),
+                       ("no_latitude","Zero latitude"), ("tabular","Tabular jyā projection")):
+        rows.append((label, *(f"{controls[key][term]:+.7f}" for term in
+                               ("evection_phase","opposite_phase","solar_node_phase"))))
+    body += panel("How the apogee and node enter the geometry",
+        "<p>The mandocca determines the anomaly M and the reconstructed distance q in units of the mean reference radius. The pāta gives the node N used in lunar latitude β. Let ψ be true lunar longitude minus solar longitude s, and D be mean lunar longitude minus s.</p>"+
+        equation("P = q² / mean(q²) × (sin² ψ + sin² β cos² ψ)")+
+        "<p>We extend the eclipse axis to all phases. The signed coefficients of P below are dimensionless. The middle column of coefficients tests the opposite sign of M.</p>"+
+        table(["Calculation","2D − M","2D + M","2(s − N)"], rows)+
+        "<p>Chapter XI moves the Sun, Moon and node to a new trial time. This changes the predicted event time without adding a longitude correction at a fixed instant.</p>"+
+        "<p>"+" · ".join(link("#SS."+ref,label) for ref,label in
+            (("2.43","Manda"),("2.57","Latitude"),("4.6","Shadow axis"),("11.11","Node update")))+"</p>")
+    angular, projected = [], []
+    for year, window in data["windows"].items():
+        period = year+"–"+str(int(year)+19)
+        angular.append((period, *(f'{window[m]["angular_deg"][k]:.8f}°'
+                                  for k in ("evection","inclination") for m in ("ss","swiss"))))
+        projected.append((period, *(f'{window[m]["projected"][k]:.6f}'
+                                    for k in ("evection_phase","solar_node_phase") for m in ("ss","swiss"))))
+    body += panel("Same dates, two measurements",
+        "<p>First compare the magnitudes in P using each model’s own distances and directions. Each window contains 4,947 dates.</p>"+
+        table(["UT years","SS at 2D − M","Swiss at 2D − M","SS at 2(s − N)","Swiss at 2(s − N)"],projected)+
+        "<p>Next recover the angles from the signed coordinates. These semiamplitudes in degrees measure changes in lunar longitude and the direction of the local orbital pole. The reviewed SS rules supply no independent nonzero angular amplitudes.</p>"+
+        table(["UT years","SS evection","Swiss evection","SS pole variation","Swiss pole variation"],angular)+
+        "<p>"+link("data/coupling-summary.json","Results")+" · "+link("data/LUNAR_COUPLING.md","Derivation and sources")+
+        " · "+link("#obliquity-manda-karna","Distance and phase tests")+"</p>"+
+        "<p>Geometry by start year · "+" · ".join(link("data/coupling-geometry-"+y+".csv",y) for y in data["windows"])+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_COUPLING.md","Equations and controls")
+    return page("obliquity-lunar-coupling","Sun–Moon coupling",body,
+                "Trace mandocca, pāta and distance through lunar motion and the eclipse axis.",GROUP)
 
 
 def karna_page(root, page, panel, link, equation, callout, report_block):
@@ -687,6 +727,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(coupling_page(root, page, panel, link, equation, callout, report_block))
     generated.append(karna_page(root, page, panel, link, equation, callout, report_block))
     generated.append(reverse_page(root, page, panel, link, equation, callout, report_block))
     generated.append(amplitudes_page(root, page, panel, link, equation, callout, report_block))

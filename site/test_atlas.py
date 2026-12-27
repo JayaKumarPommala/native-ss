@@ -137,6 +137,13 @@ def test(out):
     assert all("data/phases-resampled-"+y+".csv" in p.links for y in rerun["windows"])
     assert all("data/"+x in p.links for x in ("phases-refits.csv","phases-resampling.json","LUNAR_RESAMPLING.md"))
     assert len({x for x in p.links if "refits.csv?plain=1#L" in x})==54
+    assert "obliquity-lunar-coupling" in p.pages
+    assert "data/LUNAR_COUPLING.md" in p.links and "data/coupling-summary.json" in p.links
+    coupling=json.loads((out/"data/coupling-summary.json").read_text())
+    assert coupling["historical_amplitudes_deg"] is None
+    for model in ("ss","swiss"):
+        assert sum(w[model]["samples"] for w in coupling["windows"].values())==14841
+    assert all("data/coupling-geometry-"+y+".csv" in p.links for y in coupling["windows"])
     assert "obliquity-manda-karna" in p.pages
     karna=json.loads((out/"data/karna-summary.json").read_text())
     assert karna["source"]["historical_amplitudes_deg"] is None

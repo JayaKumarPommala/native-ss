@@ -1,0 +1,257 @@
+{
+  "phase_averages": {
+    "GRETIL_NUMBER_WORDS": {
+      "samples_per_circle": 960,
+      "mean_squared_radius": 1.0077904598473157,
+      "projected": {
+        "full": {
+          "evection_phase": 0.08734180641929692,
+          "opposite_phase": -0.00017584592062070634,
+          "solar_node_phase": -0.0007686690226383856
+        },
+        "constant_radius": {
+          "evection_phase": 0.043760327164891734,
+          "opposite_phase": -0.04376032716489172,
+          "solar_node_phase": -0.0007686690226383856
+        },
+        "no_manda_angle": {
+          "evection_phase": 0.04375274973774416,
+          "opposite_phase": 0.04375274973774416,
+          "solar_node_phase": -0.0007686690226383856
+        },
+        "no_latitude": {
+          "evection_phase": 0.08761138288282054,
+          "opposite_phase": -0.00017638866095720014,
+          "solar_node_phase": 0.0
+        },
+        "fixed_sine_karna": {
+          "evection_phase": 0.08746871260260075,
+          "opposite_phase": 0.0002882478557445762,
+          "solar_node_phase": -0.0007686690226383856
+        },
+        "tabular": {
+          "evection_phase": 0.08724951606717953,
+          "opposite_phase": -0.00017566011175553834,
+          "solar_node_phase": -0.0007683750720720399
+        }
+      },
+      "intrinsic_deg": {
+        "evection": 0.0,
+        "latitude_scale_modulation": 0.0
+      }
+    },
+    "RANGANATHA_RECURRENCE": {
+      "samples_per_circle": 960,
+      "mean_squared_radius": 1.00779274866133,
+      "projected": {
+        "full": {
+          "evection_phase": 0.08735443306426442,
+          "opposite_phase": -0.00017577875625692175,
+          "solar_node_phase": -0.0007691406713879819
+        },
+        "constant_radius": {
+          "evection_phase": 0.043766609280727536,
+          "opposite_phase": -0.043766609280727516,
+          "solar_node_phase": -0.0007691406713879819
+        },
+        "no_manda_angle": {
+          "evection_phase": 0.04375908972083577,
+          "opposite_phase": 0.04375908972083577,
+          "solar_node_phase": -0.0007691406713879819
+        },
+        "no_latitude": {
+          "evection_phase": 0.08762412797955026,
+          "opposite_phase": -0.00017632144922755647,
+          "solar_node_phase": 0.0
+        },
+        "fixed_sine_karna": {
+          "evection_phase": 0.08748133562713414,
+          "opposite_phase": 0.00028861674919240435,
+          "solar_node_phase": -0.0007691406713879819
+        },
+        "tabular": {
+          "evection_phase": 0.08731578464954579,
+          "opposite_phase": -0.00017570098607363243,
+          "solar_node_phase": -0.0007693183924400917
+        }
+      },
+      "intrinsic_deg": {
+        "evection": 0.0,
+        "latitude_scale_modulation": 0.0
+      }
+    }
+  },
+  "historical_amplitudes_deg": null,
+  "windows": {
+    "1500": {
+      "ss": {
+        "samples": 4947,
+        "projected": {
+          "evection_phase": 0.08722779378115739,
+          "opposite_phase": 0.0001754223095767437,
+          "solar_node_phase": 0.0007712697144574206
+        },
+        "flat": {
+          "evection_phase": 0.0874970360290351,
+          "opposite_phase": 0.00017605009103284855,
+          "solar_node_phase": 5.432884299437185e-06
+        },
+        "latitude_contribution": {
+          "evection_phase": 0.00026924225303033756,
+          "opposite_phase": 6.47973353204447e-07,
+          "solar_node_phase": 0.0007680110480151924
+        },
+        "angular_deg": {
+          "evection": 3.043546248798247e-06,
+          "inclination": 3.22355048495712e-05
+        },
+        "roundtrip": {
+          "longitude_deg": 8.526512829121202e-14,
+          "latitude_deg": 1.7763568394002505e-15,
+          "relative_radius": 2.220446049250313e-16
+        }
+      },
+      "swiss": {
+        "samples": 4947,
+        "projected": {
+          "evection_phase": 0.07178354896098667,
+          "opposite_phase": 0.027330943423318713,
+          "solar_node_phase": 0.0017917685257847682
+        },
+        "flat": {
+          "evection_phase": 0.07212575652960225,
+          "opposite_phase": 0.027437433287539618,
+          "solar_node_phase": 0.0009322212231661209
+        },
+        "latitude_contribution": {
+          "evection_phase": 0.000342207569062352,
+          "opposite_phase": 0.00010649002355760113,
+          "solar_node_phase": 0.000859548440445331
+        },
+        "angular_deg": {
+          "evection": 1.2740773778267542,
+          "inclination": 0.13494951797340618
+        },
+        "roundtrip": {
+          "longitude_deg": 8.526512829121202e-14,
+          "latitude_deg": 1.7763568394002505e-15,
+          "relative_radius": 2.220446049250313e-16
+        }
+      }
+    },
+    "1800": {
+      "ss": {
+        "samples": 4947,
+        "projected": {
+          "evection_phase": 0.08722359353593317,
+          "opposite_phase": 0.00017534178362036272,
+          "solar_node_phase": 0.0007726357482846296
+        },
+        "flat": {
+          "evection_phase": 0.08749283539121033,
+          "opposite_phase": 0.00017606179417157438,
+          "solar_node_phase": 5.496149619791768e-06
+        },
+        "latitude_contribution": {
+          "evection_phase": 0.0002692418556238007,
+          "opposite_phase": 7.252525900107638e-07,
+          "solar_node_phase": 0.0007679774167360773
+        },
+        "angular_deg": {
+          "evection": 4.358701201787931e-06,
+          "inclination": 2.8086359454072605e-05
+        },
+        "roundtrip": {
+          "longitude_deg": 8.526512829121202e-14,
+          "latitude_deg": 1.7763568394002505e-15,
+          "relative_radius": 2.220446049250313e-16
+        }
+      },
+      "swiss": {
+        "samples": 4947,
+        "projected": {
+          "evection_phase": 0.07178161741606573,
+          "opposite_phase": 0.02733156912667699,
+          "solar_node_phase": 0.0017922668432332608
+        },
+        "flat": {
+          "evection_phase": 0.07212385754047573,
+          "opposite_phase": 0.027438132631655093,
+          "solar_node_phase": 0.0009326281069514012
+        },
+        "latitude_contribution": {
+          "evection_phase": 0.00034224012444458794,
+          "opposite_phase": 0.00010656356895777856,
+          "solar_node_phase": 0.0008596394896570092
+        },
+        "angular_deg": {
+          "evection": 1.2741137971988252,
+          "inclination": 0.13500655353262334
+        },
+        "roundtrip": {
+          "longitude_deg": 8.526512829121202e-14,
+          "latitude_deg": 1.7763568394002505e-15,
+          "relative_radius": 2.220446049250313e-16
+        }
+      }
+    },
+    "2011": {
+      "ss": {
+        "samples": 4947,
+        "projected": {
+          "evection_phase": 0.08722900133302298,
+          "opposite_phase": 0.00017555897008311163,
+          "solar_node_phase": 0.0007669638865946958
+        },
+        "flat": {
+          "evection_phase": 0.08749834581668392,
+          "opposite_phase": 0.00017607008452851528,
+          "solar_node_phase": 5.44649748178729e-06
+        },
+        "latitude_contribution": {
+          "evection_phase": 0.000269344489108754,
+          "opposite_phase": 5.428112197109583e-07,
+          "solar_node_phase": 0.0007680361774739928
+        },
+        "angular_deg": {
+          "evection": 3.6577663640173073e-06,
+          "inclination": 3.3507768494777535e-05
+        },
+        "roundtrip": {
+          "longitude_deg": 8.526512829121202e-14,
+          "latitude_deg": 1.7763568394002505e-15,
+          "relative_radius": 2.220446049250313e-16
+        }
+      },
+      "swiss": {
+        "samples": 4947,
+        "projected": {
+          "evection_phase": 0.07178718891224904,
+          "opposite_phase": 0.02733395407202529,
+          "solar_node_phase": 0.0017892754114264989
+        },
+        "flat": {
+          "evection_phase": 0.07212929204787956,
+          "opposite_phase": 0.02744024314265032,
+          "solar_node_phase": 0.0009300575829608898
+        },
+        "latitude_contribution": {
+          "evection_phase": 0.00034210313587740136,
+          "opposite_phase": 0.00010628930714716829,
+          "solar_node_phase": 0.0008592203980231064
+        },
+        "angular_deg": {
+          "evection": 1.275015248535044,
+          "inclination": 0.1351577251610334
+        },
+        "roundtrip": {
+          "longitude_deg": 8.526512829121202e-14,
+          "latitude_deg": 1.7763568394002505e-15,
+          "relative_radius": 2.220446049250313e-16
+        }
+      }
+    }
+  },
+  "backend": "2.10.03 Moshier",
+  "flags": 84
+}

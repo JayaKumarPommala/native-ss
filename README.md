@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Sun–Moon geometry and lunar motion
+
+[Derivation and references](research/siddhantic-obliquity/LUNAR_COUPLING.md) · [Comparison](benchmarks/ss-lunar-coupling/summary.json) · [Interactive atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-coupling)
+
+The apogee, node, lunar distance and solar direction generate both target periods in the Moon’s squared distance from the Sun–Earth line. Recovering the angles shows why those terms alone cannot supply physical evection or inclination corrections. Run `PYTHONPATH=optimized python -S benchmarks/ss-lunar-coupling/compare.py --ss-only` to reproduce the independent controls and native results over 14,841 dates.
+
 ## Lunar tilt discrepancy and the 54 resampled fits
 
 [Derivation and results](research/siddhantic-obliquity/LUNAR_RESAMPLING.md) · [All 54 comparisons](benchmarks/ss-lunar-phases/refits.csv) · [Summary](benchmarks/ss-lunar-phases/resampling.json)

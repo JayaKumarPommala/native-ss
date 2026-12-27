@@ -36,7 +36,7 @@ def main():
     shutil.copyfile(historical/'ATTRACTION.md', out/'data/ATTRACTION.md')
     for name in ('summary.json', 'disagreements.csv'):
         shutil.copyfile(root/'benchmarks/ss-attraction'/name, out/'data'/('attraction-'+name))
-    for name in ("DYNAMICS.md", "DYNAMICS.json"):
+    for name in ("DYNAMICS.md", "DYNAMICS.json", "GATI.md", "GATI.json"):
         shutil.copyfile(historical/name, out/"data"/name)
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14

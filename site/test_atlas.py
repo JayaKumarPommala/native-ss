@@ -122,7 +122,12 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==16
+    assert len(examples)==17
+    assert "obliquity-gati" in p.pages
+    gati=json.loads((out/"data/GATI.json").read_text())
+    assert all(r["paired_half_sum_deg"]==24 for r in gati["node_sweep"])
+    assert len(gati["inclinations"])==6 and gati["physical"]["solar_lunar_torque"] is None
+    assert (out/"examples/ss_gati.json").is_file() and (out/"data/GATI.md").is_file()
     assert "obliquity-dynamics" in p.pages
     dyn=json.loads((out/"data/DYNAMICS.json").read_text())
     assert dyn["physical"]["combined_torque"] is None

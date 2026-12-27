@@ -1,0 +1,1198 @@
+{
+  "profile": "SS_GATI_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "first_correction": "SUBTRACT",
+  "motion_radius": "TRIJYA",
+  "step_days": "1",
+  "sample_offsets_in_steps": [
+    "-1",
+    "-1/2",
+    "0",
+    "1/2",
+    "1"
+  ],
+  "classification": "Kamalākara on SS II.13, requiring agreement at both sample steps",
+  "inclinations": [
+    {
+      "body": "MOON",
+      "ss_node_period_years": "2160000/116119",
+      "ss_node_motion_deg_year": -19.353166666666667,
+      "ss_arcmin": 270,
+      "arya_arcmin": 270,
+      "tantra_node_deg": null,
+      "tantra_scale_arcmin": null,
+      "darpana_epicycle_arcmin": 270
+    },
+    {
+      "body": "MARS",
+      "ss_node_period_years": "2160000000/107",
+      "ss_node_motion_deg_year": -1.7833333333333334e-05,
+      "ss_arcmin": 90,
+      "arya_arcmin": 90,
+      "tantra_node_deg": 40,
+      "tantra_scale_arcmin": 90,
+      "darpana_epicycle_arcmin": 90
+    },
+    {
+      "body": "MERCURY",
+      "ss_node_period_years": "540000000/61",
+      "ss_node_motion_deg_year": -4.066666666666667e-05,
+      "ss_arcmin": 120,
+      "arya_arcmin": 120,
+      "tantra_node_deg": 20,
+      "tantra_scale_arcmin": 120,
+      "darpana_epicycle_arcmin": 315,
+      "projection_test": {
+        "parts_out_of_80": [
+          29,
+          31
+        ],
+        "implied_inclination_arcmin": [
+          "9600/31",
+          "9600/29"
+        ],
+        "projected_darpana_arcmin": [
+          "1827/16",
+          "1953/16"
+        ],
+        "required_parts_for_exact_match": "640/21",
+        "within_endpoints": true
+      }
+    },
+    {
+      "body": "JUPITER",
+      "ss_node_period_years": "720000000/29",
+      "ss_node_motion_deg_year": -1.45e-05,
+      "ss_arcmin": 60,
+      "arya_arcmin": 60,
+      "tantra_node_deg": 80,
+      "tantra_scale_arcmin": 60,
+      "darpana_epicycle_arcmin": 60
+    },
+    {
+      "body": "VENUS",
+      "ss_node_period_years": "1440000000/301",
+      "ss_node_motion_deg_year": -7.525e-05,
+      "ss_arcmin": 120,
+      "arya_arcmin": 120,
+      "tantra_node_deg": 60,
+      "tantra_scale_arcmin": 120,
+      "darpana_epicycle_arcmin": 165,
+      "projection_test": {
+        "parts_out_of_80": [
+          57,
+          59
+        ],
+        "implied_inclination_arcmin": [
+          "9600/59",
+          "3200/19"
+        ],
+        "projected_darpana_arcmin": [
+          "1881/16",
+          "1947/16"
+        ],
+        "required_parts_for_exact_match": "640/11",
+        "within_endpoints": true
+      }
+    },
+    {
+      "body": "SATURN",
+      "ss_node_period_years": "2160000000/331",
+      "ss_node_motion_deg_year": -5.516666666666667e-05,
+      "ss_arcmin": 120,
+      "arya_arcmin": 120,
+      "tantra_node_deg": 100,
+      "tantra_scale_arcmin": 120,
+      "darpana_epicycle_arcmin": 120
+    }
+  ],
+  "node_sweep": [
+    {
+      "corrected_node_deg": 0.0,
+      "knots": 120,
+      "peak_deg": 28.5,
+      "peak_exact_deg": "57/2",
+      "peak_at_deg": 90.0,
+      "at_90_deg": 28.5,
+      "opposite_node_at_90_deg": 19.5,
+      "paired_half_sum_deg": 24.0
+    },
+    {
+      "corrected_node_deg": 45.0,
+      "knots": 120,
+      "peak_deg": 27.331476397224705,
+      "peak_exact_deg": "5136787/187944",
+      "peak_at_deg": 93.75,
+      "at_90_deg": 27.18193717277487,
+      "opposite_node_at_90_deg": 20.81806282722513,
+      "paired_half_sum_deg": 24.0
+    },
+    {
+      "corrected_node_deg": 90.0,
+      "knots": 120,
+      "peak_deg": 24.38768995019793,
+      "peak_exact_deg": "190980/7831",
+      "peak_at_deg": 101.25,
+      "at_90_deg": 24.0,
+      "opposite_node_at_90_deg": 24.0,
+      "paired_half_sum_deg": 24.0
+    },
+    {
+      "corrected_node_deg": 135.0,
+      "knots": 120,
+      "peak_deg": 21.00941769888903,
+      "peak_exact_deg": "658099/31324",
+      "peak_at_deg": 101.25,
+      "at_90_deg": 20.81806282722513,
+      "opposite_node_at_90_deg": 27.18193717277487,
+      "paired_half_sum_deg": 24.0
+    },
+    {
+      "corrected_node_deg": 180.0,
+      "knots": 120,
+      "peak_deg": 19.5,
+      "peak_exact_deg": "39/2",
+      "peak_at_deg": 90.0,
+      "at_90_deg": 19.5,
+      "opposite_node_at_90_deg": 28.5,
+      "paired_half_sum_deg": 24.0
+    }
+  ],
+  "epochs": [
+    {
+      "kali_day": "0",
+      "ayana_deg": 0.0,
+      "moon_node_deg": 180.0,
+      "lunar_envelope": {
+        "corrected_node_deg": 180.0,
+        "knots": 120,
+        "peak_deg": 19.5,
+        "peak_exact_deg": "39/2",
+        "peak_at_deg": 90.0,
+        "at_90_deg": 19.5,
+        "opposite_node_at_90_deg": 28.5,
+        "paired_half_sum_deg": 24.0
+      },
+      "polar_samples": {
+        "SUN": {
+          "declination_deg": 0.8618093208762199,
+          "balance_pull_ratio_squared": 0.9999297279945327,
+          "actual_pull_ratio": null,
+          "torque": null
+        },
+        "MOON": {
+          "declination_deg": 1.6522376543209876,
+          "balance_pull_ratio_squared": 0.9982008966397862,
+          "actual_pull_ratio": null,
+          "torque": null
+        }
+      },
+      "planets": [
+        {
+          "body": "MERCURY",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            111.92623121881805,
+            111.89450990716009,
+            111.86957523601971,
+            111.95281701549374,
+            111.84439079414933
+          ],
+          "class": null,
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            null,
+            "FLAT_OR_TURNING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.08184042466870681,
+          "manda_term": 0.1595875688405997,
+          "projection_term": -0.2414279935093065,
+          "rate_residual": 0,
+          "latitude_argument_deg": 336.0794710526619,
+          "latitude_arcmin": -35.5116068531747,
+          "latitude_residual": 0
+        },
+        {
+          "body": "VENUS",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            74.5720866427783,
+            74.57318594222876,
+            74.57439741103981,
+            74.47322579327114,
+            74.47464423461467
+          ],
+          "class": null,
+          "full": [
+            null,
+            "FLAT_OR_TURNING_SPEED"
+          ],
+          "half": [
+            null,
+            "FLAT_OR_TURNING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.09744240816362947,
+          "manda_term": -0.10261263970335352,
+          "projection_term": 0.005170231539724054,
+          "rate_residual": 0,
+          "latitude_argument_deg": 301.69035667304723,
+          "latitude_arcmin": -59.10119952574208,
+          "latitude_residual": 0
+        },
+        {
+          "body": "MARS",
+          "mean_arcmin_day": 31.441162727011157,
+          "rates_arcmin_day": [
+            44.541128112276304,
+            44.54228356495665,
+            44.543464572692045,
+            44.544671122076664,
+            44.54590319921906
+          ],
+          "class": "ŚĪGHRATARĀ",
+          "full": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 0.0047750869427596815,
+          "manda_term": -0.0012325664057241353,
+          "projection_term": 0.006007653348483817,
+          "rate_residual": 0,
+          "latitude_argument_deg": 329.30006269368323,
+          "latitude_arcmin": -27.922427876194266,
+          "latitude_residual": 0
+        },
+        {
+          "body": "JUPITER",
+          "mean_arcmin_day": 4.985780539644172,
+          "rates_arcmin_day": [
+            14.176629039784059,
+            14.176514136904228,
+            14.17647024950523,
+            14.176497280337117,
+            14.176573401225312
+          ],
+          "class": null,
+          "full": [
+            null,
+            "FLAT_OR_TURNING_SPEED"
+          ],
+          "half": [
+            null,
+            "FLAT_OR_TURNING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -5.563855874640901e-05,
+          "manda_term": -6.445751850898307e-05,
+          "projection_term": 8.818959762574065e-06,
+          "rate_residual": 0,
+          "latitude_argument_deg": 281.1143658433899,
+          "latitude_arcmin": -49.28371889826106,
+          "latitude_residual": 0
+        },
+        {
+          "body": "SATURN",
+          "mean_arcmin_day": 2.0063584705248667,
+          "rates_arcmin_day": [
+            7.700684320401158,
+            7.696606393801331,
+            7.692559354768685,
+            7.6885432749558,
+            7.684588126559885
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.01609619384127349,
+          "manda_term": 4.065877274639756e-06,
+          "projection_term": -0.01610025971854813,
+          "rate_residual": 0,
+          "latitude_argument_deg": 252.74370817895172,
+          "latitude_arcmin": -103.4065611280033,
+          "latitude_residual": 0
+        }
+      ]
+    },
+    {
+      "kali_day": "90",
+      "ayana_deg": -0.0036960099547084907,
+      "moon_node_deg": 175.23136688965783,
+      "lunar_envelope": {
+        "corrected_node_deg": 175.2276708797031,
+        "knots": 216,
+        "peak_deg": 19.51986732063138,
+        "peak_exact_deg": "5882942609275/301382305148",
+        "peak_at_deg": 90.0,
+        "at_90_deg": 19.51986732063138,
+        "opposite_node_at_90_deg": 28.48013267936862,
+        "paired_half_sum_deg": 24.0
+      },
+      "polar_samples": {
+        "SUN": {
+          "declination_deg": 23.975794958454347,
+          "balance_pull_ratio_squared": 0.9981050038210044,
+          "actual_pull_ratio": null,
+          "torque": null
+        },
+        "MOON": {
+          "declination_deg": 18.86037867002821,
+          "balance_pull_ratio_squared": 0.9800176232830129,
+          "actual_pull_ratio": null,
+          "torque": null
+        }
+      },
+      "planets": [
+        {
+          "body": "MERCURY",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            77.34849912336867,
+            78.68361470094027,
+            79.99546585061125,
+            81.28537130361259,
+            82.3659222363081
+          ],
+          "class": "ŚĪGHRATARĀ",
+          "full": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 5.017423112939424,
+          "manda_term": -0.20048596996057602,
+          "projection_term": 5.2179090829,
+          "rate_residual": 0,
+          "latitude_argument_deg": 350.390417815395,
+          "latitude_arcmin": -18.144343079145994,
+          "latitude_residual": 0
+        },
+        {
+          "body": "VENUS",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            70.78748768036787,
+            70.75272182408636,
+            70.71799480760528,
+            70.68102142457448,
+            70.64269992902821
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.1447877513396602,
+          "manda_term": 0.003572307063135259,
+          "projection_term": -0.14836005840279548,
+          "rate_residual": 0,
+          "latitude_argument_deg": 83.52329647087905,
+          "latitude_arcmin": 77.97254523372426,
+          "latitude_residual": 0
+        },
+        {
+          "body": "MARS",
+          "mean_arcmin_day": 31.441162727011157,
+          "rates_arcmin_day": [
+            40.4101746855813,
+            40.39828535429131,
+            40.38644319035001,
+            40.37464004498916,
+            40.36287540162346
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.047299283957836794,
+          "manda_term": -0.00039943208235927014,
+          "projection_term": -0.04689985187547752,
+          "rate_residual": 0,
+          "latitude_argument_deg": 17.822152476199665,
+          "latitude_arcmin": 17.29339854340928,
+          "latitude_residual": 0
+        },
+        {
+          "body": "JUPITER",
+          "mean_arcmin_day": 4.985780539644172,
+          "rates_arcmin_day": [
+            8.378141512044158,
+            8.309836240340228,
+            8.239009424490513,
+            8.167992365863082,
+            8.096784347583993
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.2813571644601641,
+          "manda_term": -4.3472647590378105e-05,
+          "projection_term": -0.28131369181257376,
+          "rate_residual": 0,
+          "latitude_argument_deg": 289.75391029120476,
+          "latitude_arcmin": -53.47815825266475,
+          "latitude_residual": 0
+        },
+        {
+          "body": "SATURN",
+          "mean_arcmin_day": 2.0063584705248667,
+          "rates_arcmin_day": [
+            2.4112586428709717,
+            2.359413236731598,
+            2.307474041414569,
+            2.2554408032931375,
+            2.203293302486585
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.2079653403843865,
+          "manda_term": 3.0815748170427615e-06,
+          "projection_term": -0.2079684219592035,
+          "rate_residual": 0,
+          "latitude_argument_deg": 256.2190887601959,
+          "latitude_arcmin": -116.19900592430595,
+          "latitude_residual": 0
+        }
+      ]
+    },
+    {
+      "kali_day": "180",
+      "ayana_deg": -0.0073920199094169815,
+      "moon_node_deg": 170.46273377931567,
+      "lunar_envelope": {
+        "corrected_node_deg": 170.45534175940625,
+        "knots": 216,
+        "peak_deg": 19.5707530360625,
+        "peak_exact_deg": "1450976551218721/74140047066408",
+        "peak_at_deg": 93.75,
+        "at_90_deg": 19.569125685506883,
+        "opposite_node_at_90_deg": 28.430874314493117,
+        "paired_half_sum_deg": 24.0
+      },
+      "polar_samples": {
+        "SUN": {
+          "declination_deg": 1.923488679250807,
+          "balance_pull_ratio_squared": 0.9998431653577176,
+          "actual_pull_ratio": null,
+          "torque": null
+        },
+        "MOON": {
+          "declination_deg": -7.881703717990287,
+          "balance_pull_ratio_squared": 1.0086031648927178,
+          "actual_pull_ratio": null,
+          "torque": null
+        }
+      },
+      "planets": [
+        {
+          "body": "MERCURY",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            -48.11680411573518,
+            -46.476984615367954,
+            -44.64278302094548,
+            -42.66986813158744,
+            -40.63366976436873
+          ],
+          "class": "VAKRĀ",
+          "full": [
+            "VAKRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "VAKRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "RETROGRADE",
+          "delta_rate_arcmin_day": 7.4831343513664415,
+          "manda_term": -0.0019401564266748443,
+          "projection_term": 7.485074507793116,
+          "rate_residual": 0,
+          "latitude_argument_deg": 359.03115432100293,
+          "latitude_arcmin": -3.10515766848116,
+          "latitude_residual": 0
+        },
+        {
+          "body": "VENUS",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            59.68463592587066,
+            59.55645118356783,
+            59.426768714737634,
+            59.291520401973834,
+            59.155323125819535
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.5293128000511235,
+          "manda_term": 0.0013834790757157201,
+          "projection_term": -0.5306962791268391,
+          "rate_residual": 0,
+          "latitude_argument_deg": 226.79645974126862,
+          "latitude_arcmin": -88.80547448239145,
+          "latitude_residual": 0
+        },
+        {
+          "body": "MARS",
+          "mean_arcmin_day": 31.441162727011157,
+          "rates_arcmin_day": [
+            32.99950599373984,
+            32.83549426989263,
+            32.78265191259602,
+            32.72965273024224,
+            32.67649646524967
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.32300952849016384,
+          "manda_term": -0.11484056108059718,
+          "projection_term": -0.2081689674095667,
+          "rate_residual": 0,
+          "latitude_argument_deg": 57.877130390199355,
+          "latitude_arcmin": 59.27544751466012,
+          "latitude_residual": 0
+        },
+        {
+          "body": "JUPITER",
+          "mean_arcmin_day": 4.985780539644172,
+          "rates_arcmin_day": [
+            -6.464453872321292,
+            -6.513585552461033,
+            -6.562573500814772,
+            -6.6114167019281735,
+            -6.660114141087447
+          ],
+          "class": "ATIVAKRĀ",
+          "full": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "RETROGRADE",
+          "delta_rate_arcmin_day": -0.1956602687661544,
+          "manda_term": 9.298944345498134e-06,
+          "projection_term": -0.19566956771049987,
+          "rate_residual": 0,
+          "latitude_argument_deg": 297.58119325917835,
+          "latitude_arcmin": -64.9819339772313,
+          "latitude_residual": 0
+        },
+        {
+          "body": "SATURN",
+          "mean_arcmin_day": 2.0063584705248667,
+          "rates_arcmin_day": [
+            -4.754983702351966,
+            -4.75578200009889,
+            -4.756513585183742,
+            -4.757178534803009,
+            -4.75777692675742
+          ],
+          "class": "ATIVAKRĀ",
+          "full": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "RETROGRADE",
+          "delta_rate_arcmin_day": -0.002793224405453611,
+          "manda_term": -1.8390091510300345e-06,
+          "projection_term": -0.002791385396302581,
+          "rate_residual": 0,
+          "latitude_argument_deg": 259.26065509301026,
+          "latitude_arcmin": -132.14484254791523,
+          "latitude_residual": 0
+        }
+      ]
+    },
+    {
+      "kali_day": "270",
+      "ayana_deg": -0.011088029864125472,
+      "moon_node_deg": 165.6941006689735,
+      "lunar_envelope": {
+        "corrected_node_deg": 165.68301263910936,
+        "knots": 216,
+        "peak_deg": 19.670692515360095,
+        "peak_exact_deg": "1458386068917637/74140047066408",
+        "peak_at_deg": 93.75,
+        "at_90_deg": 19.640983021083915,
+        "opposite_node_at_90_deg": 28.359016978916085,
+        "paired_half_sum_deg": 24.0
+      },
+      "polar_samples": {
+        "SUN": {
+          "declination_deg": -23.95071920948301,
+          "balance_pull_ratio_squared": 1.0018967274754276,
+          "actual_pull_ratio": null,
+          "torque": null
+        },
+        "MOON": {
+          "declination_deg": -13.407277805813523,
+          "balance_pull_ratio_squared": 1.0145823793207018,
+          "actual_pull_ratio": null,
+          "torque": null
+        }
+      },
+      "planets": [
+        {
+          "body": "MERCURY",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            30.721270023366444,
+            28.2640136301438,
+            25.763640377235102,
+            23.213290484743332,
+            20.63554832850513
+          ],
+          "class": "MANDATARĀ",
+          "full": [
+            "MANDATARĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "MANDATARĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -10.085721694861315,
+          "manda_term": 0.003901241155996029,
+          "projection_term": -10.08962293601731,
+          "rate_residual": 0,
+          "latitude_argument_deg": 0.36697849747528744,
+          "latitude_arcmin": 0.8931357546721279,
+          "latitude_residual": 0
+        },
+        {
+          "body": "VENUS",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            -4.1600863233587475,
+            -4.940943686967711,
+            -5.728329336106355,
+            -6.5214567682477815,
+            -7.320770212269982
+          ],
+          "class": "ATIVAKRĀ",
+          "full": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "RETROGRADE",
+          "delta_rate_arcmin_day": -3.160683888911234,
+          "manda_term": -0.007335195847220167,
+          "projection_term": -3.153348693064014,
+          "rate_residual": 0,
+          "latitude_argument_deg": 13.236929445077964,
+          "latitude_arcmin": 79.46914548604104,
+          "latitude_residual": 0
+        },
+        {
+          "body": "MARS",
+          "mean_arcmin_day": 31.441162727011157,
+          "rates_arcmin_day": [
+            15.7764118290198,
+            15.602176441457587,
+            15.42651575532844,
+            15.24941217653024,
+            15.070847819764452
+          ],
+          "class": "MANDATARĀ",
+          "full": [
+            "MANDATARĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "MANDATARĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.7055640092553468,
+          "manda_term": 0.004583275574886367,
+          "projection_term": -0.7101472848302331,
+          "rate_residual": 0,
+          "latitude_argument_deg": 95.75715311632416,
+          "latitude_arcmin": 117.06803813117423,
+          "latitude_residual": 0
+        },
+        {
+          "body": "JUPITER",
+          "mean_arcmin_day": 4.985780539644172,
+          "rates_arcmin_day": [
+            0.5945456052776044,
+            0.6893222050493495,
+            0.7838270175787699,
+            0.8780229576241023,
+            0.9719422292796313
+          ],
+          "class": "MANDĀ",
+          "full": [
+            "MANDĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "MANDĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 0.37739662400202695,
+          "manda_term": -2.4057852370482583e-05,
+          "projection_term": 0.3774206818543974,
+          "rate_residual": 0,
+          "latitude_argument_deg": 305.04796161733225,
+          "latitude_arcmin": -53.30678607225884,
+          "latitude_residual": 0
+        },
+        {
+          "body": "SATURN",
+          "mean_arcmin_day": 2.0063584705248667,
+          "rates_arcmin_day": [
+            1.6607745532794842,
+            1.7141572403862007,
+            1.7676245448817913,
+            1.820995298247106,
+            1.8742697615802497
+          ],
+          "class": "MANDĀ",
+          "full": [
+            "MANDĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "MANDĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 0.2134952083007656,
+          "manda_term": 1.8571743143072595e-06,
+          "projection_term": 0.2134933511264513,
+          "rate_residual": 0,
+          "latitude_argument_deg": 262.21585597425286,
+          "latitude_arcmin": -119.45457843599381,
+          "latitude_residual": 0
+        }
+      ]
+    },
+    {
+      "kali_day": "360",
+      "ayana_deg": -0.014784039818833963,
+      "moon_node_deg": 160.9254675586313,
+      "lunar_envelope": {
+        "corrected_node_deg": 160.91068351881248,
+        "knots": 216,
+        "peak_deg": 19.798225111260592,
+        "peak_exact_deg": "1467841341580201/74140047066408",
+        "peak_at_deg": 93.75,
+        "at_90_deg": 19.74733939582947,
+        "opposite_node_at_90_deg": 28.25266060417053,
+        "paired_half_sum_deg": 24.0
+      },
+      "polar_samples": {
+        "SUN": {
+          "declination_deg": -1.2378318266142732,
+          "balance_pull_ratio_squared": 1.0001009415534747,
+          "actual_pull_ratio": null,
+          "torque": null
+        },
+        "MOON": {
+          "declination_deg": 17.682315964828103,
+          "balance_pull_ratio_squared": 0.9812182080507109,
+          "actual_pull_ratio": null,
+          "torque": null
+        }
+      },
+      "planets": [
+        {
+          "body": "MERCURY",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            105.65695280898869,
+            105.1444491927175,
+            104.62582174346201,
+            104.05827175418099,
+            103.65569697401209
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -2.001255834976616,
+          "manda_term": 0.16684305341607295,
+          "projection_term": -2.168098888392689,
+          "rate_residual": 0,
+          "latitude_argument_deg": 9.305172827025432,
+          "latitude_arcmin": 14.942224405948753,
+          "latitude_residual": 0
+        },
+        {
+          "body": "VENUS",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            39.14448824856406,
+            39.484179350469866,
+            39.81983500898993,
+            40.15152477988405,
+            40.47931837208521
+          ],
+          "class": "MANDĀ",
+          "full": [
+            "MANDĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "MANDĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 1.334830123521153,
+          "manda_term": -0.0007394093922248337,
+          "projection_term": 1.3355695329133779,
+          "rate_residual": 0,
+          "latitude_argument_deg": 158.42157982836244,
+          "latitude_arcmin": 68.0883900801622,
+          "latitude_residual": 0
+        },
+        {
+          "body": "MARS",
+          "mean_arcmin_day": 31.441162727011157,
+          "rates_arcmin_day": [
+            -27.11551050919141,
+            -27.253678255983846,
+            -27.35860185864527,
+            -27.458627678407336,
+            -27.55377934501684
+          ],
+          "class": "ATIVAKRĀ",
+          "full": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ATIVAKRĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "RETROGRADE",
+          "delta_rate_arcmin_day": -0.43826883582542775,
+          "manda_term": 0.0009892819232660683,
+          "projection_term": -0.4392581177486938,
+          "rate_residual": 0,
+          "latitude_argument_deg": 138.0485260694533,
+          "latitude_arcmin": 171.35811727461245,
+          "latitude_residual": 0
+        },
+        {
+          "body": "JUPITER",
+          "mean_arcmin_day": 4.985780539644172,
+          "rates_arcmin_day": [
+            12.777900304049325,
+            12.795082543537324,
+            12.827735974288606,
+            12.860390668106291,
+            12.891883339065478
+          ],
+          "class": "ŚĪGHRATARĀ",
+          "full": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 0.1139830350161528,
+          "manda_term": -0.015504983318298556,
+          "projection_term": 0.12948801833445137,
+          "rate_residual": 0,
+          "latitude_argument_deg": 313.32307024543843,
+          "latitude_arcmin": -37.55015172360759,
+          "latitude_residual": 0
+        },
+        {
+          "body": "SATURN",
+          "mean_arcmin_day": 2.0063584705248667,
+          "rates_arcmin_day": [
+            7.675021595887224,
+            7.682622072484886,
+            7.690249464039708,
+            7.695908252126174,
+            7.699491575482638
+          ],
+          "class": "ŚĪGHRATARĀ",
+          "full": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 0.024469979595413728,
+          "manda_term": 6.8061684984330854e-06,
+          "projection_term": 0.024463173426915293,
+          "rate_residual": 0,
+          "latitude_argument_deg": 265.6895059073169,
+          "latitude_arcmin": -108.04827672953174,
+          "latitude_residual": 0
+        }
+      ]
+    },
+    {
+      "kali_day": "720",
+      "ayana_deg": -0.029568079637667926,
+      "moon_node_deg": 141.85093511726265,
+      "lunar_envelope": {
+        "corrected_node_deg": 141.82136703762498,
+        "knots": 216,
+        "peak_deg": 20.600938692584478,
+        "peak_exact_deg": "1527354564280399/74140047066408",
+        "peak_at_deg": 93.75,
+        "at_90_deg": 20.463191802310515,
+        "opposite_node_at_90_deg": 27.536808197689485,
+        "paired_half_sum_deg": 24.0
+      },
+      "polar_samples": {
+        "SUN": {
+          "declination_deg": -3.3307576312546185,
+          "balance_pull_ratio_squared": 1.0002716366922657,
+          "actual_pull_ratio": null,
+          "torque": null
+        },
+        "MOON": {
+          "declination_deg": 17.134824600832722,
+          "balance_pull_ratio_squared": 0.9817778818247802,
+          "actual_pull_ratio": null,
+          "torque": null
+        }
+      },
+      "planets": [
+        {
+          "body": "MERCURY",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            85.0834724282435,
+            83.9106304151053,
+            82.67501867324272,
+            81.40980628143346,
+            80.12335757371959
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -4.960114854523895,
+          "manda_term": 0.006811242173818034,
+          "projection_term": -4.966926096697714,
+          "rate_residual": 0,
+          "latitude_argument_deg": 42.47761613386996,
+          "latitude_arcmin": 72.09861989690364,
+          "latitude_residual": 0
+        },
+        {
+          "body": "VENUS",
+          "mean_arcmin_day": 59.13615927533585,
+          "rates_arcmin_day": [
+            67.60836208559469,
+            67.54322631754565,
+            67.47790006215973,
+            67.41231397647977,
+            67.27187601734816
+          ],
+          "class": "ŚĪGHRĀ",
+          "full": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRĀ",
+            "SHRINKING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.33648606824652866,
+          "manda_term": -0.0740119885021728,
+          "projection_term": -0.2624740797443559,
+          "rate_residual": 0,
+          "latitude_argument_deg": 15.190556398542903,
+          "latitude_arcmin": 24.014604768455737,
+          "latitude_residual": 0
+        },
+        {
+          "body": "MARS",
+          "mean_arcmin_day": 31.441162727011157,
+          "rates_arcmin_day": [
+            43.07628114884861,
+            43.086161341988024,
+            43.09605921767045,
+            43.10597464379163,
+            42.79310554508317
+          ],
+          "class": null,
+          "full": [
+            null,
+            "FLAT_OR_TURNING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": -0.28317560376543677,
+          "manda_term": -0.3244189401723615,
+          "projection_term": 0.04124333640692477,
+          "rate_residual": 0,
+          "latitude_argument_deg": 347.8042090186209,
+          "latitude_arcmin": -12.182541978069427,
+          "latitude_residual": 0
+        },
+        {
+          "body": "JUPITER",
+          "mean_arcmin_day": 4.985780539644172,
+          "rates_arcmin_day": [
+            8.55438513889551,
+            8.622094301708483,
+            8.689006490571856,
+            8.754212952350311,
+            8.81926615850411
+          ],
+          "class": "ŚĪGHRATARĀ",
+          "full": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 0.26488101960860033,
+          "manda_term": -1.0299347429305454e-05,
+          "projection_term": 0.26489131895602963,
+          "rate_residual": 0,
+          "latitude_argument_deg": 344.76433733383266,
+          "latitude_arcmin": -14.740814973148971,
+          "latitude_residual": 0
+        },
+        {
+          "body": "SATURN",
+          "mean_arcmin_day": 2.0063584705248667,
+          "rates_arcmin_day": [
+            7.195608771148935,
+            7.215563408284404,
+            7.234846766646966,
+            7.252237678106023,
+            7.269638056950338
+          ],
+          "class": "ŚĪGHRATARĀ",
+          "full": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "half": [
+            "ŚĪGHRATARĀ",
+            "GROWING_SPEED"
+          ],
+          "commutation_rule": "DIRECT",
+          "delta_rate_arcmin_day": 0.07402928580140372,
+          "manda_term": 9.234583235131716e-06,
+          "projection_term": 0.07402005121816858,
+          "rate_residual": 0,
+          "latitude_argument_deg": 278.89023021043903,
+          "latitude_arcmin": -107.91799276483123,
+          "latitude_residual": 0
+        }
+      ]
+    }
+  ],
+  "native_obliquity_deg": 24.0,
+  "native_constants_changed": false,
+  "physical": {
+    "earth_gravity_magnitude": null,
+    "solar_lunar_torque": null,
+    "time_dependent_obliquity": null,
+    "status": "UNDERDETERMINED"
+  },
+  "scope": "Computed geometry only. Node sweeps freeze the node and vary longitude. Balance ratios assume two polar samples. No observations or fitted parameters."
+}

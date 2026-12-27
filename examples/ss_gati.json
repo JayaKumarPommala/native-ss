@@ -1,0 +1,9 @@
+{
+  "mode": "ss_gati",
+  "profile": "SS_GATI_V1",
+  "witness": "GRETIL_NUMBER_WORDS",
+  "first_correction": "SUBTRACT",
+  "motion_radius": "TRIJYA",
+  "step_days": "1",
+  "kali_days": [0, 90, 180, 270, 360, 720]
+}

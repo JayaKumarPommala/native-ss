@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, sixteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, seventeen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Planetary motion, orbital inclination and the lunar limit
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-gati) · [Primary passages and derivations](research/siddhantic-obliquity/GATI.md) · [Input](examples/ss_gati.json) · [Results](research/siddhantic-obliquity/GATI.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.gati examples/ss_gati.json` or send the example to the solver. This optional comparison implements Kamalākara’s eight motions, separates latitude coefficients from epicycle angles and finds the Moon’s declination limits at each node. The three physical quantities remain undetermined.
 
 ## Gravity, solar and lunar moments, and obliquity
 

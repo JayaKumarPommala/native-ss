@@ -98,7 +98,8 @@ PROFILES = (
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
          ("obliquity-attraction", "Earth’s pull & planetary motion"),
-         ("obliquity-dynamics", "Gravity, torque & tilt")]
+         ("obliquity-dynamics", "Gravity, torque & tilt"),
+         ("obliquity-gati", "Motion & orbital inclination")]
 ITEMS += [("obliquity-"+p[0], p[1]) for p in PROFILES]
 ITEMS += [("obliquity-derived", "Derived historical law & Swiss"), ("obliquity-laskar", "Jacques Laskar — external models"),
           ("obliquity-evidence", "Evidence & outstanding work")]
@@ -160,6 +161,46 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def gati_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"research/siddhantic-obliquity"
+    data = json.loads((folder/"GATI.json").read_text(encoding="utf-8"))
+    rows = [p for epoch in data["epochs"] for p in epoch["planets"]]
+    example = next(e for e in data["epochs"] if e["kali_day"] == "180")
+    body = panel("Eight motions in Kamalākara’s reading",
+        "<p>Compare the signed daily motion with zero and the mean. For each moving group, check whether the magnitude of the speed is growing or shrinking.</p>"+
+        table(["Daily motion","Growing speed","Shrinking speed"],[
+            ("Retrograde","Ativakrā","Vakrā"),("Direct below mean","Mandā","Mandatarā"),
+            ("Direct above mean","Śīghratarā","Śīghrā")])+
+        "<p>Vikalā marks zero speed at a reversal. Samā means exact equality with mean motion. Parameśvara uses another reading for a return along a previously traversed arc.</p>"+
+        "<h3>Five planets on Kali day 180</h3>"+
+        table(["Body","Rate in ′/day","Mean in ′/day","Class"],
+              [(r["body"].title(), f"{r['rates_arcmin_day'][2]:.4f}",f"{r['mean_arcmin_day']:.4f}",
+                (r["class"] or "Undetermined").capitalize()) for r in example["planets"]])+
+        f"<p>Across six dates, {sum(bool(r['class']) for r in rows)} of {len(rows)} samples have the same assigned class at one-day and half-day spacing. The rest remain open at those resolutions.</p>"+
+        "<p>"+link("#SS.2.12","SS II.12")+" · "+link("#SS.2.13","SS II.13")+"</p>")
+    body += panel("Orbital inclination, latitude and nodes",
+        "<p>A node marks a crossing of the ecliptic. Its longitude can change while the size of the inclination stays fixed. A latitude coefficient also depends on the scale of the circle used for the projection.</p>"+
+        table(["Body","SS and Āryabhaṭa scale","Tantrasaṅgraha node","Siddhāntadarpaṇa epicycle"],
+              [(r["body"].title(), f"{r['ss_arcmin']}′",
+                "—" if r["tantra_node_deg"] is None else f"{r['tantra_node_deg']}°",
+                f"{r['darpana_epicycle_arcmin']}′") for r in data["inclinations"]])+
+        "<p>The two inner planets share a 120′ coefficient. Projecting the separate 315′ and 165′ angles over the textual epicycle ranges brackets 120′ for each. This checks compatibility under a proportional projection. The texts leave the exact choice of scale open.</p>"+
+        "<p>"+link("#SS.1.68","SS I.68–70")+" · "+link("#SS.2.56","SS II.56–58")+"</p>")
+    body += panel("Why the Moon’s peak moves",
+        "<p>Hold the corrected lunar node fixed and vary the Moon’s longitude through one circle. The peak can move away from 90°. Compare opposite nodes at the same longitude to cancel the lunar term.</p>"+
+        equation("[δ(90°, Ω) + δ(90°, Ω + 180°)] / 2 = 24°")+
+        table(["Node","At 90°","Highest declination","Longitude of peak"],
+              [(f"{r['corrected_node_deg']:g}°",f"{r['at_90_deg']:.4f}°",
+                f"{r['peak_deg']:.4f}°",f"{r['peak_at_deg']:g}°") for r in data["node_sweep"]])+
+        "<p>These are limits of the interpolated SS table at fixed node. A dated observation would require the Moon and node to reach the specified positions together.</p>")
+    body += callout("What the calculation establishes",
+        "The motion and latitude rules account for angular changes. They supply no measured pull strength, distribution of solar and lunar forces, or evolution rule for the angle between the equator and ecliptic.")
+    body += "<p>"+link("examples/ss_gati.json","Input JSON")+" · "+link("data/GATI.json","All calculations")+" · "+link("data/GATI.md","Source notes")+" · "+link("#obliquity-dynamics","Force and torque")+"</p>"
+    body += report_block(folder/"GATI.md","Read the derivations and textual evidence")
+    return page("obliquity-gati","Planetary motion and orbital inclination",body,
+                "Compare eight motion classes, six nodal periods and the Moon’s shifting declination limit.",GROUP)
 
 
 def dynamics_page(root, page, panel, link, equation, callout, report_block):
@@ -231,7 +272,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
                  dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
                  R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
                 for key,name,period,rid,*_ in PROFILES],raw_first=True))
-    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-gati","Motion and orbital inclination")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
     overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
     generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
 
@@ -274,6 +315,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(gati_page(root, page, panel, link, equation, callout, report_block))
     for key,name,period,rid,source,derived,formulas,extra_refs in PROFILES:
         row=R.get(rid)
         content='<div class="section-actions">'+link("#obliquity","← Obliquity chronology")+'</div>'

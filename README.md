@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Orbital, transverse and radial lunar motion
+
+[Derivation and sources](research/siddhantic-obliquity/LUNAR_VELOCITY.md) · [SS velocity](benchmarks/ss-lunar-velocity/native.json) · [Swiss comparison](benchmarks/ss-lunar-velocity/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-velocity)
+
+Independent velocity and position integrals agree for both lunar rotations. At evection the SS terms vanish. The external check separates changes in orbital speed from the smaller effects of latitude and radial motion.
+
 ## Manda-karṇa, angular correction and lunar distance
 
 [Derivations and sources](research/siddhantic-obliquity/KARNA_MOTION.md) · [Native results](benchmarks/ss-karna-motion/native.json) · [Swiss checks](benchmarks/ss-karna-motion/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-karna-motion)

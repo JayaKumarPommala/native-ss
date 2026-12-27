@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-velocity", "Radial and transverse motion"),
          ("obliquity-karna-motion", "Lunar distance and speed"),
          ("obliquity-joint-apsis", "Apogee angle and distance"),
          ("obliquity-mandocca", "Moving lunar apogee"),
@@ -206,6 +207,48 @@ def apogee_plot(folder, h):
         path.append(f"{x:.2f},{y:.2f}")
     svg.append('<polyline points="'+" ".join(path)+'" fill="none" stroke="#115d56" stroke-width="3"/></g></svg>')
     return "".join(svg)
+
+
+def velocity_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-lunar-velocity"
+    native = json.loads((folder/"native.json").read_text())
+    comparison = json.loads((folder/"comparison.json").read_text())
+    daily = comparison["daily"]
+    grid = native["grids"]["RANGANATHA_RECURRENCE"]["16"]
+    ratio = daily["E"]["path_speed_term"]/daily["E"]["projection_term"]
+    body = callout("Does radial motion explain the missing evection?",
+        f"At evection the Swiss signal from changing orbital speed is {ratio:.1f} times the combined effect of radial motion and latitude. The SS reconstruction already has a larger peak radial fraction in all three windows.")
+    rows = []
+    for year,row in comparison["paired"].items():
+        rows.append((year+"–"+str(int(year)+19),str(row["samples"]),
+                     f'{native["windows"][year]["peak_radial_fraction"]:.3%}',f'{row["peak_radial_fraction"]:.3%}'))
+    body += panel("Motion along the line of sight",
+        "<p>Radial speed describes how quickly distance changes. Transverse speed describes motion across the sky in longitude and latitude. The table gives the largest absolute radial speed as a fraction of total speed on the same dates.</p>"+
+        equation("Path speed² = radial speed² + transverse speed²")+
+        table(["UT years","Samples","SS peak","Swiss peak"],rows)+
+        "<p>"+link("#SS.12.83","Travel and angular motion")+" · "+link("#SS.2.57","Lunar latitude")+" · "+
+        link(SS+"04/","Burgess on IV.2–3")+" · "+link("#obliquity-karna-motion","Inverse speed")+"</p>")
+    rows = []
+    for key,label,model in (("M","Ordinary anomaly","velocity"),("E","Evection","evection")):
+        for source,r in (("SS",grid[model]),("Swiss",daily[key]["velocity"])):
+            rows.append((label,source,f'{r["positive_size"]:.9f}',f'{r["negative_size"]:.9f}',
+                         f'{r["longitude_deg"]:.6f}°'))
+    body += panel("Both rotations from velocity",
+        "<p>Positive and negative are dimensionless rotation magnitudes. At fixed lunar anomaly, the SS distance and longitude correction remain unchanged as solar elongation varies. Both rotations at evection therefore vanish.</p>"+
+        table(["Clock","Source","Positive","Negative","Longitude"],rows))
+    rows = [(name,*(f'{daily[k][field]:.8f}' for k in ("M","E"))) for name,field in
+            (("Latitude","latitude_term"),("Radial motion","radial_term"),("Combined projection","projection_term"),
+             ("Changing orbital speed","path_speed_term"))]
+    body += panel("What changes the Swiss distance estimate?",
+        "<p>Mean amplitudes in log units across 52 decades. The combined projection accounts for phase differences between latitude and radial motion.</p>"+
+        table(["Contribution","Ordinary anomaly","Evection"],rows)+
+        "<p>"+link("data/LUNAR_VELOCITY.md","Derivation and sources")+" · "+
+        " · ".join(link("data/velocity-"+name,label) for name,label in
+            (("native.json","SS results"),("comparison.json","Swiss results"),
+             ("native.jsonl","SS log"),("comparison.jsonl","Swiss log")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_VELOCITY.md","Derivation and reproduction")
+    return page("obliquity-lunar-velocity","Radial and transverse motion",body,
+                "Lunar rotation coefficients from motion toward Earth and across the sky.",GROUP)
 
 
 def karna_motion_page(root, page, panel, link, equation, callout, report_block):
@@ -1024,6 +1067,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(velocity_page(root, page, panel, link, equation, callout, report_block))
     generated.append(karna_motion_page(root, page, panel, link, equation, callout, report_block))
     generated.append(joint_page(root, page, panel, link, equation, callout, report_block))
     generated.append(mandocca_page(root, page, panel, link, equation, callout, report_block))

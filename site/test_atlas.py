@@ -122,7 +122,13 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==25
+    assert len(examples)==26
+    assert "obliquity-lunar-reverse" in p.pages
+    reverse=json.loads((out/"data/reverse-summary.json").read_text())
+    assert reverse["literal"]["independent_ss_observations"] is None
+    assert sum(w["days"] for w in reverse["windows"].values())==21913
+    assert "data/reverse-geometry.csv" in p.links and "data/reverse-evidence.csv" in p.links
+    assert "examples/ss_lunar_reverse.json" in p.links and "data/LUNAR_REVERSE.md" in p.links
     assert "obliquity-lunar-amplitudes" in p.pages
     amps=json.loads((out/"data/amplitude-summary.json").read_text())
     assert amps["daily"]["n"]==7305 and amps["eclipses"]["n"]==819

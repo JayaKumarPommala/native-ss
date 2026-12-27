@@ -1,0 +1,164 @@
+{
+  "backend": "Swiss Ephemeris 2.10.03 / Moshier",
+  "flags": 340,
+  "literal": {
+    "commentary_mean_disk_check": {
+      "manda_karna_over_radius": 1.0,
+      "shortcut_speed_deg_day": 13.173333333333334
+    },
+    "literal_model": [
+      {
+        "witness": "GRETIL_NUMBER_WORDS",
+        "anomaly_steps": 96,
+        "peak_manda_deg": 5.046037946428571,
+        "latitude_limit_deg": 4.5,
+        "limit_range_arcmin": 0.0,
+        "explicit_evection_deg": 0.0,
+        "explicit_inclination_modulation_deg": 0.0
+      },
+      {
+        "witness": "RANGANATHA_RECURRENCE",
+        "anomaly_steps": 96,
+        "peak_manda_deg": 5.046037946428571,
+        "latitude_limit_deg": 4.5,
+        "limit_range_arcmin": 0.0,
+        "explicit_evection_deg": 0.0,
+        "explicit_inclination_modulation_deg": 0.0
+      }
+    ],
+    "independent_ss_observations": null,
+    "supplied_series": null
+  },
+  "windows": {
+    "1500": {
+      "days": 7304,
+      "period_days": 31.81187263056559,
+      "inclination_days": 173.31230910903142,
+      "shortcut_evection_deg": 0.6493594150949453,
+      "inverse_disk_log_range_mismatch_pct": 0.0008399252422509343,
+      "linear_disk_deg": 0.6495082229597487,
+      "square_disk_deg": 1.2898965816753363,
+      "speed_equivalent_deg": 1.2740185880543322,
+      "pole_amplitude_deg": 0.1350821331297513,
+      "linear_speed_mae_deg_day": 0.5223675681270935,
+      "square_speed_mae_deg_day": 0.7290862606135761,
+      "phase_offset_deg": 0.0010407208335377306,
+      "contributions_pct": {
+        "linear_disk": 50.98106330179408,
+        "disk_to_log": 0.4202151858528023,
+        "angular_disk_to_inverse_range": -0.00026182539566640755,
+        "second_inverse_range_factor": 51.40101666225121,
+        "latitude_projection": 0.16563502068246894,
+        "projected_areal_rate": -8.425488406232034,
+        "log_to_speed": 5.457820061047196
+      },
+      "sum_pct": 100.00000000000006,
+      "max_kinematic_error_deg_day": 1.2434497875801753e-14,
+      "log_identity_residual": 1.561401704752952e-17,
+      "directions_only": {
+        "samples": 7304,
+        "evection_deg": 1.274021905342165,
+        "pair_inclination_deg": 0.13525951070481135,
+        "inclination_modulation_deg": 0.13508225169619997,
+        "evection_days": 31.81187263056559,
+        "inclination_days": 173.31230910903142
+      }
+    },
+    "1800": {
+      "days": 7304,
+      "period_days": 31.81187263056559,
+      "inclination_days": 173.31230910903142,
+      "shortcut_evection_deg": 0.6493733298840985,
+      "inverse_disk_log_range_mismatch_pct": 0.001063202521062507,
+      "linear_disk_deg": 0.6495221409376292,
+      "square_disk_deg": 1.2899236970471566,
+      "speed_equivalent_deg": 1.2740691423842343,
+      "pole_amplitude_deg": 0.1350992316158256,
+      "linear_speed_mae_deg_day": 0.5219378429771769,
+      "square_speed_mae_deg_day": 0.7290986002441788,
+      "phase_offset_deg": -5.6582109056369785e-05,
+      "contributions_pct": {
+        "linear_disk": 50.98013281459958,
+        "disk_to_log": 0.4202280099481082,
+        "angular_disk_to_inverse_range": -0.00039201829015166105,
+        "second_inverse_range_factor": 51.39996880625753,
+        "latitude_projection": 0.16565485361716886,
+        "projected_areal_rate": -8.423374133192556,
+        "log_to_speed": 5.457781667060293
+      },
+      "sum_pct": 99.99999999999997,
+      "max_kinematic_error_deg_day": 1.0658141036401503e-14,
+      "log_identity_residual": 2.0547722942958044e-17,
+      "directions_only": {
+        "samples": 7304,
+        "evection_deg": 1.2740711052895368,
+        "pair_inclination_deg": 0.13527663093195277,
+        "inclination_modulation_deg": 0.1350993923419291,
+        "evection_days": 31.81187263056559,
+        "inclination_days": 173.31230910903142
+      }
+    },
+    "2011": {
+      "days": 7305,
+      "period_days": 31.81187263056559,
+      "inclination_days": 173.31230910903142,
+      "shortcut_evection_deg": 0.6493387185109855,
+      "inverse_disk_log_range_mismatch_pct": 0.0011895307010023983,
+      "linear_disk_deg": 0.6494875216329389,
+      "square_disk_deg": 1.2898568204437713,
+      "speed_equivalent_deg": 1.2739992993600924,
+      "pole_amplitude_deg": 0.13506677911157233,
+      "linear_speed_mae_deg_day": 0.5230848711546272,
+      "square_speed_mae_deg_day": 0.7290885953346167,
+      "phase_offset_deg": -0.00601940424573105,
+      "contributions_pct": {
+        "linear_disk": 50.9802099871546,
+        "disk_to_log": 0.4201550211772349,
+        "angular_disk_to_inverse_range": -0.0005573129852607342,
+        "second_inverse_range_factor": 51.39980769534658,
+        "latitude_projection": 0.1655980809219354,
+        "projected_areal_rate": -8.423386518673277,
+        "log_to_speed": 5.4581730470582395
+      },
+      "sum_pct": 100.00000000000006,
+      "max_kinematic_error_deg_day": 1.0658141036401503e-14,
+      "log_identity_residual": 1.2858198957986096e-17,
+      "directions_only": {
+        "samples": 7305,
+        "evection_deg": 1.2740014757457263,
+        "pair_inclination_deg": 0.13524413558943046,
+        "inclination_modulation_deg": 0.1350668659135716,
+        "evection_days": 31.81187263056559,
+        "inclination_days": 173.31230910903142
+      }
+    }
+  },
+  "prior_frequency_replay": {
+    "days": 7305,
+    "period_days": 31.811996553314348,
+    "inclination_days": 173.31030229050006,
+    "shortcut_evection_deg": 0.6493412847692193,
+    "inverse_disk_log_range_mismatch_pct": 0.00118904418469329,
+    "linear_disk_deg": 0.6494900884792589,
+    "square_disk_deg": 1.2898619186352842,
+    "speed_equivalent_deg": 1.2740043778711294,
+    "pole_amplitude_deg": 0.1350668169398693,
+    "linear_speed_mae_deg_day": 0.5230848711546272,
+    "square_speed_mae_deg_day": 0.7290885953346167,
+    "phase_offset_deg": -0.006019319303409547,
+    "contributions_pct": {
+      "linear_disk": 50.98020824546639,
+      "disk_to_log": 0.42015498457484474,
+      "angular_disk_to_inverse_range": -0.0005570821280761511,
+      "second_inverse_range_factor": 51.399806147913175,
+      "latitude_projection": 0.16559814567135278,
+      "projected_areal_rate": -8.423383633276508,
+      "log_to_speed": 5.45817319177884
+    },
+    "sum_pct": 100.00000000000003,
+    "max_kinematic_error_deg_day": 1.0658141036401503e-14,
+    "log_identity_residual": 1.3234374117143615e-17,
+    "longitude_deg": 1.2740085659327232,
+    "shortfall_pct": 49.0199590609694
+  }
+}

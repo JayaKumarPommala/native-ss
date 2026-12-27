@@ -1,0 +1,14 @@
+id,witness,locator,classification,eligible,reason
+P1,Paramesvara in Shukla 1957,OCR 5195–5206,OBSERVING_PROCEDURE,no,Timing emergence or immersion for terrestrial longitude. No dated measurement here.
+P2,Paramesvara in Shukla 1957,OCR 5985–5993,LATITUDE_RULE,no,Node sine times limiting latitude divided by trijya for the Moon.
+P3,Paramesvara in Shukla 1957,OCR 7237–7251 and apparatus 7295–7305,PROVISIONAL_TEXT_VARIANT,no,Motion and manda distance scalings. The apparatus indicates witness differences.
+P4,Paramesvara in Shukla 1957,OCR 7340–7344,PROVISIONAL_TEXT_VARIANT,no,Disk shortcut scales the daily lunar motion by 10/247. No observation time.
+P5,Paramesvara in Shukla 1957,OCR 8039–8047,PROJECTION_PROCEDURE,no,Directions for reversed latitude on the lunar diagram.
+R1,Ranganatha on IV.5,combined edition IV lines 165–168,SHADOW_RULE,no,Discusses approximations in the shadow construction.
+K1,Kamalakara on IV.5,combined edition IV lines 169–176,SHADOW_RULE,no,Similar figures with Sun and Moon distances. No dated positions.
+B1,Burgess notes on IV.1,combined edition IV lines 45–55,MEAN_ONLY,no,Mean disk comparison 31 arcmin 7 arcsec lacks epoch-resolved measurements.
+B2,Burgess 1935 reprint,PDF 408–409 and 428–429,1854-05-26_SOLAR,no,Williamstown comparator from Coffin 1845 predates the event.
+B3,Burgess 1935 reprint,PDF 392–408,1860-02-06_LUNAR,no,Calculated contact geometry and American Nautical Almanac.
+G1,Gangooly editor appendix,PDF 449–456,1933-08-21_SOLAR,no,Computed eclipse and nautical almanac elements.
+G2,Gangooly editor appendix,PDF 446–449,1935-01-19_LUNAR,no,Computed eclipse and nautical almanac elements.
+S1,Sengupta introduction,PDF 49,HISTORICAL_ATTRIBUTION,no,Attributes a second inequality to Manjula. No SS measurement or coefficient imported.

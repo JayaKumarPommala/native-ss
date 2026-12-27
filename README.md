@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 25 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 26 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Why the lunar disk inversion misses 49.02% of evection
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-reverse) · [Derivation and references](research/siddhantic-obliquity/LUNAR_REVERSE.md) · [Evidence register](benchmarks/ss-lunar-reverse/evidence.csv) · [Swiss comparison](benchmarks/ss-lunar-reverse/summary.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.lunar_reverse examples/ss_lunar_reverse.json`. The opt-in analysis checks the literal SS equations at matched lunar anomalies. It can recover both harmonics from supplied daily directions. The comparison uses 21,913 Swiss samples in three windows. Independent historical amplitudes remain undetermined.
 
 ## Lunar amplitudes from eclipse geometry
 

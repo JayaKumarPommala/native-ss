@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-reverse", "Evection error analysis"),
          ("obliquity-lunar-amplitudes", "Lunar amplitudes"),
          ("obliquity-lunar-axes", "Evection & lunar inclination"),
          ("obliquity-lunar", "Lunar orbit & tithi"),
@@ -167,6 +168,37 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def reverse_page(root, page, panel, link, equation, callout, report_block):
+    report = json.loads((root/"benchmarks/ss-lunar-reverse/summary.json").read_text())
+    prior = report["prior_frequency_replay"]
+    body = callout("The source limit",
+        "Both Sanskrit sine witnesses give a fixed 4.5° lunar latitude scale and a single manda correction. The reviewed passages supply no independent series for measuring the two additional harmonics.")
+    body += panel("Why the disk inversion falls short",
+        f'<p>IV.2 inverted with Swiss disk sizes gives {prior["linear_disk_deg"]:.6f}° of evection against {prior["longitude_deg"]:.6f}° from longitude. The shortfall is {prior["shortfall_pct"]:.2f}%. A provisional shortcut from Parameśvara’s commentary gives {prior["shortcut_evection_deg"]:.6f}°.</p>'+
+        equation("dλ/dt = (x vᵧ − y vₓ) / (r² cos² β)")+
+        "<p>A disk tracks inverse distance. Angular speed also depends on another inverse-distance factor, the projected cross product and latitude. The identity above diagnoses the Swiss data.</p>"+
+        table(["Disk rule","Evection","Daily speed error, mean absolute"],[
+            (name,f'{prior[key+"_disk_deg"]:.6f}°',f'{prior[key+"_speed_mae_deg_day"]:.6f}°/day')
+            for key,name in (("linear","Linear"),("square","Squared, diagnostic only"))])+
+        "<p>Squaring the disk ratio improves this one harmonic while increasing daily error. The engine retains the original rule.</p>")
+    rows = []
+    for year, window in report["windows"].items():
+        values = window["directions_only"]
+        rows.append((year+"–"+str(int(year)+19), f'{values["evection_deg"]:.6f}°',
+                     f'{window["speed_equivalent_deg"]:.6f}°', f'{values["inclination_modulation_deg"]:.6f}°',
+                     f'{window["pole_amplitude_deg"]:.6f}°'))
+    body += panel("Reverse calculation from daily lunar directions",
+        "<p>At the two SS-derived periods, compare successive Swiss sky positions with Swiss velocities. The comparison checks the method on a shared ephemeris.</p>"+
+        table(["UT years","Evection","Speed check","Tilt variation","Pole check"],rows)+
+        "<p>"+link("#SS.2.43","Manda")+" · "+link("#SS.2.57","Latitude")+" · "+link("#obliquity-lunar-amplitudes","Prior inversion")+"</p>"+
+        "<p>"+link("examples/ss_lunar_reverse.json","Request")+" · "+link("data/reverse-evidence.csv","Evidence register")+
+        " · "+link("data/reverse-summary.json","Results")+" · "+link("data/reverse-geometry.csv","Geometry CSV")+
+        " · "+link("data/LUNAR_REVERSE.md","Derivation and references")+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_REVERSE.md","Equations, evidence and reproducibility")
+    return page("obliquity-lunar-reverse","Why evection came out low",body,
+                "Separate the literal lunar rules, the error in the disk inversion and the signals recovered from directions.",GROUP)
 
 
 def amplitudes_page(root, page, panel, link, equation, callout, report_block):
@@ -577,6 +609,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(reverse_page(root, page, panel, link, equation, callout, report_block))
     generated.append(amplitudes_page(root, page, panel, link, equation, callout, report_block))
     generated.append(axes_page(root, page, panel, link, equation, callout, report_block))
     generated.append(lunar_page(root, page, panel, link, equation, callout, report_block))

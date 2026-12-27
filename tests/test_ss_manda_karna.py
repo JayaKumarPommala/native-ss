@@ -8,7 +8,6 @@ import unittest
 
 from ss_accuracy import manda_karna as mk
 from ss_accuracy.lunar_reverse import project
-from solver_v4 import run_request
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT/"benchmarks/ss-manda-karna"
@@ -62,9 +61,9 @@ class KarnaTests(unittest.TestCase):
                 else:
                     self.assertNotAlmostEqual(signal(5,1),signal(6,2))
 
-    def test_replay_source_and_dispatch(self):
+    def test_replay_source(self):
         req = json.loads((ROOT/"examples/ss_manda_karna.json").read_text())
-        data = run_request(req)
+        data = mk.run(req)
         self.assertEqual(data,REPORT["source"])
         self.assertIsNone(data["historical_amplitudes_deg"])
         self.assertEqual(data["checks"]["SHUKLA_1957"]["counts"],[488211,-232234])

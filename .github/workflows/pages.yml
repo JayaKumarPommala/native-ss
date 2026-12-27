@@ -53,6 +53,12 @@ jobs:
           python -m unittest discover -s tests -p 'test_ss_inference.py'
           python -m ss_accuracy.ss_inference examples/ss_inference.json > /tmp/ss_inference.json
           diff -u research/siddhantic-obliquity/SS_INFERENCE.json /tmp/ss_inference.json
+      - name: Verify the SS gnomon, Laṅkā and Chapter XIII instrument calculation
+        run: |
+          export PYTHONPATH=optimized
+          python -m unittest discover -s tests -p 'test_ss_instruments.py'
+          python -m ss_accuracy.instruments examples/ss_instruments.json > /tmp/ss_instruments.json
+          diff -u research/siddhantic-obliquity/INSTRUMENTS.json /tmp/ss_instruments.json
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

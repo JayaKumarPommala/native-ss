@@ -1,0 +1,32 @@
+{
+  "mode": "ss_instruments",
+  "profile": "SS_INSTRUMENTS_V1",
+  "campaigns": [
+    {
+      "citation": "SYNTHETIC ONLY. SS XII.68 fixed 24° test at LANKA. Arbitrary day index, no historical observation.",
+      "kali_day": 0,
+      "equinox_shadow": "0.00000",
+      "north_shadow": "-5.33652",
+      "south_shadow": "5.33652",
+      "shadow_error": "0.00001",
+      "north_day_cycles": "30.08829",
+      "north_night_cycles": "30.08829",
+      "south_day_cycles": "30.08829",
+      "south_night_cycles": "30.08829",
+      "cycle_error": "1/120"
+    },
+    {
+      "citation": "SYNTHETIC ONLY. SS XII.68 fixed 24° test at XII_68_NORTH_BOUNDARY. Arbitrary day index, no historical observation.",
+      "kali_day": 365,
+      "equinox_shadow": "5.33652",
+      "north_shadow": "0.00000",
+      "south_shadow": "13.31883",
+      "shadow_error": "0.00001",
+      "north_day_cycles": "33.88968",
+      "north_night_cycles": "26.28690",
+      "south_day_cycles": "26.28690",
+      "south_night_cycles": "33.88968",
+      "cycle_error": "1/120"
+    }
+  ]
+}

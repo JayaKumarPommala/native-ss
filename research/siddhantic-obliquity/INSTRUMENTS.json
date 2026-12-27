@@ -1,0 +1,792 @@
+{
+  "profile": "SS_INSTRUMENTS_V1",
+  "clock": {
+    "sidereal_cycles": 60,
+    "prana_per_cycle": 360,
+    "globe_deg_per_cycle": 6,
+    "vessel": {
+      "copper_pala": 10,
+      "height_angula": 6,
+      "mouth_angula": 12,
+      "capacity_water_pala": 60,
+      "pin_angula": 4,
+      "pin_masha": "10/3"
+    },
+    "ideal_full_fill_pala_per_prana": "1/6",
+    "ideal_full_fill_pala_per_sidereal_day": 3600,
+    "first_quadrant": [
+      {
+        "duration_prana": 1670,
+        "cycles": "167/36",
+        "whole_cycles": 4,
+        "remainder_prana": 230,
+        "meridian_from_equinox_deg": 30
+      },
+      {
+        "duration_prana": 1795,
+        "cycles": "359/72",
+        "whole_cycles": 4,
+        "remainder_prana": 355,
+        "meridian_from_equinox_deg": 60
+      },
+      {
+        "duration_prana": 1935,
+        "cycles": "43/8",
+        "whole_cycles": 5,
+        "remainder_prana": 135,
+        "meridian_from_equinox_deg": 90
+      }
+    ]
+  },
+  "results": [
+    {
+      "witness": "GRETIL_NUMBER_WORDS",
+      "solstitial_solar_day_cycles": [
+        60.16971986452516,
+        60.18345442003587
+      ],
+      "nearest_one_prana": "MIDDLE_TOO_LONG",
+      "conditional_nearest_five_tilt_deg": [
+        23.909711066747267,
+        24.249763372975867
+      ],
+      "model_at_lower_bound": {
+        "tilt_deg": 23.909711066747267,
+        "hoops": [
+          {
+            "longitude_deg": 30,
+            "axis_offset_per_radius": 0.20245261852562305,
+            "day_radius_per_radius": 0.9791072153197201
+          },
+          {
+            "longitude_deg": 60,
+            "axis_offset_per_radius": 0.35072943453711775,
+            "day_radius_per_radius": 0.9363109777455427
+          },
+          {
+            "longitude_deg": 90,
+            "axis_offset_per_radius": 0.4049052370512461,
+            "day_radius_per_radius": 0.9142778707511351
+          }
+        ],
+        "sites": [
+          {
+            "site": "LANKA",
+            "latitude_deg": 0.0,
+            "signed_shadows_angula": [
+              0.0,
+              -5.313957297663353,
+              5.313957297663353
+            ],
+            "north_day_minus_night_cycles": 0.0,
+            "south_day_minus_night_cycles": 0.0,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                23.909711066747267,
+                23.909711066747267
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                }
+              ]
+            }
+          },
+          {
+            "site": "XII_68_NORTH_BOUNDARY",
+            "latitude_deg": 24.0,
+            "signed_shadows_angula": [
+              5.336517163943082,
+              0.018908700595242793,
+              13.275790412938084
+            ],
+            "north_day_minus_night_cycles": 7.5697220705265496,
+            "south_day_minus_night_cycles": -7.5697220705265496,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                23.909711066747267,
+                23.909711066747267
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    21.066812000725278,
+                    26.584909056487692
+                  ]
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.864136697452604,
+                    23.955251981070333
+                  ]
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.902117662788676,
+                    23.917303541401214
+                  ]
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.909711066747267,
+                    23.909711066747267
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "model_at_upper_bound": {
+        "tilt_deg": 24.249763372975867,
+        "hoops": [
+          {
+            "longitude_deg": 30,
+            "axis_offset_per_radius": 0.20515615634904216,
+            "day_radius_per_radius": 0.9784776243197458
+          },
+          {
+            "longitude_deg": 60,
+            "axis_offset_per_radius": 0.35541305038245935,
+            "day_radius_per_radius": 0.9345936519355842
+          },
+          {
+            "longitude_deg": 90,
+            "axis_offset_per_radius": 0.4103123126980843,
+            "day_radius_per_radius": 0.9117721527684539
+          }
+        ],
+        "sites": [
+          {
+            "site": "LANKA",
+            "latitude_deg": 0.0,
+            "signed_shadows_angula": [
+              0.0,
+              -5.399171428317589,
+              5.399171428317589
+            ],
+            "north_day_minus_night_cycles": 0.0,
+            "south_day_minus_night_cycles": 0.0,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.249763372975867,
+                24.249763372975867
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                }
+              ]
+            }
+          },
+          {
+            "site": "XII_68_NORTH_BOUNDARY",
+            "latitude_deg": 24.0,
+            "signed_shadows_angula": [
+              5.336517163943082,
+              -0.05230696245707382,
+              13.439093493339342
+            ],
+            "north_day_minus_night_cycles": 7.6944676547630575,
+            "south_day_minus_night_cycles": -7.6944676547630575,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.249763372975867,
+                24.249763372975867
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    21.429741953127536,
+                    26.91091309685849
+                  ]
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.20443851401413,
+                    24.29505505127822
+                  ]
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.242211535012437,
+                    24.25731428925443
+                  ]
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.249763372975867,
+                    24.249763372975867
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "model_at_xii_68": {
+        "tilt_deg": 24.0,
+        "hoops": [
+          {
+            "longitude_deg": 30,
+            "axis_offset_per_radius": 0.20317044793484584,
+            "day_radius_per_radius": 0.9789400495668874
+          },
+          {
+            "longitude_deg": 60,
+            "axis_offset_per_radius": 0.3519730040430314,
+            "day_radius_per_radius": 0.9358550022600411
+          },
+          {
+            "longitude_deg": 90,
+            "axis_offset_per_radius": 0.4063408958696917,
+            "day_radius_per_radius": 0.9136125654450262
+          }
+        ],
+        "sites": [
+          {
+            "site": "LANKA",
+            "latitude_deg": 0.0,
+            "signed_shadows_angula": [
+              0.0,
+              -5.336517163943082,
+              5.336517163943082
+            ],
+            "north_day_minus_night_cycles": 0.0,
+            "south_day_minus_night_cycles": 0.0,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.0,
+                24.0
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                }
+              ]
+            }
+          },
+          {
+            "site": "XII_68_NORTH_BOUNDARY",
+            "latitude_deg": 24.0,
+            "signed_shadows_angula": [
+              5.336517163943082,
+              0.0,
+              13.318827613889649
+            ],
+            "north_day_minus_night_cycles": 7.602777152504878,
+            "south_day_minus_night_cycles": -7.602777152504878,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.0,
+                24.0
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    21.16314563354696,
+                    26.671484326104295
+                  ]
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.954491946207675,
+                    24.045474671801536
+                  ]
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.992417643554127,
+                    24.00758142916847
+                  ]
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.0,
+                    24.0
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "opposed_polar_geometry_at_xii_68": [
+        {
+          "lunar_latitude_deg": -4.5,
+          "sun_multiplier": 0.9136125654450262,
+          "moon_multiplier": 0.8785340314136125,
+          "balance_moon_over_sun": 1.0399284862932061
+        },
+        {
+          "lunar_latitude_deg": 0.0,
+          "sun_multiplier": 0.9136125654450262,
+          "moon_multiplier": 0.9136125654450262,
+          "balance_moon_over_sun": 1.0
+        },
+        {
+          "lunar_latitude_deg": 4.5,
+          "sun_multiplier": 0.9136125654450262,
+          "moon_multiplier": 0.9425828970331588,
+          "balance_moon_over_sun": 0.9692649509350121
+        }
+      ],
+      "unverified_campaigns": [],
+      "unverified_changes": []
+    },
+    {
+      "witness": "RANGANATHA_RECURRENCE",
+      "solstitial_solar_day_cycles": [
+        60.16971986452516,
+        60.18345442003587
+      ],
+      "nearest_one_prana": "OUTER_INTERVALS_DISJOINT",
+      "conditional_nearest_five_tilt_deg": [
+        23.867760577916275,
+        24.193225503084456
+      ],
+      "model_at_lower_bound": {
+        "tilt_deg": 23.867760577916275,
+        "hoops": [
+          {
+            "longitude_deg": 30,
+            "axis_offset_per_radius": 0.2021190970902787,
+            "day_radius_per_radius": 0.9791848846950743
+          },
+          {
+            "longitude_deg": 60,
+            "axis_offset_per_radius": 0.3501516411488365,
+            "day_radius_per_radius": 0.9362490844077311
+          },
+          {
+            "longitude_deg": 90,
+            "axis_offset_per_radius": 0.4042381941805574,
+            "day_radius_per_radius": 0.9142174338765784
+          }
+        ],
+        "sites": [
+          {
+            "site": "LANKA",
+            "latitude_deg": 0.0,
+            "signed_shadows_angula": [
+              0.0,
+              -5.303491436223368,
+              5.303491436223368
+            ],
+            "north_day_minus_night_cycles": 0.0,
+            "south_day_minus_night_cycles": 0.0,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                23.867760577916275,
+                23.867760577916275
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                }
+              ]
+            }
+          },
+          {
+            "site": "XII_68_NORTH_BOUNDARY",
+            "latitude_deg": 24.0,
+            "signed_shadows_angula": [
+              5.336517163943082,
+              0.02769419355979508,
+              13.255872359443387
+            ],
+            "north_day_minus_night_cycles": 7.557498530232472,
+            "south_day_minus_night_cycles": -7.557498530232472,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                23.867760577916275,
+                23.867760577916275
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    21.023866671024106,
+                    26.552859177779773
+                  ]
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.822013450250594,
+                    23.913474703559615
+                  ]
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.860138349410605,
+                    23.875381889699216
+                  ]
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.867760577916275,
+                    23.867760577916275
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "model_at_upper_bound": {
+        "tilt_deg": 24.193225503084456,
+        "hoops": [
+          {
+            "longitude_deg": 30,
+            "axis_offset_per_radius": 0.20470666000125318,
+            "day_radius_per_radius": 0.9785823015514227
+          },
+          {
+            "longitude_deg": 60,
+            "axis_offset_per_radius": 0.3546343417590064,
+            "day_radius_per_radius": 0.934562735130572
+          },
+          {
+            "longitude_deg": 90,
+            "axis_offset_per_radius": 0.40941332000250635,
+            "day_radius_per_radius": 0.9118696938695479
+          }
+        ],
+        "sites": [
+          {
+            "site": "LANKA",
+            "latitude_deg": 0.0,
+            "signed_shadows_angula": [
+              0.0,
+              -5.384956562629818,
+              5.384956562629818
+            ],
+            "north_day_minus_night_cycles": 0.0,
+            "south_day_minus_night_cycles": 0.0,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.193225503084456,
+                24.193225503084456
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                }
+              ]
+            }
+          },
+          {
+            "site": "XII_68_NORTH_BOUNDARY",
+            "latitude_deg": 24.0,
+            "signed_shadows_angula": [
+              5.336517163943082,
+              -0.04046630402733398,
+              13.411711625226264
+            ],
+            "north_day_minus_night_cycles": 7.676420628288475,
+            "south_day_minus_night_cycles": -7.676420628288475,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.193225503084456,
+                24.193225503084456
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    21.368811057107454,
+                    26.863870836442803
+                  ]
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.14771307612794,
+                    24.238705181617075
+                  ]
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.18564237374277,
+                    24.20080772274781
+                  ]
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.193225503084456,
+                    24.193225503084456
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "model_at_xii_68": {
+        "tilt_deg": 24.0,
+        "hoops": [
+          {
+            "longitude_deg": 30,
+            "axis_offset_per_radius": 0.20317044793484584,
+            "day_radius_per_radius": 0.9789400495668874
+          },
+          {
+            "longitude_deg": 60,
+            "axis_offset_per_radius": 0.3519730040430314,
+            "day_radius_per_radius": 0.9355639050332483
+          },
+          {
+            "longitude_deg": 90,
+            "axis_offset_per_radius": 0.4063408958696917,
+            "day_radius_per_radius": 0.9132635253054101
+          }
+        ],
+        "sites": [
+          {
+            "site": "LANKA",
+            "latitude_deg": 0.0,
+            "signed_shadows_angula": [
+              0.0,
+              -5.336517163943082,
+              5.336517163943082
+            ],
+            "north_day_minus_night_cycles": 0.0,
+            "south_day_minus_night_cycles": 0.0,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.0,
+                24.0
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "NO_STABLE_LATITUDE_LEVERAGE",
+                  "tilt_deg": null
+                }
+              ]
+            }
+          },
+          {
+            "site": "XII_68_NORTH_BOUNDARY",
+            "latitude_deg": 24.0,
+            "signed_shadows_angula": [
+              5.336517163943082,
+              0.0,
+              13.318827613889649
+            ],
+            "north_day_minus_night_cycles": 7.605743938097885,
+            "south_day_minus_night_cycles": -7.605743938097885,
+            "synthetic_recovery": {
+              "shadow_tilt_deg": [
+                24.0,
+                24.0
+              ],
+              "clock_tilt": [
+                {
+                  "tick_prana": 360,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    21.163995516558252,
+                    26.67924795796851
+                  ]
+                },
+                {
+                  "tick_prana": 6,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.954348306239794,
+                    24.04561879493458
+                  ]
+                },
+                {
+                  "tick_prana": 1,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    23.992393669974785,
+                    24.007605416169064
+                  ]
+                },
+                {
+                  "tick_prana": 0,
+                  "status": "BOUNDED",
+                  "tilt_deg": [
+                    24.0,
+                    24.0
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "opposed_polar_geometry_at_xii_68": [
+        {
+          "lunar_latitude_deg": -4.5,
+          "sun_multiplier": 0.9132635253054101,
+          "moon_multiplier": 0.8785340314136125,
+          "balance_moon_over_sun": 1.0395311879221296
+        },
+        {
+          "lunar_latitude_deg": 0.0,
+          "sun_multiplier": 0.9132635253054101,
+          "moon_multiplier": 0.9132635253054101,
+          "balance_moon_over_sun": 1.0
+        },
+        {
+          "lunar_latitude_deg": 4.5,
+          "sun_multiplier": 0.9132635253054101,
+          "moon_multiplier": 0.9424665503199534,
+          "balance_moon_over_sun": 0.9690142583791124
+        }
+      ],
+      "unverified_campaigns": [],
+      "unverified_changes": []
+    }
+  ],
+  "authenticated_campaigns": 0,
+  "native_constants_changed": false,
+  "physical": {
+    "earth_gravity_magnitude": null,
+    "solar_lunar_torque": null,
+    "time_dependent_obliquity": null,
+    "status": "UNDERDETERMINED"
+  },
+  "scope": "SS and its commentaries. Calculated settings and user-supplied readings are not authenticated observations. Five-prāṇa rounding is conditional."
+}

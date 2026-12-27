@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-instruments", "Laṅkā & instruments"),
          ("obliquity-ss-inference", "SS motion, force & tilt"),
          ("obliquity-attraction", "Earth’s pull & planetary motion"),
          ("obliquity-dynamics", "Gravity, torque & tilt"),
@@ -162,6 +163,54 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def instruments_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"research/siddhantic-obliquity"
+    result = json.loads((folder/"INSTRUMENTS.json").read_text(encoding="utf-8"))
+    clock = result["clock"]
+    first, second = result["results"]
+    model = first["model_at_xii_68"]
+    def interval(pair):
+        return f"{pair[0]:.4f}° to {pair[1]:.4f}°"
+    body = callout("Evidence status",
+        "These are calculated instrument settings. The reviewed passages give no dated pair of solstice shadows. Physical gravity, solar and lunar torque, and the historical rate of tilt change remain open.")
+    body += panel("One quarter of the Laṅkā circle",
+        "<p>Start at the equinox. One copper bowl cycle measures 360 prāṇas, or 6° of rotation of the globe. The first three signs together take exactly 15 cycles. The individual signs require fractions of a cycle.</p>"+
+        table(["Meridian","Duration","Whole bowls","Additional prāṇas"],
+              [(f"{r['meridian_from_equinox_deg']}°",f"{r['duration_prana']:,} prāṇas",
+                r["whole_cycles"],r["remainder_prana"]) for r in clock["first_quadrant"]])+
+        "<p>Raṅganātha’s commentary describes a 60-pala capacity. A complete fill per cycle gives a mean of 1/6 pala of water per prāṇa. The filling rate alone cannot determine the strength of gravity.</p>"+
+        "<p>"+link("#SS.3.44","SS III.44")+" · "+link("#SS.13.14","SS XIII.14")+" · "+link("#SS.13.23","SS XIII.23")+"</p>")
+    body += panel("Which tilt fits the rising times?",
+        "<p>Neither sine table matches all three durations to within half a prāṇa. If the text rounded each duration to the nearest five prāṇas, these ranges fit all three. The rounding convention remains unconfirmed.</p>"+
+        table(["Sine table","Conditional tilt range"],
+              [(name,interval(r["conditional_nearest_five_tilt_deg"]))
+               for name,r in (("Number words",first),("Raṅganātha recurrence",second))])+
+        "<p>"+link("#obliquity-ss-inference","How the Laṅkā times were inverted")+"</p>")
+    body += panel("What the 12-aṅgula staff and clock would show",
+        "<p>Use the fixed 24° geometry of SS XII.68 as a separate check. Positive shadows point north. Values below use the number-word table and give noon shadow lengths in aṅgulas.</p>"+
+        table(["Site","Equinox","Northern solstice","Southern solstice"],
+              [(site,*(f"{v:.5f}" for v in row["signed_shadows_angula"]))
+               for site,row in zip(("Laṅkā","Northern limit"),model["sites"])])+
+        equation("Tilt = (southern solstice zenith angle − northern solstice zenith angle) / 2")+
+        "<p>At Laṅkā the two solstices give identical day and night lengths. The shadows still separate them. Away from the equator, subtracting the night count from the day count removes the unknown length of the solar day.</p>"+
+        "<h3>Clock precision at the northern limit</h3>"+
+        table(["Assumed resolution","Range from timing alone"],
+              [(name,interval(row["tilt_deg"])) for name,row in zip(
+                  ("One bowl","One vināḍī","One prāṇa","Exact calculation"),
+                  model["sites"][1]["synthetic_recovery"]["clock_tilt"])])+
+        "<p>Each duration has an assumed error of half the indicated unit. The finer divisions test sensitivity. The sources do not demonstrate this timing accuracy for the bowl.</p>")
+    body += panel("Can the two turning effects balance?",
+        "<p>Place the Sun and Moon at opposite solstitial longitudes on the globe. For hypothetical polar pulls, the radius of each day circle gives a geometric multiplier. The ratio below would cancel their moments in this special alignment.</p>"+
+        table(["Lunar latitude","Required lunar / solar weight"],
+              [(f"{r['lunar_latitude_deg']:g}°",f"{r['balance_moon_over_sun']:.6f}")
+               for r in first["opposed_polar_geometry_at_xii_68"]])+
+        "<p>The weights are unknown. A water-driven globe demonstrates rotation but gives no measured torque on Earth.</p>")
+    body += "<p>"+link("examples/ss_instruments.json","Input JSON")+" · "+link("examples/ss_instruments_synthetic.json","Synthetic example")+" · "+link("data/INSTRUMENTS.json","All calculations")+" · "+link("data/INSTRUMENTS.md","Sources and input guide")+"</p>"
+    body += report_block(folder/"INSTRUMENTS.md","Read the derivation and observation format")
+    return page("obliquity-instruments","Laṅkā, shadows and the water clock",body,
+                "Connect the Chapter XIII globe to the gnomon and the rising times in Chapter III.",GROUP)
 
 
 def inference_page(root, page, panel, link, equation, callout, report_block):
@@ -318,7 +367,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
                  dms(sum(v*factor for v,factor in zip(R[rid]["value_dms"],(1,1/60,1/3600))),0) if rid and R[rid]["value_dms"] else "No independent value",
                  R[rid]["classification"].replace("_"," ").capitalize() if rid else "Qualitative / method evidence")
                 for key,name,period,rid,*_ in PROFILES],raw_first=True))
-    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-ss-inference","SS motion, force and tilt")+" · "+link("#obliquity-gati","Comparative orbital inclinations")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
+    overview+=panel("Explore the derived research","<p>"+link("#obliquity-ss","Native SS geometry and all epochs")+" · "+link("#obliquity-ss-inverse","SS-only inverse algorithms")+" · "+link("#obliquity-instruments","Laṅkā, shadows and instruments")+" · "+link("#obliquity-ss-inference","SS motion, force and tilt")+" · "+link("#obliquity-gati","Comparative orbital inclinations")+" · "+link("#obliquity-dynamics","Gravity, torque and tilt")+" · "+link("#obliquity-attraction","Earth’s pull and planetary motion")+" · "+link("#obliquity-derived","Historical law, solar/lunar inversions and Swiss results")+" · "+link("#obliquity-laskar","Independent external physical models")+" · "+link("#obliquity-evidence","Evidence register and open authentication gates")+"</p>")
     overview+=callout("Research scope","There is no authenticated raw dated solstice or standstill campaign in the current ledger, and no source-derived physical secular law. Neither the historical secant nor the external model modifies SS constants.")
     generated.append(page("obliquity","Obliquity research",overview,"Parama-krānti: original Siddhāntic geometry, astronomers, observational transmission and derived time-dependent models.",GROUP))
 
@@ -361,6 +410,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(instruments_page(root, page, panel, link, equation, callout, report_block))
     generated.append(inference_page(root, page, panel, link, equation, callout, report_block))
     generated.append(gati_page(root, page, panel, link, equation, callout, report_block))
     for key,name,period,rid,source,derived,formulas,extra_refs in PROFILES:

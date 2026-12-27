@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, eighteen JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, twenty JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Laṅkā, gnomon and Chapter XIII instruments
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-instruments) · [Derivation, references and reading format](research/siddhantic-obliquity/INSTRUMENTS.md) · [Input](examples/ss_instruments.json) · [Results](research/siddhantic-obliquity/INSTRUMENTS.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.instruments examples/ss_instruments.json` or use the solver. The calculation links the globe, water clock and noon shadows to the Laṅkā rising times. The example contains no historical measurements. A separate [synthetic input](examples/ss_instruments_synthetic.json) exercises the dated reading workflow with two simulated sets of measurements.
 
 ## SS-only motion, force and tilt
 

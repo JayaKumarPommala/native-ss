@@ -122,7 +122,17 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==18
+    assert len(examples)==20
+    assert (out/"examples/ss_instruments_synthetic.json").is_file()
+    assert "obliquity-instruments" in p.pages
+    instruments=json.loads((out/"data/INSTRUMENTS.json").read_text())
+    assert (out/"data/INSTRUMENTS.md").is_file() and (out/"examples/ss_instruments.json").is_file()
+    assert instruments["authenticated_campaigns"]==0
+    assert instruments["physical"]["status"]=="UNDERDETERMINED"
+    assert instruments["clock"]["prana_per_cycle"]==360
+    for result in instruments["results"]:
+        lo,hi=result["conditional_nearest_five_tilt_deg"]
+        assert lo < 24 < hi and len(result["model_at_xii_68"]["hoops"])==3
     assert "obliquity-ss-inference" in p.pages
     audit=json.loads((out/"data/SS_INFERENCE.json").read_text())
     assert (out/"data/SS_INFERENCE.md").is_file() and (out/"examples/ss_inference.json").is_file()

@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-inverse", "Lunar reverse engineering"),
          ("obliquity-lunar-coupling", "Sun–Moon coupling"),
          ("obliquity-manda-karna", "Parameśvara’s manda-karṇa"),
          ("obliquity-lunar-reverse", "Evection error analysis"),
@@ -170,6 +171,45 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def inverse_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-lunar-inverse"
+    report = json.loads((folder/"summary.json").read_text())
+    daily = report["swiss"]
+    with (folder/"decades.csv").open() as f:
+        decades = list(csv.DictReader(f))
+    body = callout("Can the two lunar signals be recovered?",
+        "Swiss distances reveal the evection signal. Signed lunar directions reveal a change in orbital tilt. The same analysis gives almost zero on SS inputs. The benchmark leaves the engine unchanged.")
+    means = []
+    for name,proxy,ref in (("Evection","range","evection"),("Pole variation","latitude","pole")):
+        means.append((name, *(f'{daily[k]["mean"]:.6f}°' for k in
+                      (proxy+"_deg",ref+"_deg",proxy+"_amplitude_error_deg",proxy+"_vector_error_deg"))))
+    body += panel("Testing separate dates",
+        f'<p>We used {report["training_samples"]:,} Swiss dates in 2011–2020 to measure the relationship between distance and longitude. We then tested both estimates on {daily["samples"]:,} daily samples in {daily["decades"]} other decades. Each row averages the semiamplitudes over those decades.</p>'+
+        table(["Signal","Reconstructed","Swiss","Mean absolute error","Error including phase"],means)+
+        "<p>These errors measure two oscillations. The calculation requires range and directions for the dates under study. It cannot predict a complete lunar position from SS alone.</p>"+
+        '<details class="report"><summary>Compare all test decades</summary>'+
+        table(["UT years","From range","Evection","From directions","Pole variation"],
+              [(r["year"]+"–"+str(int(r["year"])+9), *(f'{float(r[k]):.6f}°' for k in
+                ("range_deg","evection_deg","latitude_deg","pole_deg"))) for r in decades])+"</details>")
+    gain = report["empirical_gain"]
+    controls = [(name, *(f'{report[s][key]["mean"]:.8f}' for s in ("native_control","matched_swiss")))
+                for name,key in (("Latitude term at u − T","lower_tangent"),
+                                 ("Evection from range (°)","range_deg"),("Pole variation from directions (°)","latitude_deg"))]
+    body += panel("What the native series lacks",
+        f'<p>At the evection period the measured longitude signal is shifted by {gain["phase_deg"]:.4f}° from the log distance signal. The conversion comes from Swiss data.</p>'+
+        equation(f'Longitude amplitude in radians ≈ {gain["magnitude"]:.6f} × log distance amplitude')+
+        "<p>For tilt, u is measured longitude minus the SS node. T is twice the difference between mean solar longitude and the node. We isolate the term at u − T in the tangent of latitude. The SS rates convert it to a pole estimate without fitting a pole coefficient.</p>"+
+        "<p>The following comparison uses the same 14,841 dates for both sources, including the calibration interval.</p>"+
+        table(["Quantity","SS inputs","Swiss inputs"],controls)+
+        "<p>"+link("#obliquity-lunar-coupling","Solar-axis geometry")+" · "+link("data/LUNAR_INVERSE.md","Method and sources")+
+        " · "+link("data/inverse-summary.json","Summary")+"</p><p>CSV files · "+
+        " · ".join(link("data/inverse-"+k+".csv",v) for k,v in
+                  (("calibration","Calibration"),("decades","Test decades"),("native","SS control"),("matched","Swiss control")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_INVERSE.md","Equations and validation")
+    return page("obliquity-lunar-inverse","Lunar reverse engineering",body,
+                "Recover evection and orbital tilt variation from lunar distance and directions.",GROUP)
 
 
 def coupling_page(root, page, panel, link, equation, callout, report_block):
@@ -727,6 +767,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(inverse_page(root, page, panel, link, equation, callout, report_block))
     generated.append(coupling_page(root, page, panel, link, equation, callout, report_block))
     generated.append(karna_page(root, page, panel, link, equation, callout, report_block))
     generated.append(reverse_page(root, page, panel, link, equation, callout, report_block))

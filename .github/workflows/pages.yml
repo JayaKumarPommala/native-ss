@@ -83,6 +83,8 @@ jobs:
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_resampling.py'
       - name: Check solar-axis geometry and replay both lunar angular fits
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_coupling.py'
+      - name: Replay inverse lunar controls and check all 52 test decades
+        run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_inverse.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

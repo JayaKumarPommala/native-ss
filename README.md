@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Reverse engineering the lunar signals
+
+[Equations and controls](research/siddhantic-obliquity/LUNAR_INVERSE.md) · [52 test decades](benchmarks/ss-lunar-inverse/decades.csv) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-inverse)
+
+The inverse benchmark reconstructs two angular semiamplitudes from Swiss range and direction data on 189,926 dates. Only the range conversion uses a Swiss calibration interval. Running the same calculation on SS inputs yields almost zero. The empirical coefficient stays outside the engine.
+
 ## Sun–Moon geometry and lunar motion
 
 [Derivation and references](research/siddhantic-obliquity/LUNAR_COUPLING.md) · [Comparison](benchmarks/ss-lunar-coupling/summary.json) · [Interactive atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-coupling)

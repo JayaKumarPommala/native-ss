@@ -1,0 +1,318 @@
+{
+  "source": {
+    "witness": "RANGANATHA_RECURRENCE",
+    "source": "Shukla 1957, pp. 9, 22, 30\u201332, 36, 58\u201360",
+    "geometry_status": "DERIVED_TRIANGLES",
+    "historical_amplitudes_deg": null,
+    "samples": [
+      {
+        "argument_deg": 0.0,
+        "bhujaphala": 0.0,
+        "kotiphala": 305.6,
+        "manda_deg": 0.0,
+        "projected_manda_deg": 0.0,
+        "karna": 3743.6,
+        "fixed_sine_karna": 3743.6,
+        "disk_arcmin": 29.387755102040817,
+        "alternative_disk_arcmin": 29.387755102040817,
+        "suci_yojana": 1469.3877551020407
+      },
+      {
+        "argument_deg": 45.0,
+        "bhujaphala": 214.49726558291857,
+        "kotiphala": 214.49726558291857,
+        "manda_deg": 3.5749544263819764,
+        "projected_manda_deg": 3.3592233548447346,
+        "karna": 3658.7901486739092,
+        "fixed_sine_karna": 3645.7994853032174,
+        "disk_arcmin": 30.068956001719357,
+        "alternative_disk_arcmin": 30.176097298683466,
+        "suci_yojana": 1503.4478000859679
+      },
+      {
+        "argument_deg": 90.0,
+        "bhujaphala": 302.4166666666667,
+        "kotiphala": 0.0,
+        "manda_deg": 5.046037946428571,
+        "projected_manda_deg": 5.026564298684283,
+        "karna": 3451.275103534602,
+        "fixed_sine_karna": 3424.6734384058027,
+        "disk_arcmin": 31.87691409685881,
+        "alternative_disk_arcmin": 32.12452281325043,
+        "suci_yojana": 1593.8457048429404
+      },
+      {
+        "argument_deg": 135.0,
+        "bhujaphala": 214.49726558291857,
+        "kotiphala": -214.49726558291857,
+        "manda_deg": 3.5749544263819764,
+        "projected_manda_deg": 3.8046675405840826,
+        "karna": 3230.6313555924253,
+        "fixed_sine_karna": 3216.8049541373803,
+        "disk_arcmin": 34.054024706209646,
+        "alternative_disk_arcmin": 34.20039497840861,
+        "suci_yojana": 1702.7012353104822
+      },
+      {
+        "argument_deg": 180.0,
+        "bhujaphala": 0.0,
+        "kotiphala": -305.6,
+        "manda_deg": 0.0,
+        "projected_manda_deg": 0.0,
+        "karna": 3132.4,
+        "fixed_sine_karna": 3132.4,
+        "disk_arcmin": 35.1219512195122,
+        "alternative_disk_arcmin": 35.1219512195122,
+        "suci_yojana": 1756.0975609756097
+      },
+      {
+        "argument_deg": 225.0,
+        "bhujaphala": -214.49726558291857,
+        "kotiphala": -214.49726558291857,
+        "manda_deg": -3.5749544263819764,
+        "projected_manda_deg": -3.8046675405840826,
+        "karna": 3230.6313555924253,
+        "fixed_sine_karna": 3216.8049541373803,
+        "disk_arcmin": 34.054024706209646,
+        "alternative_disk_arcmin": 34.20039497840861,
+        "suci_yojana": 1702.7012353104822
+      },
+      {
+        "argument_deg": 270.0,
+        "bhujaphala": -302.4166666666667,
+        "kotiphala": 0.0,
+        "manda_deg": -5.046037946428571,
+        "projected_manda_deg": -5.026564298684283,
+        "karna": 3451.275103534602,
+        "fixed_sine_karna": 3424.6734384058027,
+        "disk_arcmin": 31.87691409685881,
+        "alternative_disk_arcmin": 32.12452281325043,
+        "suci_yojana": 1593.8457048429404
+      },
+      {
+        "argument_deg": 315.0,
+        "bhujaphala": -214.49726558291857,
+        "kotiphala": 214.49726558291857,
+        "manda_deg": -3.5749544263819764,
+        "projected_manda_deg": -3.3592233548447346,
+        "karna": 3658.7901486739092,
+        "fixed_sine_karna": 3645.7994853032174,
+        "disk_arcmin": 30.068956001719357,
+        "alternative_disk_arcmin": 30.176097298683466,
+        "suci_yojana": 1503.4478000859679
+      }
+    ],
+    "checks": {
+      "SHUKLA_1957": {
+        "counts": [
+          488211,
+          -232234
+        ],
+        "periods_days": {
+          "anomaly": 27.55460374879126,
+          "latitude": 27.21225001323605,
+          "evection": 31.811867238737534,
+          "inclination": 173.31246899873776
+        },
+        "across_anomalies": {
+          "manda_deg": 0.0,
+          "projected_manda_deg": 0.0,
+          "disk_arcmin": 0.0,
+          "alternative_disk_arcmin": 0.0,
+          "scale_deg": 0.0
+        }
+      },
+      "REPOSITORY": {
+        "counts": [
+          488203,
+          -232238
+        ],
+        "periods_days": {
+          "anomaly": 27.554599899383803,
+          "latitude": 27.212248136062257,
+          "evection": 31.811872369524664,
+          "inclination": 173.31231671103313
+        },
+        "across_anomalies": {
+          "manda_deg": 0.0,
+          "projected_manda_deg": 0.0,
+          "disk_arcmin": 0.0,
+          "alternative_disk_arcmin": 0.0,
+          "scale_deg": 0.0
+        }
+      }
+    }
+  },
+  "backend": "Swiss Ephemeris 2.10.03 / Moshier",
+  "position_flags": 340,
+  "windows": {
+    "1500": {
+      "SHUKLA_1957": {
+        "days": 7304,
+        "manda_deg": 5.050318331037429,
+        "projected_anomaly_deg": 5.045486754936656,
+        "projected_evection_window_deg": 3.645570914957816e-05,
+        "max_projection_delta_deg": 0.23024042538112388,
+        "swiss_anomaly_deg": 6.2885283509561765,
+        "native_evection_window_deg": 3.6468497569656115e-05,
+        "swiss_evection_deg": 1.2740183425453195,
+        "native_tilt_window_deg": 1.1284668738452106e-06,
+        "swiss_tilt_deg": 0.13508213115311443,
+        "disk_anomaly_arcmin": 2.839574040863098,
+        "swiss_disk_anomaly_arcmin": 1.693736457840668,
+        "disk_evection_arcmin": 1.9830797244156595e-05,
+        "swiss_disk_evection_arcmin": 0.31155165458544715,
+        "disk_mae_arcmin": 1.0125633938585021,
+        "alternative_disk_mae_arcmin": 1.1311116333553481,
+        "latitude_mae_arcmin": 27.29611253653915,
+        "disk_limits_arcmin": [
+          29.387769858843235,
+          35.121860989630704
+        ],
+        "swiss_disk_limits_arcmin": [
+          29.375671138500003,
+          33.50580349345219
+        ]
+      },
+      "REPOSITORY": {
+        "days": 7304,
+        "manda_deg": 5.050318332951507,
+        "projected_anomaly_deg": 5.04548675482089,
+        "projected_evection_window_deg": 3.602297616690133e-05,
+        "max_projection_delta_deg": 0.2302404274012959,
+        "swiss_anomaly_deg": 6.28852760806122,
+        "native_evection_window_deg": 3.606523145701689e-05,
+        "swiss_evection_deg": 1.274018576225535,
+        "native_tilt_window_deg": 1.266381565079456e-06,
+        "swiss_tilt_deg": 0.1350821330417327,
+        "disk_anomaly_arcmin": 2.839574041236648,
+        "swiss_disk_anomaly_arcmin": 1.693736494199537,
+        "disk_evection_arcmin": 2.0093872933367022e-05,
+        "swiss_disk_evection_arcmin": 0.31155166160949654,
+        "disk_mae_arcmin": 1.0084691615301475,
+        "alternative_disk_mae_arcmin": 1.1284413986790358,
+        "latitude_mae_arcmin": 25.941136860531245,
+        "disk_limits_arcmin": [
+          29.38776799327989,
+          35.12187797796143
+        ],
+        "swiss_disk_limits_arcmin": [
+          29.375671138500003,
+          33.50580349345219
+        ]
+      }
+    },
+    "1800": {
+      "SHUKLA_1957": {
+        "days": 7304,
+        "manda_deg": 5.050318330697399,
+        "projected_anomaly_deg": 5.045486754704572,
+        "projected_evection_window_deg": 3.609060868270568e-05,
+        "max_projection_delta_deg": 0.2302402976110809,
+        "swiss_anomaly_deg": 6.288703593943174,
+        "native_evection_window_deg": 3.613904672237553e-05,
+        "swiss_evection_deg": 1.2740688937621036,
+        "native_tilt_window_deg": 1.7272551539594584e-06,
+        "swiss_tilt_deg": 0.13509923121238993,
+        "disk_anomaly_arcmin": 2.8395740428508587,
+        "swiss_disk_anomaly_arcmin": 1.6937325207224474,
+        "disk_evection_arcmin": 2.0032769444396192e-05,
+        "swiss_disk_evection_arcmin": 0.31155833030116137,
+        "disk_mae_arcmin": 1.0195175624639183,
+        "alternative_disk_mae_arcmin": 1.1358402201761022,
+        "latitude_mae_arcmin": 29.491150087488776,
+        "disk_limits_arcmin": [
+          29.387827697157956,
+          35.12191652916443
+        ],
+        "swiss_disk_limits_arcmin": [
+          29.37709062986026,
+          33.50373684854767
+        ]
+      },
+      "REPOSITORY": {
+        "days": 7304,
+        "manda_deg": 5.050318378793905,
+        "projected_anomaly_deg": 5.045486777862217,
+        "projected_evection_window_deg": 3.579506077704366e-05,
+        "max_projection_delta_deg": 0.2302404247863561,
+        "swiss_anomaly_deg": 6.2887028781251475,
+        "native_evection_window_deg": 3.58595876310601e-05,
+        "swiss_evection_deg": 1.2740691304047242,
+        "native_tilt_window_deg": 1.551169460683064e-06,
+        "swiss_tilt_deg": 0.13509923160260565,
+        "disk_anomaly_arcmin": 2.839574025982709,
+        "swiss_disk_anomaly_arcmin": 1.6937325610019307,
+        "disk_evection_arcmin": 2.0162772441665004e-05,
+        "swiss_disk_evection_arcmin": 0.3115583376722756,
+        "disk_mae_arcmin": 1.0117501656785128,
+        "alternative_disk_mae_arcmin": 1.1306799892558157,
+        "latitude_mae_arcmin": 27.217954502883856,
+        "disk_limits_arcmin": [
+          29.387772218572383,
+          35.12192088132061
+        ],
+        "swiss_disk_limits_arcmin": [
+          29.37709062986026,
+          33.50373684854767
+        ]
+      }
+    },
+    "2011": {
+      "SHUKLA_1957": {
+        "days": 7305,
+        "manda_deg": 5.050318328788015,
+        "projected_anomaly_deg": 5.04548675118546,
+        "projected_evection_window_deg": 3.642784240591631e-05,
+        "max_projection_delta_deg": 0.23024032024817176,
+        "swiss_anomaly_deg": 6.288787802301279,
+        "native_evection_window_deg": 3.648639574629349e-05,
+        "swiss_evection_deg": 1.2739990485590909,
+        "native_tilt_window_deg": 1.800775476741452e-06,
+        "swiss_tilt_deg": 0.13506677431328257,
+        "disk_anomaly_arcmin": 2.8395740437170907,
+        "swiss_disk_anomaly_arcmin": 1.6937540312670203,
+        "disk_evection_arcmin": 1.98723178107668e-05,
+        "swiss_disk_evection_arcmin": 0.3115417240168822,
+        "disk_mae_arcmin": 1.0255394885888856,
+        "alternative_disk_mae_arcmin": 1.1398061473903331,
+        "latitude_mae_arcmin": 31.512315493114624,
+        "disk_limits_arcmin": [
+          29.38782135011311,
+          35.121925611724386
+        ],
+        "swiss_disk_limits_arcmin": [
+          29.374630878235802,
+          33.50265493907304
+        ]
+      },
+      "REPOSITORY": {
+        "days": 7305,
+        "manda_deg": 5.050318388627174,
+        "projected_anomaly_deg": 5.0454867783431805,
+        "projected_evection_window_deg": 3.523537995235766e-05,
+        "max_projection_delta_deg": 0.23024042875153583,
+        "swiss_anomaly_deg": 6.28878708471064,
+        "native_evection_window_deg": 3.524816058780263e-05,
+        "swiss_evection_deg": 1.2739992872750827,
+        "native_tilt_window_deg": 7.991734506013953e-07,
+        "swiss_tilt_deg": 0.13506677888939897,
+        "disk_anomaly_arcmin": 2.8395740215367793,
+        "swiss_disk_anomaly_arcmin": 1.6937540726136597,
+        "disk_evection_arcmin": 2.0612111457298267e-05,
+        "swiss_disk_evection_arcmin": 0.311541731704864,
+        "disk_mae_arcmin": 1.0148139585466516,
+        "alternative_disk_mae_arcmin": 1.1326204049130175,
+        "latitude_mae_arcmin": 28.643492567977123,
+        "disk_limits_arcmin": [
+          29.387817627859384,
+          35.12191663032549
+        ],
+        "swiss_disk_limits_arcmin": [
+          29.374630878235802,
+          33.50265493907304
+        ]
+      }
+    }
+  }
+}

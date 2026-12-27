@@ -15,7 +15,7 @@ Let L, S, A and Ω be mean Moon, Sun, lunar apogee and node. Set D = L − S and
 
 ## 2. A second reading and an observation search
 
-[Parameśvara, Sūryasiddhāntavivaraṇa, ed. K. S. Shukla, 1957](https://archive.org/details/suryasiddhanta-shukla) · [searchable OCR](https://archive.org/stream/suryasiddhanta-shukla/S%C5%ABryasiddh%C4%81nta%20%28with%20Parame%C5%9Bvara%29%20ED%20Shukla%20%281957%29_djvu.txt). The numbering differs between editions. The readings below are provisional because the page images could not be verified. The apparatus around line 7295 indicates different manuscript support.
+[Parameśvara, Sūryasiddhāntavivaraṇa, ed. K. S. Shukla, 1957](https://archive.org/details/suryasiddhanta-shukla) · [searchable OCR](https://archive.org/stream/suryasiddhanta-shukla/S%C5%ABryasiddh%C4%81nta%20%28with%20Parame%C5%9Bvara%29%20ED%20Shukla%20%281957%29_djvu.txt). The numbering differs between editions. The [printed-page check](MANDA_KARNA.md) verifies these readings and their variant notes in the scan. Shukla reports omissions of IV.2 and disputed support for IV.7–8.
 
 | Passage in the searchable text | Check |
 | --- | --- |

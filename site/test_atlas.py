@@ -122,7 +122,13 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==26
+    assert len(examples)==27
+    assert "obliquity-manda-karna" in p.pages
+    karna=json.loads((out/"data/karna-summary.json").read_text())
+    assert karna["source"]["historical_amplitudes_deg"] is None
+    assert sum(w["SHUKLA_1957"]["days"] for w in karna["windows"].values())==21913
+    assert all("data/karna-"+name in p.links for name in ("summary.json","readings.csv","daily.csv"))
+    assert "examples/ss_manda_karna.json" in p.links and "data/MANDA_KARNA.md" in p.links
     assert "obliquity-lunar-reverse" in p.pages
     reverse=json.loads((out/"data/reverse-summary.json").read_text())
     assert reverse["literal"]["independent_ss_observations"] is None

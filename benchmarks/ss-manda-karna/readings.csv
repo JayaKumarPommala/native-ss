@@ -1,0 +1,18 @@
+id,pdf_page,side,printed_page,passage,ocr_lines,verified_reading,interpretation
+KEY,6,right,Intro 1,Editorial basis,,Adyar XXI N 8,Base transcript with Paramesvara. R = Ranganatha. M = Mallikarjuna. Y = Yallaya. Ra = Ramakrsna.
+REV,45,right,9,I.33 notes 3 and 4,,४८८२११ and २३२२३४,Apogee eastward and node westward. Use only in the isolated printed profile.
+REV_TABLE,31,right,Intro 51,Table 1(a),,488203 or 488211 and 232238 or 232234,Comparison table preserves both pairs.
+P1,51,left,20,I.62–63,5195–5206,प्रत्यक्षत उन्मीलनसिद्धिः,Observed emergence compared with calculation to infer site longitude. No timestamp.
+LIMIT,52,left,22,I.67–69,,भचक्रलिप्ताशीत्यंशैः,One eightieth of the circle gives 270 arcminutes for the Moon.
+EPICYCLE,56,left,30,II.34–35,,रदाः and नखलिप्तोनितास्तयोः,32 degrees with 20 arcminutes subtracted at odd quadrants.
+COMPONENTS,56,right,31,II.38–39,,भुजकोटिज्ये,Scale both components by corrected circumference over 360. The base component gives the manda arc.
+ORDER,57,left,32,II.42–43,,अर्केन्द्वोः मान्दमेकमेव कर्म भवति,Read the prose below the verse for the Sun and Moon single manda stage.
+P2,59,left,36,II.56,5985–5993,त्रिज्या विधोः,Lunar latitude uses trijya as divisor. No lunar manda hypotenuse in that divisor.
+P3,70,left,58,IV.2 and gloss,7243–7249,स्वमन्दश्रवणोद्धृतौ,Multiply by trijya and divide by the respective manda hypotenuse. Apply the lunar scaling to the Earth for suci.
+P3_NOTE,70,left,58,IV.2 note 4,7295,रा. म. र. य. पुस्तकेषु नास्ति,Shukla reports the verse absent in all four comparison witnesses.
+P3_ALT,70,left,58,IV.3 first half and gloss,7250–7251,एवं वा,The speed ratio is an alternative calculation.
+P3_SHADOW,70,right,59,IV.5–6,7237–7240,सूची,The motion construction of the shadow is on the facing page. OCR merged columns.
+P4,71,left,60,IV.7 and gloss,7340–7344,चन्द्रभुक्तेर्गुणः दश,Ten over two hundred forty-seven for lunar motion in arcminutes per day. Eleven over twenty for the Sun.
+P4_NOTE,71,left,60,IV.8 note 9,7398,एतौ प्रक्षिप्तौ,Verses 7–8 absent from R M Y. Ra commentary calls both interpolated.
+P5,78,left,74,VI.8–11 gloss,8039–8047,शशाङ्कस्य ग्रहणे विपरीतं कल्प्यम्,Reverse latitude in the lunar drawing.
+EPOCH,40,left,Intro 68,Epoch corrections,,Moon -2 min 37 sec,The reason for these corrections is unspecified. No epoch offsets used.

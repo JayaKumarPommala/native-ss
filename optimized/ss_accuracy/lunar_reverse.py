@@ -15,7 +15,7 @@ T = float(360 / axes.NODE_AXIS)
 
 
 def commentary_disk(moon_arcmin):
-    """Shukla's Parameśvara witness, IV.2 and IV.7. Provisional OCR readings.
+    """Shukla's Parameśvara witness, IV.2 and IV.7. Printed pp. 58 and 60. See variant notes 4 and 9.
 
     These are alternative inverses. A distance ratio does not prescribe speed.
     """

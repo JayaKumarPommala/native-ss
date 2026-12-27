@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 26 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Parameśvara’s manda-karṇa and the Moon
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-manda-karna) · [Derivation and references](research/siddhantic-obliquity/MANDA_KARNA.md) · [Print checks](benchmarks/ss-manda-karna/readings.csv) · [Swiss comparison](benchmarks/ss-manda-karna/summary.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.manda_karna examples/ss_manda_karna.json`. The diagnostic keeps the printed count variants separate. The distance rule predicts disk changes with lunar anomaly. The reviewed text leaves the independent evection and inclination amplitudes undetermined.
 
 ## Why the lunar disk inversion misses 49.02% of evection
 

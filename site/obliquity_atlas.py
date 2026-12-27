@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-manda-karna", "Parameśvara’s manda-karṇa"),
          ("obliquity-lunar-reverse", "Evection error analysis"),
          ("obliquity-lunar-amplitudes", "Lunar amplitudes"),
          ("obliquity-lunar-axes", "Evection & lunar inclination"),
@@ -170,13 +171,42 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
 
 
+def karna_page(root, page, panel, link, equation, callout, report_block):
+    report = json.loads((root/"benchmarks/ss-manda-karna/summary.json").read_text())
+    body = callout("What the hypotenuse determines",
+        "Parameśvara’s gloss relates distance to the apparent disk. Holding the lunar anomaly fixed leaves the same disk and manda correction as the Sun changes position. The two historical amplitudes remain undetermined.")
+    body += panel("Checking the printed Sanskrit",
+        "<p>Shukla’s 1957 edition prints स्वमन्दश्रवणोद्धृतौ on p. 58. The OCR interleaves pp. 58 and 59. Note 4 records the absence of IV.2 in four comparison witnesses. The gloss on IV.3 offers a separate motion rule.</p>"+
+        equation("Lunar diameter = 32′ × R / K     ·     Earth sūcī = 1600 × R / K")+
+        "<p>R is trijyā and K the lunar manda-karṇa. Page 60 confirms the 10/247 motion shortcut. Note 9 records objections to IV.7–8. IV.3 offers a speed ratio as an alternative to IV.2. For latitude, II.56 on p. 36 divides by R.</p>"+
+        "<p>"+link("data/karna-readings.csv","17 print checks")+" · "+
+        link("https://archive.org/details/suryasiddhanta-shukla","Shukla edition")+"</p>")
+    rows = []
+    for year, window in report["windows"].items():
+        w = window["SHUKLA_1957"]
+        rows.append((year+"–"+str(int(year)+19),str(w["days"]),f'{w["disk_mae_arcmin"]:.4f}′',
+                     f'{w["swiss_evection_deg"]:.6f}°',f'{w["swiss_tilt_deg"]:.6f}°'))
+    body += panel("A test of the distance construction",
+        "<p>The triangle below is a reconstruction using signed koṭiphala C and bhujaphala B. The edition’s revolution counts are isolated from the engine defaults.</p>"+
+        equation("K² = (R + C)² + B²")+
+        table(["UT years","Days","Mean absolute disk error","Swiss evection","Swiss tilt variation"],rows)+
+        "<p>Using R/K in the angle projection changes the correction by up to 0.23024° in 2011–2030. Both count sets give zero explicit solar modulation in the model. The Swiss columns measure semiamplitudes at fixed periods. The 4.5° latitude limit is a separate quantity.</p>"+
+        "<p>In a two-term model, exact mean new and full Moon give only the difference of the two longitude coefficients. Quarter phases give their sum. The reviewed passages supply no independent series at those phases.</p>"+
+        "<p>"+link("#obliquity-lunar-reverse","Earlier inversion")+" · "+link("examples/ss_manda_karna.json","Request")+
+        " · "+link("data/karna-summary.json","Results")+" · "+link("data/karna-daily.csv","Daily predictions")+
+        " · "+link("data/MANDA_KARNA.md","Derivation and references")+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/MANDA_KARNA.md","Readings, equations and comparison")
+    return page("obliquity-manda-karna","Parameśvara’s manda-karṇa",body,
+                "Check the printed readings and test what the distance rule predicts about lunar motion.",GROUP)
+
+
 def reverse_page(root, page, panel, link, equation, callout, report_block):
     report = json.loads((root/"benchmarks/ss-lunar-reverse/summary.json").read_text())
     prior = report["prior_frequency_replay"]
     body = callout("The source limit",
         "Both Sanskrit sine witnesses give a fixed 4.5° lunar latitude scale and a single manda correction. The reviewed passages supply no independent series for measuring the two additional harmonics.")
     body += panel("Why the disk inversion falls short",
-        f'<p>IV.2 inverted with Swiss disk sizes gives {prior["linear_disk_deg"]:.6f}° of evection against {prior["longitude_deg"]:.6f}° from longitude. The shortfall is {prior["shortfall_pct"]:.2f}%. A provisional shortcut from Parameśvara’s commentary gives {prior["shortcut_evection_deg"]:.6f}°.</p>'+
+        f'<p>IV.2 inverted with Swiss disk sizes gives {prior["linear_disk_deg"]:.6f}° of evection against {prior["longitude_deg"]:.6f}° from longitude. The shortfall is {prior["shortfall_pct"]:.2f}%. The disputed shortcut printed in Shukla IV.7 gives {prior["shortcut_evection_deg"]:.6f}°.</p>'+
         equation("dλ/dt = (x vᵧ − y vₓ) / (r² cos² β)")+
         "<p>A disk tracks inverse distance. Angular speed also depends on another inverse-distance factor, the projected cross product and latitude. The identity above diagnoses the Swiss data.</p>"+
         table(["Disk rule","Evection","Daily speed error, mean absolute"],[
@@ -609,6 +639,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(karna_page(root, page, panel, link, equation, callout, report_block))
     generated.append(reverse_page(root, page, panel, link, equation, callout, report_block))
     generated.append(amplitudes_page(root, page, panel, link, equation, callout, report_block))
     generated.append(axes_page(root, page, panel, link, equation, callout, report_block))

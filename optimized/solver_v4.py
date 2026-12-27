@@ -177,6 +177,10 @@ def run_request(req,telemetry=None):
         if telemetry:telemetry.mark("physical_obliquity_research")
         from physical_obliquity import run_physical_obliquity
         return run_physical_obliquity(req)
+    if req.get("mode") == "ss_manda_karna":
+        if telemetry:telemetry.mark("ss_manda_karna")
+        from ss_accuracy.manda_karna import run
+        return run(req)
     if req.get("mode") == "ss_lunar_reverse":
         if telemetry:telemetry.mark("ss_lunar_reverse")
         from ss_accuracy.lunar_reverse import run

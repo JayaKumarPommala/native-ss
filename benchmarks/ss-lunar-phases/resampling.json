@@ -1,0 +1,64 @@
+{
+  "intrinsic": {
+    "GRETIL_NUMBER_WORDS": {
+      "evection_deg": 0.0,
+      "inclination_modulation_deg": 0.0
+    },
+    "RANGANATHA_RECURRENCE": {
+      "evection_deg": 0.0,
+      "inclination_modulation_deg": 0.0
+    }
+  },
+  "historical_amplitudes_deg": null,
+  "windows": {
+    "1500": {
+      "centers": 4947,
+      "original": 990,
+      "ss": {
+        "evection": 3.0435462484766e-06,
+        "inclination": 3.2235504849701654e-05
+      },
+      "swiss": {
+        "evection": 1.274077377826754,
+        "inclination": 0.13494951797340624
+      },
+      "velocity_pole_deg": 0.13494700518158925,
+      "original_velocity_pole_deg": 0.1350544564245128,
+      "original_direction_pole_deg": 0.1350566771426716
+    },
+    "1800": {
+      "centers": 4947,
+      "original": 990,
+      "ss": {
+        "evection": 4.358701201450596e-06,
+        "inclination": 2.808635945379087e-05
+      },
+      "swiss": {
+        "evection": 1.2741137971988246,
+        "inclination": 0.13500655353262292
+      },
+      "velocity_pole_deg": 0.13500405383293607,
+      "original_velocity_pole_deg": 0.13511409663244114,
+      "original_direction_pole_deg": 0.1351163417576122
+    },
+    "2011": {
+      "centers": 4947,
+      "original": 989,
+      "ss": {
+        "evection": 3.6577663637153642e-06,
+        "inclination": 3.3507768494232385e-05
+      },
+      "swiss": {
+        "evection": 1.2750152485350437,
+        "inclination": 0.13515772516103267
+      },
+      "velocity_pole_deg": 0.13515521474160155,
+      "original_velocity_pole_deg": 0.13523448715088046,
+      "original_direction_pole_deg": 0.13523674073012162
+    }
+  },
+  "backend": "2.10.03 Moshier",
+  "direction_flags": 84,
+  "velocity_flags": 4436,
+  "refits": 54
+}

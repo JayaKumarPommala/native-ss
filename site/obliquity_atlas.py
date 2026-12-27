@@ -212,6 +212,36 @@ def karna_page(root, page, panel, link, equation, callout, report_block):
         "<p>"+link("#SS.10.9","Disk rule")+" · "+link("data/phases-evidence.csv","Source checks")+
         " · "+link("data/phases-centers.csv","Comparison data")+" · "+link("data/phases-summary.json","Results")+
         " · "+link("data/LUNAR_PHASES.md","Phase analysis and references")+"</p>")
+    folder = root/"benchmarks/ss-lunar-phases"
+    rerun = json.loads((folder/"resampling.json").read_text())
+    windows = rerun["windows"]
+    pole_checks,combined = [],[]
+    for year,w in windows.items():
+        years = year+"–"+str(int(year)+19)
+        pole_checks.append((years,f'{phases["windows"][year]["ss"]["four"]["expanded"]["inclination"]["amplitude_deg"]:.8f}°',
+                            f'{w["original_direction_pole_deg"]:.8f}°',f'{w["original_velocity_pole_deg"]:.8f}°'))
+        combined.append((years,f'{w["ss"]["evection"]:.8f}°',f'{w["swiss"]["evection"]:.6f}°',
+                         f'{w["ss"]["inclination"]:.8f}°',f'{w["swiss"]["inclination"]:.6f}°'))
+    body += panel("Why SS and Swiss give different tilt variations",
+        "<p>The SS lunar latitude scale stays at 4.5°. The table measures how much the trajectory pole varies at the solar-node frequency. Both Swiss methods use the same ephemeris at the original four phases.</p>"+
+        table(["Years","SS directions","Swiss directions","Swiss velocity"],pole_checks)+
+        "<p>The Swiss estimates agree within 0.0000023°. The received SS equations have no explicit variation in the latitude scale and no separate evection term.</p>")
+    with (folder/"refits.csv").open() as f:
+        cases = list(csv.DictReader(f))
+    url = "https://github.com/JayaKumarPommala/native-ss/blob/feature/native-ss-engine-optimization/benchmarks/ss-lunar-phases/refits.csv?plain=1#L"
+    case_rows = [(link(url+str(i),r["year"]+" · "+r["source"].upper()),r["phases"],r["model"],r["channel"],
+                  r["original_samples"]+" → "+r["refit_samples"],f'{float(r["amplitude_deg"]):.8f}°')
+                 for i,r in enumerate(cases,2)]
+    body += panel("Rerunning the 54 ambiguous fits",
+        "<p>The original dates alone cannot separate the terms. The new experiment adds dates at offsets of three and six mean tithis on either side. Both components are identifiable in every rerun. The table combines the twenty mean elongations.</p>"+
+        table(["Years","SS evection","Swiss evection","SS tilt variation","Swiss tilt variation"],combined)+
+        '<details class="report"><summary>See all 54 reruns by original phase selection</summary>'+
+        table(["Start and source","Phases","Model","Signal","Samples","New estimate"],case_rows,raw_first=True)+"</details>"+
+        "<p>These are synthetic comparisons. The historical amplitudes remain unknown.</p>"+
+        "<p>"+link("data/phases-refits.csv","All reruns")+" · "+link("data/phases-resampling.json","Summary")+
+        " · "+link("data/LUNAR_RESAMPLING.md","Method and sources")+"</p>"+
+        "<p>Direction samples by start year · "+" · ".join(link("data/phases-resampled-"+y+".csv",y) for y in windows)+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_RESAMPLING.md","SS timing and independent checks")
     body += report_block(root/"research/siddhantic-obliquity/LUNAR_PHASES.md","Why the sampling phases matter")
     body += report_block(root/"research/siddhantic-obliquity/MANDA_KARNA.md","Readings, equations and comparison")
     return page("obliquity-manda-karna","Parameśvara’s manda-karṇa",body,

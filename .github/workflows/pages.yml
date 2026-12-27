@@ -79,6 +79,8 @@ jobs:
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_manda_karna.py'
       - name: Check lunar phase coverage and replay sparse comparison offline
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_phases.py'
+      - name: Verify all 54 resampled lunar fits without Swiss
+        run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_resampling.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

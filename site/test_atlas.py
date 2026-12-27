@@ -131,6 +131,12 @@ def test(out):
     with (out/"data/phases-diagnostics.csv").open() as f:
         counts=Counter(row["status"] for row in csv.DictReader(f))
     assert counts=={"OK":36,"REDUNDANT_BACKGROUND":6,"TARGET_ALIASED":54}
+    rerun=json.loads((out/"data/phases-resampling.json").read_text())
+    assert rerun["refits"]==54 and rerun["historical_amplitudes_deg"] is None
+    assert sum(w["centers"] for w in rerun["windows"].values())==14841
+    assert all("data/phases-resampled-"+y+".csv" in p.links for y in rerun["windows"])
+    assert all("data/"+x in p.links for x in ("phases-refits.csv","phases-resampling.json","LUNAR_RESAMPLING.md"))
+    assert len({x for x in p.links if "refits.csv?plain=1#L" in x})==54
     assert "obliquity-manda-karna" in p.pages
     karna=json.loads((out/"data/karna-summary.json").read_text())
     assert karna["source"]["historical_amplitudes_deg"] is None

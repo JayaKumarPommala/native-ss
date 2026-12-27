@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Lunar tilt discrepancy and the 54 resampled fits
+
+[Derivation and results](research/siddhantic-obliquity/LUNAR_RESAMPLING.md) · [All 54 comparisons](benchmarks/ss-lunar-phases/refits.csv) · [Summary](benchmarks/ss-lunar-phases/resampling.json)
+
+Two Swiss methods agree on the original dates. SS uses a fixed lunar latitude scale. Adding SS-derived dates separates the signals in all 54 reruns while preserving the ambiguous original fits. Historical measurements remain unavailable. Run `PYTHONPATH=optimized python -S benchmarks/ss-lunar-phases/resample.py --ss-only` to reproduce the 27 native fits without Swiss.
+
 ## Can the historical record separate lunar evection and tilt variation?
 
 [Source review and phase analysis](research/siddhantic-obliquity/LUNAR_PHASES.md) · [14 evidence checks](benchmarks/ss-lunar-phases/evidence.csv) · [96 fit decisions](benchmarks/ss-lunar-phases/diagnostics.csv) · [Swiss comparison](benchmarks/ss-lunar-phases/summary.json)

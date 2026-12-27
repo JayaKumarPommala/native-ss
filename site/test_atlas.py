@@ -123,6 +123,11 @@ def test(out):
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
     assert len(examples)==27
+    phases=json.loads((out/"data/phases-summary.json").read_text())
+    assert phases["historical_amplitudes_deg"] is None and phases["eligible_observations"]==0
+    assert sum(w["ss"]["eight"]["expanded"]["samples"] for w in phases["windows"].values())==5937
+    assert all("data/phases-"+name in p.links for name in ("summary.json","centers.csv","evidence.csv"))
+    assert "data/LUNAR_PHASES.md" in p.links
     assert "obliquity-manda-karna" in p.pages
     karna=json.loads((out/"data/karna-summary.json").read_text())
     assert karna["source"]["historical_amplitudes_deg"] is None

@@ -195,6 +195,22 @@ def karna_page(root, page, panel, link, equation, callout, report_block):
         "<p>"+link("#obliquity-lunar-reverse","Earlier inversion")+" · "+link("examples/ss_manda_karna.json","Request")+
         " · "+link("data/karna-summary.json","Results")+" · "+link("data/karna-daily.csv","Daily predictions")+
         " · "+link("data/MANDA_KARNA.md","Derivation and references")+"</p>")
+    phases = json.loads((root/"benchmarks/ss-lunar-phases/summary.json").read_text())
+    results = []
+    for year,w in phases["windows"].items():
+        eight = w["swiss"]["eight"]["expanded"]
+        results.append((year+"–"+str(int(year)+19),str(w["ss"]["quarters"]["basic"]["samples"]),
+                        str(eight["samples"]),f'{eight["evection"]["amplitude_deg"]:.6f}°',
+                        f'{eight["inclination"]["amplitude_deg"]:.6f}°'))
+    body += panel("Can quarter Moons separate the two effects?",
+        f'<p>We checked {phases["evidence_checks"]} passages and source leads. None yielded an independent dated lunar direction. Whish MS 139 remains unread at the sampled passage. At 90° the drawing rule gives six bright digits and at 270° six dark digits. Both widths come from the input angle.</p>'+
+        "<p>At exact mean quadrature the evection term coincides with the main anomaly term. The solar-node term also overlaps a latitude term. In the Swiss test, measurements at 45° intervals separated the signals.</p>"+
+        table(["UT years","Quarter samples","Eight-phase samples","Swiss evection","Swiss tilt variation"],results)+
+        "<p>The table uses synthetic directions at SS-selected times. Independent historical amplitudes remain unknown.</p>"+
+        "<p>"+link("#SS.10.9","Disk rule")+" · "+link("data/phases-evidence.csv","Source checks")+
+        " · "+link("data/phases-centers.csv","Comparison data")+" · "+link("data/phases-summary.json","Results")+
+        " · "+link("data/LUNAR_PHASES.md","Phase analysis and references")+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_PHASES.md","Why the sampling phases matter")
     body += report_block(root/"research/siddhantic-obliquity/MANDA_KARNA.md","Readings, equations and comparison")
     return page("obliquity-manda-karna","Parameśvara’s manda-karṇa",body,
                 "Check the printed readings and test what the distance rule predicts about lunar motion.",GROUP)

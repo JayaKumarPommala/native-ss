@@ -1,0 +1,673 @@
+{
+  "evidence_checks": 14,
+  "eligible_observations": 0,
+  "backend": "2.10.03 Moshier",
+  "flags": 84,
+  "half_disk": {
+    "90": [
+      "BRIGHT",
+      6
+    ],
+    "270": [
+      "DARK",
+      6
+    ]
+  },
+  "historical_amplitudes_deg": null,
+  "windows": {
+    "1500": {
+      "ss": {
+        "quarters": {
+          "solar_node_bins": [
+            62,
+            63,
+            62,
+            61,
+            62,
+            61,
+            62,
+            62
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "syzygies": {
+          "solar_node_bins": [
+            61,
+            63,
+            63,
+            61,
+            62,
+            62,
+            61,
+            62
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "four": {
+          "solar_node_bins": [
+            123,
+            126,
+            125,
+            122,
+            124,
+            123,
+            123,
+            124
+          ],
+          "basic": {
+            "samples": 990,
+            "evection": {
+              "amplitude_deg": 5.1931241317475396e-05,
+              "residual_rms_deg": 0.004928079842748385
+            },
+            "inclination": {
+              "amplitude_deg": 0.00010906749397652058,
+              "residual_rms_deg": 0.00558995662226763
+            }
+          },
+          "expanded": {
+            "samples": 990,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "eight": {
+          "solar_node_bins": [
+            246,
+            253,
+            247,
+            246,
+            247,
+            246,
+            247,
+            247
+          ],
+          "basic": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 6.503734642216069e-06,
+              "residual_rms_deg": 0.004929974144185631
+            },
+            "inclination": {
+              "amplitude_deg": 8.710610977621556e-05,
+              "residual_rms_deg": 0.005580140579578337
+            }
+          },
+          "expanded": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 6.4857100319354675e-06,
+              "residual_rms_deg": 0.0049298331055324905
+            },
+            "inclination": {
+              "amplitude_deg": 8.713017785718784e-05,
+              "residual_rms_deg": 0.005580058085302521
+            }
+          }
+        }
+      },
+      "swiss": {
+        "quarters": {
+          "solar_node_bins": [
+            62,
+            63,
+            62,
+            61,
+            62,
+            61,
+            62,
+            62
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "syzygies": {
+          "solar_node_bins": [
+            61,
+            63,
+            63,
+            61,
+            62,
+            62,
+            61,
+            62
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "four": {
+          "solar_node_bins": [
+            123,
+            126,
+            125,
+            122,
+            124,
+            123,
+            123,
+            124
+          ],
+          "basic": {
+            "samples": 990,
+            "evection": {
+              "amplitude_deg": 1.2206488657529144,
+              "residual_rms_deg": 0.22939930303626876
+            },
+            "inclination": {
+              "amplitude_deg": 0.1350566771426716,
+              "residual_rms_deg": 0.01381397941773148
+            }
+          },
+          "expanded": {
+            "samples": 990,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "eight": {
+          "solar_node_bins": [
+            246,
+            253,
+            247,
+            246,
+            247,
+            246,
+            247,
+            247
+          ],
+          "basic": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.274081152102934,
+              "residual_rms_deg": 0.5207829784277823
+            },
+            "inclination": {
+              "amplitude_deg": 0.13493958940422493,
+              "residual_rms_deg": 0.011424698314389841
+            }
+          },
+          "expanded": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.2741265921661704,
+              "residual_rms_deg": 0.5194107031087413
+            },
+            "inclination": {
+              "amplitude_deg": 0.13493957199276665,
+              "residual_rms_deg": 0.011424634193437014
+            }
+          }
+        }
+      }
+    },
+    "1800": {
+      "ss": {
+        "quarters": {
+          "solar_node_bins": [
+            61,
+            62,
+            62,
+            63,
+            62,
+            61,
+            62,
+            62
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "syzygies": {
+          "solar_node_bins": [
+            62,
+            62,
+            62,
+            63,
+            62,
+            61,
+            62,
+            61
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "four": {
+          "solar_node_bins": [
+            123,
+            124,
+            124,
+            126,
+            124,
+            122,
+            124,
+            123
+          ],
+          "basic": {
+            "samples": 990,
+            "evection": {
+              "amplitude_deg": 6.389263397394572e-05,
+              "residual_rms_deg": 0.004930670547627735
+            },
+            "inclination": {
+              "amplitude_deg": 5.7267227177234536e-05,
+              "residual_rms_deg": 0.005513356634932827
+            }
+          },
+          "expanded": {
+            "samples": 990,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "eight": {
+          "solar_node_bins": [
+            247,
+            246,
+            248,
+            252,
+            247,
+            246,
+            246,
+            247
+          ],
+          "basic": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 5.928308944047431e-06,
+              "residual_rms_deg": 0.004930907701671427
+            },
+            "inclination": {
+              "amplitude_deg": 7.617175520199404e-05,
+              "residual_rms_deg": 0.005504119753090049
+            }
+          },
+          "expanded": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 5.927750153166019e-06,
+              "residual_rms_deg": 0.004930671309965981
+            },
+            "inclination": {
+              "amplitude_deg": 7.627582560461203e-05,
+              "residual_rms_deg": 0.005503834158252447
+            }
+          }
+        }
+      },
+      "swiss": {
+        "quarters": {
+          "solar_node_bins": [
+            61,
+            62,
+            62,
+            63,
+            62,
+            61,
+            62,
+            62
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "syzygies": {
+          "solar_node_bins": [
+            62,
+            62,
+            62,
+            63,
+            62,
+            61,
+            62,
+            61
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "four": {
+          "solar_node_bins": [
+            123,
+            124,
+            124,
+            126,
+            124,
+            122,
+            124,
+            123
+          ],
+          "basic": {
+            "samples": 990,
+            "evection": {
+              "amplitude_deg": 1.2208802940163008,
+              "residual_rms_deg": 0.22920249295143416
+            },
+            "inclination": {
+              "amplitude_deg": 0.1351163417576122,
+              "residual_rms_deg": 0.013834445022801983
+            }
+          },
+          "expanded": {
+            "samples": 990,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "eight": {
+          "solar_node_bins": [
+            247,
+            246,
+            248,
+            252,
+            247,
+            246,
+            246,
+            247
+          ],
+          "basic": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.2740698215858466,
+              "residual_rms_deg": 0.52041693770206
+            },
+            "inclination": {
+              "amplitude_deg": 0.13500409786797282,
+              "residual_rms_deg": 0.011443717049920487
+            }
+          },
+          "expanded": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.2740898005600485,
+              "residual_rms_deg": 0.5190589481565534
+            },
+            "inclination": {
+              "amplitude_deg": 0.13500409356563853,
+              "residual_rms_deg": 0.011443647237568693
+            }
+          }
+        }
+      }
+    },
+    "2011": {
+      "ss": {
+        "quarters": {
+          "solar_node_bins": [
+            63,
+            62,
+            61,
+            62,
+            61,
+            62,
+            62,
+            61
+          ],
+          "basic": {
+            "samples": 494,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 494,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "syzygies": {
+          "solar_node_bins": [
+            63,
+            62,
+            62,
+            62,
+            62,
+            61,
+            62,
+            61
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "four": {
+          "solar_node_bins": [
+            126,
+            124,
+            123,
+            124,
+            123,
+            123,
+            124,
+            122
+          ],
+          "basic": {
+            "samples": 989,
+            "evection": {
+              "amplitude_deg": 5.686445275681004e-05,
+              "residual_rms_deg": 0.00492927405477836
+            },
+            "inclination": {
+              "amplitude_deg": 8.395445662594166e-05,
+              "residual_rms_deg": 0.005596237762123156
+            }
+          },
+          "expanded": {
+            "samples": 989,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "eight": {
+          "solar_node_bins": [
+            251,
+            249,
+            247,
+            246,
+            247,
+            246,
+            247,
+            246
+          ],
+          "basic": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.441911439493978e-06,
+              "residual_rms_deg": 0.004928984347022368
+            },
+            "inclination": {
+              "amplitude_deg": 6.030709747106779e-05,
+              "residual_rms_deg": 0.005625437329709055
+            }
+          },
+          "expanded": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.3926281984757592e-06,
+              "residual_rms_deg": 0.004928813617834143
+            },
+            "inclination": {
+              "amplitude_deg": 6.025220734779515e-05,
+              "residual_rms_deg": 0.005625349132609039
+            }
+          }
+        }
+      },
+      "swiss": {
+        "quarters": {
+          "solar_node_bins": [
+            63,
+            62,
+            61,
+            62,
+            61,
+            62,
+            62,
+            61
+          ],
+          "basic": {
+            "samples": 494,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 494,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "syzygies": {
+          "solar_node_bins": [
+            63,
+            62,
+            62,
+            62,
+            62,
+            61,
+            62,
+            61
+          ],
+          "basic": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          },
+          "expanded": {
+            "samples": 495,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "four": {
+          "solar_node_bins": [
+            126,
+            124,
+            123,
+            124,
+            123,
+            123,
+            124,
+            122
+          ],
+          "basic": {
+            "samples": 989,
+            "evection": {
+              "amplitude_deg": 1.221312937125941,
+              "residual_rms_deg": 0.2275437023582317
+            },
+            "inclination": {
+              "amplitude_deg": 0.13523674073012162,
+              "residual_rms_deg": 0.0137731689069363
+            }
+          },
+          "expanded": {
+            "samples": 989,
+            "evection": null,
+            "inclination": null
+          }
+        },
+        "eight": {
+          "solar_node_bins": [
+            251,
+            249,
+            247,
+            246,
+            247,
+            246,
+            247,
+            246
+          ],
+          "basic": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.2749786894936312,
+              "residual_rms_deg": 0.5214495948215806
+            },
+            "inclination": {
+              "amplitude_deg": 0.1351416739723263,
+              "residual_rms_deg": 0.011378702496214008
+            }
+          },
+          "expanded": {
+            "samples": 1979,
+            "evection": {
+              "amplitude_deg": 1.2749642538413575,
+              "residual_rms_deg": 0.5200658165620069
+            },
+            "inclination": {
+              "amplitude_deg": 0.13514170354922422,
+              "residual_rms_deg": 0.011378684551257704
+            }
+          }
+        }
+      }
+    }
+  }
+}

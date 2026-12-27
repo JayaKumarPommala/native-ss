@@ -77,6 +77,8 @@ jobs:
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_reverse.py'
       - name: Verify Paramesvara manda-karna and the printed evidence
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_manda_karna.py'
+      - name: Check lunar phase coverage and replay sparse comparison offline
+        run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_phases.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

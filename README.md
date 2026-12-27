@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Can the historical record separate lunar evection and tilt variation?
+
+[Source review and phase analysis](research/siddhantic-obliquity/LUNAR_PHASES.md) · [14 evidence checks](benchmarks/ss-lunar-phases/evidence.csv) · [Swiss comparison](benchmarks/ss-lunar-phases/summary.json)
+
+The historical amplitudes remain unknown. An experiment with 5,937 SS-selected times shows why quarter phases alone cannot identify both signals. The eight-phase control separates the tested terms. Run `PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_phases.py'` for offline replay.
+
 ## Parameśvara’s manda-karṇa and the Moon
 
 [Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-manda-karna) · [Derivation and references](research/siddhantic-obliquity/MANDA_KARNA.md) · [Print checks](benchmarks/ss-manda-karna/readings.csv) · [Swiss comparison](benchmarks/ss-manda-karna/summary.json)

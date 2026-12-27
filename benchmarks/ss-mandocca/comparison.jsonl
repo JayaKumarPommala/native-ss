@@ -1,0 +1,19 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "score"}
+{"event": "START", "level": "INFO", "stage": "swiss", "year": 1500}
+{"event": "SWISS_REPLAY", "level": "INFO", "max_error": 0.0, "samples": 4947, "year": 1500}
+{"amplitude_deg": 4.529719027474079, "cos_deg": -0.31720529693373045, "count": 265, "event": "APOGEE_FIT", "level": "INFO", "residual_rms_deg": 0.7990790648416922, "sin_deg": -4.518598816830047, "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "swiss", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "swiss", "year": 1800}
+{"event": "SWISS_REPLAY", "level": "INFO", "max_error": 0.0, "samples": 4947, "year": 1800}
+{"amplitude_deg": 4.525340951548819, "cos_deg": -0.6886091393947176, "count": 265, "event": "APOGEE_FIT", "level": "INFO", "residual_rms_deg": 0.7959833480627067, "sin_deg": -4.472642192363127, "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "swiss", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "swiss", "year": 2011}
+{"event": "SWISS_REPLAY", "level": "INFO", "max_error": 0.0, "samples": 4947, "year": 2011}
+{"amplitude_deg": 4.530123732528134, "cos_deg": -0.9668368116380923, "count": 265, "event": "APOGEE_FIT", "level": "INFO", "residual_rms_deg": 0.8035033913087667, "sin_deg": -4.425748254439708, "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "swiss", "year": 2011}
+{"event": "ANGLE_ONLY_TEST", "level": "WARNING", "result": "INSUFFICIENT", "swiss_min": 0.006208188916814034, "upper": 0.0002932728250828991}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "score"}

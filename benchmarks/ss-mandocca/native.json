@@ -1,0 +1,529 @@
+{
+  "base": "e457895a85c7fe84b3a07ab0ba0360029877ff64",
+  "carriers": {
+    "GRETIL_NUMBER_WORDS": {
+      "samples": 3840,
+      "positive": [
+        -0.00016452098656582047,
+        3.3822025583864214e-19
+      ],
+      "negative": [
+        -0.08829633868261258,
+        5.160287062654755e-18
+      ],
+      "positive_size": 0.00016452098656582047,
+      "negative_size": 0.08829633868261258,
+      "longitude_deg": 5.049581194799862,
+      "log_range": 0.0884608596691784,
+      "quadrature_bound": 0.0001285887400380213,
+      "positive_upper": 0.00029310972660384177,
+      "negative_upper": 0.0884249274226506,
+      "rotation_ratio": 0.0018632820909732482
+    },
+    "RANGANATHA_RECURRENCE": {
+      "samples": 3840,
+      "positive": [
+        -0.0001646840850448778,
+        -2.3072330450259888e-18
+      ],
+      "negative": [
+        -0.08830938750750114,
+        5.0060141285281716e-18
+      ],
+      "positive_size": 0.0001646840850448778,
+      "negative_size": 0.08830938750750114,
+      "longitude_deg": 5.050319492539087,
+      "log_range": 0.08847407159254601,
+      "quadrature_bound": 0.0001285887400380213,
+      "positive_upper": 0.0002932728250828991,
+      "negative_upper": 0.08843797624753916,
+      "rotation_ratio": 0.0018648536661053081
+    }
+  },
+  "balanced": {
+    "GRETIL_NUMBER_WORDS": {
+      "SHUKLA_1957": {
+        "witness": "GRETIL_NUMBER_WORDS",
+        "profile": "SHUKLA_1957",
+        "axis_days": 205.89831903583416,
+        "evection_days": 31.811867238737534,
+        "h": 0.05989004376830656,
+        "trials": {
+          "received": {
+            "transfer": [
+              0.0,
+              0.0
+            ],
+            "peak_shift_deg": 0.0,
+            "positive": [
+              -0.0,
+              0.0
+            ],
+            "negative": [
+              0.0,
+              0.0
+            ],
+            "positive_size": 0.0,
+            "negative_size": 0.0,
+            "longitude_deg": 0.0,
+            "log_range": 0.0
+          },
+          "along": {
+            "transfer": [
+              -0.02995846589205587,
+              3.4495699121247132e-18
+            ],
+            "peak_shift_deg": 3.4335013896289532,
+            "positive": [
+              4.9287963645595145e-06,
+              -1.0700086643714899e-20
+            ],
+            "negative": [
+              0.0026452228508164624,
+              1.4999010931055413e-19
+            ],
+            "positive_size": 4.9287963645595145e-06,
+            "negative_size": 0.0026452228508164624,
+            "longitude_deg": 0.1512777059935784,
+            "log_range": 0.0026501516471810218
+          },
+          "across": {
+            "transfer": [
+              0.029958465892055686,
+              6.204889033134541e-17
+            ],
+            "peak_shift_deg": 3.4335013896289532,
+            "positive": [
+              -4.928796364559484e-06,
+              -7.578465408303669e-23
+            ],
+            "negative": [
+              -0.002645222850816446,
+              5.633284119536518e-18
+            ],
+            "positive_size": 4.928796364559484e-06,
+            "negative_size": 0.002645222850816446,
+            "longitude_deg": 0.15127770599357745,
+            "log_range": 0.0026501516471810053
+          }
+        }
+      },
+      "REPOSITORY": {
+        "witness": "GRETIL_NUMBER_WORDS",
+        "profile": "REPOSITORY",
+        "axis_days": 205.89788916270876,
+        "evection_days": 31.811872369524664,
+        "h": 0.059889003614785795,
+        "trials": {
+          "received": {
+            "transfer": [
+              0.0,
+              0.0
+            ],
+            "peak_shift_deg": 0.0,
+            "positive": [
+              -0.0,
+              0.0
+            ],
+            "negative": [
+              0.0,
+              0.0
+            ],
+            "positive_size": 0.0,
+            "negative_size": 0.0,
+            "longitude_deg": 0.0,
+            "log_range": 0.0
+          },
+          "along": {
+            "transfer": [
+              -0.029957945114202453,
+              5.141106001564181e-17
+            ],
+            "peak_shift_deg": 3.433441686054938,
+            "positive": [
+              4.928710685673288e-06,
+              -1.859058217509355e-20
+            ],
+            "negative": [
+              0.0026451768680387385,
+              4.384816770576691e-18
+            ],
+            "positive_size": 4.928710685673288e-06,
+            "negative_size": 0.0026451768680387385,
+            "longitude_deg": 0.1512750762835231,
+            "log_range": 0.002650105578724412
+          },
+          "across": {
+            "transfer": [
+              0.029957945114202394,
+              8.130612791830878e-17
+            ],
+            "peak_shift_deg": 3.433441686054938,
+            "positive": [
+              -4.928710685673279e-06,
+              -3.244180518041427e-21
+            ],
+            "negative": [
+              -0.0026451768680387333,
+              7.333625004243355e-18
+            ],
+            "positive_size": 4.928710685673279e-06,
+            "negative_size": 0.0026451768680387333,
+            "longitude_deg": 0.1512750762835228,
+            "log_range": 0.0026501055787244068
+          }
+        }
+      }
+    },
+    "RANGANATHA_RECURRENCE": {
+      "SHUKLA_1957": {
+        "witness": "RANGANATHA_RECURRENCE",
+        "profile": "SHUKLA_1957",
+        "axis_days": 205.89831903583416,
+        "evection_days": 31.811867238737534,
+        "h": 0.05989004376830656,
+        "trials": {
+          "received": {
+            "transfer": [
+              0.0,
+              0.0
+            ],
+            "peak_shift_deg": 0.0,
+            "positive": [
+              0.0,
+              -0.0
+            ],
+            "negative": [
+              0.0,
+              0.0
+            ],
+            "positive_size": 0.0,
+            "negative_size": 0.0,
+            "longitude_deg": 0.0,
+            "log_range": 0.0
+          },
+          "along": {
+            "transfer": [
+              -0.02995846589205587,
+              3.4495699121247132e-18
+            ],
+            "peak_shift_deg": 3.4335013896289532,
+            "positive": [
+              4.9336825447814e-06,
+              6.85530732196587e-20
+            ],
+            "negative": [
+              0.0026456137735918176,
+              1.5465690257937694e-19
+            ],
+            "positive_size": 4.9336825447814e-06,
+            "negative_size": 0.0026456137735918176,
+            "longitude_deg": 0.15129982426121713,
+            "log_range": 0.002650547456136599
+          },
+          "across": {
+            "transfer": [
+              0.029958465892055686,
+              6.204889033134541e-17
+            ],
+            "peak_shift_deg": 3.4335013896289532,
+            "positive": [
+              -4.933682544781369e-06,
+              -7.933962721670246e-20
+            ],
+            "negative": [
+              -0.0026456137735918015,
+              5.629472004205883e-18
+            ],
+            "positive_size": 4.933682544781369e-06,
+            "negative_size": 0.0026456137735918015,
+            "longitude_deg": 0.15129982426121621,
+            "log_range": 0.002650547456136583
+          }
+        }
+      },
+      "REPOSITORY": {
+        "witness": "RANGANATHA_RECURRENCE",
+        "profile": "REPOSITORY",
+        "axis_days": 205.89788916270876,
+        "evection_days": 31.811872369524664,
+        "h": 0.059889003614785795,
+        "trials": {
+          "received": {
+            "transfer": [
+              0.0,
+              0.0
+            ],
+            "peak_shift_deg": 0.0,
+            "positive": [
+              0.0,
+              -0.0
+            ],
+            "negative": [
+              0.0,
+              0.0
+            ],
+            "positive_size": 0.0,
+            "negative_size": 0.0,
+            "longitude_deg": 0.0,
+            "log_range": 0.0
+          },
+          "along": {
+            "transfer": [
+              -0.029957945114202453,
+              5.141106001564181e-17
+            ],
+            "peak_shift_deg": 3.433441686054938,
+            "positive": [
+              4.933596780957098e-06,
+              6.06533775486995e-20
+            ],
+            "negative": [
+              0.002645567784018555,
+              4.3901093245893415e-18
+            ],
+            "positive_size": 4.933596780957098e-06,
+            "negative_size": 0.002645567784018555,
+            "longitude_deg": 0.15129719416667275,
+            "log_range": 0.002650501380799512
+          },
+          "across": {
+            "transfer": [
+              0.029957945114202394,
+              8.130612791830878e-17
+            ],
+            "peak_shift_deg": 3.433441686054938,
+            "positive": [
+              -4.933596780957089e-06,
+              -8.25097862133311e-20
+            ],
+            "negative": [
+              -0.00264556778401855,
+              7.330064253575756e-18
+            ],
+            "positive_size": 4.933596780957089e-06,
+            "negative_size": 0.00264556778401855,
+            "longitude_deg": 0.15129719416667245,
+            "log_range": 0.002650501380799507
+          }
+        }
+      }
+    }
+  },
+  "windows": {
+    "1500": {
+      "samples": 4947,
+      "trials": {
+        "received": {
+          "positive": [
+            -7.873158828423143e-09,
+            6.782506045261796e-10
+          ],
+          "negative": [
+            -3.6296007755447584e-07,
+            -5.153768369326076e-07
+          ],
+          "positive_size": 7.902319521515022e-09,
+          "negative_size": 6.303596607850242e-07,
+          "longitude_deg": 3.582710886751491e-05,
+          "log_range": 6.354763115798841e-07,
+          "apse_harmonic_deg": 0.0,
+          "apogees": {
+            "count": 265,
+            "cos_deg": 0.0,
+            "sin_deg": 0.0,
+            "amplitude_deg": 0.0,
+            "residual_rms_deg": 0.0
+          }
+        },
+        "along": {
+          "positive": [
+            4.932389257761568e-06,
+            7.062557185040722e-10
+          ],
+          "negative": [
+            0.002645208494599098,
+            -5.106470319598135e-07
+          ],
+          "positive_size": 4.932389308325008e-06,
+          "negative_size": 0.0026452085438882916,
+          "longitude_deg": 0.15127668040681455,
+          "log_range": 0.002650140933190497,
+          "apse_harmonic_deg": 3.4313873302663227,
+          "apogees": {
+            "count": 265,
+            "cos_deg": -0.00037016732301575897,
+            "sin_deg": -3.4313794437115197,
+            "amplitude_deg": 3.4313794636778114,
+            "residual_rms_deg": 0.07264078463871482
+          }
+        },
+        "across": {
+          "positive": [
+            -4.934451946348196e-06,
+            6.537593866877728e-10
+          ],
+          "negative": [
+            -0.00264592623521909,
+            -5.143131881275692e-07
+          ],
+          "positive_size": 4.934451989656079e-06,
+          "negative_size": 0.0026459262852049983,
+          "longitude_deg": 0.15131768577229984,
+          "log_range": 0.002650860737185222,
+          "apse_harmonic_deg": 3.4313865463814044,
+          "apogees": {
+            "count": 265,
+            "cos_deg": -0.00037823060918195126,
+            "sin_deg": 3.432208436223894,
+            "amplitude_deg": 3.4322084570644686,
+            "residual_rms_deg": 0.07268678022861608
+          }
+        }
+      }
+    },
+    "1800": {
+      "samples": 4947,
+      "trials": {
+        "received": {
+          "positive": [
+            -3.894373739514521e-11,
+            7.243579583268967e-09
+          ],
+          "negative": [
+            -6.2240865102026e-07,
+            7.227654040299781e-08
+          ],
+          "positive_size": 7.243684269336518e-09,
+          "negative_size": 6.265911164048577e-07,
+          "longitude_deg": 3.594904971545393e-05,
+          "log_range": 6.258356766856381e-07,
+          "apse_harmonic_deg": 0.0,
+          "apogees": {
+            "count": 265,
+            "cos_deg": 0.0,
+            "sin_deg": 0.0,
+            "amplitude_deg": 0.0,
+            "residual_rms_deg": 0.0
+          }
+        },
+        "along": {
+          "positive": [
+            4.930868392090419e-06,
+            1.234034050376405e-09
+          ],
+          "negative": [
+            0.0026449494102151775,
+            7.829481387142114e-08
+          ],
+          "positive_size": 4.930868546509468e-06,
+          "negative_size": 0.0026449494113740045,
+          "longitude_deg": 0.15126192035137803,
+          "log_range": 0.0026498802797277642,
+          "apse_harmonic_deg": 3.4313884757458175,
+          "apogees": {
+            "count": 265,
+            "cos_deg": 2.7949539515986438e-05,
+            "sin_deg": -3.4305460779077093,
+            "amplitude_deg": 3.4305460780215653,
+            "residual_rms_deg": 0.07274567212040514
+          }
+        },
+        "across": {
+          "positive": [
+            -4.932560662573218e-06,
+            9.034555240178215e-10
+          ],
+          "negative": [
+            -0.0026461856360421193,
+            7.793655386889942e-08
+          ],
+          "positive_size": 4.932560745312381e-06,
+          "negative_size": 0.0026461856371898292,
+          "longitude_deg": 0.15133265391261508,
+          "log_range": 0.0026511181978238615,
+          "apse_harmonic_deg": 3.431386978316854,
+          "apogees": {
+            "count": 265,
+            "cos_deg": 3.109558153867109e-05,
+            "sin_deg": 3.4330644777196015,
+            "amplitude_deg": 3.4330644778604285,
+            "residual_rms_deg": 0.0727840048851741
+          }
+        }
+      }
+    },
+    "2011": {
+      "samples": 4947,
+      "trials": {
+        "received": {
+          "positive": [
+            4.353729160520997e-09,
+            -4.870497137717666e-09
+          ],
+          "negative": [
+            2.3843106765596736e-07,
+            5.854026478444372e-07
+          ],
+          "positive_size": 6.532740617205527e-09,
+          "negative_size": 6.320962222057988e-07,
+          "longitude_deg": 3.586412732149522e-05,
+          "log_range": 6.382529618046027e-07,
+          "apse_harmonic_deg": 0.0,
+          "apogees": {
+            "count": 265,
+            "cos_deg": 0.0,
+            "sin_deg": 0.0,
+            "amplitude_deg": 0.0,
+            "residual_rms_deg": 0.0
+          }
+        },
+        "along": {
+          "positive": [
+            4.934372008572358e-06,
+            -1.0299157241250873e-09
+          ],
+          "negative": [
+            0.0026458045271642314,
+            5.810075146050949e-07
+          ],
+          "positive_size": 4.934372116055781e-06,
+          "negative_size": 0.0026458045909576304,
+          "longitude_deg": 0.15131071778142907,
+          "log_range": 0.002650738963073395,
+          "apse_harmonic_deg": 3.431386466327227,
+          "apogees": {
+            "count": 265,
+            "cos_deg": 0.0012365253579095933,
+            "sin_deg": -3.4317675319868464,
+            "amplitude_deg": 3.4317677547576046,
+            "residual_rms_deg": 0.072756075217743
+          }
+        },
+        "across": {
+          "positive": [
+            -4.931925175447944e-06,
+            -2.200079032252931e-09
+          ],
+          "negative": [
+            -0.0026453301466051763,
+            5.760680198993178e-07
+          ],
+          "positive_size": 4.931925666163774e-06,
+          "negative_size": 0.00264533020932974,
+          "longitude_deg": 0.1512836778948885,
+          "log_range": 0.002650262134867591,
+          "apse_harmonic_deg": 3.4313869709439127,
+          "apogees": {
+            "count": 265,
+            "cos_deg": 0.001225805349917853,
+            "sin_deg": 3.4318293610870247,
+            "amplitude_deg": 3.4318295800079777,
+            "residual_rms_deg": 0.0727624684310686
+          }
+        }
+      }
+    }
+  },
+  "historical_amplitudes": null
+}

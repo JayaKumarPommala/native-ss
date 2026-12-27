@@ -1,0 +1,27 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "predict"}
+{"event": "START", "level": "INFO", "stage": "carrier", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "BOUND", "level": "INFO", "ratio": 0.0018632820909732482, "upper": 0.00029310972660384177, "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "PASS", "level": "INFO", "stage": "carrier", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "START", "level": "INFO", "stage": "carrier", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "BOUND", "level": "INFO", "ratio": 0.0018648536661053081, "upper": 0.0002932728250828991, "witness": "RANGANATHA_RECURRENCE"}
+{"event": "PASS", "level": "INFO", "stage": "carrier", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "START", "level": "INFO", "stage": "dated_ss", "year": 1500}
+{"event": "WINDOW", "level": "INFO", "negative": 6.303596607850242e-07, "positive": 7.902319521515022e-09, "samples": 4947, "trial": "received", "year": 1500}
+{"event": "WINDOW", "level": "INFO", "negative": 0.0026452085438882916, "positive": 4.932389308325008e-06, "samples": 4947, "trial": "along", "year": 1500}
+{"event": "WINDOW", "level": "INFO", "negative": 0.0026459262852049983, "positive": 4.934451989656079e-06, "samples": 4947, "trial": "across", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "dated_ss", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "dated_ss", "year": 1800}
+{"event": "WINDOW", "level": "INFO", "negative": 6.265911164048577e-07, "positive": 7.243684269336518e-09, "samples": 4947, "trial": "received", "year": 1800}
+{"event": "WINDOW", "level": "INFO", "negative": 0.0026449494113740045, "positive": 4.930868546509468e-06, "samples": 4947, "trial": "along", "year": 1800}
+{"event": "WINDOW", "level": "INFO", "negative": 0.0026461856371898292, "positive": 4.932560745312381e-06, "samples": 4947, "trial": "across", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "dated_ss", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "dated_ss", "year": 2011}
+{"event": "WINDOW", "level": "INFO", "negative": 6.320962222057988e-07, "positive": 6.532740617205527e-09, "samples": 4947, "trial": "received", "year": 2011}
+{"event": "WINDOW", "level": "INFO", "negative": 0.0026458045909576304, "positive": 4.934372116055781e-06, "samples": 4947, "trial": "along", "year": 2011}
+{"event": "WINDOW", "level": "INFO", "negative": 0.00264533020932974, "positive": 4.931925666163774e-06, "samples": 4947, "trial": "across", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "dated_ss", "year": 2011}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "predict"}

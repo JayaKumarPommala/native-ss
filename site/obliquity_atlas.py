@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-mandocca", "Moving lunar apogee"),
          ("obliquity-lunar-turns", "Two lunar rotations"),
          ("obliquity-lunar-reflection", "Lunar epicycle test"),
          ("obliquity-lunar-inverse", "Lunar reverse engineering"),
@@ -173,6 +174,79 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def apogee_plot(folder, h):
+    import math
+    with (folder/"apogees.csv").open() as f:
+        rows = [r for r in csv.DictReader(f) if r["year"]=="2011"]
+    def point(x,y):
+        return 46+1.2*x,135-19*y
+    svg = ['<svg viewBox="0 0 520 296" role="img" style="width:100%;max-width:760px" '
+           'aria-label="2011–2030. Swiss apogee offsets have larger excursions than the experimental angle shift.">'
+           '<g font-size="18" fill="currentColor">']
+    for v in (-6,-3,0,3,6):
+        y = point(0,v)[1]
+        svg.append(f'<path d="M46 {y}H478" stroke="currentColor" opacity="{.55 if not v else .15}"/>'
+                   f'<text x="40" y="{y+6}" text-anchor="end">{v}°</text>')
+    for angle in range(0,361,90):
+        x = point(angle,0)[0]
+        svg.append(f'<path d="M{x} 21V249" stroke="currentColor" opacity=".15"/>'
+                   f'<text x="{x}" y="277" text-anchor="middle">{angle}°</text>')
+    for row in rows:
+        x,y = point(float(row["axis_deg"]),float(row["offset_deg"]))
+        svg.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.35" fill="#9a481c" opacity=".75"/>')
+    path = []
+    for i in range(361):
+        phi = math.radians(i)
+        f = math.degrees(math.atan2(-h*math.sin(phi),1-h*math.cos(phi)))
+        x,y = point(i,f)
+        path.append(f"{x:.2f},{y:.2f}")
+    svg.append('<polyline points="'+" ".join(path)+'" fill="none" stroke="#115d56" stroke-width="3"/></g></svg>')
+    return "".join(svg)
+
+
+def mandocca_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-mandocca"
+    native = json.loads((folder/"native.json").read_text())
+    scores = json.loads((folder/"comparison.json").read_text())
+    witness = "RANGANATHA_RECURRENCE"
+    trial = native["balanced"][witness]["REPOSITORY"]
+    archive = scores["archive"]
+    body = callout("Can an angular shift explain both rotations?",
+        "A change in mandocca driven only by the Sun–apogee angle must scale both rotation magnitudes equally. The Swiss comparison requires different factors.")
+    events = []
+    for year,w in scores["windows"].items():
+        values = native["windows"][year]["trials"]
+        events.append((year+"–"+str(int(year)+19),str(w["apogees"]["count"]),
+                       f'{values["along"]["apogees"]["amplitude_deg"]:.4f}°',
+                       f'{w["apogees"]["amplitude_deg"]:.4f}°',f'{w["apogees"]["residual_rms_deg"]:.4f}°'))
+    body += panel("How the direction of maximum distance changes",
+        "<p>Each dot shows the Moon’s longitude at one Swiss distance maximum minus the Swiss mean apogee. The line shows the experimental SS-rate shift along the Sun–Earth axis. The vertical axis is the angular offset. The horizontal axis is twice the angle from the mean lunar apogee to the mean Sun.</p>"+
+        apogee_plot(folder,trial["h"])+
+        "<p>2011–2030 · 265 modeled apogees. The original SS offset stays at zero.</p>"+
+        table(["UT years","Maxima","Trial amplitude","Swiss amplitude","Swiss residual RMS"],events)+
+        "<p>"+link("#SS.1.33","Apogee revolutions")+" · "+link("#SS.2.43","Manda correction")+" · "+
+        link("#SS.2.47","Apsidal rate")+" · "+link("data/mandocca-apogees.csv","All 795 maxima")+"</p>")
+    vals = [(label, *(f'{row[k+"_size"]:.9f}' for k in ("positive","negative"))) for label,row in
+            (("Ordinary SS",native["carriers"][witness]),("Received SS at evection",trial["trials"]["received"]),
+             ("Experimental shift",trial["trials"]["along"]))]
+    vals.append(("Swiss evection",f'{archive["mean_positive"]:.9f}',f'{archive["mean_negative"]:.9f}'))
+    body += panel("The two rotations",
+        "<p>These dimensionless magnitudes combine the log distance and longitude in radians. The experimental shift is our hypothesis. Both sine tables give the same conclusion.</p>"+
+        table(["Calculation","Positive","Negative"],vals)+
+        equation(f'Required factors · {archive["required_positive_factor"]:.4f} and {archive["required_negative_factor"]:.4f}')+
+        "<p>A shift of the anomaly alone supplies a shared factor of at most one. The result leaves open a separate distance response or a dependence on the Moon’s anomaly.</p>"+
+        "<p>"+link("#obliquity-lunar-turns","How the rotations are defined")+" · "+
+        link("data/MANDOCCA.md","Derivation and references")+"</p>")
+    body += panel("Frozen inputs and diagnostics",
+        "<p>The calculation checks 32 input files before and after each run. The warning records the failure of the proposed model to reach the observed comparison magnitude.</p><p>"+
+        " · ".join(link("data/mandocca-"+name,label) for name,label in
+                  (("freeze.json","Input hashes"),("native.json","SS results"),("comparison.json","Swiss results"),
+                   ("native.jsonl","SS log"),("comparison.jsonl","Comparison log")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/MANDOCCA.md","Proof, source notes and reproduction")
+    return page("obliquity-mandocca","Moving lunar apogee",body,
+                "Test how a shift of mandocca relative to the Sun affects lunar evection.",GROUP)
 
 
 def turns_page(root, page, panel, link, equation, callout, report_block):
@@ -857,6 +931,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(mandocca_page(root, page, panel, link, equation, callout, report_block))
     generated.append(turns_page(root, page, panel, link, equation, callout, report_block))
     generated.append(reflection_page(root, page, panel, link, equation, callout, report_block))
     generated.append(inverse_page(root, page, panel, link, equation, callout, report_block))

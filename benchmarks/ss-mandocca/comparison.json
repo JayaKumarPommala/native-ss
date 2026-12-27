@@ -1,0 +1,85 @@
+{
+  "base": "e457895a85c7fe84b3a07ab0ba0360029877ff64",
+  "swiss": "2.10.03",
+  "backend": "Moshier",
+  "windows": {
+    "1500": {
+      "positive": [
+        0.006205581310055687,
+        -0.00022968957101861465
+      ],
+      "negative": [
+        -0.01601507014145549,
+        -0.0005924466949158056
+      ],
+      "positive_size": 0.006209830649441832,
+      "negative_size": 0.01602602460755804,
+      "longitude_deg": 1.2740206600371333,
+      "log_range": 0.009816193960201459,
+      "max_input_discrepancy": 0.0,
+      "apogees": {
+        "count": 265,
+        "cos_deg": -0.31720529693373045,
+        "sin_deg": -4.518598816830047,
+        "amplitude_deg": 4.529719027474079,
+        "residual_rms_deg": 0.7990790648416922
+      }
+    },
+    "1800": {
+      "positive": [
+        0.006190356364260272,
+        -0.0004953269992580424
+      ],
+      "negative": [
+        -0.015975468116685324,
+        -0.0012781573712195612
+      ],
+      "positive_size": 0.006210141765912565,
+      "negative_size": 0.0160265176446049,
+      "longitude_deg": 1.2740667346835755,
+      "log_range": 0.009816375879045804,
+      "max_input_discrepancy": 0.0,
+      "apogees": {
+        "count": 265,
+        "cos_deg": -0.6886091393947176,
+        "sin_deg": -4.472642192363127,
+        "amplitude_deg": 4.525340951548819,
+        "residual_rms_deg": 0.7959833480627067
+      }
+    },
+    "2011": {
+      "positive": [
+        0.006171262172293516,
+        -0.0006917886656617161
+      ],
+      "negative": [
+        -0.01592578453965161,
+        -0.0017869460449331425
+      ],
+      "positive_size": 0.006209915326082869,
+      "negative_size": 0.016025722740984523,
+      "longitude_deg": 1.2740082146136202,
+      "log_range": 0.009815807470639488,
+      "max_input_discrepancy": 0.0,
+      "apogees": {
+        "count": 265,
+        "cos_deg": -0.9668368116380923,
+        "sin_deg": -4.425748254439708,
+        "amplitude_deg": 4.530123732528134,
+        "residual_rms_deg": 0.8035033913087667
+      }
+    }
+  },
+  "archive": {
+    "decades": 52,
+    "samples": 189926,
+    "mean_positive": 0.006209807915307423,
+    "mean_negative": 0.016025853072405703,
+    "min_positive": 0.006208188916814034,
+    "ratio_of_means": 0.3874868867979235,
+    "required_positive_factor": 37.70739542691814,
+    "required_negative_factor": 0.18147394659536553,
+    "positive_bound_both_tables": 0.0002932728250828991,
+    "insufficient": true
+  }
+}

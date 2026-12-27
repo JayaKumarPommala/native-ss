@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Variable mandocca relative to the Sun
+
+[Proof and source references](research/siddhantic-obliquity/MANDOCCA.md) · [Frozen inputs](benchmarks/ss-mandocca/freeze.json) · [795 modeled apogees](benchmarks/ss-mandocca/apogees.csv) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-mandocca)
+
+An angular shift driven only by the Sun–apogee angle multiplies both rotation magnitudes by the same factor. The SS geometry cannot reproduce the two Swiss magnitudes this way. The experiment includes structured logs, integrity checks and offline failure tests.
+
 ## Two rotations in the lunar epicycle
 
 [Source rules and derivation](research/siddhantic-obliquity/LUNAR_TURNS.md) · [Swiss comparison](benchmarks/ss-lunar-turns/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-turns)

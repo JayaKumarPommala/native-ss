@@ -137,6 +137,11 @@ def test(out):
     assert all("data/phases-resampled-"+y+".csv" in p.links for y in rerun["windows"])
     assert all("data/"+x in p.links for x in ("phases-refits.csv","phases-resampling.json","LUNAR_RESAMPLING.md"))
     assert len({x for x in p.links if "refits.csv?plain=1#L" in x})==54
+    assert "obliquity-mandocca" in p.pages and "data/MANDOCCA.md" in p.links
+    assert all("data/mandocca-"+name in p.links for name in
+               ("freeze.json","native.json","comparison.json","native.jsonl","comparison.jsonl","apogees.csv"))
+    assert len(json.loads((out/"data/mandocca-freeze.json").read_text())["sha256"])==32
+    assert json.loads((out/"data/mandocca-comparison.json").read_text())["archive"]["insufficient"]
     assert "obliquity-lunar-turns" in p.pages and "data/LUNAR_TURNS.md" in p.links
     assert all("data/turns-"+name+".json" in p.links for name in
                ("ss","limits","comparison","replay"))

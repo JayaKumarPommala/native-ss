@@ -1,0 +1,42 @@
+{
+  "GRETIL_NUMBER_WORDS": {
+    "printed_arc": {
+      "longitude_deg": 5.049597991739372,
+      "log_range": 0.08846115839310954,
+      "gain": 0.9962803162298437,
+      "phase_deg": 90.0
+    },
+    "projected_arc": {
+      "longitude_deg": 5.044775352624925,
+      "log_range": 0.08846115839310954,
+      "gain": 0.9953288146588546,
+      "phase_deg": 90.00000000000001
+    },
+    "fixed_sine": {
+      "longitude_deg": 5.049597991739372,
+      "log_range": 0.08872002773371795,
+      "gain": 0.9933733465735939,
+      "phase_deg": 90.0
+    }
+  },
+  "RANGANATHA_RECURRENCE": {
+    "printed_arc": {
+      "longitude_deg": 5.050336291916271,
+      "log_range": 0.0884743703642415,
+      "gain": 0.9962771847260956,
+      "phase_deg": 90.0
+    },
+    "projected_arc": {
+      "longitude_deg": 5.045504642148355,
+      "log_range": 0.0884743703642415,
+      "gain": 0.9953240477169686,
+      "phase_deg": 90.0
+    },
+    "fixed_sine": {
+      "longitude_deg": 5.050336291916271,
+      "log_range": 0.08873322995357695,
+      "gain": 0.9933707662058028,
+      "phase_deg": 90.0
+    }
+  }
+}

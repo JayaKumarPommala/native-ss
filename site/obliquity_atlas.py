@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar-reflection", "Lunar epicycle test"),
          ("obliquity-lunar-inverse", "Lunar reverse engineering"),
          ("obliquity-lunar-coupling", "Sun–Moon coupling"),
          ("obliquity-manda-karna", "Parameśvara’s manda-karṇa"),
@@ -171,6 +172,47 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def reflection_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-lunar-reflection"
+    data = json.loads((folder/"comparison.json").read_text())
+    native = json.loads((folder/"ss.json").read_text())
+    body = callout("A single reflected circle falls short",
+        "We tested a proposed extension using only SS rates and geometry. It produces about 24% of the Swiss evection amplitude and 80% of the variation in pole tilt. The received SS calculation remains unchanged.")
+    gains, amplitudes = [], []
+    for y,w in data["paired"].items():
+        period = y+"–"+str(int(y)+19)
+        trial = w["apse_across_node_along"]
+        gains.append((period, *(f'{w["ordinary"][k]["gain"]:.6f}' for k in ("ss","swiss"))))
+        amplitudes.append((period,f'{trial["longitude"]["amplitude_deg"]:.6f}°',
+                           f'{w["swiss_evection_deg"]:.6f}°',f'{trial["pole"]["amplitude_deg"]:.6f}°',
+                           f'{w["swiss_pole_deg"]:.6f}°'))
+    body += panel("Check the ordinary manda oscillation first",
+        "<p>Compare the angular oscillation in radians to the oscillation in log distance. SS gives a smaller longitude variation and a larger range variation. Resizing both together cannot bring them into agreement.</p>"+
+        equation("Gain = longitude semiamplitude in radians / log distance semiamplitude")+
+        table(["UT years","SS gain","Swiss gain"],gains)+
+        "<p>"+link("#SS.2.43","Lunar manda")+" · "+link("#SS.2.57","Lunar latitude")+" · "+
+        link("#SS.4.6","Solar axis")+" · "+link("#obliquity-manda-karna","Commentary readings")+"</p>")
+    phases = []
+    for name,(a,n) in native["signs"].items():
+        if a and n:
+            directions = {1:"Along", -1:"Across"}
+            t = data["paired"]["2011"][name]
+            phases.append((directions[a],directions[n],
+                           *(f'{t[key]["phase_error_deg"]:+.2f}°' for key in ("longitude","pole"))))
+    body += panel("Test the apogee and node along two directions",
+        "<p>We projected their motions along and across the Sun–Earth line. This is our hypothesis. Each phase error shows how far apart the peaks are in a cycle of 360° for 2011–2030.</p>"+
+        table(["Apogee","Node","Evection phase error","Pole phase error"],phases)+
+        "<p>The combination with the smallest overall phase errors projects the apogee across the line and the node along it. We identified this combination after comparison. Even then the two amplitudes remain too small.</p>"+
+        table(["UT years","Trial evection","Swiss evection","Trial pole variation","Swiss pole variation"],amplitudes)+
+        f'<p>At the evection period this circle forces a gain of one. The average Swiss gain in {data["decades"]} separate decades is {data["swiss"]["gain"]["mean"]:.6f}. The Swiss range and longitude together require two oppositely rotating components in this representation.</p>'+
+        "<p>"+link("#obliquity-lunar-inverse","Earlier inverse")+" · "+link("data/LUNAR_REFLECTION.md","Derivation and sources")+"</p>"+
+        "<p>"+" · ".join(link("data/reflection-"+k,v) for k,v in
+                  (("ss.json","SS trials"),("carrier.json","Manda variants"),("comparison.json","Comparison"),("turns.csv","52 decades")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_REFLECTION.md","Derivation and phase tests")
+    return page("obliquity-lunar-reflection","Lunar epicycle test",body,
+                "Test whether the solar direction and SS rates can explain both lunar signals.",GROUP)
 
 
 def inverse_page(root, page, panel, link, equation, callout, report_block):
@@ -767,6 +809,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(reflection_page(root, page, panel, link, equation, callout, report_block))
     generated.append(inverse_page(root, page, panel, link, equation, callout, report_block))
     generated.append(coupling_page(root, page, panel, link, equation, callout, report_block))
     generated.append(karna_page(root, page, panel, link, equation, callout, report_block))

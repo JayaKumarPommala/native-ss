@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Can a solar projection explain both lunar signals?
+
+[Derivation and source limits](research/siddhantic-obliquity/LUNAR_REFLECTION.md) · [Paired tests](benchmarks/ss-lunar-reflection/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-reflection)
+
+A proposed reflection of the apogee and node using SS rates gives about 24% of the Swiss evection amplitude and 80% of its pole variation. The ordinary manda oscillation also has a different ratio of longitude to range. The hypothesis and its controls stay in the benchmarks.
+
 ## Reverse engineering the lunar signals
 
 [Equations and controls](research/siddhantic-obliquity/LUNAR_INVERSE.md) · [52 test decades](benchmarks/ss-lunar-inverse/decades.csv) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-inverse)

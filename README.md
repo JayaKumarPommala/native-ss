@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Manda-karṇa, angular correction and lunar distance
+
+[Derivations and sources](research/siddhantic-obliquity/KARNA_MOTION.md) · [Native results](benchmarks/ss-karna-motion/native.json) · [Swiss checks](benchmarks/ss-karna-motion/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-karna-motion)
+
+The triangle and inverse-speed readings give opposite signs for the smaller rotation at the ordinary anomaly. Neither generates the two evection rotations. The separate Swiss check measures the effect of using inverse speed as a distance estimate while holding longitude fixed.
+
 ## Joint angular and radial displacement of mandocca
 
 [Derivation and source references](research/siddhantic-obliquity/JOINT_APSIS.md) · [Native trials](benchmarks/ss-joint-apsis/native.json) · [Swiss comparison](benchmarks/ss-joint-apsis/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-joint-apsis)

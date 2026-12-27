@@ -137,6 +137,12 @@ def test(out):
     assert all("data/phases-resampled-"+y+".csv" in p.links for y in rerun["windows"])
     assert all("data/"+x in p.links for x in ("phases-refits.csv","phases-resampling.json","LUNAR_RESAMPLING.md"))
     assert len({x for x in p.links if "refits.csv?plain=1#L" in x})==54
+    assert "obliquity-karna-motion" in p.pages and "data/KARNA_MOTION.md" in p.links
+    assert all("data/karna-motion-"+name in p.links for name in
+               ("native.json","comparison.json","native.jsonl","comparison.jsonl"))
+    motion = json.loads((out/"data/karna-motion-comparison.json").read_text())
+    assert motion["daily"]["samples"]==189926 and len(motion["paired"])==3
+    assert motion["daily"]["M"]["distance"]["log_range"]<motion["daily"]["M"]["inverse_speed"]["log_range"]
     assert "obliquity-joint-apsis" in p.pages and "data/JOINT_APSIS.md" in p.links
     assert all("data/joint-"+name in p.links for name in
                ("native.json","peaks.json","comparison.json","native.jsonl","peaks.jsonl","comparison.jsonl"))

@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-karna-motion", "Lunar distance and speed"),
          ("obliquity-joint-apsis", "Apogee angle and distance"),
          ("obliquity-mandocca", "Moving lunar apogee"),
          ("obliquity-lunar-turns", "Two lunar rotations"),
@@ -205,6 +206,52 @@ def apogee_plot(folder, h):
         path.append(f"{x:.2f},{y:.2f}")
     svg.append('<polyline points="'+" ".join(path)+'" fill="none" stroke="#115d56" stroke-width="3"/></g></svg>')
     return "".join(svg)
+
+
+def karna_motion_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-karna-motion"
+    native = json.loads((folder/"native.json").read_text())
+    swiss = json.loads((folder/"comparison.json").read_text())["daily"]
+    grid = native["grids"]["RANGANATHA_RECURRENCE_REPOSITORY"]["3840"]
+    body = callout("Can lunar speed tell us the distance?",
+        "Kamalākara derives distance from inverse speed. Parameśvara’s variant uses the manda hypotenuse. The two constructions disagree even when the angular correction vanishes.")
+    disks = []
+    for key,name in (("0","Perigee"),("180","Apogee")):
+        a = native["anchors"][key]
+        disks.append((name,f'{a["disk_k"]:.4f}′',f'{a["disk_speed"]:.4f}′',
+                      f'{a["disk_speed"]-a["disk_k"]:+.4f}′'))
+    body += panel("Two calculations of the lunar disk",
+        equation("Triangle · 32′ × R/K") + equation("Motion · 32′ × true speed / mean speed")+
+        table(["Apsis","Triangle","Motion","Motion − triangle"],disks)+
+        "<p>Each row uses the same mean Moon and the same apsidal rate. The two formulas are alternative readings.</p><p>"+
+        link("#SS.2.39","Manda arc")+" · "+link("#SS.2.47","Lunar rate")+" · "+
+        link("#SS.4.2","Disk correction")+" · "+link(SS+"04/","Kamalākara on IV.3")+"</p>")
+    rotations = []
+    for key,label in (("triangle","Arc and triangle"),("projected","Projected arc and triangle"),
+                      ("motion","Arc and inverse speed"),("derivative","Arc and local derivative")):
+        r = grid["models"][key]["M"]
+        rotations.append((label,f'{r["positive"][0]:+.9f}',f'{r["negative"][0]:+.9f}',
+                          f'{r["longitude_deg"]:.6f}°'))
+    body += panel("Why the smaller rotation changes sign",
+        "<p>At the ordinary anomaly the angular and distance terms nearly cancel in the positive rotation. The table shows signed real coefficients. Positive and negative identify the two directions of rotation.</p>"+
+        table(["Construction","Positive","Negative","Longitude"],rotations)+
+        "<p>At evection both rotations vanish in all four cases. Holding the lunar anomaly fixed leaves no response to the angle between Moon and Sun.</p>")
+    comparison = []
+    for key,label in (("M","Ordinary anomaly"),("E","Evection")):
+        d = swiss[key]
+        a,b = (d[k]["log_range"] for k in ("distance","inverse_speed"))
+        comparison.append((label,f"{a:.7f}",f"{b:.7f}",f"{b/a-1:+.2%}"))
+    body += panel("What happens with Swiss longitude held fixed?",
+        "<p>Use the Swiss distance first. Then estimate it from Swiss speed. The values are amplitudes of log distance averaged over 52 decades.</p>"+
+        table(["Phase","Distance","Inverse speed","Excess"],comparison)+
+        "<p>The inverse-speed estimate exaggerates the distance change in both cases. No Swiss parameter enters the native prediction.</p><p>"+
+        link("data/KARNA_MOTION.md","Derivation and references")+" · "+
+        " · ".join(link("data/karna-motion-"+name,label) for name,label in
+                   (("native.json","Native results"),("comparison.json","Swiss results"),
+                    ("native.jsonl","Native log"),("comparison.jsonl","Comparison log")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/KARNA_MOTION.md","Equations and checks")
+    return page("obliquity-karna-motion","Lunar distance and speed",body,
+                "How manda-karṇa, the angular correction and daily motion affect lunar distance.",GROUP)
 
 
 def joint_page(root, page, panel, link, equation, callout, report_block):
@@ -977,6 +1024,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(karna_motion_page(root, page, panel, link, equation, callout, report_block))
     generated.append(joint_page(root, page, panel, link, equation, callout, report_block))
     generated.append(mandocca_page(root, page, panel, link, equation, callout, report_block))
     generated.append(turns_page(root, page, panel, link, equation, callout, report_block))

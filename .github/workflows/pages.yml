@@ -93,6 +93,8 @@ jobs:
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_mandocca.py'
       - name: Check joint lunar displacement and separate range limits
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_joint_apsis.py'
+      - name: Check lunar distance, speed and both signed rotations
+        run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_karna_motion.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

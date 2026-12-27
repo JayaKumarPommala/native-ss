@@ -1,0 +1,69 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "compare"}
+{"event": "START", "level": "INFO", "stage": "paired", "year": "1500"}
+{"event": "MOTION_DISTANCE_GAP", "level": "WARNING", "ss": 6.7971439271851134e-06, "swiss": 0.00823880197271199, "year": "1500"}
+{"event": "PASS", "level": "INFO", "stage": "paired", "year": "1500"}
+{"event": "START", "level": "INFO", "stage": "paired", "year": "1800"}
+{"event": "MOTION_DISTANCE_GAP", "level": "WARNING", "ss": 6.112712231652796e-06, "swiss": 0.008239312633277238, "year": "1800"}
+{"event": "PASS", "level": "INFO", "stage": "paired", "year": "1800"}
+{"event": "START", "level": "INFO", "stage": "paired", "year": "2011"}
+{"event": "MOTION_DISTANCE_GAP", "level": "WARNING", "ss": 5.03404000283053e-06, "swiss": 0.008238818048803399, "year": "2011"}
+{"event": "PASS", "level": "INFO", "stage": "paired", "year": "2011"}
+{"event": "START", "level": "INFO", "stage": "daily"}
+{"closure_E": 0.00824117179362479, "closure_M": 0.05412003201235913, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.341792125155507e-05, "year": 1500}
+{"closure_E": 0.008238964787812537, "closure_M": 0.05413808350011854, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.285939044950226e-05, "year": 1510}
+{"closure_E": 0.008235590290575336, "closure_M": 0.054141577945711596, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.209524164127231e-05, "year": 1520}
+{"closure_E": 0.00823912240894525, "closure_M": 0.0541596305100044, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.202416136360853e-05, "year": 1530}
+{"closure_E": 0.008239693011260438, "closure_M": 0.05415696764700376, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.1779396081788036e-05, "year": 1540}
+{"closure_E": 0.008237272703376278, "closure_M": 0.0541499210817953, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.4540134569382985e-05, "year": 1550}
+{"closure_E": 0.008236805313575775, "closure_M": 0.05413879538096145, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.490794786742413e-05, "year": 1560}
+{"closure_E": 0.008239679687173799, "closure_M": 0.054123383250225636, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.380491845561551e-05, "year": 1570}
+{"closure_E": 0.008241474652994739, "closure_M": 0.054127329782909066, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.34915185398188e-05, "year": 1580}
+{"closure_E": 0.00823661598704748, "closure_M": 0.05413137282459248, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.471296175128202e-05, "year": 1590}
+{"closure_E": 0.008236804842464265, "closure_M": 0.054154941793081494, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.089338755835058e-05, "year": 1600}
+{"closure_E": 0.008239389680407343, "closure_M": 0.05415366064415123, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.101344015199459e-05, "year": 1610}
+{"closure_E": 0.00823941266900717, "closure_M": 0.05415612211677037, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.9866610974593755e-05, "year": 1620}
+{"closure_E": 0.008236641090355896, "closure_M": 0.054152196405659006, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.9595338782328895e-05, "year": 1630}
+{"closure_E": 0.008237163930148124, "closure_M": 0.054128005824011304, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.8394334712800173e-05, "year": 1640}
+{"closure_E": 0.008241813140637958, "closure_M": 0.05412778414969169, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.1201340144448864e-05, "year": 1650}
+{"closure_E": 0.008239498154111536, "closure_M": 0.05412664399833125, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.116103015088356e-05, "year": 1660}
+{"closure_E": 0.008236985991191758, "closure_M": 0.0541438188500256, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.9404875597549562e-05, "year": 1670}
+{"closure_E": 0.008237410100512916, "closure_M": 0.05415138415772427, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.9621405463586825e-05, "year": 1680}
+{"closure_E": 0.008240282082574369, "closure_M": 0.05416074667611417, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.0323602649318104e-05, "year": 1690}
+{"closure_E": 0.008239130312961184, "closure_M": 0.05415922380083653, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.181158245979532e-05, "year": 1700}
+{"closure_E": 0.008235988017768658, "closure_M": 0.05414121965294739, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.226381670451417e-05, "year": 1710}
+{"closure_E": 0.008239755420465861, "closure_M": 0.05413665711480652, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 5.1658408526833455e-05, "year": 1720}
+{"closure_E": 0.008241396050361413, "closure_M": 0.05412109222724669, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.148626053750547e-05, "year": 1730}
+{"closure_E": 0.00823947446581401, "closure_M": 0.0541375863446751, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.2217902194986436e-05, "year": 1740}
+{"closure_E": 0.00823637691795183, "closure_M": 0.054147518374470016, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.314175855528845e-05, "year": 1750}
+{"closure_E": 0.008238917853425636, "closure_M": 0.054154148986840095, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.1415851497129665e-05, "year": 1760}
+{"closure_E": 0.00824099217856444, "closure_M": 0.05416499098257051, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.9256871949101537e-05, "year": 1770}
+{"closure_E": 0.008237215026198513, "closure_M": 0.054154086039542436, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.1585398982514334e-05, "year": 1780}
+{"closure_E": 0.008237555204157636, "closure_M": 0.054143134085531765, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.9462276728509096e-05, "year": 1790}
+{"closure_E": 0.008240083858034201, "closure_M": 0.054123965725339895, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 9.74621358906802e-05, "year": 1800}
+{"closure_E": 0.00824169108070557, "closure_M": 0.05413310195142649, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 3.0757975480355526e-05, "year": 1810}
+{"closure_E": 0.008237744787820188, "closure_M": 0.05413568230367024, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.77756478279656e-05, "year": 1820}
+{"closure_E": 0.008236637625092455, "closure_M": 0.05414645525645794, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.7592792335440208e-05, "year": 1830}
+{"closure_E": 0.008240182233871242, "closure_M": 0.05416330643375987, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.7954863833556942e-05, "year": 1840}
+{"closure_E": 0.008239263809285503, "closure_M": 0.054155404637869754, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 6.496503196373737e-05, "year": 1850}
+{"closure_E": 0.00823722423441161, "closure_M": 0.054154224438996014, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 8.966705375357265e-05, "year": 1860}
+{"closure_E": 0.008237059113109244, "closure_M": 0.05413113346201827, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.7346131323824352e-05, "year": 1870}
+{"closure_E": 0.008241482619432751, "closure_M": 0.05412620255326617, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.6409982377018082e-05, "year": 1880}
+{"closure_E": 0.008240175773633542, "closure_M": 0.05412951807045914, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.9454833319064733e-05, "year": 1890}
+{"closure_E": 0.008236201166204288, "closure_M": 0.05413746363660416, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.7104290561297262e-05, "year": 1900}
+{"closure_E": 0.008237942606784818, "closure_M": 0.054151047917489765, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.7418838500992138e-05, "year": 1910}
+{"closure_E": 0.00823954222693969, "closure_M": 0.054155204138207395, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 0.00010529585699536881, "year": 1920}
+{"closure_E": 0.008238918087529351, "closure_M": 0.054163481179786, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.7582637224909945e-05, "year": 1930}
+{"closure_E": 0.008235725896903256, "closure_M": 0.05413731468406257, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 0.00010975526784662293, "year": 1940}
+{"closure_E": 0.008238882909582784, "closure_M": 0.054130369926989705, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 9.187090882001314e-05, "year": 1950}
+{"closure_E": 0.008241366218266112, "closure_M": 0.05412803306969227, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 3.020205446091495e-05, "year": 1960}
+{"closure_E": 0.008238534914532407, "closure_M": 0.05412653396802138, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.994436643177778e-05, "year": 1970}
+{"closure_E": 0.00823668188387367, "closure_M": 0.05414374602792792, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.790181823364435e-05, "year": 1980}
+{"closure_E": 0.008237879892231738, "closure_M": 0.054150571479413497, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.779657791762702e-05, "year": 1990}
+{"closure_E": 0.00824076377850498, "closure_M": 0.0541640140652125, "event": "SWISS", "level": "INFO", "samples": 3653, "speed_check": 2.6066728795015592e-05, "year": 2000}
+{"closure_E": 0.008239738454413701, "closure_M": 0.054126490143688095, "event": "SWISS", "level": "INFO", "samples": 3652, "speed_check": 2.570111429989197e-05, "year": 2021}
+{"event": "PASS", "level": "INFO", "stage": "daily"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "compare"}

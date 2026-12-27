@@ -82,6 +82,9 @@ def main():
     shutil.copyfile(historical/"JOINT_APSIS.md", out/"data/JOINT_APSIS.md")
     for name in ("native.json","peaks.json","comparison.json","native.jsonl","peaks.jsonl","comparison.jsonl"):
         shutil.copyfile(root/"benchmarks/ss-joint-apsis"/name, out/"data"/("joint-"+name))
+    shutil.copyfile(historical/"KARNA_MOTION.md", out/"data/KARNA_MOTION.md")
+    for name in ("native.json","comparison.json","native.jsonl","comparison.jsonl"):
+        shutil.copyfile(root/"benchmarks/ss-karna-motion"/name, out/"data"/("karna-motion-"+name))
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

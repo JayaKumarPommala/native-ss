@@ -67,6 +67,8 @@ jobs:
           diff -u research/siddhantic-obliquity/KAPALA.json /tmp/ss_kapala.json
       - name: Verify SS solar clock and archived solstice comparison
         run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_solar_clock.py'
+      - name: Verify SS lunar orbit, tithi and archived comparisons
+        run: PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_lunar_orbit.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

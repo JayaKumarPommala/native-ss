@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-lunar", "Lunar orbit & tithi"),
          ("obliquity-kapala", "Gold pin & water clock"),
          ("obliquity-instruments", "Laṅkā & instruments"),
          ("obliquity-ss-inference", "SS motion, force & tilt"),
@@ -164,6 +165,44 @@ def attraction_page(root, page, panel, link, equation, callout, report_block):
     body += report_block(root/"research/siddhantic-obliquity/ATTRACTION.md","Read the derivations and sources")
     return page("obliquity-attraction","Earth’s pull and planetary motion",body,
                 "How terrestrial attraction supplies a vertical reference for measuring obliquity.",GROUP)
+
+
+def lunar_page(root, page, panel, link, equation, callout, report_block):
+    audit = json.loads((root/"benchmarks/ss-lunar-orbit/summary.json").read_text())
+    reference = audit["solstices"]["ranga"]
+    daily = audit["daily_2011_2030"]["ranga"]
+    body = panel("Three lunar cycles",
+        "<p>The Moon moves relative to its apsis, its ascending node and the Sun. The apsis advances and the node regresses. The three relative motions give different periods.</p>"+
+        equation("Latitude = 270′ × J(true Moon − node) / 3438")+
+        equation("Elongation = (true Moon − true Sun) mod 360°")+
+        "<p>"+link("#SS.1.33","Apsis and node")+" · "+link("#SS.2.47","Anomalistic motion")+" · "+
+        link("#SS.2.57","Lunar latitude")+" · "+link("#SS.2.66","Tithi")+"</p>")
+    fields = [("Mandocca from Sun","mandocca_sun_error_deg","°"),
+              ("Pāta from Sun","pata_sun_error_deg","°"),
+              ("Elongation","phase_error_deg","°"),
+              ("Vikṣepa","viksepa_error_arcmin","′"),
+              ("Relative bhukti","relative_bhukti_error_arcmin_day","′/day"),
+              ("Next day, fixed speed","frozen_bhukti_error_arcmin","′"),
+              ("Next day, recomputed","following_day_error_arcmin","′")]
+    rows = [(name,*(f'{series["errors"][key]["mae"]:.4f}{unit}' for series in (reference,daily)))
+            for name,key,unit in fields]
+    body += panel("Mean absolute error against Swiss Ephemeris",
+        "<p>Raṅganātha readings at 1,062 solstices from 1500 through 2030 CE and on 7,305 daily samples from 2011 through 2030 CE.</p>"+
+        table(["Quantity","Solstices","Daily grid"],rows))
+    body += callout("Where the source limits matter",
+        f'Swiss latitude exceeds the SS limit of 270′ at {reference["outside"]["latitude_excess_arcmin"]} solstices. '
+        f'At {reference["outside_any_position_or_advance"]} solstices at least one of the longitude, latitude or one-day motion bounds fails.')
+    body += panel("Timing the same tithi boundary",
+        "<p>Recomputing the Sun, Moon and node closes the internal angular gap. The mean timing error against Swiss increases, so both answers remain available.</p>"+
+        table(["Calculation","Mean absolute time error"],
+              [(title,f'{reference["errors"][key]["mae"]:.2f} min') for title,key in
+               [("II.66 linear","linear_error_minutes"),("Repeated positions","refined_error_minutes")]])+
+        "<p>"+link("examples/ss_lunar_orbit.json","Input JSON")+" · "+link("data/lunar-summary.json","Metrics")+
+        " · "+link("data/lunar-ranga.csv","Raṅganātha CSV")+" · "+link("data/lunar-gretil.csv","GRETIL CSV")+
+        " · "+link("data/LUNAR_ORBIT.md","Source notes")+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/LUNAR_ORBIT.md","Read the derivation and limits")
+    return page("obliquity-lunar","Lunar orbit and tithi",body,
+                "How mandocca, pāta and vikṣepa affect the Moon’s motion relative to the Sun.",GROUP)
 
 
 def kapala_page(root, page, panel, link, equation, callout, report_block):
@@ -461,6 +500,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(lunar_page(root, page, panel, link, equation, callout, report_block))
     generated.append(kapala_page(root, page, panel, link, equation, callout, report_block))
     generated.append(instruments_page(root, page, panel, link, equation, callout, report_block))
     generated.append(inference_page(root, page, panel, link, equation, callout, report_block))

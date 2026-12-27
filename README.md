@@ -6,7 +6,13 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 [Native Sūrya Siddhānta research atlas](https://jayakumarpommala.github.io/native-ss/) · [Classic source ledger](https://jayakumarpommala.github.io/native-ss/source-ledger.html)
 
-The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 22 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 23 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
+
+## Lunar orbit and tithi
+
+[Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar) · [Sources and bounds](research/siddhantic-obliquity/LUNAR_ORBIT.md) · [JSON input](examples/ss_lunar_orbit.json) · [Comparison](benchmarks/ss-lunar-orbit/summary.json)
+
+Run `PYTHONPATH=optimized python -m ss_accuracy.lunar_orbit examples/ss_lunar_orbit.json`. The opt-in trace separates the moving apsis, retrograde node, signed latitude, traditional relative speed and next-day angular travel. Both linear and refined tithi estimates are returned. The native orbit remains independent of Swiss.
 
 ## Solar clock and relative motion
 

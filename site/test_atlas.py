@@ -122,7 +122,14 @@ def test(out):
         elif target.fragment:assert unquote(target.fragment) in p.ids,href
     assert len(list(out.glob('ss-chapter-*.html')))==14
     examples=list((out/'examples').glob('*.json'))
-    assert len(examples)==22
+    assert len(examples)==23
+    assert "obliquity-lunar" in p.pages
+    lunar=json.loads((out/"data/lunar-summary.json").read_text())
+    for label in ("ranga","gretil"):
+        assert lunar["solstices"][label]["samples"]==1062
+        assert lunar["daily_2011_2030"][label]["samples"]==7305
+        assert "data/lunar-"+label+".csv" in p.links
+    assert "examples/ss_lunar_orbit.json" in p.links and "data/LUNAR_ORBIT.md" in p.links
     assert "obliquity-kapala" in p.pages
     solar=json.loads((out/"data/solar-clock-summary.json").read_text())
     assert solar["count"]==1062 and "data/solar-clock-solstices.csv" in p.links

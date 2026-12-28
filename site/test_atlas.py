@@ -137,6 +137,11 @@ def test(out):
     assert all("data/phases-resampled-"+y+".csv" in p.links for y in rerun["windows"])
     assert all("data/"+x in p.links for x in ("phases-refits.csv","phases-resampling.json","LUNAR_RESAMPLING.md"))
     assert len({x for x in p.links if "refits.csv?plain=1#L" in x})==54
+    assert "obliquity-instant-speed" in p.pages and "data/INSTANT_SPEED.md" in p.links
+    assert all("data/speed-"+name in p.links for name in
+               ("native.json","comparison.json","native.jsonl","comparison.jsonl","trace.csv"))
+    assert len((out/"data/speed-trace.csv").read_text().splitlines())==241
+    assert json.loads((out/"data/speed-comparison.json").read_text())["daily"]["samples"]==189926
     assert "obliquity-lunar-velocity" in p.pages and "data/LUNAR_VELOCITY.md" in p.links
     assert all("data/velocity-"+name in p.links for name in
                ("native.json","comparison.json","native.jsonl","comparison.jsonl"))

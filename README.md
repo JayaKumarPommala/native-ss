@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Instantaneous lunar speed
+
+[Derivation and commentaries](research/siddhantic-obliquity/INSTANT_SPEED.md) · [SS calculations](benchmarks/ss-instant-speed/native.json) · [Swiss replay](benchmarks/ss-instant-speed/comparison.json) · [Interactive atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-instant-speed)
+
+The local II.47–49 rate gives 1.155971° per day of ordinary angular speed variation. Centering the daily change explains the half-day phase offset. Neither calculation generates the independent solar elongation dependence needed for evection.
+
 ## Orbital, transverse and radial lunar motion
 
 [Derivation and sources](research/siddhantic-obliquity/LUNAR_VELOCITY.md) · [SS velocity](benchmarks/ss-lunar-velocity/native.json) · [Swiss comparison](benchmarks/ss-lunar-velocity/comparison.json) · [Research atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-lunar-velocity)

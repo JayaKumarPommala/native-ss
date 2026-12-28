@@ -97,6 +97,7 @@ PROFILES = (
 )
 
 ITEMS = [("obliquity", "Overview & chronology"), ("obliquity-ss", "Sūrya Siddhānta — native"), ("obliquity-ss-inverse", "SS-only inverse algorithms"),
+         ("obliquity-instant-speed", "Instantaneous lunar speed"),
          ("obliquity-lunar-velocity", "Radial and transverse motion"),
          ("obliquity-karna-motion", "Lunar distance and speed"),
          ("obliquity-joint-apsis", "Apogee angle and distance"),
@@ -207,6 +208,63 @@ def apogee_plot(folder, h):
         path.append(f"{x:.2f},{y:.2f}")
     svg.append('<polyline points="'+" ".join(path)+'" fill="none" stroke="#115d56" stroke-width="3"/></g></svg>')
     return "".join(svg)
+
+
+def instant_plot(folder):
+    with (folder/"speed-trace.csv").open() as f:
+        data = list(csv.DictReader(f))
+    def x(deg):
+        return 55+14*(deg-75)
+    def y(value):
+        return 129-5.3*value
+    parts = ['<svg viewBox="0 0 520 285" role="img" style="width:100%;max-width:740px" '
+             'aria-label="The local excess rate steps down across 90 degrees while the centered daily average changes smoothly.">'
+             '<g font-size="17" fill="currentColor">']
+    for rate in (-20,-10,0,10,20):
+        parts.append(f'<path d="M55 {y(rate)}H475" stroke="currentColor" opacity="0.2"/>'
+                     f'<text x="45" y="{y(rate)+6}" text-anchor="end">{rate}′</text>')
+    for angle in (75,82.5,90,97.5,105):
+        parts.append(f'<path d="M{x(angle)} 23V235" stroke="currentColor" opacity="0.12"/>'
+                     f'<text x="{x(angle)}" y="262" text-anchor="middle">{angle}°</text>')
+    for field,color,dash in (("local_arcmin_day","#98401e","none"),("centered_arcmin_day","#07665f","7 4")):
+        points = " ".join(f'{x(float(r["M_deg"])):.2f},{y(float(r[field])):.2f}' for r in data)
+        parts.append(f'<polyline points="{points}" stroke="{color}" stroke-width="3" stroke-dasharray="{dash}" fill="none"/>')
+    return "".join(parts)+"</g></svg>"
+
+
+def instant_page(root, page, panel, link, equation, callout, report_block):
+    folder = root/"benchmarks/ss-instant-speed"
+    n = json.loads((folder/"native.json").read_text())
+    swiss = json.loads((folder/"comparison.json").read_text())["daily"]
+    primary = n["variants"]["RANGANATHA_RECURRENCE_REPOSITORY"]
+    r = primary["grids"]["8"]
+    body = callout("How much does lunar speed change?",
+        f'The ordinary rate varies by {r["speed_amplitude_deg_day"]:.4f}° per day on either side of the mean at the fundamental frequency. Swiss gives {swiss["M"]["local_deg_day"]:.4f}° per day. Both SS readings leave the evection term at zero.')
+    body += panel("The current interval and the whole day",
+        "<p>Excess longitude rate in arcminutes per day against angle from lunar perigee. The solid brown line uses the current sine difference. The dashed green line averages the rate over a day centered at the same instant.</p>"+
+        instant_plot(folder)+
+        equation(f'Largest step · {primary["limits"]["max_step_arcmin_day"]:.3f}′ per day')+
+        f'<p>Dating a daily change at its start produces a {r["apparent_phase_lead_deg"]:.3f}° phase lead. Centering it reduces the RMS rate difference from {r["start_rms_arcmin_day"]:.3f}′ to {r["midpoint_rms_arcmin_day"]:.3f}′ per day.</p><p>'+
+        link("#SS.2.47","Lunar anomaly rate")+" · "+link("#SS.2.49","Daily correction")+" · "+
+        link("#SS.12.83","Travel and angular speed")+" · "+link("data/speed-trace.csv","Plot samples")+"</p>")
+    rows = []
+    for label,row in (("SS local integral",r["local"]),("SS daily difference",r["commentary"]),
+                      ("Swiss ordinary",swiss["M"]["mean_circle"]),("SS evection",r["evection"]),
+                      ("Swiss evection",swiss["E"]["mean_circle"])):
+        rows.append((label,f'{row["positive_size"]:.8f}',f'{row["negative_size"]:.8f}',f'{row["longitude_deg"]:.6f}°'))
+    body += panel("Angular contribution to the rotations",
+        "<p>These dimensionless magnitudes use a fixed reference circle for both sources. The longitude column gives the corresponding angular semiamplitude.</p>"+
+        table(["Calculation","Positive","Negative","Longitude"],rows)+
+        "<p>The specified passages leave instantaneous distance undetermined. Any real distance variation adds a conjugate pair, so it cannot supply the missing angular signal.</p>")
+    body += panel("Sources and checks",
+        "<p>"+link("data/INSTANT_SPEED.md","Derivation and references")+" · "+
+        link("#obliquity-lunar-velocity","Radial and transverse motion")+"</p><p>"+
+        " · ".join(link("data/speed-"+name,label) for name,label in
+            (("native.json","SS results"),("comparison.json","Swiss results"),
+             ("native.jsonl","SS log"),("comparison.jsonl","Swiss log")))+"</p>")
+    body += report_block(root/"research/siddhantic-obliquity/INSTANT_SPEED.md","Calculations and reproduction")
+    return page("obliquity-instant-speed","Instantaneous lunar speed",body,
+                "Lunar angular speed and daily travel in SS II and XII.",GROUP)
 
 
 def velocity_page(root, page, panel, link, equation, callout, report_block):
@@ -1067,6 +1125,7 @@ def build_pages(root, page, panel, metric, link, callout, equation, report_block
 
     generated.append(attraction_page(root, page, panel, link, equation, callout, report_block))
     generated.append(dynamics_page(root, page, panel, link, equation, callout, report_block))
+    generated.append(instant_page(root, page, panel, link, equation, callout, report_block))
     generated.append(velocity_page(root, page, panel, link, equation, callout, report_block))
     generated.append(karna_motion_page(root, page, panel, link, equation, callout, report_block))
     generated.append(joint_page(root, page, panel, link, equation, callout, report_block))

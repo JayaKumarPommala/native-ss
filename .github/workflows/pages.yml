@@ -97,6 +97,8 @@ jobs:
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_karna_motion.py'
       - name: Check transverse and radial velocity against both lunar rotations
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_velocity.py'
+      - name: Check local lunar rates, daily differences and the two rotations
+        run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_instant_speed.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

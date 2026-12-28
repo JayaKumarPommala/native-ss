@@ -1,0 +1,62 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "compare"}
+{"event": "START", "level": "INFO", "stage": "paired"}
+{"event": "PASS", "level": "INFO", "stage": "paired"}
+{"event": "START", "level": "INFO", "stage": "daily"}
+{"count": 3652, "evection": 0.25169484648514545, "event": "SPEED", "level": "INFO", "ordinary": 1.4335005604698452, "phase": 6.53248391248658, "year": 1500}
+{"count": 3652, "evection": 0.25162704921902856, "event": "SPEED", "level": "INFO", "ordinary": 1.433757941653306, "phase": 6.532497743861822, "year": 1510}
+{"count": 3653, "evection": 0.25155763384132085, "event": "SPEED", "level": "INFO", "ordinary": 1.4340508943546162, "phase": 6.532512300444012, "year": 1520}
+{"count": 3652, "evection": 0.2516415444056858, "event": "SPEED", "level": "INFO", "ordinary": 1.4344409911790568, "phase": 6.532522519030824, "year": 1530}
+{"count": 3653, "evection": 0.25166518817732375, "event": "SPEED", "level": "INFO", "ordinary": 1.434376797993796, "phase": 6.532509907740718, "year": 1540}
+{"count": 3652, "evection": 0.2515969847091679, "event": "SPEED", "level": "INFO", "ordinary": 1.4342353701118264, "phase": 6.532504275064709, "year": 1550}
+{"count": 3653, "evection": 0.2515781501351492, "event": "SPEED", "level": "INFO", "ordinary": 1.4338898595361003, "phase": 6.53249669597863, "year": 1560}
+{"count": 3652, "evection": 0.2516575611053353, "event": "SPEED", "level": "INFO", "ordinary": 1.433498425455847, "phase": 6.532469807406716, "year": 1570}
+{"count": 3653, "evection": 0.251694369046109, "event": "SPEED", "level": "INFO", "ordinary": 1.4336206608753936, "phase": 6.532474493882666, "year": 1580}
+{"count": 3652, "evection": 0.251582769480617, "event": "SPEED", "level": "INFO", "ordinary": 1.4337758196722725, "phase": 6.532493992306155, "year": 1590}
+{"count": 3653, "evection": 0.2515782214991872, "event": "SPEED", "level": "INFO", "ordinary": 1.434209515342157, "phase": 6.532511725342078, "year": 1600}
+{"count": 3652, "evection": 0.25165808704448595, "event": "SPEED", "level": "INFO", "ordinary": 1.434402972025566, "phase": 6.5325096427582405, "year": 1610}
+{"count": 3653, "evection": 0.2516557936679813, "event": "SPEED", "level": "INFO", "ordinary": 1.434401080899161, "phase": 6.532506627016993, "year": 1620}
+{"count": 3652, "evection": 0.25157437601612476, "event": "SPEED", "level": "INFO", "ordinary": 1.4341363274130574, "phase": 6.532502707640599, "year": 1630}
+{"count": 3653, "evection": 0.2515940325788818, "event": "SPEED", "level": "INFO", "ordinary": 1.4337164253089765, "phase": 6.532490093296459, "year": 1640}
+{"count": 3652, "evection": 0.25170033973034045, "event": "SPEED", "level": "INFO", "ordinary": 1.4335981183816786, "phase": 6.532476120431363, "year": 1650}
+{"count": 3653, "evection": 0.25165264235332, "event": "SPEED", "level": "INFO", "ordinary": 1.4335613998370529, "phase": 6.532475906335641, "year": 1660}
+{"count": 3652, "evection": 0.2515796607605318, "event": "SPEED", "level": "INFO", "ordinary": 1.4340101747808052, "phase": 6.532506352089898, "year": 1670}
+{"count": 3653, "evection": 0.25160050583388155, "event": "SPEED", "level": "INFO", "ordinary": 1.434268827539542, "phase": 6.532511695476045, "year": 1680}
+{"count": 3652, "evection": 0.2516750738372546, "event": "SPEED", "level": "INFO", "ordinary": 1.434434445924299, "phase": 6.532509476626619, "year": 1690}
+{"count": 3652, "evection": 0.2516398949444722, "event": "SPEED", "level": "INFO", "ordinary": 1.4344269369296574, "phase": 6.532514325017174, "year": 1700}
+{"count": 3652, "evection": 0.25156229815423536, "event": "SPEED", "level": "INFO", "ordinary": 1.433989535021342, "phase": 6.532510335662284, "year": 1710}
+{"count": 3653, "evection": 0.2516424561925551, "event": "SPEED", "level": "INFO", "ordinary": 1.4337148225737069, "phase": 6.5324843625526645, "year": 1720}
+{"count": 3652, "evection": 0.25169941039329213, "event": "SPEED", "level": "INFO", "ordinary": 1.4335307518403921, "phase": 6.532469628261949, "year": 1730}
+{"count": 3653, "evection": 0.25163910322792193, "event": "SPEED", "level": "INFO", "ordinary": 1.4337895060883465, "phase": 6.532485866175058, "year": 1740}
+{"count": 3652, "evection": 0.2515656853033963, "event": "SPEED", "level": "INFO", "ordinary": 1.434037955243666, "phase": 6.532509788269897, "year": 1750}
+{"count": 3653, "evection": 0.2516376348746382, "event": "SPEED", "level": "INFO", "ordinary": 1.4343733874250502, "phase": 6.532517910136768, "year": 1760}
+{"count": 3652, "evection": 0.2516870936749909, "event": "SPEED", "level": "INFO", "ordinary": 1.4345365994717996, "phase": 6.532507772266024, "year": 1770}
+{"count": 3653, "evection": 0.25159559452277713, "event": "SPEED", "level": "INFO", "ordinary": 1.4342367301868542, "phase": 6.5325062629555655, "year": 1780}
+{"count": 3652, "evection": 0.2515882733517375, "event": "SPEED", "level": "INFO", "ordinary": 1.4339881200119395, "phase": 6.532499278057695, "year": 1790}
+{"count": 3652, "evection": 0.2516642388202426, "event": "SPEED", "level": "INFO", "ordinary": 1.4335663634843858, "phase": 6.532478122304514, "year": 1800}
+{"count": 3652, "evection": 0.25169627029051356, "event": "SPEED", "level": "INFO", "ordinary": 1.4336195240567444, "phase": 6.532471419177593, "year": 1810}
+{"count": 3653, "evection": 0.25160147877168476, "event": "SPEED", "level": "INFO", "ordinary": 1.4338377384583365, "phase": 6.532497829551227, "year": 1820}
+{"count": 3652, "evection": 0.25157717974875254, "event": "SPEED", "level": "INFO", "ordinary": 1.4341254893025586, "phase": 6.532506448854082, "year": 1830}
+{"count": 3653, "evection": 0.2516659850694123, "event": "SPEED", "level": "INFO", "ordinary": 1.4344483480855827, "phase": 6.532511179309688, "year": 1840}
+{"count": 3652, "evection": 0.25165644990009045, "event": "SPEED", "level": "INFO", "ordinary": 1.4344257508918004, "phase": 6.532509867262221, "year": 1850}
+{"count": 3653, "evection": 0.2515856271096323, "event": "SPEED", "level": "INFO", "ordinary": 1.4342297676944298, "phase": 6.532508296358421, "year": 1860}
+{"count": 3652, "evection": 0.25158858747747115, "event": "SPEED", "level": "INFO", "ordinary": 1.433703572615277, "phase": 6.5324882260630215, "year": 1870}
+{"count": 3653, "evection": 0.25169652318917735, "event": "SPEED", "level": "INFO", "ordinary": 1.433611700813174, "phase": 6.532476849797998, "year": 1880}
+{"count": 3652, "evection": 0.25166594579664353, "event": "SPEED", "level": "INFO", "ordinary": 1.433632863735328, "phase": 6.53247950966866, "year": 1890}
+{"count": 3652, "evection": 0.25156659697011846, "event": "SPEED", "level": "INFO", "ordinary": 1.4338334007005735, "phase": 6.532498805980035, "year": 1900}
+{"count": 3652, "evection": 0.25160955135649377, "event": "SPEED", "level": "INFO", "ordinary": 1.434275374449419, "phase": 6.532513684243505, "year": 1910}
+{"count": 3653, "evection": 0.2516667063791224, "event": "SPEED", "level": "INFO", "ordinary": 1.434399437326199, "phase": 6.532505171233103, "year": 1920}
+{"count": 3652, "evection": 0.2516352913046271, "event": "SPEED", "level": "INFO", "ordinary": 1.4344231046206892, "phase": 6.532508898381809, "year": 1930}
+{"count": 3653, "evection": 0.2515605888767326, "event": "SPEED", "level": "INFO", "ordinary": 1.4339921975369028, "phase": 6.532507972872916, "year": 1940}
+{"count": 3652, "evection": 0.25163113495751843, "event": "SPEED", "level": "INFO", "ordinary": 1.433689254708666, "phase": 6.532484653527612, "year": 1950}
+{"count": 3653, "evection": 0.25169669212058426, "event": "SPEED", "level": "INFO", "ordinary": 1.433550217091991, "phase": 6.53247104871723, "year": 1960}
+{"count": 3652, "evection": 0.25162923717293506, "event": "SPEED", "level": "INFO", "ordinary": 1.433664965965033, "phase": 6.532485905868459, "year": 1970}
+{"count": 3653, "evection": 0.2515724473021011, "event": "SPEED", "level": "INFO", "ordinary": 1.434005285497395, "phase": 6.532504300394512, "year": 1980}
+{"count": 3652, "evection": 0.25162010499753523, "event": "SPEED", "level": "INFO", "ordinary": 1.4342381718993404, "phase": 6.532506966361647, "year": 1990}
+{"count": 3653, "evection": 0.25168602442472626, "event": "SPEED", "level": "INFO", "ordinary": 1.4345607560406972, "phase": 6.532511481842044, "year": 2000}
+{"count": 3652, "evection": 0.25165350307714657, "event": "SPEED", "level": "INFO", "ordinary": 1.4336633506685827, "phase": 6.532482737574332, "year": 2021}
+{"event": "PASS", "level": "INFO", "stage": "daily"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "compare"}

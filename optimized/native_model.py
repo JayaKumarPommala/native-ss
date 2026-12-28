@@ -84,19 +84,22 @@ def combos(flags):
 def check_halfopen(x,lo,hi):return bool(lo<=x<hi)
 @dataclass(frozen=True)
 class Native:
+    # WitnessNative supplies its selected table per instance. The default
+    # and the traditional bhukti in smooth mode retain the original table.
+    table=JYA
     numerics:str='table'
     sign:int=1
     def __post_init__(self):
         if self.numerics not in ('table','smooth') or self.sign not in (-1,1):raise ValueError('invalid model')
     def sine(self,x):
         if self.numerics=='smooth':return np.sin(np.deg2rad(x))
-        x=wrap(x);return np.sign(x)*np.interp(np.minimum(abs(x),180-abs(x)),ANG,JYA)/3438
+        x=wrap(x);return np.sign(x)*np.interp(np.minimum(abs(x),180-abs(x)),ANG,self.table)/3438
     def inv(self,x):
         x=np.asarray(x)
         if np.any(abs(x[np.isfinite(x)])>1+1e-11):raise ArithmeticError('invalid inverse sine input')
         x=np.clip(x,-1,1)
         if self.numerics=='smooth':return np.rad2deg(np.arcsin(x))
-        return np.sign(x)*np.interp(abs(x)*3438,JYA,ANG)
+        return np.sign(x)*np.interp(abs(x)*3438,self.table,ANG)
     def mean(self,t,k):return modular_phase(t,REV[k],D,MEAN0[k])
     def ap(self,t,k):return modular_phase(t,REV['MoonA'],D,AP0[k]) if k=='Moon' else modular_phase(t,AC[k],1000*D,AP0[k])
     def mean_node(self,t,k):return self.mean(t,'Rahu') if k=='Moon' else modular_phase(t,-NODE_KALPA[k],1000*D,NODE0[k])
@@ -168,7 +171,7 @@ class Native:
         u=wrap(anomaly)
         acute=np.minimum(abs(u),180-abs(u))
         ix=np.clip(np.floor(acute/3.75).astype(int),0,23)
-        dy=JYA[ix+1]-JYA[ix]
+        dy=self.table[ix+1]-self.table[ix]
         p,q=MP[k]
         circle=p+(q-p)*abs(self.sine(anomaly))
         relative=RATE[k]-RATE['MoonA'] if k=='Moon' else RATE[k]

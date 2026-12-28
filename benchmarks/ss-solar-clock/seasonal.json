@@ -1,0 +1,47 @@
+{
+  "swiss_version": "2.10.03",
+  "flags": 82,
+  "days": 229004,
+  "seasonal_crossings": 2508,
+  "ayana_sign": -1,
+  "results": {
+    "RANGANATHA_RECURRENCE": {
+      "solar_motion_mismatches_over_1e_8_arcsec_per_day": 0,
+      "daily_longitude_mae_deg": 1.2710373600251876,
+      "mean_year_excess_s": 113.94267682426289,
+      "seasonal_return_excess_s": 113.91240204967107,
+      "equinox_interval_excess_hours": {
+        "first": 11.357772091403604,
+        "last": 13.78695041500032,
+        "minimum": 11.00708707049489,
+        "maximum": 13.816098164767027
+      },
+      "years_below_manda_lower_bound": 627,
+      "smallest_bound_gap_deg": 0.4524535104751184,
+      "last_march_to_september_deg": {
+        "required": 3.7132789576414496,
+        "minimum": 4.253319133337486,
+        "actual": 4.255633033296801
+      }
+    },
+    "GRETIL_NUMBER_WORDS": {
+      "solar_motion_mismatches_over_1e_8_arcsec_per_day": 0,
+      "daily_longitude_mae_deg": 1.2710373612746302,
+      "mean_year_excess_s": 113.94267682426289,
+      "seasonal_return_excess_s": 113.76423032168812,
+      "equinox_interval_excess_hours": {
+        "first": 11.357772091403604,
+        "last": 13.68388874642551,
+        "minimum": 11.00708707049489,
+        "maximum": 13.712549166753888
+      },
+      "years_below_manda_lower_bound": 627,
+      "smallest_bound_gap_deg": 0.4524535104751184,
+      "last_march_to_september_deg": {
+        "required": 3.7132789576414496,
+        "minimum": 4.251667440132328,
+        "actual": 4.2540203309213505
+      }
+    }
+  }
+}

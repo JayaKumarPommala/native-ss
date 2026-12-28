@@ -24,7 +24,7 @@ Use mode `source_accuracy`, profile `SS_PATA_INVERSE_V1` and operation `recover_
 | sun_longitude_deg | Simultaneous tropical solar longitude, required for the five planets |
 | direction | ASCENDING or DESCENDING selects the half of the latitude argument near the corresponding crossing. Establish this from adjacent readings. |
 | reading | Exactly one of the three input forms below |
-| elongation_change_deg | Optional for Mercury and Venus. Signed change in planet minus Sun from half a day before to half a day after the observation, unwrapped across 0°. Only the sign is used. Zero leaves both branches available. |
+| elongation_change_deg | Optional for Mercury and Venus. Signed change in planet minus Sun from half a day before to half a day after the observation, unwrapped across 0°. The direct filter uses the sign. A secondary calculation can use the measured amount. |
 
 Reading forms are `{"latitude_deg":0}` for ecliptic latitude, `{"declination_deg":-19.07}` for equatorial declination, or `{"altitude_deg":30.23,"azimuth_south_west_deg":48.69}` for a horizon measurement. Azimuth starts at south and increases toward west. Use geometric readings with refraction and observer parallax already removed. The horizon test projects geocentric rays onto a local horizon. It does not test daylight, extinction, terrain or visibility to the naked eye.
 
@@ -64,6 +64,57 @@ The optional [comparison](../../benchmarks/ss-pata-inverse/comparison.json) find
 Of 8,060 events, 4,025 are above Ujjain's geometric horizon. The positive ayana branch gives 3,825 unique inversions and the negative branch gives 3,850. These are different subsets. Compare their mean errors cautiously. Mercury has 180 unreachable positive-branch observations, two motion conflicts and two ambiguous results. Venus has 16 unreachable observations.
 
 The reported error is the mean absolute wrapped difference from the crossing direction, geocentric for the Moon and heliocentric for the planets. Descending events are shifted by 180°. The central median transports each accepted estimate using unchanged SS node motion, taking the median of wrapped offsets from the native node before returning to tropical longitude. It is a diagnostic of simulated measurements. It cannot date the original observations or certify historical accuracy.
+
+## Diagnosing Mercury and Venus
+
+Use the [Mercury series example](../../examples/ss_pata_mercury_series.json) to see both solutions for the same measured longitude. The singular observation admits two SS phases. At JD 1115684.7661076868, both have an increasing planet-minus-Sun separation. The branch with the smaller daily motion residual has the larger error across the neighboring longitudes.
+
+```sh
+python optimized/solver_v4.py --input examples/ss_pata_mercury_series.json --output branches.json
+PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_ss_inner_pata.py'
+```
+
+The optional Mercury or Venus argument `neighbor_longitudes` is a list of objects. Each gives a distinct, nonzero `offset_days` from the central instant and the same planet's tropical `longitude_deg`. All measurements should use the same coordinate and time conventions. An observation on each side helps check the branch. There is no need to supply a node, change the reference meridian or adjust an SS rate.
+
+### Read both results
+
+The original `result.status` and `result.candidates` always describe the direct longitude inversion. For an inner planet, `elongation_range` gives the signed limits, target and gap in degrees relative to the inferred SS **mean** Sun. The measured daily change uses the **true** Sun. The two quantities serve different purposes.
+
+If the target lies beyond the numerical extrema, a second check subdivides the entire phase circle. It uses the existing absolute-rate bound with all inputs except śīghrocca fixed. A cell is eliminated only if its distance to the target exceeds the maximum change to either endpoint plus the numerical guard. A true `excluded_by_bounds` records exclusion over the whole circle under the implemented tables and parameters. A false value means the independent check was inconclusive.
+
+When extra measurements permit a second calculation, inspect `result.recovery`. A null `selected_index` means no preferred branch. Otherwise it indexes **recovery.candidates**, separate from the original candidates. Candidate errors have the sign computed minus measured. The node is always the ascending node.
+
+| Recovery status | Interpretation |
+| --- | --- |
+| SERIES_RANKED | Both longitude branches remain possible. The selected one gives the smaller mean absolute wrapped error on the supplied neighboring observations. |
+| MOTION_MATCH | A direct branch also reproduces the supplied one-day change within numerical precision. |
+| NEEDS_NEIGHBORS | The measured amount of motion does not match either direct branch exactly. Supply neighboring longitudes to distinguish them. |
+| MOTION_ESTIMATE | The measured one-day change was inverted separately. The predicted central longitude can disagree with the observation. Read `longitude_error_deg` before using this estimate. |
+| TIED or NO_SOLUTION_FOUND | No selection. The numerical search cannot exclude a tangency between grid samples. |
+
+For motion estimates, the solver advances and retreats the same SS phases by half a civil day and subtracts the two calculated elongations. It searches a full phase circle for the supplied change, retains solutions on the measured side of the Sun and uses II.56–58 with the inferred latitude. When several phases survive, the optional series takes precedence over the central longitude residual. The solver preserves the original rejected observation. It never clips a longitude to the model limit or feeds an inferred node back into the engine.
+
+The search and ranking are numerical inversions of existing procedures. The source does not prescribe this ranking algorithm. The observed one-day difference is a finite interval. It is distinct from the instantaneous approximation in II.47–51. See [II.35–45, II.47–51 and II.56–58 with Burgess's worked stages](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/02/).
+
+### Reproduce the failure trace
+
+```sh
+PYTHONPATH=optimized python benchmarks/ss-pata-inverse/inner_replay.py \
+  --ephe /path/to/ephe --log /tmp/inner.jsonl --csv /tmp/inner.csv > /tmp/inner.json
+```
+
+Use fresh paths for the log and CSV. The structured log records stage, range gap, exclusion outcome, branch count and ranking residuals. The [event ledger](../../benchmarks/ss-pata-inverse/inner_failures.csv) lists each failed direct inversion once per ayana branch. [Summary and errors](../../benchmarks/ss-pata-inverse/inner_comparison.json) cover this subset only.
+
+For multiple candidates the replay samples daily geocentric longitudes on either side of the event, spanning one SS synodic cycle and excluding the central reading. These are simulated inputs, including times when an observer might not see the planet. The comparator reads the heliocentric node direction only after selection. This is a diagnostic on the original cases, with no claim of independent historical certification.
+
+| Ayana sign | Body | Direct failures | Outside longitude range | Motion conflicts | Two direct branches | Mean absolute node error after secondary calculation |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| +1 | Mercury | 184 | 180 | 2 | 2 | 5.592° |
+| +1 | Venus | 16 | 16 | 0 | 0 | 1.986° |
+| −1 | Mercury | 166 | 165 | 1 | 0 | 10.972° |
+| −1 | Venus | 9 | 9 | 0 | 0 | 1.073° |
+
+The positive and negative runs include overlapping dates. The maximum recovered node error was 17.996° for Mercury on the positive branch and 34.845° on the negative branch. All 370 out-of-range cases across the two runs passed the independent exclusion check. A secondary estimate does not change the direct success count.
 
 ## References
 

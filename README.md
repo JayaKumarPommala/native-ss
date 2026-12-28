@@ -18,6 +18,8 @@ Run the opt-in source operation for the Moon or one of the five planets. The exa
 python optimized/solver_v4.py --input examples/ss_pata_inverse.json --output pata.json
 ```
 
+For Mercury and Venus, [trace a failed inversion](research/ss-accuracy/PATA_INVERSE.md#diagnosing-mercury-and-venus) or run the [neighboring-longitude example](examples/ss_pata_mercury_series.json). The workflow preserves the direct result and reports estimates separately with residuals.
+
 ## Lunar accuracy status
 
 [Matched-anomaly results and stopping rule](research/siddhantic-obliquity/LUNAR_LOOP.md) · [Run the loop](benchmarks/ss-lunar-loop/run.py) · [Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-instant-speed)

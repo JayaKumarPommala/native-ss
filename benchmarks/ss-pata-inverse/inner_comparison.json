@@ -1,0 +1,115 @@
+{
+  "swiss_version": "2.10.03",
+  "center_jd_ut": 1115108.5,
+  "days": 74151.30633258609,
+  "site_east_north_m": [
+    75.78333333333333,
+    23.166666666666668,
+    0
+  ],
+  "witness": "RANGANATHA_RECURRENCE",
+  "Mercury": {
+    "1": {
+      "direct": {
+        "UNIQUE": 657,
+        "LONGITUDE_OUT_OF_RANGE": 180,
+        "BELOW_HORIZON": 845,
+        "MOTION_CONFLICT": 2,
+        "AMBIGUOUS": 2
+      },
+      "excluded_by_bounds": 180,
+      "gap_range_deg": [
+        0.019873873,
+        6.000282619
+      ],
+      "recovery": {
+        "MOTION_ESTIMATE": 182,
+        "SERIES_RANKED": 2
+      },
+      "scored": 184,
+      "longitude_error_deg": {
+        "mae": 3.523684,
+        "maximum": 6.56326463
+      },
+      "node_error_deg": {
+        "mae": 5.591754,
+        "maximum": 17.996304888
+      }
+    },
+    "-1": {
+      "direct": {
+        "UNIQUE": 675,
+        "LONGITUDE_OUT_OF_RANGE": 165,
+        "BELOW_HORIZON": 845,
+        "MOTION_CONFLICT": 1
+      },
+      "excluded_by_bounds": 165,
+      "gap_range_deg": [
+        0.005048992,
+        2.822411363
+      ],
+      "recovery": {
+        "MOTION_ESTIMATE": 166
+      },
+      "scored": 166,
+      "longitude_error_deg": {
+        "mae": 2.827733,
+        "maximum": 8.13793524
+      },
+      "node_error_deg": {
+        "mae": 10.972038,
+        "maximum": 34.845498815
+      }
+    }
+  },
+  "Venus": {
+    "1": {
+      "direct": {
+        "UNIQUE": 319,
+        "BELOW_HORIZON": 325,
+        "LONGITUDE_OUT_OF_RANGE": 16
+      },
+      "excluded_by_bounds": 16,
+      "gap_range_deg": [
+        0.029028267,
+        1.028540821
+      ],
+      "recovery": {
+        "MOTION_ESTIMATE": 16
+      },
+      "scored": 16,
+      "longitude_error_deg": {
+        "mae": 0.807087,
+        "maximum": 1.141834332
+      },
+      "node_error_deg": {
+        "mae": 1.986008,
+        "maximum": 4.100921653
+      }
+    },
+    "-1": {
+      "direct": {
+        "UNIQUE": 326,
+        "BELOW_HORIZON": 325,
+        "LONGITUDE_OUT_OF_RANGE": 9
+      },
+      "excluded_by_bounds": 9,
+      "gap_range_deg": [
+        0.002232315,
+        0.373980021
+      ],
+      "recovery": {
+        "MOTION_ESTIMATE": 9
+      },
+      "scored": 9,
+      "longitude_error_deg": {
+        "mae": 0.316174,
+        "maximum": 0.500625128
+      },
+      "node_error_deg": {
+        "mae": 1.072995,
+        "maximum": 2.268507361
+      }
+    }
+  }
+}

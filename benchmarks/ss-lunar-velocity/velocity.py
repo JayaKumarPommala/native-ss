@@ -53,7 +53,14 @@ def curve(m,tab=TABLE):
     q = x*x+b*b
     y = abs(b)*R
     require(q>0 and y<=R,'TRIANGLE_DOMAIN',m=m)
-    i = max(0,bisect_left(tab,y)-1)
+    # inverse_sine_jya assigns equality to the lower interval. Allow for
+    # roundoff in the unreduced angle propagated into the scaled ordinate.
+    upper = bisect_left(tab,y)
+    guard = max(8*math.ulp(R*HI),4*math.ulp(m)*R*HI)
+    if upper>1 and y-tab[upper-1]<=guard:
+        upper -= 1
+        y = tab[upper]
+    i = max(0,upper-1)
     slope = STEP/(tab[i+1]-tab[i])
     arc = math.copysign(i*STEP+(y-tab[i])*slope,b)
     return complex(.5*math.log(q),arc),complex((x*dx+b*db)/q,R*slope*db)

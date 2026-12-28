@@ -25,7 +25,7 @@ def replay(path):
     results = {}
     for year,ref in native['windows'].items():
         with stage('reference',year=year):
-            row = check.measure(check.groups(int(year)),read)
+            row = check.measure(check.groups(int(year)),read,channel='swiss',profile='REPOSITORY')
             require(row['samples']==ref['samples'] and row['groups']==ref['groups'],'SCHEDULE')
             results[year] = row
     require(raw==path.read_bytes(),'NATIVE_CHANGED')

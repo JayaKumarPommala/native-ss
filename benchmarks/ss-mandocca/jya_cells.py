@@ -10,6 +10,9 @@ def cell(angle):
     The small guard is in floating-point table indices, including across the wrap.
     Away from knots leave the interpolated fraction exactly as computed.
     """
-    t = (angle/STEP) % 96
+    raw = angle/STEP
+    t = raw % 96
     nearest = round(t)
-    return float(nearest % 96) if abs(t-nearest) <= 4*math.ulp(96.) else t
+    # Modulo discards the turns, but not their conversion error.
+    guard = 4*math.ulp(max(96.,abs(raw)))
+    return float(nearest % 96) if abs(t-nearest) <= guard else t

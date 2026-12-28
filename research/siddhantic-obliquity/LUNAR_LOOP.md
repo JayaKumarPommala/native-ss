@@ -14,11 +14,13 @@ If the longitude correction is a function of M alone, it has to repeat when M re
 
 Earlier [experimental displacements](JOINT_APSIS.md) explicitly introduced the solar angle. They generated a response but failed the amplitude, distance and phase comparisons. They are separate from the source-based screen. The previous 82.68% reduction concerned the difference between a daily average and a local rate when the time label moved to the midpoint. It did not measure improved lunar longitude against Swiss.
 
-## The numerical defect
+## Table boundary corrections
 
 In [the previous revision](https://github.com/JayaKumarPommala/native-ss/tree/ab4d371425bb008bd982d7accf6e520b8c38be93) converting exact multiples of 3.75° into radians and subtracting from π sometimes placed the value just below an integer table index. The instantaneous rate then used an adjacent difference. Of the 96 anomalies evaluated as radians of exact degree multiples, 31 differed from the rational rate oracle in each sine table. The largest such differences were 4.5973′ per day in the recurrence and 6.7435′ per day in the number-word reading.
 
-The [shared index calculation](../../benchmarks/ss-mandocca/jya_cells.py) removes conversion noise within four floating-point spacings at index 96. The velocity calculation takes both component derivatives from the same side at a knot. The original table still has genuine slope changes. No smoothing, astronomical constant change or production engine edit was made.
+The [shared index calculation](../../benchmarks/ss-mandocca/jya_cells.py) measures the four-spacing rounding allowance before discarding whole turns, with a minimum scale of one turn (96 cells). The earlier fixed allowance still selected a different rate at 20 of 96 knots after adding ten turns. The velocity calculation takes both component derivatives from the same side at a knot. The original table still has genuine slope changes. No smoothing, astronomical constant change or production engine edit was made.
+
+The [inverse lookup](../../benchmarks/ss-lunar-velocity/velocity.py) also had a boundary error. At the four anomaly angles where the absolute scaled sine reaches 225, roundoff sometimes selected the next interval. Equality now uses the lower interval as in [the exact inverse](../../optimized/ss_accuracy/exact.py). Tests check both sine tables, the two neighboring slopes and equivalent angles through ±1,000 turns.
 
 The loop checks every knot, points 10⁻⁸ degrees on both sides, and three whole-turn representations. Both sine readings and both apsidal counts give 3,456 rate comparisons. A separate one-sided test verifies 192 complex derivatives against the rational position calculation. Regenerating the speed and velocity reports after the fix reproduced their original bytes because those samples did not hit the defect.
 
@@ -49,3 +51,15 @@ The native rotation magnitudes were zero in every window. Swiss Ephemeris 2.10.0
     python benchmarks/ss-lunar-loop/run.py
 
 Use `--offline` to run the native checks without Swiss. The default runs both stages without writing the repository. Use `--save` to refresh the report and logs after both stages succeed. The native process runs with site packages disabled. The external report identifies the native result by SHA-256. CI runs the targeted regression tests, including a deliberate reproduction of the old boundary defect.
+
+
+## Trace a calculation
+
+    python benchmarks/ss-lunar-loop/run.py --trace 2> lunar-trace.jsonl
+
+Add `--offline` to omit Swiss. The normal summary stays on standard output. Standard error streams JSON Lines as each stage runs. The redirection keeps the trace even on failure.
+
+* `FORMULA_TRACE` records the first date of each fixed-anomaly group during screening (192 records). It includes exact fractional Julian day UT, mean longitude, anomaly, evection phase, sine witness and count profile. Intermediate values include bhujaphala, koṭiphala, karṇa, the two manda angles, integrated arc, local rate correction and scaled arc.
+* Every screened row must have five channels. Both components of each channel and the values used in the matched replay must be finite. `CHANNEL_COUNT` or `NONFINITE_SAMPLE` stops the run. A missing output can no longer be mistaken for zero response.
+* `SAMPLE_FAILED` gives the failing date, phase inputs, available channel and original exception even without `--trace`. `FAILED` identifies the stage. The runner preserves child diagnostics and exits with a failure code. Invalid numbers are displayed as strings in logs only. Numeric results still reject non-finite values.
+* `STOP` with `SOURCE_RULE_REQUIRED` reports the outcome of a completed screen. It does not indicate a program crash.

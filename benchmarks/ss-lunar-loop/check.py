@@ -1,7 +1,9 @@
 """Bounded SS regression loop. Check for a signal before any comparison or refinement."""
 from datetime import date
 from fractions import Fraction as Q
+import logging
 import math
+import os
 
 from diagnostics import event,main,require,stage
 import instant_speed as speed
@@ -69,7 +71,11 @@ def groups(year,profile='REPOSITORY',bins=48,cycles=265):
         yield group
 
 
-def readings(point,witness,profile):
+def location(point):
+    return dict(zip(('jd_ut','mean_deg','m_deg','evection_deg'),map(str,point),strict=True))
+
+
+def readings(point,witness,profile,*,trace=False):
     jd,mean,m,e = point
     state = mk.state(jd-ph.AXIS,profile,witness)
     require(state['evection_phase']==e and state['argument_deg']==(180-m)%360,'PHASE')
@@ -77,6 +83,11 @@ def readings(point,witness,profile):
     log_r = math.log(state['karna']/mk.R)
     l,_,a,_ = mk.rates(profile)
     f,excess,g = speed._terms(math.radians(m),mk.exact.TABLES[ss.wkey(witness)],math.radians(l-a))
+    if trace:
+        event('FORMULA_TRACE',**location(point),witness=witness,profile=profile,
+              **{k:float(state[k]) for k in ('argument_deg','bhujaphala','kotiphala','karna',
+                                             'manda_deg','projected_manda_deg','longitude_deg')},
+              integrated_rad=f,excess_rad_day=excess,scaled_rad=g)
     return (complex(log_r,math.radians(correction)),
             complex(log_r,math.radians(state['projected_manda_deg'])),
             1j*f,1j*g,complex(-math.log1p(excess/math.radians(l)),f))
@@ -87,17 +98,42 @@ def classify(change):
     return 'NO_ANGULAR_RESPONSE' if change<=TOL else 'REVIEW_REQUIRED'
 
 
-def screen(witness,profile,reader=readings):
+def sample(point,reader,*,channel=None,**context):
+    """Reject incomplete or invalid readings before they can count as zero response."""
+    try:
+        result = reader(point)
+        if channel is None:
+            require(len(result)==len(CHANNELS),'CHANNEL_COUNT',actual=len(result),expected=len(CHANNELS))
+            values = zip(CHANNELS,result,strict=True)
+        else:
+            values = ((channel,result),)
+        for channel,z in values:
+            require(math.isfinite(z.real) and math.isfinite(z.imag),'NONFINITE_SAMPLE',
+                    channel=channel,real=z.real,imag=z.imag)
+        return result
+    except Exception as exc:
+        event('SAMPLE_FAILED',logging.ERROR,**location(point),**context,channel=channel,
+              exception=type(exc).__name__,detail=str(exc))
+        raise
+
+
+def screen(witness,profile,reader=readings,*,trace=False):
     """Every candidate gets a change-of-elongation test. No parameter search."""
     maxima = [0.]*len(CHANNELS)
     count = 0
+    def read(point):
+        return reader(point,witness,profile)
+    def traced(point):
+        return readings(point,witness,profile,trace=True)
+    context = dict(witness=witness,profile=profile)
     for group in groups(2011,profile,48,16):
-        ref = reader(group[0],witness,profile)
+        ref = sample(group[0],traced if trace and reader is readings else read,**context)
         for point in group[1:]:
-            row = reader(point,witness,profile)
+            row = sample(point,read,**context)
             for j,(z,base) in enumerate(zip(row,ref,strict=True)):
                 diff = abs(z.imag-base.imag)
-                require(math.isfinite(diff),'NONFINITE_ANGLE')
+                if not math.isfinite(diff):
+                    require(False,'NONFINITE_ANGLE',channel=CHANNELS[j],**location(point),**context)
                 maxima[j] = max(maxima[j],diff)
             count += 1
     return {name:dict(status=classify(change),max_angle_change_rad=change,comparisons=count)
@@ -114,18 +150,19 @@ def remove_trend(values):
     return [v-avg-slope*t for v,t in zip(y,x)]
 
 
-def measure(schedule,reader):
+def measure(schedule,reader,*,channel='control',**context):
     """Joint least squares on matched groups, with two unconstrained complex modes."""
     xx = xy = yy = 0.
     xz = yz = 0j
     count = bins = 0
     for group in schedule:
+        require(len(group)>=3,'SHORT_GROUP',samples=len(group),channel=channel,**context)
         bins += 1
         count += len(group)
         angles = [math.radians(p[3]) for p in group]
         x = remove_trend([math.cos(t) for t in angles])
         y = remove_trend([math.sin(t) for t in angles])
-        z = remove_trend([reader(p) for p in group])
+        z = remove_trend([sample(p,reader,channel=channel,**context) for p in group])
         for c,s,r in zip(x,y,z):
             xx += c*c
             xy += c*s
@@ -162,14 +199,15 @@ def audit():
         for profile in mk.COUNTS:
             key = witness+'_'+profile
             with stage('screen',variant=key):
-                screened[key] = screen(witness,profile)
+                screened[key] = screen(witness,profile,trace=os.environ.get('SS_LUNAR_TRACE')=='1')
                 for model,r in screened[key].items():
                     event('CANDIDATE',model=model,variant=key,**r)
     with stage('control'):
         error = controls()
     for year in speed.rs.YEARS:
         with stage('matched',year=year):
-            windows[str(year)] = measure(groups(year),lambda p:readings(p,mk.TABLE,'REPOSITORY')[0])
+            windows[str(year)] = measure(groups(year),lambda p:readings(p,mk.TABLE,'REPOSITORY')[0],
+                                         channel='received',witness=mk.TABLE,profile='REPOSITORY')
     results = [r for row in screened.values() for r in row.values()]
     rejected = sum(r['status']=='NO_ANGULAR_RESPONSE' for r in results)
     status = 'SOURCE_RULE_REQUIRED' if rejected==len(results) else 'REVIEW_REQUIRED'

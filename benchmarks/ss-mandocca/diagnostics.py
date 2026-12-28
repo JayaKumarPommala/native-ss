@@ -12,9 +12,20 @@ LOCK = '1f51078208abb70ed728cafacc1b569f9dbe29f05cb89e5de699bf46a3e1cc40'
 LOG = logging.getLogger('ss.mandocca')
 
 
+def _log_value(value):
+    """Preserve invalid inputs as diagnostic text without relaxing result JSON."""
+    if isinstance(value,float) and not math.isfinite(value):
+        return str(value)
+    if isinstance(value,dict):
+        return {k:_log_value(v) for k,v in value.items()}
+    if isinstance(value,(list,tuple)):
+        return [_log_value(v) for v in value]
+    return value
+
+
 def event(name, level=logging.INFO, **fields):
-    LOG.log(level, json.dumps(dict(event=name,level=logging.getLevelName(level),**fields),
-                              sort_keys=True,ensure_ascii=False,allow_nan=False))
+    LOG.log(level, json.dumps(dict(event=name,level=logging.getLevelName(level),**_log_value(fields)),
+                              sort_keys=True,ensure_ascii=False,allow_nan=False,default=str))
 
 
 def require(ok, code, **fields):

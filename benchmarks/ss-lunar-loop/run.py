@@ -47,6 +47,12 @@ def run():
     with tempfile.TemporaryDirectory(dir=HERE if args.save else None) as tmp:
         native_path = Path(tmp)/'native.json'
         native = stream(['-S','check.py'],env,native_path)
+        for year,row in native['solar_path'].items():
+            changes = row['changed']
+            print(f'{year}–{int(year)+19}  {row["comparisons"]} pairs at fixed anomaly  '
+                  f'elongation changed {changes["elongation_deg"]}  '
+                  f'lunar correction changed {changes["longitude_correction_deg"]}  '
+                  f'II.46 time correction projection {row["clock_projection_deg"]:.8f}°')
         if not args.offline:
             external = stream(['compare_loop.py',str(native_path)],env,Path(tmp)/'comparison.json')
             if external['base']!=native['base']:

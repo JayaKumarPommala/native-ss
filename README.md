@@ -12,7 +12,7 @@ The static homepage gives searchable, mutually exclusive main-menu navigation fo
 
 [Matched-anomaly results and stopping rule](research/siddhantic-obliquity/LUNAR_LOOP.md) · [Run the loop](benchmarks/ss-lunar-loop/run.py) · [Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-instant-speed)
 
-The sine-table boundary bug in the diagnostic code is fixed. All 20 screened combinations repeat the same angular correction at fixed lunar anomaly. The 38,160-date replay leaves the approximately 1.274° evection term unresolved. Run `python benchmarks/ss-lunar-loop/run.py --trace 2> lunar-trace.jsonl` to reproduce both stages and [trace formula inputs and errors](research/siddhantic-obliquity/LUNAR_LOOP.md#trace-a-calculation).
+The [solar trace](research/siddhantic-obliquity/LUNAR_LOOP.md#where-the-sun-enters-the-calculation) shows that Sun–Moon elongation changed in all 38,016 matched pairs. At fixed lunar anomaly the longitude correction never changed. SS II.46 separately adjusts for apparent solar time. The 38,160-date replay leaves the approximately 1.274° evection term unresolved. Run `python benchmarks/ss-lunar-loop/run.py --trace 2> lunar-trace.jsonl` to reproduce both stages and [trace formula inputs and errors](research/siddhantic-obliquity/LUNAR_LOOP.md#trace-a-calculation).
 
 ## Instantaneous lunar speed
 

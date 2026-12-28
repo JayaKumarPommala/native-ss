@@ -177,5 +177,172 @@
   },
   "control_error": 8.673617379884035e-18,
   "checked": 20,
-  "rejected": 20
+  "rejected": 20,
+  "solar_path": {
+    "1500": {
+      "comparisons": 12672,
+      "changed": {
+        "mean_sun_deg": 12672,
+        "mean_elongation_deg": 12672,
+        "solar_equation_arcmin": 12672,
+        "clock_arcmin": 12672,
+        "longitude_correction_deg": 0,
+        "sun_deg": 12672,
+        "moon_deg": 12672,
+        "manda_anomaly_deg": 0,
+        "manda_equation_deg": 0,
+        "moon_rate_arcmin_day": 0,
+        "elongation_deg": 12672,
+        "relative_bhukti_arcmin_day": 12672
+      },
+      "example": [
+        {
+          "jd_ut": "3118325338343269/1374363192",
+          "m_deg": 268.5723421452041,
+          "evection_deg": 228.57663393948087,
+          "mean_sun_deg": 264.35605271478687,
+          "mean_elongation_deg": 248.5744880423425,
+          "solar_equation_arcmin": 16.431709423765884,
+          "clock_arcmin": 0.5997846855137116,
+          "longitude_correction_deg": -5.042154817233028,
+          "sun_deg": 264.6299145385163,
+          "moon_deg": 147.88838593989635,
+          "manda_anomaly_deg": 271.4276578547959,
+          "manda_equation_deg": -5.042154817233028,
+          "moon_rate_arcmin_day": 788.4358755978421,
+          "elongation_deg": 243.25847140138004,
+          "relative_bhukti_arcmin_day": 727.0169171381673
+        },
+        {
+          "jd_ut": "3118363208371141/1374363192",
+          "m_deg": 268.5723421452041,
+          "evection_deg": 180.39908338703563,
+          "mean_sun_deg": 291.51393952175545,
+          "mean_elongation_deg": 224.48571276611986,
+          "solar_equation_arcmin": 74.19222963518587,
+          "clock_arcmin": 2.7081396081006455,
+          "longitude_correction_deg": -5.042154817233028,
+          "sun_deg": 292.75047668234185,
+          "moon_deg": 150.9574974706423,
+          "manda_anomaly_deg": 271.4276578547959,
+          "manda_equation_deg": -5.042154817233028,
+          "moon_rate_arcmin_day": 788.4358755978421,
+          "elongation_deg": 218.2070207883004,
+          "relative_bhukti_arcmin_day": 727.4543099157921
+        }
+      ],
+      "peak_clock_arcmin": 5.1971750118128055,
+      "clock_projection_deg": 2.989480384488823e-05
+    },
+    "1800": {
+      "comparisons": 12672,
+      "changed": {
+        "mean_sun_deg": 12672,
+        "mean_elongation_deg": 12672,
+        "solar_equation_arcmin": 12672,
+        "clock_arcmin": 12672,
+        "longitude_correction_deg": 0,
+        "sun_deg": 12672,
+        "moon_deg": 12672,
+        "manda_anomaly_deg": 0,
+        "manda_equation_deg": 0,
+        "moon_rate_arcmin_day": 0,
+        "elongation_deg": 12672,
+        "relative_bhukti_arcmin_day": 12672
+      },
+      "example": [
+        {
+          "jd_ut": "3268918436380285/1374363192",
+          "m_deg": 116.44645532114068,
+          "evection_deg": 14.690679492935372,
+          "mean_sun_deg": 259.79572398770694,
+          "mean_elongation_deg": 65.56856740703802,
+          "solar_equation_arcmin": 5.845146341518642,
+          "clock_arcmin": 0.2051376757550771,
+          "longitude_correction_deg": 4.521552615101148,
+          "sun_deg": 259.8931430933989,
+          "moon_deg": 329.8858440098461,
+          "manda_anomaly_deg": 63.553544678859325,
+          "manda_equation_deg": 4.521552615101148,
+          "moon_rate_arcmin_day": 758.0603696499484,
+          "elongation_deg": 69.99270091644719,
+          "relative_bhukti_arcmin_day": 696.6268671744061
+        },
+        {
+          "jd_ut": "3268956306408157/1374363192",
+          "m_deg": 116.44645532114068,
+          "evection_deg": 326.51312894049016,
+          "mean_sun_deg": 286.9536107946755,
+          "mean_elongation_deg": 41.479792130815405,
+          "solar_equation_arcmin": 65.38032992575373,
+          "clock_arcmin": 2.2945480125626134,
+          "longitude_correction_deg": 4.521552615101148,
+          "sun_deg": 288.0432829601047,
+          "moon_deg": 332.95495554059204,
+          "manda_anomaly_deg": 63.553544678859325,
+          "manda_equation_deg": 4.521552615101148,
+          "moon_rate_arcmin_day": 758.0603696499484,
+          "elongation_deg": 44.91167258048732,
+          "relative_bhukti_arcmin_day": 696.9141827181169
+        }
+      ],
+      "peak_clock_arcmin": 5.197567725432311,
+      "clock_projection_deg": 4.959038568238655e-05
+    },
+    "2011": {
+      "comparisons": 12672,
+      "changed": {
+        "mean_sun_deg": 12672,
+        "mean_elongation_deg": 12672,
+        "solar_equation_arcmin": 12672,
+        "clock_arcmin": 12672,
+        "longitude_correction_deg": 0,
+        "sun_deg": 12672,
+        "moon_deg": 12672,
+        "manda_anomaly_deg": 0,
+        "manda_equation_deg": 0,
+        "moon_rate_arcmin_day": 0,
+        "elongation_deg": 12672,
+        "relative_bhukti_arcmin_day": 12672
+      },
+      "example": [
+        {
+          "jd_ut": "3374835110134957/1374363192",
+          "m_deg": 61.365608817136284,
+          "evection_deg": 214.3722163188188,
+          "mean_sun_deg": 256.24990253825183,
+          "mean_elongation_deg": 317.86891256797753,
+          "solar_equation_arcmin": -2.4371583790745097,
+          "clock_arcmin": -0.0928724377105724,
+          "longitude_correction_deg": 4.431219965807806,
+          "sun_deg": 256.2092832319339,
+          "moon_deg": 218.5500350720372,
+          "manda_anomaly_deg": 118.63439118286372,
+          "manda_equation_deg": 4.431219965807806,
+          "moon_rate_arcmin_day": 823.10803917066,
+          "elongation_deg": 322.3407518401033,
+          "relative_bhukti_arcmin_day": 761.6731389191028
+        },
+        {
+          "jd_ut": "3374872980162829/1374363192",
+          "m_deg": 61.365608817136284,
+          "evection_deg": 166.19466576637356,
+          "mean_sun_deg": 283.4077893452204,
+          "mean_elongation_deg": 293.7801372917549,
+          "solar_equation_arcmin": 58.20359954038311,
+          "clock_arcmin": 2.2179560504795868,
+          "longitude_correction_deg": 4.431219965807806,
+          "sun_deg": 284.3778493375601,
+          "moon_deg": 221.61914660278313,
+          "manda_anomaly_deg": 118.63439118286372,
+          "manda_equation_deg": 4.431219965807806,
+          "moon_rate_arcmin_day": 823.10803917066,
+          "elongation_deg": 297.241297265223,
+          "relative_bhukti_arcmin_day": 761.8985095224114
+        }
+      ],
+      "peak_clock_arcmin": 5.197403264411282,
+      "clock_projection_deg": 5.5155986994936935e-05
+    }
+  }
 }

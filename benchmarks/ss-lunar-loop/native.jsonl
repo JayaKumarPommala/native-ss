@@ -38,10 +38,19 @@
 {"event": "PASS", "level": "INFO", "stage": "control"}
 {"event": "START", "level": "INFO", "stage": "matched", "year": 1500}
 {"event": "PASS", "level": "INFO", "stage": "matched", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "solar_path", "year": 1500}
+{"changed": {"clock_arcmin": 12672, "elongation_deg": 12672, "longitude_correction_deg": 0, "manda_anomaly_deg": 0, "manda_equation_deg": 0, "mean_elongation_deg": 12672, "mean_sun_deg": 12672, "moon_deg": 12672, "moon_rate_arcmin_day": 0, "relative_bhukti_arcmin_day": 12672, "solar_equation_arcmin": 12672, "sun_deg": 12672}, "clock_projection_deg": 2.989480384488823e-05, "comparisons": 12672, "event": "SOLAR_PATH", "level": "INFO", "peak_clock_arcmin": 5.1971750118128055, "profile": "REPOSITORY", "witness": "RANGANATHA_RECURRENCE", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "solar_path", "year": 1500}
 {"event": "START", "level": "INFO", "stage": "matched", "year": 1800}
 {"event": "PASS", "level": "INFO", "stage": "matched", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "solar_path", "year": 1800}
+{"changed": {"clock_arcmin": 12672, "elongation_deg": 12672, "longitude_correction_deg": 0, "manda_anomaly_deg": 0, "manda_equation_deg": 0, "mean_elongation_deg": 12672, "mean_sun_deg": 12672, "moon_deg": 12672, "moon_rate_arcmin_day": 0, "relative_bhukti_arcmin_day": 12672, "solar_equation_arcmin": 12672, "sun_deg": 12672}, "clock_projection_deg": 4.959038568238655e-05, "comparisons": 12672, "event": "SOLAR_PATH", "level": "INFO", "peak_clock_arcmin": 5.197567725432311, "profile": "REPOSITORY", "witness": "RANGANATHA_RECURRENCE", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "solar_path", "year": 1800}
 {"event": "START", "level": "INFO", "stage": "matched", "year": 2011}
 {"event": "PASS", "level": "INFO", "stage": "matched", "year": 2011}
+{"event": "START", "level": "INFO", "stage": "solar_path", "year": 2011}
+{"changed": {"clock_arcmin": 12672, "elongation_deg": 12672, "longitude_correction_deg": 0, "manda_anomaly_deg": 0, "manda_equation_deg": 0, "mean_elongation_deg": 12672, "mean_sun_deg": 12672, "moon_deg": 12672, "moon_rate_arcmin_day": 0, "relative_bhukti_arcmin_day": 12672, "solar_equation_arcmin": 12672, "sun_deg": 12672}, "clock_projection_deg": 5.5155986994936935e-05, "comparisons": 12672, "event": "SOLAR_PATH", "level": "INFO", "peak_clock_arcmin": 5.197403264411282, "profile": "REPOSITORY", "witness": "RANGANATHA_RECURRENCE", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "solar_path", "year": 2011}
 {"checked": 20, "event": "STOP", "level": "INFO", "reason": "SOURCE_RULE_REQUIRED", "rejected": 20}
 {"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
 {"event": "PASS", "level": "INFO", "stage": "audit"}

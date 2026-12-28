@@ -249,11 +249,22 @@ def instant_page(root, page, panel, link, equation, callout, report_block):
     body += panel("Why the lunar calculation stops",
         f'<p>At the same angle from lunar perigee, {native["rejected"]} of {native["checked"]} calculations gave no change in the longitude correction as the Sun–Moon angle changed. The table shows evection at matching dates.</p>'+
         table(["UT years","Dates","SS","Swiss"],paired)+
-        "<p>Correcting the sine-table interval at exact boundaries left these results unchanged. The missing angular response remains unresolved.</p><p>"+
+        "<p>The lunar longitude calculation uses the Moon’s angle from its apsis. The tithi calculation uses the Sun–Moon angle after both longitudes are known.</p><p>"+
         link("data/LUNAR_LOOP.md","Method and stopping rule")+" · "+
         " · ".join(link("data/loop-"+name,label) for name,label in
             (("native.json","Screen"),("comparison.json","Swiss replay"),
              ("native.jsonl","Native log"),("comparison.jsonl","External log")))+"</p>")
+    path = native["solar_path"]
+    body += panel("Where the solar angle enters",
+        "<p>Each pair has the same lunar anomaly. The counts show how often each quantity changed. "
+        "The last column measures the part of the separate apparent-time correction at the evection frequency.</p>"+
+        table(["Start year","Pairs","Elongation changed","Lunar correction changed","II.46 projection"],
+              [(year,f'{row["comparisons"]:,}',f'{row["changed"]["elongation_deg"]:,}',
+                f'{row["changed"]["longitude_correction_deg"]:,}',f'{row["clock_projection_deg"]:.8f}°')
+               for year,row in path.items()])+
+        "<p>The apparent-time correction stays separate from the UT comparison. The evection discrepancy remains unresolved.</p><p>"+
+        link("#SS.2.43","Lunar manda")+" · "+link("#SS.2.46","Solar time")+" · "+
+        link("#SS.2.66","Tithi")+"</p>")
     body += panel("The current interval and the whole day",
         "<p>Excess longitude rate in arcminutes per day against angle from lunar perigee. The solid brown line uses the current sine difference. The dashed green line averages the rate over a day centered at the same instant.</p>"+
         instant_plot(folder)+

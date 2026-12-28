@@ -8,7 +8,7 @@ import os
 from diagnostics import event,main,require,stage
 import instant_speed as speed
 import velocity
-from ss_accuracy import lunar_phases as ph, manda_karna as mk, ss_only as ss
+from ss_accuracy import lunar_orbit, lunar_phases as ph, manda_karna as mk, ss_only as ss
 
 TOL = 1e-12
 CHANNELS = ('received','projected','integrated','scaled','inverse_speed')
@@ -191,15 +191,74 @@ def controls():
     return err
 
 
+def solar_path(point):
+    """Follow the existing orbit and time rules on the repository epoch axis."""
+    jd,mean,m,e = point
+    day = jd-ph.AXIS
+    orbit = lunar_orbit.trace(day,mk.TABLE)
+    state = mk.state(day,'REPOSITORY',mk.TABLE)
+    sun = ph.ep.phase_from_creation('SUN',day+ph.ep.KALI_DAYS)
+    d = (mean-sun)%360
+    require(orbit['mean_moon_deg']==mean and orbit['manda_anomaly_deg']==(180-m)%360
+            and (2*d-m)%360==e,'SOLAR_PHASE_MISMATCH')
+    require(orbit['moon_deg']==state['longitude_deg'] and state['evection_phase']==e,
+            'ORBIT_REPLAY_MISMATCH')
+    # II.46 is a change of time convention. Keep it out of the UT prediction.
+    solar_eq = ss.wrap(orbit['sun_deg']-sun)*60
+    clock = ss.sr.bhujantara(orbit['moon_deg'],orbit['moon_rate_arcmin_day'],solar_eq)
+    return dict(mean_sun_deg=sun,mean_elongation_deg=d,solar_equation_arcmin=solar_eq,
+                clock_arcmin=clock['signed_correction_arcmin'],longitude_correction_deg=ss.wrap(orbit['moon_deg']-mean),
+                **{k:orbit[k] for k in ('sun_deg','moon_deg','manda_anomaly_deg',
+                   'manda_equation_deg','moon_rate_arcmin_day','elongation_deg','relative_bhukti_arcmin_day')})
+
+
+def trace_window(year,*,bins=48,cycles=265,trace=False):
+    """Compare exact, equal-anomaly pairs before fitting either time series."""
+    schedule = list(groups(year,bins=bins,cycles=cycles))
+    changes = {}
+    references = {}
+    peak = 0
+    pairs = []
+    context = dict(profile='REPOSITORY',witness=mk.TABLE)
+
+    def clock_shift(point):
+        nonlocal peak
+        row = solar_path(point)
+        m = point[2]
+        if m not in references:
+            references[m] = row
+        else:
+            for field,value in row.items():
+                changes[field] = changes.get(field,0)+int(value!=references[m][field])
+        if len(references)==1 and len(pairs)<2:
+            pairs.append(dict(jd_ut=str(point[0]),m_deg=float(m),evection_deg=float(point[3]),
+                              **{k:float(v) for k,v in row.items()}))
+        peak = max(peak,abs(row['clock_arcmin']))
+        return 1j*math.radians(row['clock_arcmin']/60)
+
+    clock = measure(schedule,clock_shift,channel='bhujantara',**context)
+    comparisons = clock['samples']-clock['groups']
+    require(len(references)==bins and changes['mean_elongation_deg']==comparisons
+            and changes['elongation_deg'] and changes['clock_arcmin'],
+            'SOLAR_CONTROL_INACTIVE',year=year,changes=changes)
+    if trace:
+        event('SOLAR_PAIR',year=year,points=pairs,**context)
+    event('SOLAR_PATH',year=year,comparisons=comparisons,changed=changes,
+          peak_clock_arcmin=float(peak),clock_projection_deg=clock['longitude_deg'],**context)
+    return dict(comparisons=comparisons,changed=changes,example=pairs,peak_clock_arcmin=float(peak),
+                clock_projection_deg=clock['longitude_deg'])
+
+
 def audit():
-    cells,screened,windows = {},{},{}
+    cells,screened,windows,solar = {},{},{},{}
+    trace = os.environ.get('SS_LUNAR_TRACE')=='1'
     for witness in ss.WITNESSES:
         with stage('cells',witness=witness):
             cells[witness] = check_cells(witness)
         for profile in mk.COUNTS:
             key = witness+'_'+profile
             with stage('screen',variant=key):
-                screened[key] = screen(witness,profile,trace=os.environ.get('SS_LUNAR_TRACE')=='1')
+                screened[key] = screen(witness,profile,trace=trace)
                 for model,r in screened[key].items():
                     event('CANDIDATE',model=model,variant=key,**r)
     with stage('control'):
@@ -208,12 +267,16 @@ def audit():
         with stage('matched',year=year):
             windows[str(year)] = measure(groups(year),lambda p:readings(p,mk.TABLE,'REPOSITORY')[0],
                                          channel='received',witness=mk.TABLE,profile='REPOSITORY')
+        with stage('solar_path',year=year):
+            solar[str(year)] = trace_window(year,trace=trace)
     results = [r for row in screened.values() for r in row.values()]
     rejected = sum(r['status']=='NO_ANGULAR_RESPONSE' for r in results)
-    status = 'SOURCE_RULE_REQUIRED' if rejected==len(results) else 'REVIEW_REQUIRED'
+    orbit_changed = any(row['changed'][k] for row in solar.values()
+                        for k in ('manda_equation_deg','longitude_correction_deg','moon_rate_arcmin_day'))
+    status = 'SOURCE_RULE_REQUIRED' if rejected==len(results) and not orbit_changed else 'REVIEW_REQUIRED'
     event('STOP',reason=status,rejected=rejected,checked=len(results))
     return dict(status=status,cells=cells,screened=screened,windows=windows,control_error=error,
-                checked=len(results),rejected=rejected)
+                checked=len(results),rejected=rejected,solar_path=solar)
 
 
 if __name__=='__main__':

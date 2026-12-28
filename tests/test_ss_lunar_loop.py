@@ -24,6 +24,39 @@ with patch.dict(sys.modules):
 
 
 class LunarLoop(unittest.TestCase):
+    def test_solar_path_uses_dated_sun_and_separate_time_correction(self):
+        with self.assertLogs('ss.mandocca',level='INFO') as log:
+            result = loop.trace_window(2011,bins=4,cycles=8,trace=True)
+        events = [json.loads(entry.getMessage()) for entry in log.records]
+        self.assertEqual([row['event'] for row in events],['SOLAR_PAIR','SOLAR_PATH'])
+        self.assertEqual(events[0]['points'],result['example'])
+        self.assertEqual(result['comparisons'],28)
+        for field in ('mean_elongation_deg','elongation_deg','clock_arcmin','relative_bhukti_arcmin_day'):
+            self.assertEqual(result['changed'][field],28)
+        for field in ('manda_anomaly_deg','manda_equation_deg','longitude_correction_deg','moon_rate_arcmin_day'):
+            self.assertEqual(result['changed'][field],0)
+        for point in next(loop.groups(2011))[:2]:
+            row = loop.solar_path(point)
+            sun = loop.ss.planet_state(point[0]-loop.ph.AXIS,'SUN',loop.mk.TABLE,motion_radius='TRIJYA')
+            self.assertEqual(row['solar_equation_arcmin'],sun['stages']['single_manda']['bhujaphala_jya'])
+            self.assertEqual(row['longitude_correction_deg'],row['manda_equation_deg'])
+            self.assertEqual(row['clock_arcmin']>0,row['solar_equation_arcmin']>0)
+
+    def test_inactive_clock_rejected(self):
+        with patch.object(loop.ss.sr,'bhujantara',return_value={'signed_correction_arcmin':0}):
+            with self.assertLogs('ss.mandocca',level='ERROR'):
+                with self.assertRaisesRegex(ValueError,'SOLAR_CONTROL_INACTIVE'):
+                    loop.trace_window(2011,bins=4,cycles=8)
+
+    def test_solar_path_detects_different_epoch_or_output(self):
+        point = next(loop.groups(1500))[0]
+        with self.assertLogs('ss.mandocca',level='ERROR'):
+            with self.assertRaisesRegex(ValueError,'SOLAR_PHASE_MISMATCH'):
+                loop.solar_path((*point[:3],point[3]+1))
+            with patch.object(loop.mk,'state',return_value={'longitude_deg':-1}):
+                with self.assertRaisesRegex(ValueError,'ORBIT_REPLAY_MISMATCH'):
+                    loop.solar_path(point)
+
     def test_repeated_turns_and_neighbors(self):
         for table in loop.mk.exact.TABLES.values():
             for i in range(96):
@@ -161,6 +194,12 @@ class LunarLoop(unittest.TestCase):
         self.assertEqual(set(native['windows']),{'1500','1800','2011'})
         for key,r in native['windows'].items():
             external = replay['windows'][key]
+            solar = native['solar_path'][key]
+            self.assertEqual(solar['comparisons'],r['samples']-r['groups'])
+            self.assertEqual(solar['changed']['elongation_deg'],solar['comparisons'])
+            self.assertEqual(solar['changed']['longitude_correction_deg'],0)
+            self.assertTrue(0<solar['clock_projection_deg']<0.001)
+            self.assertTrue(0<solar['peak_clock_arcmin']<6)
             self.assertEqual(r['samples'],48*265)
             self.assertEqual(external['samples'],r['samples'])
             self.assertLess(r['longitude_deg'],1e-10)

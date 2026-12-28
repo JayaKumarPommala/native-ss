@@ -8,6 +8,16 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Recover a pāta from an observation
+
+[Input JSON](examples/ss_pata_inverse.json) · [Method and limitations](research/ss-accuracy/PATA_INVERSE.md) · [Swiss comparison](benchmarks/ss-pata-inverse/comparison.json)
+
+Run the opt-in source operation for the Moon or one of the five planets. The example uses a simulated Venus observation. The response lists the possible ascending nodes and reports an ambiguity if the reading cannot distinguish the solutions.
+
+```sh
+python optimized/solver_v4.py --input examples/ss_pata_inverse.json --output pata.json
+```
+
 ## Lunar accuracy status
 
 [Matched-anomaly results and stopping rule](research/siddhantic-obliquity/LUNAR_LOOP.md) · [Run the loop](benchmarks/ss-lunar-loop/run.py) · [Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-instant-speed)

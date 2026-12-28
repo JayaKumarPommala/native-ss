@@ -115,6 +115,10 @@ class Native:
         return self._planet(t,k,True)
     def _planet(self,t,k,trace=False,mean_sun=None):
         x=self.mean(t,k);a=self.ap(t,k);q=self.mean(t,k+'S') if k in ('Mercury','Venus') else (self.mean(t,'Sun') if mean_sun is None else mean_sun)
+        return self.planet_from_phases(k,x,a,q,trace)
+
+    def planet_from_phases(self,k,x,a,q,trace=False):
+        """Apply the existing four stages to supplied mean, apsis and conjunction."""
         s1=self.scor(q-x,k)/2;v=x+s1;m1=self.mcor(a-v,k)/2;z=v+m1
         m2=self.mcor(a-z,k);w=x+m2;s2=self.scor(q-w,k)
         if not trace:return mod(w+s2)

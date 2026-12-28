@@ -54,7 +54,10 @@ def _dispatch(req,info=None):
     _finite_inputs(args)
     if info is not None:
         info['stage']='dispatch'
-    if profile==resolution20.PROFILE and op in resolution20.OPERATORS:
+    if profile == "SS_PATA_INVERSE_V1" and op == "recover_pata":
+        from .pata_inverse import recover_pata
+        ret = recover_pata(**args)
+    elif profile==resolution20.PROFILE and op in resolution20.OPERATORS:
         ret=resolution20.OPERATORS[op](**args)
     elif profile==resolution18.PROFILE and op in resolution18.OPERATORS:
         ret=resolution18.OPERATORS[op](**args)

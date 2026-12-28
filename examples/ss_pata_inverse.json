@@ -1,0 +1,25 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_PATA_INVERSE_V1",
+  "operation": "recover_pata",
+  "arguments": {
+    "body": "Venus",
+    "witness": "RANGANATHA_RECURRENCE",
+    "time": {
+      "jd_ut": 1115081.885646438
+    },
+    "site": {
+      "latitude_deg": 23.166666666666668,
+      "longitude_deg": 75.78333333333333
+    },
+    "direction": "DESCENDING",
+    "longitude_deg": 233.69172932055366,
+    "reading": {
+      "altitude_deg": 30.22778039165712,
+      "azimuth_south_west_deg": 48.689716120469825
+    },
+    "sun_longitude_deg": 240.66750752159282,
+    "elongation_change_deg": 0.23599779561976675,
+    "ayana_sign": 1
+  }
+}

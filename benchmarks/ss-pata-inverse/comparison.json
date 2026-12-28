@@ -1,0 +1,135 @@
+{
+  "swiss_version": "2.10.03",
+  "flags": 82,
+  "center_jd_ut": 1115108.5,
+  "days": 74151.30633258609,
+  "site_east_north_m": [
+    75.78333333333333,
+    23.166666666666668,
+    0
+  ],
+  "witness": "RANGANATHA_RECURRENCE",
+  "bodies": {
+    "Moon": {
+      "crossings": 5450,
+      "add": {
+        "statuses": {
+          "BELOW_HORIZON": 2736,
+          "UNIQUE": 2714
+        },
+        "crossing_mae_deg": 0.729523,
+        "central_tropical_median_deg": 337.04659
+      },
+      "subtract": {
+        "statuses": {
+          "BELOW_HORIZON": 2736,
+          "UNIQUE": 2714
+        },
+        "crossing_mae_deg": 0.729523,
+        "central_tropical_median_deg": 336.996231
+      }
+    },
+    "Mercury": {
+      "crossings": 1686,
+      "add": {
+        "statuses": {
+          "UNIQUE": 657,
+          "LONGITUDE_OUT_OF_RANGE": 180,
+          "BELOW_HORIZON": 845,
+          "MOTION_CONFLICT": 2,
+          "AMBIGUOUS": 2
+        },
+        "crossing_mae_deg": 14.577426,
+        "central_tropical_median_deg": 13.706435
+      },
+      "subtract": {
+        "statuses": {
+          "UNIQUE": 675,
+          "LONGITUDE_OUT_OF_RANGE": 165,
+          "BELOW_HORIZON": 845,
+          "MOTION_CONFLICT": 1
+        },
+        "crossing_mae_deg": 7.316731,
+        "central_tropical_median_deg": 2.039295
+      }
+    },
+    "Venus": {
+      "crossings": 660,
+      "add": {
+        "statuses": {
+          "UNIQUE": 319,
+          "BELOW_HORIZON": 325,
+          "LONGITUDE_OUT_OF_RANGE": 16
+        },
+        "crossing_mae_deg": 2.540527,
+        "central_tropical_median_deg": 44.960222
+      },
+      "subtract": {
+        "statuses": {
+          "UNIQUE": 326,
+          "BELOW_HORIZON": 325,
+          "LONGITUDE_OUT_OF_RANGE": 9
+        },
+        "crossing_mae_deg": 2.387338,
+        "central_tropical_median_deg": 45.535987
+      }
+    },
+    "Mars": {
+      "crossings": 216,
+      "add": {
+        "statuses": {
+          "UNIQUE": 110,
+          "BELOW_HORIZON": 106
+        },
+        "crossing_mae_deg": 2.86491,
+        "central_tropical_median_deg": 22.958414
+      },
+      "subtract": {
+        "statuses": {
+          "UNIQUE": 110,
+          "BELOW_HORIZON": 106
+        },
+        "crossing_mae_deg": 2.862469,
+        "central_tropical_median_deg": 22.684876
+      }
+    },
+    "Jupiter": {
+      "crossings": 34,
+      "add": {
+        "statuses": {
+          "BELOW_HORIZON": 15,
+          "UNIQUE": 19
+        },
+        "crossing_mae_deg": 4.866438,
+        "central_tropical_median_deg": 68.359091
+      },
+      "subtract": {
+        "statuses": {
+          "BELOW_HORIZON": 15,
+          "UNIQUE": 19
+        },
+        "crossing_mae_deg": 4.859916,
+        "central_tropical_median_deg": 68.576936
+      }
+    },
+    "Saturn": {
+      "crossings": 14,
+      "add": {
+        "statuses": {
+          "UNIQUE": 6,
+          "BELOW_HORIZON": 8
+        },
+        "crossing_mae_deg": 2.865428,
+        "central_tropical_median_deg": 84.376633
+      },
+      "subtract": {
+        "statuses": {
+          "UNIQUE": 6,
+          "BELOW_HORIZON": 8
+        },
+        "crossing_mae_deg": 2.870567,
+        "central_tropical_median_deg": 84.331131
+      }
+    }
+  }
+}

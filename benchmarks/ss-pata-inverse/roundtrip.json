@@ -1,0 +1,20 @@
+{
+  "Moon": {
+    "UNIQUE": 5450
+  },
+  "Mercury": {
+    "AMBIGUOUS": 1686
+  },
+  "Venus": {
+    "AMBIGUOUS": 660
+  },
+  "Mars": {
+    "UNIQUE": 216
+  },
+  "Jupiter": {
+    "UNIQUE": 34
+  },
+  "Saturn": {
+    "UNIQUE": 14
+  }
+}

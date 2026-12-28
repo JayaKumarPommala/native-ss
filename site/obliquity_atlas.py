@@ -240,6 +240,20 @@ def instant_page(root, page, panel, link, equation, callout, report_block):
     r = primary["grids"]["8"]
     body = callout("How much does lunar speed change?",
         f'The ordinary rate varies by {r["speed_amplitude_deg_day"]:.4f}° per day on either side of the mean at the fundamental frequency. Swiss gives {swiss["M"]["local_deg_day"]:.4f}° per day. Both SS readings leave the evection term at zero.')
+    folder_loop = root/"benchmarks/ss-lunar-loop"
+    native = json.loads((folder_loop/"native.json").read_text())
+    replay = json.loads((folder_loop/"comparison.json").read_text())
+    paired = [(year+"–"+str(int(year)+19), f'{row["samples"]:,}',
+               f'{native["windows"][year]["longitude_deg"]:.6f}°', f'{row["longitude_deg"]:.6f}°')
+              for year,row in replay["windows"].items()]
+    body += panel("Why the lunar calculation stops",
+        f'<p>At the same angle from lunar perigee, {native["rejected"]} of {native["checked"]} calculations gave no change in the longitude correction as the Sun–Moon angle changed. The table shows evection at matching dates.</p>'+
+        table(["UT years","Dates","SS","Swiss"],paired)+
+        "<p>Correcting the sine-table interval at exact boundaries left these results unchanged. The missing angular response remains unresolved.</p><p>"+
+        link("data/LUNAR_LOOP.md","Method and stopping rule")+" · "+
+        " · ".join(link("data/loop-"+name,label) for name,label in
+            (("native.json","Screen"),("comparison.json","Swiss replay"),
+             ("native.jsonl","Native log"),("comparison.jsonl","External log")))+"</p>")
     body += panel("The current interval and the whole day",
         "<p>Excess longitude rate in arcminutes per day against angle from lunar perigee. The solid brown line uses the current sine difference. The dashed green line averages the rate over a day centered at the same instant.</p>"+
         instant_plot(folder)+

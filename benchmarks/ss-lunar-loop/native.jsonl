@@ -1,0 +1,47 @@
+{"event": "START", "level": "INFO", "stage": "freeze"}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "freeze"}
+{"event": "START", "level": "INFO", "stage": "audit"}
+{"event": "START", "level": "INFO", "stage": "cells", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "PASS", "level": "INFO", "stage": "cells", "witness": "GRETIL_NUMBER_WORDS"}
+{"event": "START", "level": "INFO", "stage": "screen", "variant": "GRETIL_NUMBER_WORDS_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "received", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "projected", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "integrated", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "scaled", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "inverse_speed", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_SHUKLA_1957"}
+{"event": "PASS", "level": "INFO", "stage": "screen", "variant": "GRETIL_NUMBER_WORDS_SHUKLA_1957"}
+{"event": "START", "level": "INFO", "stage": "screen", "variant": "GRETIL_NUMBER_WORDS_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "received", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "projected", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "integrated", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "scaled", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "inverse_speed", "status": "NO_ANGULAR_RESPONSE", "variant": "GRETIL_NUMBER_WORDS_REPOSITORY"}
+{"event": "PASS", "level": "INFO", "stage": "screen", "variant": "GRETIL_NUMBER_WORDS_REPOSITORY"}
+{"event": "START", "level": "INFO", "stage": "cells", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "PASS", "level": "INFO", "stage": "cells", "witness": "RANGANATHA_RECURRENCE"}
+{"event": "START", "level": "INFO", "stage": "screen", "variant": "RANGANATHA_RECURRENCE_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "received", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "projected", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "integrated", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "scaled", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_SHUKLA_1957"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "inverse_speed", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_SHUKLA_1957"}
+{"event": "PASS", "level": "INFO", "stage": "screen", "variant": "RANGANATHA_RECURRENCE_SHUKLA_1957"}
+{"event": "START", "level": "INFO", "stage": "screen", "variant": "RANGANATHA_RECURRENCE_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "received", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "projected", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "integrated", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "scaled", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_REPOSITORY"}
+{"comparisons": 720, "event": "CANDIDATE", "level": "INFO", "max_angle_change_rad": 0.0, "model": "inverse_speed", "status": "NO_ANGULAR_RESPONSE", "variant": "RANGANATHA_RECURRENCE_REPOSITORY"}
+{"event": "PASS", "level": "INFO", "stage": "screen", "variant": "RANGANATHA_RECURRENCE_REPOSITORY"}
+{"event": "START", "level": "INFO", "stage": "control"}
+{"event": "PASS", "level": "INFO", "stage": "control"}
+{"event": "START", "level": "INFO", "stage": "matched", "year": 1500}
+{"event": "PASS", "level": "INFO", "stage": "matched", "year": 1500}
+{"event": "START", "level": "INFO", "stage": "matched", "year": 1800}
+{"event": "PASS", "level": "INFO", "stage": "matched", "year": 1800}
+{"event": "START", "level": "INFO", "stage": "matched", "year": 2011}
+{"event": "PASS", "level": "INFO", "stage": "matched", "year": 2011}
+{"checked": 20, "event": "STOP", "level": "INFO", "reason": "SOURCE_RULE_REQUIRED", "rejected": 20}
+{"commit": "e457895a85c7fe84b3a07ab0ba0360029877ff64", "event": "FREEZE_VERIFIED", "files": 32, "level": "INFO"}
+{"event": "PASS", "level": "INFO", "stage": "audit"}

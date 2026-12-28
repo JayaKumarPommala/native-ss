@@ -6,9 +6,9 @@ import math
 from diagnostics import event, main, require, stage
 from ss_accuracy import lunar_phases as ph, lunar_resampling as rs, manda_karna as mk, ss_only as ss
 import displacement as prev
+from jya_cells import cell,STEP
 
 R = float(mk.R)
-STEP = math.tau/96
 HI, LO = (float(v)/360 for v in mk.rules.MP['MOON'])
 LAT = math.radians(mk.rules.BETA['MOON']/60)
 MEAN, SUN, APSE, NODE = map(math.radians,mk.rates('REPOSITORY'))
@@ -16,9 +16,21 @@ FREQ = dict(M=MEAN-APSE,E=MEAN-2*SUN+APSE)
 TABLE = mk.exact.TABLES[ss.wkey(mk.TABLE)]
 
 
-def sine(x,tab):
+def sine(x,tab,*,side=None):
     """Normalized jyā and local slope per radian. Knots use a one-sided slope."""
-    u = x/STEP % 96
+    u = cell(x)
+    if u.is_integer():
+        # At extrema follow the same sign as II.49. Else take the interval
+        # beginning at the folded sine index, as in exact.sine_sample.
+        if side is None:
+            side = 1 if u%48<=24 else -1
+        k = int(u)
+        def sample(index):
+            t = index%48
+            return (1 if index%96<48 else -1)*tab[min(t,48-t)]
+        value = sample(k)
+        slope = side*(sample(k+side)-value)
+        return math.copysign(abs(value)/R,value or side*slope),slope/(R*STEP)
     sign = 1 if u<48 else -1
     u %= 48
     t = min(u,48-u)
@@ -29,8 +41,11 @@ def sine(x,tab):
 
 def curve(m,tab=TABLE):
     """Log K/R + i manda arc, then its derivative with respect to M, in radians."""
-    j,dj = sine(math.pi-m,tab)
-    k,dk = sine(1.5*math.pi-m,tab)
+    # Both components must use the same one-sided derivative of the anomaly.
+    u = cell(math.pi-m)
+    side = 1 if u%48<=24 else -1
+    j,dj = sine(math.pi-m,tab,side=side)
+    k,dk = sine(1.5*math.pi-m,tab,side=side)
     rho = HI-(HI-LO)*abs(j)
     drho = (HI-LO)*math.copysign(1,j)*dj
     b,x = rho*j,1+rho*k

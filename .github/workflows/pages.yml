@@ -99,6 +99,8 @@ jobs:
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_velocity.py'
       - name: Check local lunar rates, daily differences and the two rotations
         run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_instant_speed.py'
+      - name: Check lunar table boundaries and the matched-anomaly stopping rule
+        run: PYTHONPATH=optimized python -S -m unittest discover -s tests -p 'test_ss_lunar_loop.py'
       - name: Build and verify static dashboard
         run: python site/build.py --output _site
       - name: Verify research atlas navigation and source coverage

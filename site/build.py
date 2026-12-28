@@ -92,6 +92,9 @@ def main():
     shutil.copyfile(root/"benchmarks/ss-instant-speed/speed-trace.csv", out/"data/speed-trace.csv")
     for name in ("native.json","comparison.json","native.jsonl","comparison.jsonl"):
         shutil.copyfile(root/"benchmarks/ss-instant-speed"/name, out/"data"/("speed-"+name))
+    shutil.copyfile(historical/"LUNAR_LOOP.md", out/"data/LUNAR_LOOP.md")
+    for name in ("native.json","comparison.json","native.jsonl","comparison.jsonl"):
+        shutil.copyfile(root/"benchmarks/ss-lunar-loop"/name, out/"data"/("loop-"+name))
     build_atlas(out, content)
     assert len(list(out.glob('ss-chapter-*.html')))==14
     assert all((out/name).stat().st_size>0 for name in ('sector-clock.html','sector-clock.css','sector-data.js','sector-engine.js','sector-clock.js','atlas.css','atlas.js'))

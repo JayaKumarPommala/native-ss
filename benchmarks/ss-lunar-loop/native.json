@@ -1,0 +1,181 @@
+{
+  "base": "e457895a85c7fe84b3a07ab0ba0360029877ff64",
+  "status": "SOURCE_RULE_REQUIRED",
+  "cells": {
+    "GRETIL_NUMBER_WORDS": {
+      "rate_checks": 1728,
+      "velocity_checks": 96,
+      "max_rate_error_arcmin_day": 2.6645352591003757e-14,
+      "max_derivative_error": 2.135561947656164e-10
+    },
+    "RANGANATHA_RECURRENCE": {
+      "rate_checks": 1728,
+      "velocity_checks": 96,
+      "max_rate_error_arcmin_day": 2.6645352591003757e-14,
+      "max_derivative_error": 2.135561947656164e-10
+    }
+  },
+  "screened": {
+    "GRETIL_NUMBER_WORDS_SHUKLA_1957": {
+      "received": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "projected": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "integrated": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "scaled": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "inverse_speed": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      }
+    },
+    "GRETIL_NUMBER_WORDS_REPOSITORY": {
+      "received": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "projected": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "integrated": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "scaled": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "inverse_speed": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      }
+    },
+    "RANGANATHA_RECURRENCE_SHUKLA_1957": {
+      "received": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "projected": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "integrated": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "scaled": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "inverse_speed": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      }
+    },
+    "RANGANATHA_RECURRENCE_REPOSITORY": {
+      "received": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "projected": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "integrated": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "scaled": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      },
+      "inverse_speed": {
+        "status": "NO_ANGULAR_RESPONSE",
+        "max_angle_change_rad": 0.0,
+        "comparisons": 720
+      }
+    }
+  },
+  "windows": {
+    "1500": {
+      "positive": [
+        0.0,
+        0.0
+      ],
+      "negative": [
+        0.0,
+        0.0
+      ],
+      "positive_size": 0.0,
+      "negative_size": 0.0,
+      "longitude_deg": 0.0,
+      "log_range": 0.0,
+      "samples": 12720,
+      "groups": 48
+    },
+    "1800": {
+      "positive": [
+        0.0,
+        0.0
+      ],
+      "negative": [
+        0.0,
+        0.0
+      ],
+      "positive_size": 0.0,
+      "negative_size": 0.0,
+      "longitude_deg": 0.0,
+      "log_range": 0.0,
+      "samples": 12720,
+      "groups": 48
+    },
+    "2011": {
+      "positive": [
+        0.0,
+        0.0
+      ],
+      "negative": [
+        0.0,
+        0.0
+      ],
+      "positive_size": 0.0,
+      "negative_size": 0.0,
+      "longitude_deg": 0.0,
+      "log_range": 0.0,
+      "samples": 12720,
+      "groups": 48
+    }
+  },
+  "control_error": 8.673617379884035e-18,
+  "checked": 20,
+  "rejected": 20
+}

@@ -6,12 +6,12 @@ import math
 
 from diagnostics import event,main,require,stage
 import displacement as prev
+from jya_cells import cell,STEP
 from ss_accuracy import gati, lunar_axes, lunar_resampling as rs, manda_karna as mk, ss_only as ss
 
 H,L = [float(p)/360 for p in mk.rules.MP['MOON']]
 R = float(mk.R)
 C = lunar_axes.CIRCUITS['moon']
-STEP = math.tau/96
 TABLE = mk.exact.TABLES[ss.wkey(mk.TABLE)]
 N,S,A,_ = map(math.radians,mk.rates('REPOSITORY'))
 W = N-A
@@ -21,7 +21,7 @@ FREQ = {'M':W,'E':N-2*S+A}
 def _terms(m,tab=TABLE,w=W):
     """Integral, local rate, and the current scaled jyā expressed as an arc in radians."""
     require(math.isfinite(m) and 0<w<N,'BAD_RATE_INPUT',m=str(m),w=str(w))
-    t = ((math.pi-m)/STEP)%96
+    t = cell(math.pi-m)
     u = t%48
     folded = min(u,48-u)
     i = min(23,int(folded))

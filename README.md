@@ -8,6 +8,12 @@ Precision-first development branch. The immutable baseline and data trees remain
 
 The static homepage gives searchable, mutually exclusive main-menu navigation for all 14 complete chapter records, 125 unique source formula groups organized in 14 chapters (132 chapter-formula links, including shared formulas), atomic rules, parameters, native epoch and geometry audits, birth workflows, 27 JSON examples, manuscript workspace, historical benchmark data and the full reference library. It is built from the committed source ledgers; no astronomical constants or calculations change.
 
+## Lunar accuracy status
+
+[Matched-anomaly results and stopping rule](research/siddhantic-obliquity/LUNAR_LOOP.md) · [Run the loop](benchmarks/ss-lunar-loop/run.py) · [Atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-instant-speed)
+
+The sine-table boundary bug in the diagnostic code is fixed. All 20 screened combinations repeat the same angular correction at fixed lunar anomaly. The 38,160-date replay leaves the approximately 1.274° evection term unresolved. Run `python benchmarks/ss-lunar-loop/run.py` to reproduce both stages.
+
 ## Instantaneous lunar speed
 
 [Derivation and commentaries](research/siddhantic-obliquity/INSTANT_SPEED.md) · [SS calculations](benchmarks/ss-instant-speed/native.json) · [Swiss replay](benchmarks/ss-instant-speed/comparison.json) · [Interactive atlas](https://jayakumarpommala.github.io/native-ss/#obliquity-instant-speed)

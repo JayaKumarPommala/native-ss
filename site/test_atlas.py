@@ -56,7 +56,23 @@ def test(out):
     assert not [k for k,v in Counter(p.ids).items() if v>1],'Duplicate HTML ids'
     assert set(p.topics)==set(p.pages)|{k for k,n in p.formula_chapters},'Every menu topic must have a page or chapter formula section'
     assert len(p.menu_names)==7 and set(p.menu_names)=={'atlas-main-menu'},'Main menus must share one exclusive accordion'
-    assert len(p.pages)==35+len(OBLIQUITY_ITEMS) and p.verse_count==500
+    assert len(p.pages)==36+len(OBLIQUITY_ITEMS) and p.verse_count==500
+    assert p.topic_groups['issues']=='Research & validation'
+    issues=json.loads((out/'data/issues.json').read_text(encoding='utf-8'))
+    assert len({x['id'] for x in issues})==len(issues)
+    assert all('issue-'+x['id'] in p.ids and all(x.get(k) for k in
+               ('source','root','action','result','evidence','status')) for x in issues)
+    summary={x['id']:x['status'] for x in issues}
+    assert summary['SUN-01']=='Fixed' and summary['SUN-02']==summary['SUN-03']=='Open'
+    root=Path(__file__).resolve().parents[1]
+    for area,name in [('Operation review','LINK_REVIEW_18'),('Original source flags','SOURCE_ISSUE_LEDGER'),
+                      ('Editorial decisions','VERSE_ADJUDICATION_11')]:
+        with (root/'research/ss-accuracy'/(name+'.csv')).open(encoding='utf-8-sig',newline='') as f:
+            assert sum(x['area']==area for x in issues)==len(list(csv.DictReader(f)))
+    report=json.loads((out/'data/solar-interpretations.json').read_text())
+    assert report['crossings']==2508 and report['exact_phase_checks']==2512
+    assert len(report['readings'])==4
+    assert all(r['years_excluding_every_start_angle']==627 for r in report['readings'])
     expected_obliquity={key for key,_ in OBLIQUITY_ITEMS}
     assert {key for key,v in p.topic_groups.items() if v==OBLIQUITY_GROUP}==expected_obliquity
     assert {key for key,v in p.page_groups.items() if v==OBLIQUITY_GROUP}==expected_obliquity

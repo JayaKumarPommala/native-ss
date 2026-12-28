@@ -70,6 +70,7 @@
       if(q.value||select.value){q.value='';select.value='';applyFilter('formula-records');}
       for(const chapter of formulaChapters)chapter.open=chapter===formulaChapter;
     }
+    if(target.matches('.issue-card') && target.hidden)clearIssueFilters();
     // Following a verse, reference or formula cross-link restores filtered records.
     const container=target.closest('[data-record]')?.closest('[id^="chapter-records-"], #reference-records');
     if(container){
@@ -127,10 +128,12 @@
       records=[...parent.querySelectorAll('[data-record]')].map(node=>({node,text:norm(node.textContent),chapters:(node.dataset.chapters||'').match(/\d+/g)||[]}));
       filterCache.set(id,records);
     }
+    const status=id==='issue-records'?$('issue-status').value:'';
+    const area=id==='issue-records'?$('issue-area').value:'';
     const terms=norm(query.value.trim()).split(/\s+/).filter(Boolean);let visible=0;
     const unique=new Set();
     for(const r of records){
-      const show=terms.every(q=>r.text.includes(q))&&(!select?.value||r.chapters.includes(select.value));
+      const show=(!status||r.node.dataset.status===status)&&(!area||r.node.dataset.area===area)&&terms.every(q=>r.text.includes(q))&&(!select?.value||r.chapters.includes(select.value));
       r.node.hidden=!show;if(show){visible++;if(r.node.dataset.formulaId)unique.add(r.node.dataset.formulaId);}
     }
     if(id==='formula-records'){
@@ -163,6 +166,12 @@
       setTimeout(()=>{button.textContent='Copy JSON';},3500);
     });
   }
+  function clearIssueFilters(){
+    for(const key of ['issue-query','issue-status','issue-area'])$(key).value='';
+    applyFilter('issue-records');
+  }
+  for(const key of ['issue-status','issue-area'])$(key).addEventListener('change',()=>applyFilter('issue-records'));
+  $('issue-reset').addEventListener('click',clearIssueFilters);
   applyFilter('formula-records');
   route();
 })();

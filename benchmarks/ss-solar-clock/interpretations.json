@@ -1,0 +1,51 @@
+{
+  "first": "1400-01-01",
+  "last": "2026-12-28",
+  "days": 229004,
+  "crossings": 2508,
+  "swiss": "2.10.03",
+  "flags": 82,
+  "exact_phase_checks": 2512,
+  "readings": [
+    {
+      "witness": "RANGANATHA_RECURRENCE",
+      "first_quarter_sign": -1,
+      "longitude_mae_deg": 1.271037,
+      "mean_year_excess_s": 113.943,
+      "seasonal_return_excess_s": 113.912,
+      "last_equinox_interval_excess_h": 13.78695,
+      "years_excluding_every_start_angle": 627,
+      "guaranteed_gap_deg_floor_0_001": 0.38
+    },
+    {
+      "witness": "RANGANATHA_RECURRENCE",
+      "first_quarter_sign": 1,
+      "longitude_mae_deg": 37.697613,
+      "mean_year_excess_s": 2743.806,
+      "seasonal_return_excess_s": 2743.77,
+      "last_equinox_interval_excess_h": -3.523839,
+      "years_excluding_every_start_angle": 627,
+      "guaranteed_gap_deg_floor_0_001": 0.395
+    },
+    {
+      "witness": "GRETIL_NUMBER_WORDS",
+      "first_quarter_sign": -1,
+      "longitude_mae_deg": 1.271037,
+      "mean_year_excess_s": 113.943,
+      "seasonal_return_excess_s": 113.764,
+      "last_equinox_interval_excess_h": 13.683889,
+      "years_excluding_every_start_angle": 627,
+      "guaranteed_gap_deg_floor_0_001": 0.375
+    },
+    {
+      "witness": "GRETIL_NUMBER_WORDS",
+      "first_quarter_sign": 1,
+      "longitude_mae_deg": 37.697613,
+      "mean_year_excess_s": 2743.806,
+      "seasonal_return_excess_s": 2743.793,
+      "last_equinox_interval_excess_h": -3.523839,
+      "years_excluding_every_start_angle": 627,
+      "guaranteed_gap_deg_floor_0_001": 0.391
+    }
+  ]
+}

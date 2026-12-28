@@ -66,6 +66,56 @@ at these phases can reproduce both Swiss equinox longitudes simultaneously.
 The test does not identify a unique historical cause or exclude other
 textual readings. Swiss supplies computed comparisons, not dated observations.
 
+## Alternative readings checked
+
+[SS I.53–58 and the commentaries](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/01/)
+allow a shorter count when the phase at the chosen origin is carried forward.
+I compared the full creation count with the end of Kṛta and the start of Kali
+for both the mean Sun and its mandocca. The 627 January firsts and the final
+date gave 2,512 exact agreements. Resetting the apsis to zero would discard
+the remainder. Changing the count origin cannot alter the mean period.
+
+[III.9–12 with Parameśvara](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/03/)
+distinguishes the folded arc and the observational check. The first-quarter
+sign is a convention for the start of the cycle. Subtracting in that quarter
+gives increasing positive ayana in the years tested. Reversing the sign is a
+diagnostic. It reduces the absolute 2026 half-year error but makes the annual
+period and the daily position much worse. A shadow-based determination would
+require independent dated observations with location and instrument details.
+The commentary's rounded value alone cannot provide that series.
+
+| Table | First quarter | Mean absolute daily error | Mean year excess | Mean crossing return excess | March to September 2026 excess |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Raṅganātha | Subtract | 1.271037° | +113.943 s | +113.912 s | +13.787 h |
+| GRETIL | Subtract | 1.271037° | +113.943 s | +113.764 s | +13.684 h |
+| Raṅganātha | Add | 37.697613° | +2743.806 s | +2743.770 s | −3.524 h |
+| GRETIL | Add | 37.697613° | +2743.806 s | +2743.793 s | −3.524 h |
+
+## Can a different mandocca origin match all four seasons?
+
+The two Swiss equinoxes are 180° apart, as are the two solstices. For each
+year separately, evaluate the SS advance over each of those two intervals
+at the Swiss times. A constant longitude offset cancels. For the two advances
+to agree, the same starting anomaly must make both errors zero. The check
+keeps the SS apsidal rate and II.38–39 rule unchanged.
+
+To cover the circle without fitting a phase, take the midpoint of every
+one-degree cell. For normalized sine s the quantity before division by 360
+is s times (14 − |s|/3). Its slope in s never exceeds 14. The solar inverse
+jyā stays inside the first table segment because 3438 × 14/360 is below
+the first sine entry. That segment also has the steepest forward slope.
+Thus the correction varies by at most 14/360 degrees per degree of anomaly.
+Each endpoint moves at most half a cell from the midpoint, so subtracting
+14/360° from the larger absolute interval error at each midpoint covers
+both endpoints, even across table knots.
+
+Taking the minimum over all cells and years leaves at least 0.380° for
+Raṅganātha and 0.375° for GRETIL with first-quarter subtraction. For addition
+the bounds are 0.395° and 0.391° respectively, rounded down. In each of the
+627 years at least one of the two advances must miss. This rules out a
+shared starting-angle fix within these readings. It does not rule out matching
+one interval in isolation. No new angle or observational correction was applied.
+
 ## Reproduce
 
 Use the project dependencies, pyswisseph 2.10.3.2 and Swiss files for
@@ -74,6 +124,7 @@ Use the project dependencies, pyswisseph 2.10.3.2 and Swiss files for
 ```sh
 PYTHONPATH=optimized python -m unittest discover -s tests -p test_ss_bhukti_witness.py
 PYTHONPATH=optimized python benchmarks/ss-solar-clock/seasonal.py --ephe /path/to/ephe
+PYTHONPATH=optimized python benchmarks/ss-solar-clock/interpretations.py --ephe /path/to/ephe
 ```
 
 The [comparison](../../benchmarks/ss-solar-clock/seasonal.py) uses Gregorian
@@ -82,3 +133,5 @@ nominal Kali civil day axis and independent roots of geocentric geometric
 longitude at 0°, 90°, 180° and 270°. Swiss flags are SWIEPH, TRUEPOS and
 NONUT. The run rejects fallback ephemerides. The [results](../../benchmarks/ss-solar-clock/seasonal.json)
 include both witnesses. No Swiss value enters an SS forecast.
+The [alternative readings](../../benchmarks/ss-solar-clock/interpretations.json)
+record the independent epoch and phase checks for all four cases.

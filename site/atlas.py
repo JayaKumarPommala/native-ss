@@ -7,6 +7,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 from collections import Counter
+from issue_ledger import build_issues
 from obliquity_atlas import GROUP as OBLIQUITY_GROUP, ITEMS as OBLIQUITY_ITEMS, build_pages as build_obliquity_pages
 from reader_data import (reference_class, equation_html, REFERENCE_PUBLIC_ALTERNATE, TRANSLATIONS, records)
 
@@ -164,10 +165,11 @@ def build_atlas(out, accuracy_html):
         ('Interactive workflows',[('clock','Sector clock'),('birth','Birth date & time search'),('time','Historical date & time zones'),('examples','JSON requests & CLI')]),
         ('Formulas',[('formulas','All formulas by chapter')]+[(f'formulas-chapter-{int(c["chapter"]):02d}',c['chapter']+'. '+c['name_sanskrit']) for c in chapters]+[('atomic','Atomic rules'),('parameters','Source parameters')]),
         ('Sanskrit verses',[('corpus','All 500 verses by chapter')]+[(f'chapter-{int(c["chapter"]):02d}',c['chapter']+'. '+c['name_sanskrit']) for c in chapters]+[('manuscript','Whish MS 12 & textual review')]),
-        ('Research & validation',[('accuracy','Accuracy & validation'),('benchmarks','Historical benchmarks'),('diagnostics','Diagnostics & failure analysis'),('research','Research audit reports')]),
+        ('Research & validation',[('issues','Issue ledger'),('accuracy','Accuracy & validation'),('benchmarks','Historical benchmarks'),('diagnostics','Diagnostics & failure analysis'),('research','Research audit reports')]),
         ('References',[('library','Source documents & audit status'),('reference-gaps','Unavailable & incomplete sources'),('reference-downloads','Evidence & data downloads'),('repository','Repository & reproduction')])]
     pages=[]
     overview_cards=[
+        ('Issue ledger','Search fixes and open questions by source, cause and result. Compare solar readings from 1400 to 2026.','#issues','Research & validation','☷'),
         ('Mathematical foundation','Epoch, revolution counts, ahargaṇa and native jyā arithmetic.','#foundation','SS I–III','∑'),
         ('Sector clock','Rotate Earth-centered graha needles and inspect stellar alignments.','#clock','Interactive','◉'),
         ('Celestial geometry','Graha-kakṣā, śīghrocca, vikṣepa and obliquity derived from SS.','#geometry','Native rules','△'),
@@ -187,6 +189,8 @@ def build_atlas(out, accuracy_html):
     <div class="topic-grid">{''.join(navcard(*c) for c in overview_cards)}</div>
     {callout('Model scope','Only Sūrya Siddhānta and its commentary tradition are used for the native astronomical model. Comparative historical and external physical obliquity research are separately labeled. The baseline and constants are unchanged. Declared-input execution and independent source arithmetic are not empirical astronomical accuracy or complete manuscript authentication.')}
     </section>''')
+    pages.append(page('issues','Issue ledger',build_issues(ROOT,out,rows,link,BLOB,metric,verse_links,report_block),
+                      'Trace fixes, source readings and unresolved questions to their evidence.','Research & validation'))
     foundation = '''<div class="atlas-metrics">'''+metric('4,320,000','Solar years / mahāyuga')+metric('1,577,917,828','Civil days / mahāyuga')+metric('3,438','Trijyā radius')+metric('24°','SS tabular obliquity')+'''</div>
     <div class="two-col">'''+panel('Native epoch & phase','<p>Chapter I separates the creation interval, the Kali origin, the phase of the lunar apsis and the signed revolutions of the node. Signed fractional civil days are preserved.</p><div class="equation">λ(t) = (λ₀ + 360 × R × t/P) mod 360</div><p>P = 1,577,917,828 civil days per mahāyuga. Kalpa references use 1,000 times that period. R and λ₀ are source-specific, not fitted.</p>')+panel('Native trigonometry','<p>SS II.17–22 and II.32–33 define the jyā table and inverse arc recovery; GRETIL number words and Raṅganātha recurrence remain separate witnesses.</p><div class="equation">ε = 22°30′ + (1397 − 1315)/(1520 − 1315) × 3°45′ = 24°</div><p>Continuous arcsin of 1397/3438 is 23.9751819037°. It is an alternate interpretation, not a tilt derived from an epoch.</p>')+'''</div>'''
     foundation+=report_block(LEDGER/'NATIVE_EPOCH_AUDIT_V1.md','Complete native epoch & phase audit')

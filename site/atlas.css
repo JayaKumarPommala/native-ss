@@ -283,3 +283,25 @@
   .atlas-body .source-caption{font-size:.96rem}
   .atlas-body .result-count{white-space:normal}
 }
+
+/* Issue history */
+#issues .filter-bar>div:not(:first-child){flex:1 1 155px}
+.issue-card{background:white;border:1px solid var(--atlas-line);border-radius:12px;margin:10px 0;scroll-margin-top:80px;overflow-wrap:anywhere}
+.issue-card summary{list-style:none;cursor:pointer;display:grid;align-items:center;grid-template-columns:6.1em 1fr auto;gap:15px;padding:17px 20px;font-size:1rem;font-weight:650;line-height:1.45}
+.issue-card summary::-webkit-details-marker{display:none}
+.issue-card summary::after{content:'+';font-size:1.25em;color:var(--atlas-teal)}
+.issue-card[open] summary::after{content:'−'}
+.issue-card summary small{display:block;font-weight:500;color:var(--atlas-muted);margin-bottom:3px}
+.issue-card .record-fields{margin:0 20px;padding:16px 0;border-top:1px solid var(--atlas-line);font-size:.94rem;gap:12px}
+.issue-state{background:#ecf0ef;padding:4px 8px;border-radius:6px;text-align:center;font-size:.82rem}
+[data-status="Open"] .issue-state{background:#fbe2dc;color:#872c1a}
+[data-status="Partial"] .issue-state{background:#fff0cd;color:#794709}
+[data-status="Fixed"] .issue-state{background:#d5f0e4;color:#115540}
+[data-status="Verified"] .issue-state{background:#e0edf8;color:#1e537b}
+@media(max-width:600px){
+ .issue-card summary{grid-template-columns:1fr auto;gap:6px;padding:14px}
+ .issue-card summary span:nth-child(2){grid-row:2;grid-column:1/-1}
+ .issue-card .record-fields{margin:0 14px;grid-template-columns:1fr;gap:4px}
+ .issue-card .record-fields dd{margin-bottom:10px}
+ .issue-state{justify-self:start}
+}

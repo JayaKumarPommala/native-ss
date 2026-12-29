@@ -1,0 +1,18 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_OBSERVED_INTERSECTIONS_V1",
+  "operation": "lunar_eclipse_anchor",
+  "arguments": {
+    "first_contact_jd": "2461102.909722222",
+    "middle_jd": "2461102.981678241",
+    "moon_minus_sun_deg": 179.9578926943566,
+    "moon_diameter_arcmin": 32.297597529091306,
+    "umbra_diameter_arcmin": 82.92747476727764,
+    "relative_speed_arcmin_day": 737.6735286860026,
+    "latitude_hemisphere": "SOUTH",
+    "latitude_direction": "DESCENDING",
+    "source": "NASA predicted 2026-03-03 umbral contact and greatest time; Swiss computed elongation and branch; SS computed disks and daily rate",
+    "input_kind": "EPHEMERIS_REFERENCE",
+    "witness": "RANGANATHA_RECURRENCE"
+  }
+}

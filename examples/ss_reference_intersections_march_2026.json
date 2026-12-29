@@ -1,0 +1,20 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_OBSERVED_INTERSECTIONS_V1",
+  "operation": "observed_eclipse_intersections",
+  "arguments": {
+    "start": "2461116",
+    "end": "2461121",
+    "axis": "R94_NOMINAL_JD",
+    "witness": "RANGANATHA_RECURRENCE",
+    "kind": "SOLAR",
+    "anchor": {
+      "jd_nominal_ut": "2461102.981678241",
+      "moon_minus_sun_deg": 179.9578926943566,
+      "moon_latitude_arcmin": -21.464574423536014,
+      "latitude_direction": "DESCENDING",
+      "source": "Swiss Ephemeris 2.10.03 computed geocentric reference, 2026-03-03T11:33:37 UT; not an observational record",
+      "input_kind": "EPHEMERIS_REFERENCE"
+    }
+  }
+}

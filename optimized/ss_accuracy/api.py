@@ -7,6 +7,7 @@ from . import diagnostics as diag
 import numpy as np
 from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, context_rules
 from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8, ss_v9, resolution, resolution17, resolution18, resolution20
+from . import eclipse_intersections
 from ss_recovered.api import UNVE
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -54,7 +55,9 @@ def _dispatch(req,info=None):
     _finite_inputs(args)
     if info is not None:
         info['stage']='dispatch'
-    if profile == "SS_PATA_INVERSE_V1" and op == "recover_pata":
+    if profile == eclipse_intersections.PROFILE and op == 'eclipse_intersections':
+        ret = eclipse_intersections.eclipse_intersections(**args)
+    elif profile == "SS_PATA_INVERSE_V1" and op == "recover_pata":
         from .pata_inverse import recover_pata
         ret = recover_pata(**args)
     elif profile==resolution20.PROFILE and op in resolution20.OPERATORS:

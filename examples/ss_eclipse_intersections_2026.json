@@ -1,0 +1,12 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_ECLIPSE_INTERSECTIONS_V1",
+  "operation": "eclipse_intersections",
+  "arguments": {
+    "start": "2461041.5",
+    "end": "2461406.5",
+    "axis": "R94_NOMINAL_JD",
+    "witness": "RANGANATHA_RECURRENCE",
+    "kind": "BOTH"
+  }
+}

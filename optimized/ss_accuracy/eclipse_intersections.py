@@ -124,13 +124,13 @@ def _instant(core, event, kind, witness):
     return record
 
 
-def eclipse_intersections(start, end, axis, *, witness='RANGANATHA_RECURRENCE', kind='BOTH'):
+def eclipse_intersections(start, end, axis, *, witness='RANGANATHA_RECURRENCE', kind='BOTH', manda_witness=None):
     """Bracket source syzygies and report location-free angular intersections."""
     if axis != r94_workflows.AXIS:
         raise ValueError('explicit R94_NOMINAL_JD axis required')
     if witness not in WITNESSES or kind not in ('SOLAR', 'LUNAR', 'BOTH'):
         raise ValueError('supported witness and kind required')
-    session = r94_workflows.Session(start, end, WITNESSES[witness])
+    session = r94_workflows.Session(start, end, WITNESSES[witness], manda_witness=manda_witness)
     events = []
     kinds = ('SOLAR', 'LUNAR') if kind == 'BOTH' else (kind,)
     for typ in kinds:
@@ -139,5 +139,9 @@ def eclipse_intersections(start, end, axis, *, witness='RANGANATHA_RECURRENCE', 
             return dict(status='UNKNOWN', reason=phase.get('reason'), events=[])
         events.extend(_instant(session.core, ev, typ, witness) for ev in phase['events'])
     events.sort(key=lambda row: row['jd_nominal_ut'], reverse=session.start > session.end)
-    return dict(status='COMPUTED', axis=axis, witness=witness, events=events,
+    result = dict(status='COMPUTED', axis=axis, witness=witness, events=events,
                 qualification='R94 continuous luminary positions with selected lunar jyā. No observer, fit or visibility claim.')
+    if manda_witness is not None:
+        result['manda_witness'] = manda_witness
+        result['qualification'] = 'Selected tabular luminary manda and lunar jyā; no observer, fit or visibility claim.'
+    return result

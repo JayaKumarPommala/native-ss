@@ -1,0 +1,236 @@
+{
+  "status": "RESEARCH_COMPARISON_NOT_CERTIFICATION",
+  "swiss": "SWIEPH true geocentric, no nutation",
+  "commentary_hypothesis": "Extra retrograde perturbation only; exact SS counts already contain the short-yuga fractional remainder; applying it again is not source-validated.",
+  "notes": "No observer locations; no SS constants changed. Contact roots are sampled model calculations, not measured times.",
+  "variants": {
+    "baseline_continuous": [
+      {
+        "date": "2026-02-17",
+        "kind": "SOLAR",
+        "nasa_catalog": "annular",
+        "ss_syzygy_utc_nominal": "2026-02-17T12:00:38Z",
+        "ss_lunar_latitude_arcmin": -69.52087567780376,
+        "swiss_lunar_latitude_arcmin": -55.71549510039075,
+        "swiss_relative_phase_from_ss_target_deg": -0.009888364895630275
+      },
+      {
+        "date": "2026-03-03",
+        "kind": "LUNAR",
+        "nasa_catalog": "total",
+        "ss_syzygy_utc_nominal": "2026-03-03T11:18:03Z",
+        "ss_lunar_latitude_arcmin": 0.4507083151494031,
+        "swiss_lunar_latitude_arcmin": -20.66951270989634,
+        "swiss_relative_phase_from_ss_target_deg": -0.174992843426935,
+        "model_contact_roots": {
+          "outer_partial": [
+            "2026-03-03T09:25:57Z",
+            "2026-03-03T13:10:04Z"
+          ],
+          "inner_totality": [
+            "2026-03-03T10:28:51Z",
+            "2026-03-03T12:07:19Z"
+          ]
+        }
+      },
+      {
+        "date": "2026-03-19",
+        "kind": "SOLAR",
+        "nasa_catalog": "none",
+        "ss_syzygy_utc_nominal": "2026-03-19T01:27:55Z",
+        "ss_lunar_latitude_arcmin": 75.83158114651103,
+        "swiss_lunar_latitude_arcmin": 105.49467407914642,
+        "swiss_relative_phase_from_ss_target_deg": 0.03455190507622774
+      },
+      {
+        "date": "2026-08-12",
+        "kind": "SOLAR",
+        "nasa_catalog": "total",
+        "ss_syzygy_utc_nominal": "2026-08-12T17:53:00Z",
+        "ss_lunar_latitude_arcmin": 69.10890520314126,
+        "swiss_lunar_latitude_arcmin": 52.87946418694323,
+        "swiss_relative_phase_from_ss_target_deg": 0.14662966999455307
+      },
+      {
+        "date": "2026-08-28",
+        "kind": "LUNAR",
+        "nasa_catalog": "partial",
+        "ss_syzygy_utc_nominal": "2026-08-28T03:23:18Z",
+        "ss_lunar_latitude_arcmin": 3.6436446653009282,
+        "swiss_lunar_latitude_arcmin": 25.310666205076167,
+        "swiss_relative_phase_from_ss_target_deg": -0.4580609243459719,
+        "model_contact_roots": {
+          "outer_partial": [
+            "2026-08-28T01:30:44Z",
+            "2026-08-28T05:14:49Z"
+          ],
+          "inner_totality": [
+            "2026-08-28T02:33:49Z",
+            "2026-08-28T04:11:35Z"
+          ]
+        }
+      },
+      {
+        "date": "2026-09-11",
+        "kind": "SOLAR",
+        "nasa_catalog": "none",
+        "ss_syzygy_utc_nominal": "2026-09-11T03:04:02Z",
+        "ss_lunar_latitude_arcmin": -70.13807243750017,
+        "swiss_lunar_latitude_arcmin": -99.69281453673342,
+        "swiss_relative_phase_from_ss_target_deg": -0.20871193869379567
+      }
+    ],
+    "jya_manda": [
+      {
+        "date": "2026-02-17",
+        "kind": "SOLAR",
+        "nasa_catalog": "annular",
+        "ss_syzygy_utc_nominal": "2026-02-17T12:00:17Z",
+        "ss_lunar_latitude_arcmin": -69.5245202507436,
+        "swiss_lunar_latitude_arcmin": -55.733252380995324,
+        "swiss_relative_phase_from_ss_target_deg": -0.012897895983826402
+      },
+      {
+        "date": "2026-03-03",
+        "kind": "LUNAR",
+        "nasa_catalog": "total",
+        "ss_syzygy_utc_nominal": "2026-03-03T11:18:15Z",
+        "ss_lunar_latitude_arcmin": 0.45180642689797385,
+        "swiss_lunar_latitude_arcmin": -20.680100982520003,
+        "swiss_relative_phase_from_ss_target_deg": -0.17322326841298263,
+        "model_contact_roots": {
+          "outer_partial": [
+            "2026-03-03T09:26:18Z",
+            "2026-03-03T13:10:21Z"
+          ],
+          "inner_totality": [
+            "2026-03-03T10:29:08Z",
+            "2026-03-03T12:07:31Z"
+          ]
+        }
+      },
+      {
+        "date": "2026-03-19",
+        "kind": "SOLAR",
+        "nasa_catalog": "none",
+        "ss_syzygy_utc_nominal": "2026-03-19T01:27:35Z",
+        "ss_lunar_latitude_arcmin": 75.82824447121493,
+        "swiss_lunar_latitude_arcmin": 105.4775836334904,
+        "swiss_relative_phase_from_ss_target_deg": 0.03149210345327447
+      },
+      {
+        "date": "2026-08-12",
+        "kind": "SOLAR",
+        "nasa_catalog": "total",
+        "ss_syzygy_utc_nominal": "2026-08-12T17:53:28Z",
+        "ss_lunar_latitude_arcmin": 69.10426041839806,
+        "swiss_lunar_latitude_arcmin": 52.854310004400325,
+        "swiss_relative_phase_from_ss_target_deg": 0.15093092816468356
+      },
+      {
+        "date": "2026-08-28",
+        "kind": "LUNAR",
+        "nasa_catalog": "partial",
+        "ss_syzygy_utc_nominal": "2026-08-28T03:23:08Z",
+        "ss_lunar_latitude_arcmin": 3.6469663881724603,
+        "swiss_lunar_latitude_arcmin": 25.3028722744951,
+        "swiss_relative_phase_from_ss_target_deg": -0.4593647964806564,
+        "model_contact_roots": {
+          "outer_partial": [
+            "2026-08-28T01:30:27Z",
+            "2026-08-28T05:14:34Z"
+          ],
+          "inner_totality": [
+            "2026-08-28T02:33:36Z",
+            "2026-08-28T04:11:24Z"
+          ]
+        }
+      },
+      {
+        "date": "2026-09-11",
+        "kind": "SOLAR",
+        "nasa_catalog": "none",
+        "ss_syzygy_utc_nominal": "2026-09-11T03:04:08Z",
+        "ss_lunar_latitude_arcmin": -70.1409009037187,
+        "swiss_lunar_latitude_arcmin": -99.69723333713098,
+        "swiss_relative_phase_from_ss_target_deg": -0.20792652566845504
+      }
+    ],
+    "jya_manda_non_source_node_perturbation": [
+      {
+        "date": "2026-02-17",
+        "kind": "SOLAR",
+        "nasa_catalog": "annular",
+        "ss_syzygy_utc_nominal": "2026-02-17T12:00:17Z",
+        "ss_lunar_latitude_arcmin": -49.891888213074346,
+        "swiss_lunar_latitude_arcmin": -55.733252380995324,
+        "swiss_relative_phase_from_ss_target_deg": -0.012897895983826402
+      },
+      {
+        "date": "2026-03-03",
+        "kind": "LUNAR",
+        "nasa_catalog": "total",
+        "ss_syzygy_utc_nominal": "2026-03-03T11:18:15Z",
+        "ss_lunar_latitude_arcmin": -19.67098762395208,
+        "swiss_lunar_latitude_arcmin": -20.680100982520003,
+        "swiss_relative_phase_from_ss_target_deg": -0.17322326841298263,
+        "model_contact_roots": {
+          "outer_partial": [
+            "2026-03-03T09:29:40Z",
+            "2026-03-03T13:00:21Z"
+          ],
+          "inner_totality": [
+            "2026-03-03T10:43:57Z",
+            "2026-03-03T11:46:04Z"
+          ]
+        }
+      },
+      {
+        "date": "2026-03-19",
+        "kind": "SOLAR",
+        "nasa_catalog": "none",
+        "ss_syzygy_utc_nominal": "2026-03-19T01:27:35Z",
+        "ss_lunar_latitude_arcmin": 94.87270656145462,
+        "swiss_lunar_latitude_arcmin": 105.4775836334904,
+        "swiss_relative_phase_from_ss_target_deg": 0.03149210345327447
+      },
+      {
+        "date": "2026-08-12",
+        "kind": "SOLAR",
+        "nasa_catalog": "total",
+        "ss_syzygy_utc_nominal": "2026-08-12T17:53:28Z",
+        "ss_lunar_latitude_arcmin": 49.46400194103049,
+        "swiss_lunar_latitude_arcmin": 52.854310004400325,
+        "swiss_relative_phase_from_ss_target_deg": 0.15093092816468356
+      },
+      {
+        "date": "2026-08-28",
+        "kind": "LUNAR",
+        "nasa_catalog": "partial",
+        "ss_syzygy_utc_nominal": "2026-08-28T03:23:08Z",
+        "ss_lunar_latitude_arcmin": 23.753445217719438,
+        "swiss_lunar_latitude_arcmin": 25.3028722744951,
+        "swiss_relative_phase_from_ss_target_deg": -0.4593647964806564,
+        "model_contact_roots": {
+          "outer_partial": [
+            "2026-08-28T01:37:37Z",
+            "2026-08-28T05:00:28Z"
+          ],
+          "inner_totality": [
+            "2026-08-28T03:08:01Z",
+            "2026-08-28T03:30:04Z"
+          ]
+        }
+      },
+      {
+        "date": "2026-09-11",
+        "kind": "SOLAR",
+        "nasa_catalog": "none",
+        "ss_syzygy_utc_nominal": "2026-09-11T03:04:08Z",
+        "ss_lunar_latitude_arcmin": -89.31939341365707,
+        "swiss_lunar_latitude_arcmin": -99.69723333713098,
+        "swiss_relative_phase_from_ss_target_deg": -0.20792652566845504
+      }
+    ]
+  }
+}

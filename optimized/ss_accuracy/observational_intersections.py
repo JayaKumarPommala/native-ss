@@ -25,8 +25,8 @@ def _wrap(x):
 
 
 class _AnchoredCore(r94_workflows.Core):
-    def __init__(self, witness, moon_offset, node_offset):
-        super().__init__(witness)
+    def __init__(self, witness, moon_offset, node_offset, *, manda_witness=None):
+        super().__init__(witness, manda_witness=manda_witness)
         self.moon_offset = float(moon_offset)
         self.node_offset = float(node_offset)
 
@@ -41,7 +41,9 @@ class _AnchoredCore(r94_workflows.Core):
         return super().unwrapped_phase_local(t, ref) + self.moon_offset
 
 
-def _initialize(anchor, witness):
+def _initialize(anchor, witness, manda_witness=None):
+    if manda_witness is not None and manda_witness not in exact.TABLES:
+        raise ValueError('unknown manda jyā witness')
     required = {'jd_nominal_ut', 'moon_minus_sun_deg', 'moon_latitude_arcmin',
                 'latitude_direction', 'source', 'input_kind'}
     if not isinstance(anchor, dict) or set(anchor) != required:
@@ -68,15 +70,13 @@ def _initialize(anchor, witness):
         LOG.debug('source latitude limit exceeded: latitude_arcmin=%.6f', beta)
         return dict(status='INCOMPATIBLE_OBSERVATION', reason='absolute latitude exceeds the SS 270 arcminute limit',
                     observed_latitude_arcmin=beta, allowed_maximum_arcmin=270)
-    core = r94_workflows.Core(intersections.WITNESSES[witness])
+    core = r94_workflows.Core(intersections.WITNESSES[witness], manda_witness=manda_witness)
     sun = core.corrected(t, 'Sun')['longitude_deg']
     moon_true = (sun + phase) % 360
     phases = core.reduced(t)
     apogee = phases['Moon.apsis']
     def residual(mean):
-        sine = math.sin(math.radians((mean - apogee) % 360))
-        eq = math.degrees(math.asin((32 - abs(sine) / 3) * sine / 360))
-        return _wrap(mean - eq - moon_true)
+        return _wrap(mean + core.manda_correction(mean, apogee, 'Moon') - moon_true)
     mean_moon = brentq(residual, moon_true - 15, moon_true + 15, xtol=1e-11) % 360
     arc = float(exact.inverse_sine_jya(Fraction(str(beta))*exact.RADIUS/270,
                                        intersections.WITNESSES[witness])['principal_arc_degrees'])
@@ -100,7 +100,7 @@ def lunar_eclipse_anchor(first_contact_jd, middle_jd, moon_minus_sun_deg,
                          moon_diameter_arcmin, umbra_diameter_arcmin,
                          relative_speed_arcmin_day, *, latitude_hemisphere,
                          latitude_direction, source, input_kind,
-                         witness='RANGANATHA_RECURRENCE'):
+                         witness='RANGANATHA_RECURRENCE', manda_witness=None):
     """Invert SS IV.12–13 with a supplied umbral contact and half-duration.
 
     Source-plane, constant-radius/relative-speed approximation. The supplied
@@ -134,30 +134,33 @@ def lunar_eclipse_anchor(first_contact_jd, middle_jd, moon_minus_sun_deg,
     # the resulting state or modifying the source rates.
     if witness not in intersections.WITNESSES:
         raise ValueError('supported witness required')
-    initialization = _initialize(anchor, witness)
-    return dict(status='DERIVED' if initialization['status'] == 'INITIALIZED' else initialization['status'],
+    initialization = _initialize(anchor, witness, manda_witness)
+    result = dict(status='DERIVED' if initialization['status'] == 'INITIALIZED' else initialization['status'],
                 anchor=anchor, initialization_check=initialization,
                 half_duration_days=mid-first, half_sum_arcmin=half_sum,
                 longitudinal_distance_arcmin=longitudinal_distance,
                 witness=witness,
                 source_rule='SS IV.12–13 inverted',
                 qualification='Derived from supplied inputs; contact timing, disk scale and branch uncertainty remain external.')
+    if manda_witness is not None:
+        result['manda_witness'] = manda_witness
+    return result
 
 
 def observed_eclipse_intersections(start, end, axis, *, anchor,
-                                   witness='RANGANATHA_RECURRENCE', kind='BOTH'):
+                                   witness='RANGANATHA_RECURRENCE', kind='BOTH', manda_witness=None):
     """Initialize relative phases at an observation and propagate fixed SS rates."""
     if axis != r94_workflows.AXIS:
         raise ValueError('explicit R94_NOMINAL_JD axis required')
     if witness not in intersections.WITNESSES or kind not in ('SOLAR', 'LUNAR', 'BOTH'):
         raise ValueError('supported witness and kind required')
-    initialization = _initialize(anchor, witness)
+    initialization = _initialize(anchor, witness, manda_witness)
     if initialization['status'] != 'INITIALIZED':
         return dict(status='INCOMPATIBLE_OBSERVATION', initialization=initialization, events=[])
-    session = r94_workflows.Session(start, end, intersections.WITNESSES[witness])
+    session = r94_workflows.Session(start, end, intersections.WITNESSES[witness], manda_witness=manda_witness)
     session.core = _AnchoredCore(intersections.WITNESSES[witness],
                                  initialization['moon_mean_phase_offset_deg'],
-                                 initialization['lunar_node_phase_offset_deg'])
+                                 initialization['lunar_node_phase_offset_deg'], manda_witness=manda_witness)
     events = []
     for typ in (('SOLAR', 'LUNAR') if kind == 'BOTH' else (kind,)):
         phases = session.events('NEW_MOON' if typ == 'SOLAR' else 'FULL_MOON')
@@ -168,12 +171,15 @@ def observed_eclipse_intersections(start, end, axis, *, anchor,
     when = initialization['anchor_jd_nominal_ut']
     relation = ('BEFORE_OR_AT_WINDOW_START' if when <= session.lo else
                 'AFTER_OR_AT_WINDOW_END' if when >= session.hi else 'INSIDE_WINDOW')
-    return dict(status='COMPUTED', axis=axis, witness=witness, initialization=initialization,
+    result = dict(status='COMPUTED', axis=axis, witness=witness, initialization=initialization,
                 anchor_window_relation=relation,
                 events=events, qualification='Initialized from declared relative inputs; no observer site or rate change. Holdout validation is separate.')
+    if manda_witness is not None:
+        result['manda_witness'] = manda_witness
+    return result
 
 
-def lunar_shadow_series(instants, axis, *, anchor=None, witness='RANGANATHA_RECURRENCE'):
+def lunar_shadow_series(instants, axis, *, anchor=None, witness='RANGANATHA_RECURRENCE', manda_witness=None):
     """Planar Earth-shadow/Moon intersections at explicitly supplied instants.
 
     Evaluates the SS IV source model at each given instant, using both
@@ -189,14 +195,14 @@ def lunar_shadow_series(instants, axis, *, anchor=None, witness='RANGANATHA_RECU
         raise ValueError('instant outside supported nominal day window')
     initialization = None
     if anchor is None:
-        core = r94_workflows.Core(intersections.WITNESSES[witness])
+        core = r94_workflows.Core(intersections.WITNESSES[witness], manda_witness=manda_witness)
     else:
-        initialization = _initialize(anchor, witness)
+        initialization = _initialize(anchor, witness, manda_witness)
         if initialization['status'] != 'INITIALIZED':
             return dict(status='INCOMPATIBLE_OBSERVATION', initialization=initialization, instants=[])
         core = _AnchoredCore(intersections.WITNESSES[witness],
                              initialization['moon_mean_phase_offset_deg'],
-                             initialization['lunar_node_phase_offset_deg'])
+                             initialization['lunar_node_phase_offset_deg'], manda_witness=manda_witness)
     rows = []
     for t in times:
         sun = core.corrected(t, 'Sun')['longitude_deg']
@@ -215,5 +221,8 @@ def lunar_shadow_series(instants, axis, *, anchor=None, witness='RANGANATHA_RECU
                          planar_center_separation_arcmin=separation,
                          lunar_diameter_arcmin=moon_diameter, umbra_diameter_arcmin=umbra_diameter,
                          intersection_status=state.removesuffix('_AT_OPPOSITION')))
-    return dict(status='COMPUTED', axis=axis, witness=witness, initialization=initialization,
+    result = dict(status='COMPUTED', axis=axis, witness=witness, initialization=initialization,
                 instants=rows, qualification='Geocentric planar SS approximation. No observer location, local visibility or measured-input claim.')
+    if manda_witness is not None:
+        result['manda_witness'] = manda_witness
+    return result

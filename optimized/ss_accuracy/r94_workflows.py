@@ -34,10 +34,13 @@ class Observer:
 class Core:
     # Minimal R94 native_core protocol: the original callbacks only need
     # these luminary laws, corrected longitude, ayana and finite-difference speed.
-    def __init__(self,latitude_witness=None):
+    def __init__(self,latitude_witness=None,*,manda_witness=None):
         if latitude_witness is not None and latitude_witness not in e.TABLES:
             raise ValueError('unknown lunar latitude jyā witness')
+        if manda_witness is not None and manda_witness not in e.TABLES:
+            raise ValueError('unknown manda jyā witness')
         self.latitude_witness=latitude_witness
+        self.manda_witness=manda_witness
         self.engine=SimpleNamespace(profile=PROFILE)
         self.kernel=SimpleNamespace(laws={k:SimpleNamespace(rate=r*3600) for k,r in RATES.items()})
     @lru_cache(maxsize=512)
@@ -52,8 +55,17 @@ class Core:
         if body not in ('Sun','Moon'):raise ValueError('R94 luminary-only adapter')
         # Direct transcription of native_core.NativeCore.corrected, reference
         # (continuous luminary manda even in its SS_RECEIVED_JYA profile).
-        A=p[body+'.apsis'];s=sin(radians((L-A)%360));c=degrees(asin(((14 if body=='Sun' else 32)-abs(s)/3)*s/360))
-        return {'longitude_deg':(L-c)%360,'apsis_deg':A,'manda_deg':-c}
+        A=p[body+'.apsis']; correction=self.manda_correction(L,A,body)
+        return {'longitude_deg':(L+correction)%360,'apsis_deg':A,'manda_deg':correction}
+    def manda_correction(self,mean,apsis,body):
+        if body not in ('Sun','Moon'):raise ValueError('luminary required')
+        anomaly=(mean-apsis)%360
+        if self.manda_witness is None:
+            s=sin(radians(anomaly))
+            return -degrees(asin(((14 if body=='Sun' else 32)-abs(s)/3)*s/360))
+        jy=e.sine_sample(str(anomaly),self.manda_witness)['jya']
+        ep=Q(14 if body=='Sun' else 32)-abs(jy)/e.RADIUS/3
+        return -float(e.inverse_sine_jya(jy*ep/360,self.manda_witness)['principal_arc_degrees'])
     def speed(self,t,body,h=Q(1,500)):
         t=Q(t);h=Q(h)
         if h<=0:raise ValueError('positive finite difference step required')
@@ -68,14 +80,14 @@ class Core:
         return float(mean-ref)+self.corrected(t,'Moon')['manda_deg']-self.corrected(t,'Sun')['manda_deg']
 
 class Session:
-    def __init__(self,start,end,latitude_witness=None):
+    def __init__(self,start,end,latitude_witness=None,*,manda_witness=None):
         self.start,self.end=rational(start),rational(end)
         self.lo,self.hi=sorted((self.start,self.end))
         if not 0<self.hi-self.lo<=366:raise ValueError('distinct endpoints, at most 366 nominal days')
         # Bound rational day arguments to historically useful range and avoid
         # unsupported float-magnitude regimes in root/contact callbacks.
         if max(abs(self.lo),abs(self.hi))>10_000_000:raise ValueError('nominal date outside supported numeric window')
-        self.core=Core(latitude_witness)
+        self.core=Core(latitude_witness,manda_witness=manda_witness)
         self.e=SimpleNamespace(profile=PROFILE,native_core=lambda:self.core)
     def events(self,kind):
         if kind not in ('NEW_MOON','FULL_MOON'):raise ValueError('syzygy stream only')
@@ -107,22 +119,27 @@ def _observer(observer):
         raise ValueError('finite observer coordinates required')
     return Observer(float(observer['latitude']),float(observer['longitude']),observer['model'])
 
-def syzygies(start,end,axis,kind):
-    _axis(axis);return Session(start,end).events(kind)
+def syzygies(start,end,axis,kind,*,manda_witness=None):
+    _axis(axis)
+    result=Session(start,end,manda_witness=manda_witness).events(kind)
+    if manda_witness is not None:result['manda_witness']=manda_witness
+    return result
 
-def eclipse_pipeline(start,end,axis,observer=None,*,latitude_witness=None,**options):
-    _axis(axis);session=Session(start,end,latitude_witness)
+def eclipse_pipeline(start,end,axis,observer=None,*,latitude_witness=None,manda_witness=None,**options):
+    _axis(axis);session=Session(start,end,latitude_witness,manda_witness=manda_witness)
     obs=None if observer is None else _observer(observer)
     result={'axis':AXIS,'native_profile':PROFILE,'source_result':pipeline.source_eclipse_pipeline(session,obs,**options)}
     if latitude_witness is not None:result['latitude_witness']=latitude_witness
+    if manda_witness is not None:result['manda_witness']=manda_witness
     return result
 
-def parallax_rule(rule_id,mid,axis,observer,*,latitude_witness=None,**options):
+def parallax_rule(rule_id,mid,axis,observer,*,latitude_witness=None,manda_witness=None,**options):
     _axis(axis);t=rational(mid)
     if abs(t)>10_000_000:raise ValueError('nominal date outside supported numeric window')
     if rule_id not in ('SS-P08','SS-P12','SS-P13'):raise ValueError('unsupported callback rule')
-    result={'axis':AXIS,'native_profile':PROFILE,'source_result':v.SOURCE_RULES[rule_id](Core(latitude_witness),t,_observer(observer),**options)}
+    result={'axis':AXIS,'native_profile':PROFILE,'source_result':v.SOURCE_RULES[rule_id](Core(latitude_witness,manda_witness=manda_witness),t,_observer(observer),**options)}
     if latitude_witness is not None:result['latitude_witness']=latitude_witness
+    if manda_witness is not None:result['manda_witness']=manda_witness
     return result
 
 def latitude_callback(spec):
@@ -134,8 +151,9 @@ def latitude_callback(spec):
         if not all(map(isfinite,(m,n,vm,vn))) or vm<=0 or vn>0:raise ValueError('positive lunar and nonpositive signed node rate required')
         return lambda h:iv.lunar_latitude_arcmin(m+h*vm/60,n+h*vn/60) if abs(h)<=120 else None
     if spec.get('model')=='R94_CORRECTED_LUMINARIES':
-        if set(spec)!={'model','axis','mid'}:raise ValueError('explicit R94 day axis and midpoint required')
-        _axis(spec['axis']);t=rational(spec['mid']);c=Core()
+        if set(spec) not in ({'model','axis','mid'},{'model','axis','mid','manda_witness'}):
+            raise ValueError('explicit R94 day axis and midpoint required')
+        _axis(spec['axis']);t=rational(spec['mid']);c=Core(manda_witness=spec.get('manda_witness'))
         if abs(t)>10_000_000:raise ValueError('nominal date outside supported numeric window')
         def lat(h):
             if abs(h)>120:return None

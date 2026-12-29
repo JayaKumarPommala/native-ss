@@ -3,6 +3,7 @@ import csv
 from datetime import date
 from html import escape
 from math import gcd
+from pathlib import Path
 
 GROUP = 'Commentaries'
 ITEMS = [
@@ -11,6 +12,7 @@ ITEMS = [
     ('commentary-paramesvara', 'Parameśvara'),
     ('commentary-kamalakara', 'Kamalākara'),
     ('commentary-visvanatha', 'Viśvanātha and the copyist'),
+    ('kantipura', 'Kāntipura · Viṣṭi at sunrise'),
     ('commentary-burgess', 'Burgess and the appendix'),
     ('commentary-grahas', 'Mean and true conjunctions'),
     ('commentary-calendar', 'Ahargaṇa and weekdays'),
@@ -140,7 +142,8 @@ def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navc
         'Read the distinction between a calculated mean and a visible position.',
         'Trace the lunar apogee, node and the positive 14° ayana example.',
         'Follow four quadrants and see why the direction changes at Kali 1800.',
-        'Compare three era labels in the Kāntipura copying statement.',
+        'Compare the three era labels in the Kāntipura copying note.',
+        'Trace the 11-minute gap and compare six other dated commentary records.',
         'Separate the backward-calculation hypothesis from the original verses.',
         'Recompute the recurrence and all seven corrected longitudes.',
         'Inspect every dated input, weekday and Julian calendar result.',
@@ -153,7 +156,7 @@ def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navc
         metric(weekday, 'Weekday from SS I.51–52')+metric('0°', 'Seven mean longitudes')+
         metric('11.71°', 'Corrected span · Raṅganātha table')+'</div>'+
         '<div class="topic-grid">'+''.join(navcard(label, desc, '#'+key,
-         'Text and interpretation' if i < 5 else 'Reproduce the calculation', str(i+1))
+         'Text and interpretation' if key not in ('commentary-grahas', 'commentary-calendar', 'commentary-eclipses') else 'Reproduce the calculation', str(i+1))
          for i, ((key, label), desc) in enumerate(zip(ITEMS[1:], descriptions, strict=True)))+'</div>'+
         panel('How to read the evidence', '<p>Start with the Sanskrit verse. Follow the links to its translation and formulas, then compare the named glosses. A copying date dates the manuscript. An eclipse prediction tests a calculation. Only a separately recorded sighting can test an observed event.</p><p>'+
               link('#corpus', 'Browse all 500 verse records')+' · '+link('#library','Source audit')+' · '+link('#issues','Issue ledger')+'</p>'))
@@ -180,7 +183,14 @@ def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navc
               '<p>The earlier seasonal audit found a 57.48° average difference against an external reference over four crossings. That number is not a textual constant or an input to the date calculation. The separate R94 eclipse profile uses the opposite sign. Both signs give zero at Kali 0.</p>')+
         sources('SS.3.9; SS.3.10; SS.3.11; SS.3.12; SS.14.7; SS.14.10', three,(refs['KP'],'Kamalākara · printed commentary')))
 
+    # Use the same assessment in the atlas and the offline reader.
+    report = Path(__file__).with_name('kantipura.html').read_text(encoding='utf-8')
+    body = report.partition('<main>')[2].partition('</main>')[0]
+    if not body or '</main>' not in report:
+        raise ValueError('Missing Kāntipura assessment')
+    (out/'kantipura.html').write_text(report, encoding='utf-8')
     add('commentary-visvanatha', 'Gahanārthaprakāśikā · Three era labels in one copying note',
+        '<p>'+link('#kantipura', 'Kāntipura · Why is Viṣṭi 11 minutes early?')+'</p>'+
         panel('Kāntipura · NAK 5/631, B 355-15', '<p>The catalogue transcribes the colophon after the close of Chapter XI. The copyist gives Vikrama Saṃvat 1861, Śaka 1726 and 4905 elapsed Kali years. The colophon also mentions Māgha, dark fortnight day 14 and Tuesday. These details describe copying the commentary.</p>'
               '<blockquote lang="sa-Latn">śāke 1726 etat kaliyugagatavarṣe 4905</blockquote>')+
         panel('Recovering the traditional year', table(['Source of era conversion','Elapsed difference','Astronomical year'],[
@@ -188,13 +198,19 @@ def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navc
             ('Vikrama beginning in 58 BCE', f'4905 − 1861 = {vs_gap}', f'−57 − {vs_gap} = {-57-vs_gap}')])+
             f'<p>Astronomical year zero is 1 BCE, so year {year} is {result}. This comparison uses the era starts in Burgess’s additional note 12 and treats the labels as comparable year counts. Solar and lunisolar years can start on different days.</p>')+
         panel('Does the weekday agree with the lunar date?',
-              '<p>The copying note says Tuesday, dark fourteenth, with 19 solar days of Māgha elapsed. Taking Māgha to start at Makara ingress, both SS sine tables put the Sun–Moon elongation between 336° and 348° across this Tuesday midnight. Times below are elapsed SS days on the reference meridian.</p>'+
+              '<p>The copying note gives Tuesday, dark fourteenth and a solar count of 19 in Māgha. Taking Māgha to start at Makara ingress, both SS sine tables put the Sun–Moon elongation between 336° and 348° across this Tuesday midnight. Times below are elapsed SS days on the reference meridian.</p>'+
               table(['Sine table','Makara ingress','Dark fourteenth','Midnight within it'],
                     [(w.split('_')[0].title().replace('Ranganatha','Raṅganātha'), f'{ing:,.3f}',
                       f'{lo:,.3f} to {hi:,.3f}', f'{d:,} · {wd}') for w,ing,lo,hi,d,wd in checks])+
-              f'<p>Nineteen full days after ingress gives day {checks[0][1]+19:,.3f}, after the tithi has ended. The weekday and lunar day agree, but the literal elapsed solar interval does not. Local day numbering and the stated watch at Kāntipura remain unverified. No day was shifted to force agreement.</p>')+
+              f'<p>The earlier check added nineteen 24-hour periods to ingress and reached day {checks[0][1]+19:,.3f}. That count differs from the solar degrees defined in XIV.</p>'+
+              '<p>The midnight test identifies the weekday and tithi. A karaṇa changes within a tithi, so the copying time requires the separate Kāntipura analysis.</p>')+
         callout('One record, two calculations','Both subtractions share a copyist and an era convention. The note can support a traditional year. It cannot establish an exact midnight or an ancient observation.')+
-        sources('SS.1.48; SS.1.51; SS.2.66; SS.14.9; SS.14.10; SS.14.12', (refs['N16'],'Catalogue transcription · end of Chapter XI and copying note'),notes))
+        sources('SS.1.48; SS.1.51; SS.2.66; SS.2.67; SS.2.68; SS.2.69; SS.14.9; SS.14.10; SS.14.12; SS.14.13; SS.14.18; SS.14.19', (refs['N16'],'Catalogue transcription · end of Chapter XI and copying note'),notes))
+
+    add('kantipura', 'Was Viṣṭi recorded at sunrise? · NAK 5/631 · Kali 4905',
+        '<p>'+link('kantipura.html', 'Open the standalone assessment')+' · '+
+        link('#commentary-visvanatha', 'Compare the three eras')+' · '+
+        link('#issue-KTP-02', 'View the timing issue')+'</p>'+body)
 
     add('commentary-burgess','Translation and notes · How was the starting date chosen?',
         panel('Three different questions',table(['Question','Finding'],[

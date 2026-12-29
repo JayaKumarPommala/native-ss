@@ -172,6 +172,7 @@ def build_atlas(out, accuracy_html):
     pages=[]
     overview_cards=[
         ('Commentaries','Read the Sanskrit glosses, trace Kali day zero and compare dated eclipses.','#commentaries','Text and chronology','क'),
+        ('Kāntipura · Viṣṭi at sunrise','Check the 11-minute gap between the change of karaṇa and the copying watch. Compare dated commentary manuscripts.','#kantipura','Commentaries','◴'),
         ('Issue ledger','Search fixes and open questions by source, cause and result. Compare solar readings from 1400 to 2026.','#issues','Research & validation','☷'),
         ('Mathematical foundation','Epoch, revolution counts, ahargaṇa and native jyā arithmetic.','#foundation','SS I–III','∑'),
         ('Sector clock','Rotate Earth-centered graha needles and inspect stellar alignments.','#clock','Interactive','◉'),

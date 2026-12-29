@@ -96,6 +96,12 @@ def test(out):
         assert all(x in block for x in ("Research and source evidence","Derived calculations and interpretation","Documents and references")),key
     assert html.count('1,791,885 · Tuesday') == 2
     assert '1,791,886.668' in html and '1,791,885.944' in html
+    assert p.topic_groups['kantipura'] == 'Commentaries'
+    assert 'href="#kantipura"' in html.split('id="overview"',1)[1].split('</section>',1)[0]
+    report = (out/'kantipura.html').read_text(encoding='utf-8')
+    assert report == Path(__file__).with_name('kantipura.html').read_text(encoding='utf-8')
+    assert report.split('<main>',1)[1].split('</main>',1)[0] in html.split('id="kantipura"',1)[1].split('</section>',1)[0]
+    assert summary['KTP-01'] == 'Partial' and summary['KTP-02'] == 'Open'
     assert 'obliquity-ss-inverse' in p.pages
     inverse=json.loads((out/'data'/'OBLIQUITY_INVERSE_FIXTURE.json').read_text())
     assert inverse['status']=='UNIQUE_NATIVE_GEOMETRY' and not inverse['authenticated']

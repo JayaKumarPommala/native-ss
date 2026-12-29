@@ -1,0 +1,253 @@
+"""Build a commentary reader and a reproducible calendar audit, without a civil Kali epoch."""
+import csv
+from datetime import date
+from html import escape
+from math import gcd
+
+GROUP = 'Commentaries'
+ITEMS = [
+    ('commentaries', 'Kali 0 and the evidence'),
+    ('commentary-ranganatha', 'Raṅganātha'),
+    ('commentary-paramesvara', 'Parameśvara'),
+    ('commentary-kamalakara', 'Kamalākara'),
+    ('commentary-visvanatha', 'Viśvanātha and the copyist'),
+    ('commentary-burgess', 'Burgess and the appendix'),
+    ('commentary-grahas', 'Mean and true conjunctions'),
+    ('commentary-calendar', 'Ahargaṇa and weekdays'),
+    ('commentary-eclipses', 'Eclipses and dated observations'),
+]
+EDITION = 'https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/'
+BOOK = 'https://classicalastrologer.com/wp-content/uploads/2018/04/surya_siddhanta_english.pdf#page='
+DAYS = 'Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split()
+
+
+def julian_label(jdn):
+    # Pure Julian civil calendar inversion. Year 0 denotes 1 BCE.
+    c = jdn + 32082
+    n = (4*c+3)//1461
+    rem = c - (1461*n)//4
+    m = (5*rem+2)//153
+    year = n - 4800 + m//10
+    month = m + 3 - 12*(m//10)
+    day = rem - (153*m+2)//5 + 1
+    return f'{day} {date(2000, month, 1):%b} {1-year} BCE' if year <= 0 else f'{day} {date(2000, month, 1):%b} {year} CE'
+
+
+def trace_calendar(rows, out):
+    from ss_accuracy import exact
+    # I.45–52. The first creation day is Sunday. No absolute epoch or JD axis is read.
+    years = exact.elapsed_creation()['kali_start_since_creation']
+    start = exact.ahargana(years, 0, 0)['civil_days']
+    weekday = DAYS[(start-1) % 7]
+    traces = []
+    for case in rows('DAY_CHECKS_14.csv'):
+        day = date.fromisoformat(case['date'])
+        y, m, t = (int(case[key]) for key in ('kali_years', 'months', 'tithis'))
+        elapsed = exact.ahargana(years+y, m, t)['civil_days'] - start
+        printed = int(case['printed_kali_days'])
+        assert elapsed == int(case['engine_kali_days'])
+        variants = [('Literal inputs', elapsed)]
+        if day.isoformat() == '1854-05-26':
+            # The appendix explicitly returns from the following sunrise to the preceding one.
+            variants.append(('Preceding sunrise, appendix p. 362', printed-1))
+        if printed != elapsed:
+            variants.append(('Printed day, appendix p. 340', printed))
+        for why, count in variants:
+            civil = day.toordinal() + 1721425  # Gregorian ordinal to noon JDN
+            origin = civil - count
+            traces.append(dict(gregorian=day.isoformat(), source=case['source'], years=y,
+                months=m, elapsed_tithis=t, reading=why, raw_days=elapsed, printed_days=printed,
+                days_used=count, civil_jdn=civil, origin_jdn=origin, julian=julian_label(origin),
+                origin_weekday=DAYS[origin%7], weekday_matches_ss=DAYS[origin%7]==weekday,
+                independent_observation=False))
+    with (out/'data'/'kali-calendar-trace.csv').open('w', newline='', encoding='utf-8') as f:
+        writer = csv.DictWriter(f, fieldnames=traces[0])
+        writer.writeheader()
+        writer.writerows(traces)
+    return start, weekday, traces
+
+
+def table(headers, rows):
+    head = ''.join(f'<th scope="col">{escape(h)}</th>' for h in headers)
+    body = ''.join('<tr>'+''.join(f'<td data-label="{escape(h)}">{escape(str(x))}</td>'
+                   for h, x in zip(headers, row, strict=True))+'</tr>' for row in rows)
+    return f'<div class="table-wrap"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def colophon_check(start, year):
+    """Check the copyist's Tuesday and tithi in relative SS days only."""
+    from ss_accuracy import exact, ss_only
+    from fractions import Fraction
+
+    def rising(lo, hi, residual):
+        if not residual(lo) < 0 < residual(hi):
+            raise ValueError('Missing upward crossing in the colophon check')
+        while hi-lo > Fraction(1, 86400):
+            mid = (lo+hi)/2
+            if residual(mid) < 0:
+                lo = mid
+            else:
+                hi = mid
+        return float((lo+hi)/2)
+
+    def longitude(t, body):
+        return ss_only.planet_state(t, body, witness, motion_radius='TRIJYA')['true_longitude_deg']
+
+    def tithi_boundary(t, angle):
+        return (longitude(t, 'MOON')-longitude(t, 'SUN')-angle+180) % 360-180
+
+    checks = []
+    for witness in ('GRETIL_NUMBER_WORDS', 'RANGANATHA_RECURRENCE'):
+        base = Fraction(year*exact.CIVIL, exact.MY)
+        ingress = rising(base+250, base+290, lambda t: longitude(t, 'SUN')-270)
+        # Bracket the nearby dark fourteenth without using its weekday to choose a day.
+        d = int(ingress)
+        begin, end = [rising(Fraction(d+15), Fraction(d+23),
+                             lambda t: tithi_boundary(t, angle)) for angle in (336, 348)]
+        day = int(begin)+1
+        checks.append((witness, ingress, begin, end, day, DAYS[(start+day-1)%7]))
+    return checks
+
+
+def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navcard):
+    from ss_accuracy import exact, ss_only
+    from ss_accuracy.epoch_rules import BODIES
+    start, weekday, traces = trace_calendar(rows, out)
+    refs = {r['id']: r['url'] for r in rows('REFERENCES_15.csv')}
+    titles = dict(ITEMS)
+    pages = []
+
+    def add(key, intro, body):
+        i = list(titles).index(key)
+        next_key, name = ITEMS[(i+1) % len(ITEMS)]
+        footer = '<p class="commentary-next">'+link('#'+next_key, 'Next · '+name)+'</p>'
+        pages.append(page(key, titles[key], body+footer, intro, GROUP))
+
+    def sources(verses, *documents):
+        return panel('Read the evidence', '<p>'+verse_links(verses)+'</p><ul>'+
+                     ''.join('<li>'+link(url, name)+'</li>' for url, name in documents)+'</ul>')
+
+    one = (EDITION+'01/', 'Chapter I · Sanskrit text, commentaries and notes')
+    three = (EDITION+'03/', 'Chapter III · signs, quadrants and the shadow test')
+    notes = (EDITION+'14/', 'Additional note 12 and the eclipse calculations after Chapter XIV')
+    kali, saka, vikrama = 4905, 1726, 1861
+    checks = colophon_check(start, kali)
+    gap = kali-saka
+    vs_gap = kali-vikrama
+    year = 78-gap
+    result = f'{1-year} BCE'
+    descriptions = [
+        'Read the distinction between a calculated mean and a visible position.',
+        'Trace the lunar apogee, node and the positive 14° ayana example.',
+        'Follow four quadrants and see why the direction changes at Kali 1800.',
+        'Compare three era labels in the Kāntipura copying statement.',
+        'Separate the backward-calculation hypothesis from the original verses.',
+        'Recompute the recurrence and all seven corrected longitudes.',
+        'Inspect every dated input, weekday and Julian calendar result.',
+        'Check the 1854 and 1860 calculations and the limits of the evidence.',
+    ]
+    add('commentaries', 'What does Kali 0 mean, and how securely can we date it?',
+        callout('A calendar date and a physical event are different claims',
+                'The commentaries support a mean conjunction. A copyist’s era labels and the worked calendar recover the traditional date. None of the dated examples examined records a seven-graha sighting at Kali 0.')+
+        '<div class="atlas-metrics">'+metric(result, 'Year from the era comparison')+
+        metric(weekday, 'Weekday from SS I.51–52')+metric('0°', 'Seven mean longitudes')+
+        metric('11.71°', 'Corrected span · Raṅganātha table')+'</div>'+
+        '<div class="topic-grid">'+''.join(navcard(label, desc, '#'+key,
+         'Text and interpretation' if i < 5 else 'Reproduce the calculation', str(i+1))
+         for i, ((key, label), desc) in enumerate(zip(ITEMS[1:], descriptions, strict=True)))+'</div>'+
+        panel('How to read the evidence', '<p>Start with the Sanskrit verse. Follow the links to its translation and formulas, then compare the named glosses. A copying date dates the manuscript. An eclipse prediction tests a calculation. Only a separately recorded sighting can test an observed event.</p><p>'+
+              link('#corpus', 'Browse all 500 verse records')+' · '+link('#library','Source audit')+' · '+link('#issues','Issue ledger')+'</p>'))
+
+    add('commentary-ranganatha', 'Gūḍhārthaprakāśaka · What is equal at the beginning of Meṣa?',
+        panel('SS I.57 · End of Kṛta', '<blockquote lang="sa">अस्मिन् कृतयुगस्यान्ते सर्वे मध्यगता ग्रहाः ।<br>विना तु पातमन्दोच्चान् मेषादौ तुल्यताम् इताः ॥</blockquote>'
+              '<p>At the end of Kṛta the seven grahas have equal mean longitudes at the start of Meṣa. The verse excludes the nodes and apsides.</p>')+
+        panel('A shorter calculation', '<p>Raṅganātha reads I.56 as counting from the start of Tretā. His gloss on I.57 explains equality through calculated longitudes and completed revolutions. The verse itself names the end of Kṛta. The recurrence supplies the link to Kali.</p><p>'+
+              link('#commentary-grahas','Compare both epochs and the intermediate return')+'</p>')+
+        sources('SS.1.56; SS.1.57; SS.1.58; SS.2.43', one, (refs['RT'],'Raṅganātha · commentary transcription')))
+
+    add('commentary-paramesvara', 'Vivaraṇa · Which quantities carry across the epoch?',
+        panel('SS I.24 and I.57', '<blockquote lang="sa">अस्मिन्पक्षे कलियुगादौ सर्वे ग्रहाः मीनान्तं गताः स्युः ।</blockquote>'
+              '<p>Under this reckoning the grahas reach the end of Mīna as Kali begins. Parameśvara carries forward three signs for the lunar apogee and six for the ascending node. The word <i>dhruva</i> in the discussion of apsides and nodes denotes a starting value used in computation.</p>')+
+        panel('SS III.11 · A calculated checkpoint', '<p>Parameśvara describes comparing the Sun inferred from a midday shadow with the calculated Sun. The example for 4,533 elapsed Kali years gives about +14°. The existing rule yields +13°59′42″. The passage gives no paired shadow measurement, site and independently dated instant.</p>')+
+        sources('SS.1.24; SS.1.57; SS.3.11; SS.3.12', one, three, (refs['PS'],'K. S. Shukla edition of the Vivaraṇa')))
+
+    add('commentary-kamalakara', 'Sauravāsanā · The phase advances as the displacement reverses.',
+        panel('Bhujā and the four quadrants', '<p>In the gloss on III.10 each quadrant covers 90° of the argument. The folded arc, bhujā, reaches 90° and then decreases. Multiplying by three tenths gives the magnitude of ayana. The side of the origin determines the sign.</p>'+
+              table(['Kali years','Phase','Signed correction'],[
+                  ('0–1800','0° → 90°','0° → −27°'),('1800–3600','90° → 180°','−27° → 0°'),
+                  ('3600–5400','180° → 270°','0° → +27°'),('5400–7200','270° → 360°','+27° → 0°')]))+
+        panel('What changes at the turn?', '<p>Kali years 1799, 1800 and 1801 give −26.985°, −27° and −26.985°. The rate reverses while the angle stays continuous. The completed cycles contribute no extra rotation to add at Kali 0.</p>'
+              '<p>The earlier seasonal audit found a 57.48° average difference against an external reference over four crossings. That number is not a textual constant or an input to the date calculation. The separate R94 eclipse profile uses the opposite sign. Both signs give zero at Kali 0.</p>')+
+        sources('SS.3.9; SS.3.10; SS.3.11; SS.3.12; SS.14.7; SS.14.10', three,(refs['KP'],'Kamalākara · printed commentary')))
+
+    add('commentary-visvanatha', 'Gahanārthaprakāśikā · Three era labels in one copying note',
+        panel('Kāntipura · NAK 5/631, B 355-15', '<p>The catalogue transcribes the colophon after the close of Chapter XI. The copyist gives Vikrama Saṃvat 1861, Śaka 1726 and 4905 elapsed Kali years. The colophon also mentions Māgha, dark fortnight day 14 and Tuesday. These details describe copying the commentary.</p>'
+              '<blockquote lang="sa-Latn">śāke 1726 etat kaliyugagatavarṣe 4905</blockquote>')+
+        panel('Recovering the traditional year', table(['Source of era conversion','Elapsed difference','Astronomical year'],[
+            ('Śaka beginning in 78 CE', f'4905 − 1726 = {gap}', f'78 − {gap} = {year}'),
+            ('Vikrama beginning in 58 BCE', f'4905 − 1861 = {vs_gap}', f'−57 − {vs_gap} = {-57-vs_gap}')])+
+            f'<p>Astronomical year zero is 1 BCE, so year {year} is {result}. This comparison uses the era starts in Burgess’s additional note 12 and treats the labels as comparable year counts. Solar and lunisolar years can start on different days.</p>')+
+        panel('Does the weekday agree with the lunar date?',
+              '<p>The copying note says Tuesday, dark fourteenth, with 19 solar days of Māgha elapsed. Taking Māgha to start at Makara ingress, both SS sine tables put the Sun–Moon elongation between 336° and 348° across this Tuesday midnight. Times below are elapsed SS days on the reference meridian.</p>'+
+              table(['Sine table','Makara ingress','Dark fourteenth','Midnight within it'],
+                    [(w.split('_')[0].title().replace('Ranganatha','Raṅganātha'), f'{ing:,.3f}',
+                      f'{lo:,.3f} to {hi:,.3f}', f'{d:,} · {wd}') for w,ing,lo,hi,d,wd in checks])+
+              f'<p>Nineteen full days after ingress gives day {checks[0][1]+19:,.3f}, after the tithi has ended. The weekday and lunar day agree, but the literal elapsed solar interval does not. Local day numbering and the stated watch at Kāntipura remain unverified. No day was shifted to force agreement.</p>')+
+        callout('One record, two calculations','Both subtractions share a copyist and an era convention. The note can support a traditional year. It cannot establish an exact midnight or an ancient observation.')+
+        sources('SS.1.48; SS.1.51; SS.2.66; SS.14.9; SS.14.10; SS.14.12', (refs['N16'],'Catalogue transcription · end of Chapter XI and copying note'),notes))
+
+    add('commentary-burgess','Translation and notes · How was the starting date chosen?',
+        panel('Three different questions',table(['Question','Finding'],[
+            ('Does the model give a mean conjunction?','Yes. The revolution counts force a common return.'),
+            ('Did observers see all seven at one longitude?','The examined passages provide no contemporary report of that event.'),
+            ('Did astronomers calculate backward?','Burgess proposes this in his notes on I.29–34. He does not supply the original calculation that selected the date.')]))+
+        panel('Where the date enters', '<p>The translation places the traditional epoch at midnight on the Ujjayinī meridian. Its worked example connects January 1860 to a particular Kali year, month and tithi. Reversing that correspondence recovers the calendar convention even when the target date is withheld.</p><p>'+
+              link('#commentary-calendar','Inspect the complete date calculation')+'</p>')+
+        sources('SS.1.29; SS.1.34; SS.1.48; SS.1.56',one,notes,(BOOK+'87','Burgess · calendar example, PDF p. 87')))
+
+    counts = [v for k,v in exact.REV.items() if k not in ('MOON_NODE','MOON_APOGEE')]
+    period = exact.MY // gcd(*counts)
+    planets = []
+    for name in BODIES:
+        state = ss_only.planet_state(0, name, 'RANGANATHA_RECURRENCE', motion_radius='TRIJYA')
+        planets.append((name.title(), f"{state['mean_state']['mean_longitude_deg']}°",
+                        f"{float(state['true_longitude_deg']):.6f}°"))
+    add('commentary-grahas', 'Madhyama and sphuṭa · What can a conjunction establish?',
+        panel('Why the mean positions recur', f'<p>The greatest common divisor of the seven mean revolution counts and the two inner śīghrocca counts is {gcd(*counts)}. Divide the {exact.MY:,} years of a mahāyuga by this divisor to get {period:,} years per common return. Tretā and Dvāpara together span two such returns.</p>'+
+          table(['Boundary','Seven means','Lunar apogee','Lunar node'],[
+              ('End of Kṛta','0°','270°','180°'),('One return later','0°','180°','0°'),('Kali 0','0°','90°','180°')]))+
+        panel('Applying Chapter II at Kali 0', '<p>The Raṅganātha sine table yields the following model positions. The corrections separate the grahas even at day zero.</p>'+
+              table(['Graha','Mean','Corrected'],planets)+
+              '<p>The smallest arc containing the seven is 11.7072° with this table and 11.7054° with the GRETIL number-word table. These are model results. Neither calculation needs a Julian date.</p>')+
+        sources('SS.1.29; SS.1.30; SS.1.31; SS.1.32; SS.1.57; SS.1.58; SS.2.43; SS.2.44; SS.2.45',one,(EDITION+'02/','Chapter II · corrections')))
+
+    jan = next(x for x in traces if x['gregorian']=='1860-01-01')
+    add('commentary-calendar','Count elapsed civil days first. Attach a calendar label only at the end.',
+        panel('1 · Determine the weekday',f'<p>From the completion of creation, I.45–52 gives {start:,} elapsed civil days at Kali 0. Dividing by seven leaves {start%7}. Counting from Sunday as zero gives <strong>{weekday}</strong>. The weekday alone repeats every seven days.</p>')+
+        panel('2 · Reverse the January example',f'<p>Burgess assigns 1 January 1860 to 4,960 completed Kali years, nine months and seven elapsed tithis. The SS intercalation and omission rules yield {start+jan["days_used"]:,} days since creation. The difference is {jan["days_used"]:,} days since Kali began.</p>'
+           f'<div class="equation">{jan["civil_jdn"]:,} − {jan["days_used"]:,} = {jan["origin_jdn"]:,}</div>'
+           f'<p>The first number is the Julian day number for 1 January 1860 Gregorian. Converting the difference to the Julian calendar gives <strong>{jan["origin_weekday"]}, {jan["julian"]}</strong>. Sunday minus {jan["days_used"]:,} days gives the same weekday. The number labels a civil day, with no inferred UTC instant.</p>')+
+        panel('3 · Keep each alternative visible',table(['Gregorian date','Reading','Days since Kali','Julian origin','Weekday'],
+          [(r['gregorian'],r['reading'],f"{r['days_used']:,}",r['julian'],r['origin_weekday']) for r in traces])+
+          '<p>'+link('data/kali-calendar-trace.csv','Download the calculation log (CSV)')+' · '+link('#commentary-eclipses','Why the eclipse rows differ')+'</p>')+
+        callout('What this establishes','The calculation does not use the engine’s fixed Julian epoch. Its calendar anchor already associates 1860 with Kali years, so this checks the traditional chronology. Independent observational verification remains open.')+
+        sources('SS.1.45; SS.1.48; SS.1.49; SS.1.50; SS.1.51; SS.1.52',one,
+                ('data/accuracy-DAY_CHECKS_14.csv','Source inputs and original day counts'),('data/accuracy-BOUNDARIES_15.csv','Reference and local midnight checks')))
+
+    add('commentary-eclipses','What was measured, what was calculated, and which date was used?',
+        panel('26 May 1854 · Williamstown, solar eclipse',
+              '<p>The appendix uses 3,179 years to the Śaka era, then 1,776 completed years. Its initial count gives Kali day 1,809,900. At sunrise the calculated conjunction has already passed. The author explicitly steps back to the preceding sunrise on printed pp. 362–363. Labelling that sunrise with day 1,809,899 recovers the Friday origin. This step belongs to this example alone.</p>'
+              '<p>Coffin’s comparison was published in 1845. It is a prediction for 1854.</p>')+
+        panel('6 February 1860 · Washington, lunar eclipse',
+              '<p>The appendix prints 1,811,981 days. This agrees with the 36 civil days since 1 January. The stated 14 elapsed tithis give 1,811,982 under the literal rule. The local starting midnight falls in tithi 14, with 13 complete. The reference meridian and Washington reach midnight at different instants. The printed inconsistency remains recorded. The comparison is an almanac calculation.</p>')+
+        panel('Other dated material', '<p>The Calcutta examples of 1933 and 1935 use corrected or almanac inputs and are excluded from the derivation. The manuscript notes record copying dates. Parameśvara gives an ayana value by calculation. None supplies an independent timed measurement that fixes Kali 0.</p>'
+              '<p>A usable observation would need a separately dated measurement, its site and time convention, and enough information to reproduce the comparison without an assumed Kali year.</p><p>'+
+              link('#commentary-calendar','Compare the calendar readings')+'</p>')+
+        sources('SS.1.60; SS.1.61; SS.2.66; SS.4.1; SS.5.1',
+                (BOOK+'409','Solar calculation and era inputs · printed pp. 356–357'),
+                (BOOK+'415','Return to the preceding sunrise · printed pp. 362–363'),
+                (BOOK+'392','Lunar calculation · printed pp. 339–340'),notes,
+                ('data/accuracy-DATE_REVIEW_13.tsv','Manuscript date register (TSV)'),
+                ('data/accuracy-DATE_REVIEW_14.csv','Dated calculations and their provenance (CSV)'),
+                ('data/accuracy-ACCURACY15_REPORT.md','Washington midnight assessment')))
+    return pages

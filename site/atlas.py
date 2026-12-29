@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit
 from collections import Counter
 from issue_ledger import build_issues
+import commentaries
 from obliquity_atlas import GROUP as OBLIQUITY_GROUP, ITEMS as OBLIQUITY_ITEMS, build_pages as build_obliquity_pages
 from reader_data import (reference_class, equation_html, REFERENCE_PUBLIC_ALTERNATE, TRANSLATIONS, records)
 
@@ -165,10 +166,12 @@ def build_atlas(out, accuracy_html):
         ('Interactive workflows',[('clock','Sector clock'),('birth','Birth date & time search'),('time','Historical date & time zones'),('examples','JSON requests & CLI')]),
         ('Formulas',[('formulas','All formulas by chapter')]+[(f'formulas-chapter-{int(c["chapter"]):02d}',c['chapter']+'. '+c['name_sanskrit']) for c in chapters]+[('atomic','Atomic rules'),('parameters','Source parameters')]),
         ('Sanskrit verses',[('corpus','All 500 verses by chapter')]+[(f'chapter-{int(c["chapter"]):02d}',c['chapter']+'. '+c['name_sanskrit']) for c in chapters]+[('manuscript','Whish MS 12 & textual review')]),
+        (commentaries.GROUP, commentaries.ITEMS),
         ('Research & validation',[('issues','Issue ledger'),('accuracy','Accuracy & validation'),('benchmarks','Historical benchmarks'),('diagnostics','Diagnostics & failure analysis'),('research','Research audit reports')]),
         ('References',[('library','Source documents & audit status'),('reference-gaps','Unavailable & incomplete sources'),('reference-downloads','Evidence & data downloads'),('repository','Repository & reproduction')])]
     pages=[]
     overview_cards=[
+        ('Commentaries','Read the Sanskrit glosses, trace Kali day zero and compare dated eclipses.','#commentaries','Text and chronology','क'),
         ('Issue ledger','Search fixes and open questions by source, cause and result. Compare solar readings from 1400 to 2026.','#issues','Research & validation','☷'),
         ('Mathematical foundation','Epoch, revolution counts, ahargaṇa and native jyā arithmetic.','#foundation','SS I–III','∑'),
         ('Sector clock','Rotate Earth-centered graha needles and inspect stellar alignments.','#clock','Interactive','◉'),
@@ -189,6 +192,7 @@ def build_atlas(out, accuracy_html):
     <div class="topic-grid">{''.join(navcard(*c) for c in overview_cards)}</div>
     {callout('Model scope','Only Sūrya Siddhānta and its commentary tradition are used for the native astronomical model. Comparative historical and external physical obliquity research are separately labeled. The baseline and constants are unchanged. Declared-input execution and independent source arithmetic are not empirical astronomical accuracy or complete manuscript authentication.')}
     </section>''')
+    pages.extend(commentaries.build_pages(out, rows, page, panel, metric, link, callout, verse_links, navcard))
     pages.append(page('issues','Issue ledger',build_issues(ROOT,out,rows,link,BLOB,metric,verse_links,report_block),
                       'Trace fixes, source readings and unresolved questions to their evidence.','Research & validation'))
     foundation = '''<div class="atlas-metrics">'''+metric('4,320,000','Solar years / mahāyuga')+metric('1,577,917,828','Civil days / mahāyuga')+metric('3,438','Trijyā radius')+metric('24°','SS tabular obliquity')+'''</div>

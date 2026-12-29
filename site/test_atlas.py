@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import argparse
+import commentaries
 import csv
 import json
 import re
@@ -55,8 +56,19 @@ def test(out):
     p=AtlasParser();p.feed((out/'index.html').read_text(encoding='utf-8'))
     assert not [k for k,v in Counter(p.ids).items() if v>1],'Duplicate HTML ids'
     assert set(p.topics)==set(p.pages)|{k for k,n in p.formula_chapters},'Every menu topic must have a page or chapter formula section'
-    assert len(p.menu_names)==7 and set(p.menu_names)=={'atlas-main-menu'},'Main menus must share one exclusive accordion'
-    assert len(p.pages)==36+len(OBLIQUITY_ITEMS) and p.verse_count==500
+    assert len(p.menu_names)==8 and set(p.menu_names)=={'atlas-main-menu'},'Main menus must share one exclusive accordion'
+    assert len(p.pages)==36+len(OBLIQUITY_ITEMS)+len(commentaries.ITEMS) and p.verse_count==500
+    commentary_ids = {k for k,_ in commentaries.ITEMS}
+    for groups in (p.page_groups, p.topic_groups):
+        assert {k for k,v in groups.items() if v == 'Commentaries'} == commentary_ids
+    with (out/'data'/'kali-calendar-trace.csv').open(encoding='utf-8') as f:
+        trace = list(csv.DictReader(f))
+    assert [(r['gregorian'], int(r['days_used']), r['origin_weekday']) for r in trace] == [
+        ('1854-05-26',1809900,'Thursday'), ('1854-05-26',1809899,'Friday'),
+        ('1860-01-01',1811945,'Friday'), ('1860-02-06',1811982,'Thursday'),
+        ('1860-02-06',1811981,'Friday')]
+    assert {r['julian'] for r in trace if r['weekday_matches_ss']=='True'} == {'18 Feb 3102 BCE'}
+    assert all(r['independent_observation']=='False' for r in trace)
     assert p.topic_groups['issues']=='Research & validation'
     issues=json.loads((out/'data/issues.json').read_text(encoding='utf-8'))
     assert len({x['id'] for x in issues})==len(issues)
@@ -82,6 +94,8 @@ def test(out):
     for key,*_ in PROFILES:
         block=html.split(f'id="obliquity-{key}"',1)[1].split('</section>',1)[0]
         assert all(x in block for x in ("Research and source evidence","Derived calculations and interpretation","Documents and references")),key
+    assert html.count('1,791,885 · Tuesday') == 2
+    assert '1,791,886.668' in html and '1,791,885.944' in html
     assert 'obliquity-ss-inverse' in p.pages
     inverse=json.loads((out/'data'/'OBLIQUITY_INVERSE_FIXTURE.json').read_text())
     assert inverse['status']=='UNIQUE_NATIVE_GEOMETRY' and not inverse['authenticated']

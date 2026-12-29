@@ -305,3 +305,14 @@
  .issue-card .record-fields dd{margin-bottom:10px}
  .issue-state{justify-self:start}
 }
+
+/* A verse or gloss can wrap between words at small widths. */
+.atlas-page[data-group="Commentaries"] blockquote {
+  margin: 1rem 0; padding: 1rem; background: #f6f4ea; color: #243f36;
+  border-inline-start: 3px solid #977539; font: 1.18rem/1.85 Georgia, serif;
+  overflow-wrap: normal; word-break: normal;
+}
+.atlas-page[data-group="Commentaries"] blockquote[lang="sa"] {
+  font-family: "Noto Serif Devanagari", "Nirmala UI", serif;
+}
+.commentary-next { text-align: right; padding: 1rem 0; font-weight: 600 }

@@ -1,0 +1,110 @@
+{
+  "status": "REFERENCE_INITIALIZED_NOT_INDEPENDENT_CERTIFICATION",
+  "method": "NASA predicted geocentric March state only; ecliptic longitude and relative shadow latitude mapped onto SS source plane. August is not used to initialize.",
+  "limitations": [
+    "NASA coordinates and contacts are model predictions, not measured observations.",
+    "SS plane and NASA equatorial frame are assumed compatible; beta_moon + beta_sun is a local shadow-axis proxy, not an observed absolute lunar ecliptic latitude.",
+    "Source disks and planar contact geometry are retained; approximate phase and latitude mapping is not a complete 3D transformation.",
+    "March is initialization, August is holdout; no constants altered or observer locations used."
+  ],
+  "references": [
+    "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Mar03T.pdf",
+    "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf",
+    "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html"
+  ],
+  "reference_state_march": {
+    "elongation_deg": 179.96769090420867,
+    "relative_latitude_arcmin": -21.485581309032053,
+    "solar_latitude_in_ss_plane_deg": 0.15794608799596394,
+    "node_branch": "DESCENDING"
+  },
+  "reference_state_august_posthoc": {
+    "elongation_deg": 179.95755725929223,
+    "relative_latitude_arcmin": 27.772898046224817,
+    "solar_latitude_in_ss_plane_deg": -0.22773116959282122,
+    "node_branch": "ASCENDING"
+  },
+  "initialization_offsets_deg": {
+    "moon": -0.161935882924638,
+    "node": -4.680240089053655
+  },
+  "nasa_inputs": {
+    "march": {
+      "at": "2026-03-03T11:33:37",
+      "saros": 133,
+      "sun": [
+        22.948888888888888,
+        -6.718416666666667
+      ],
+      "moon": [
+        10.9375,
+        6.4014444444444445
+      ],
+      "conjunction": "2026-03-03T11:37:48.1",
+      "contacts": [
+        "2026-03-03T09:50:00",
+        "2026-03-03T13:17:10"
+      ]
+    },
+    "august": {
+      "at": "2026-08-28T04:12:49",
+      "saros": 138,
+      "sun": [
+        10.449416666666666,
+        9.714611111111111
+      ],
+      "moon": [
+        22.435083333333335,
+        -9.300972222222223
+      ],
+      "conjunction": "2026-08-28T04:18:26",
+      "contacts": [
+        "2026-08-28T02:33:48",
+        "2026-08-28T05:51:55"
+      ]
+    }
+  },
+  "source_results": {
+    "march": {
+      "source_opposition_nominal_ut": "2026-03-03T11:37:24Z",
+      "contacts": {
+        "outer_umbral": [
+          "2026-03-03T09:49:58Z",
+          "2026-03-03T13:17:42Z"
+        ],
+        "inner_totality": [
+          "2026-03-03T11:08:12Z",
+          "2026-03-03T11:59:28Z"
+        ],
+        "minimum_source_center_separation_utc_nominal": "2026-03-03T11:33:50Z"
+      },
+      "source_at_nasa_greatest": {
+        "source_longitudinal_offset_arcmin": -1.9385457474697887,
+        "source_lunar_latitude_arcmin": -21.48558130903278,
+        "source_center_separation_arcmin": 21.57285710799782,
+        "source_moon_diameter_arcmin": 32.27126972550144,
+        "source_umbra_diameter_arcmin": 82.8166196026129,
+        "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+      }
+    },
+    "august": {
+      "source_opposition_nominal_ut": "2026-08-28T03:42:17Z",
+      "contacts": {
+        "outer_umbral": [
+          "2026-08-28T01:58:26Z",
+          "2026-08-28T05:17:17Z"
+        ],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2026-08-28T03:37:51Z"
+      },
+      "source_at_nasa_greatest": {
+        "source_longitudinal_offset_arcmin": 14.931797578992132,
+        "source_lunar_latitude_arcmin": 26.99679596575487,
+        "source_center_separation_arcmin": 30.85102220926551,
+        "source_moon_diameter_arcmin": 30.85117627240809,
+        "source_umbra_diameter_arcmin": 79.41063522193535,
+        "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+      }
+    }
+  }
+}

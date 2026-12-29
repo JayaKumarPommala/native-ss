@@ -1,0 +1,82 @@
+{
+  "status": "DIAGNOSTIC_UNRESOLVED",
+  "qualification": "NASA predicted reference; March initialization, not an independent Kali epoch prediction. No SS constants or observer locations changed.",
+  "phase_trace": {
+    "march": {
+      "relative_mean_deg": 176.8321054943048,
+      "relative_manda_deg": 3.135585409904039,
+      "source_elongation_deg": 179.96769090420884,
+      "nasa_plane_elongation_deg": 179.96769090420867,
+      "source_minus_nasa_arcmin": 1.0231815394945443e-11,
+      "source_relative_speed_deg_per_day": 12.28300669542648
+    },
+    "august": {
+      "relative_mean_deg": -176.9462088142144,
+      "relative_manda_deg": -2.8049278928023487,
+      "source_elongation_deg": -179.75113670701683,
+      "nasa_plane_elongation_deg": 179.95755725929223,
+      "source_minus_nasa_arcmin": 17.478362021456633,
+      "source_relative_speed_deg_per_day": 11.739159640981711
+    },
+    "elapsed_days": 177.6938888888889,
+    "source_mean_relative_change_modulo_360_deg": 6.221685691480786,
+    "source_manda_relative_change_deg": -5.940513302706387,
+    "source_total_relative_change_modulo_360_deg": 0.2811723887743369,
+    "nasa_relative_change_modulo_360_deg": -0.010133644916436424,
+    "change_residual_arcmin": 17.4783620214464,
+    "caveat": "Only two NASA predicted instants; source mean and manda components cannot independently identify which physical or convention difference causes the residual."
+  },
+  "august_opposition_comparison": {
+    "source_minus_nasa_minutes": -36.15,
+    "contacts": [
+      {
+        "contact": "U1",
+        "ss_nominal_ut": "2026-08-28T01:58:26Z",
+        "nasa_predicted_ut": "2026-08-28T02:33:48",
+        "raw_ss_minus_nasa_minutes": -35.36666666666667,
+        "after_opposition_relative_comparison_minutes": 0.7833333333333314
+      },
+      {
+        "contact": "U4",
+        "ss_nominal_ut": "2026-08-28T05:17:17Z",
+        "nasa_predicted_ut": "2026-08-28T05:51:55",
+        "raw_ss_minus_nasa_minutes": -34.63333333333333,
+        "after_opposition_relative_comparison_minutes": 1.5166666666666657
+      }
+    ],
+    "caveat": "Relative-to-opposition comparison is arithmetic diagnosis, not a correction applied to the SS model."
+  },
+  "march_totality": {
+    "source_latitude_magnitude_arcmin": 21.48558130903278,
+    "source_shadow_radius_arcmin": 41.40830980130645,
+    "source_moon_radius_arcmin": 16.13563486275072,
+    "nasa_predicted_shadow_radius_arcmin": 41.898,
+    "nasa_predicted_moon_radius_arcmin": 15.616666666666667,
+    "source_outer_threshold_arcmin": 57.54394466405717,
+    "nasa_outer_threshold_arcmin": 57.51466666666667,
+    "source_inner_threshold_arcmin": 25.27267493855573,
+    "nasa_inner_threshold_arcmin": 26.281333333333336,
+    "source_speed_arcmin_per_day": 736.9804017255888,
+    "source_fixed_chord_totality_minutes": 52.00184151531055,
+    "reference_sizes_fixed_chord_totality_minutes": 59.146425506277915,
+    "source_actual_iterated_contacts_minutes": 51.266666666666666,
+    "nasa_predicted_totality_minutes": 58.31666666666667,
+    "source_rule_recheck_shadow_diameter_arcmin": 82.8166196026129,
+    "source_rule_recheck_moon_diameter_arcmin": 32.27126972550144,
+    "source_speed_step_samples": {
+      "1/1000": {
+        "sun": 1.0050437457778116,
+        "moon": 13.28805044119008
+      },
+      "1/500": {
+        "sun": 1.0050437457778116,
+        "moon": 13.288050441204291
+      },
+      "1/250": {
+        "sun": 1.0050437457707062,
+        "moon": 13.288050441200738
+      }
+    },
+    "caveat": "The single-epoch fixed-chord calculation uses a planar latitude proxy and constant speed; NASA reference sizes are diagnostic inputs to that arithmetic only, not fitted SS constants."
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "status": "REFERENCE_INITIALIZATION_NOT_CERTIFICATION",
+  "nasa_reference": "https://eclipse.gsfc.nasa.gov/OH/OH2026.html",
+  "input_provenance": "NASA calculated catalog predictions; not measured observations",
+  "limitations": "Four branches retained. March timing used for initialization, so March is not an independent validation; August is a later catalog holdout. No observer locations, fitted SS constants, or external ephemeris.",
+  "runs": [
+    {
+      "manda_witness": "CONTINUOUS_BASELINE",
+      "march_u1_u4_inversion": {
+        "id": "2026-03-03-lunar",
+        "nasa_outer_midpoint_ut": "2026-03-03T11:33:30Z",
+        "nasa_outer_duration_minutes": 206.99999999999997,
+        "source_geometry": {
+          "moon_diameter_arcmin": 32.29764846347137,
+          "umbra_diameter_arcmin": 82.92764309470417,
+          "relative_speed_arcmin_day": 737.6747843667886
+        },
+        "outer_radius_arcmin": 57.61264577908777,
+        "inner_radius_arcmin": 25.3149973156164,
+        "derived_absolute_latitude_arcmin": 22.540114798429848,
+        "constant_speed_approx_stage": "TOTAL",
+        "constant_speed_approx_total_half_duration_minutes": 22.494897730827358,
+        "caveat": "NASA predicted U1/U4 plus source size/speed; midpoint=opposition and linear path are assumptions. Hemisphere and nodal branch are unresolved."
+      },
+      "august_u1_u4_posthoc_diagnostic": {
+        "id": "2026-08-28-lunar",
+        "nasa_outer_midpoint_ut": "2026-08-28T04:13:00Z",
+        "nasa_outer_duration_minutes": 198.00000000000003,
+        "source_geometry": {
+          "moon_diameter_arcmin": 30.844680077956298,
+          "umbra_diameter_arcmin": 79.3871347593794,
+          "relative_speed_arcmin_day": 704.1856733795271
+        },
+        "outer_radius_arcmin": 55.11590741866785,
+        "inner_radius_arcmin": 24.271227340711555,
+        "derived_absolute_latitude_arcmin": 26.343261591838676,
+        "constant_speed_approx_stage": "PARTIAL",
+        "constant_speed_approx_total_half_duration_minutes": null,
+        "caveat": "NASA predicted U1/U4 plus source size/speed; midpoint=opposition and linear path are assumptions. Hemisphere and nodal branch are unresolved."
+      },
+      "all_branch_solutions": [
+        {
+          "hemisphere": "NORTH",
+          "latitude_direction": "ASCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.13068421866427116,
+            "node": 175.12756649070883
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:46:28Z",
+                "2026-03-03T13:12:52Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:07:00Z",
+                "2026-03-03T11:52:30Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:29:48Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.864905824907442,
+              "utc_nominal": "2026-03-03T11:29:45Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:45Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:55:52Z",
+                "2026-08-28T05:12:42Z"
+              ],
+              "inner_totality": [],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:34:10Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": 2.272083596599572,
+              "utc_nominal": "2026-08-28T03:34:13Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.739032332470742,
+            "source_lunar_latitude_arcmin": -28.03647388395618,
+            "source_center_separation_arcmin": 32.65331639011967,
+            "source_moon_diameter_arcmin": 30.838910385795003,
+            "source_umbra_diameter_arcmin": 79.36790245217507,
+            "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+          }
+        },
+        {
+          "hemisphere": "NORTH",
+          "latitude_direction": "DESCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.13068421866427116,
+            "node": 4.703820790932298
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:53:53Z",
+                "2026-03-03T13:20:17Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:14:26Z",
+                "2026-03-03T11:59:54Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:37:13Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.861175892768525,
+              "utc_nominal": "2026-03-03T11:37:10Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:45Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:56:13Z",
+                "2026-08-28T05:27:55Z"
+              ],
+              "inner_totality": [
+                "2026-08-28T03:09:46Z",
+                "2026-08-28T04:14:12Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:41:57Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -5.850518649345766,
+              "utc_nominal": "2026-08-28T03:41:59Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.739032332470742,
+            "source_lunar_latitude_arcmin": -17.040959278282415,
+            "source_center_separation_arcmin": 23.887015229023078,
+            "source_moon_diameter_arcmin": 30.838910385795003,
+            "source_umbra_diameter_arcmin": 79.36790245217507,
+            "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+          }
+        },
+        {
+          "hemisphere": "SOUTH",
+          "latitude_direction": "ASCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.13068421866427116,
+            "node": -175.2961792090677
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:53:53Z",
+                "2026-03-03T13:20:17Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:14:26Z",
+                "2026-03-03T11:59:54Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:37:13Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.8611758927685216,
+              "utc_nominal": "2026-03-03T11:37:10Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:45Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:56:13Z",
+                "2026-08-28T05:27:55Z"
+              ],
+              "inner_totality": [
+                "2026-08-28T03:09:46Z",
+                "2026-08-28T04:14:12Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:41:57Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -5.850518649345798,
+              "utc_nominal": "2026-08-28T03:41:59Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.739032332470742,
+            "source_lunar_latitude_arcmin": 17.04095927828246,
+            "source_center_separation_arcmin": 23.88701522902311,
+            "source_moon_diameter_arcmin": 30.838910385795003,
+            "source_umbra_diameter_arcmin": 79.36790245217507,
+            "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+          }
+        },
+        {
+          "hemisphere": "SOUTH",
+          "latitude_direction": "DESCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.13068421866427116,
+            "node": -4.87243350929117
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:46:28Z",
+                "2026-03-03T13:12:52Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:07:00Z",
+                "2026-03-03T11:52:30Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:29:48Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.8649058249074244,
+              "utc_nominal": "2026-03-03T11:29:45Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:45Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:55:52Z",
+                "2026-08-28T05:12:42Z"
+              ],
+              "inner_totality": [],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:34:10Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": 2.272083596599572,
+              "utc_nominal": "2026-08-28T03:34:13Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.739032332470742,
+            "source_lunar_latitude_arcmin": 28.036473883956166,
+            "source_center_separation_arcmin": 32.653316390119656,
+            "source_moon_diameter_arcmin": 30.838910385795003,
+            "source_umbra_diameter_arcmin": 79.36790245217507,
+            "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+          }
+        }
+      ]
+    },
+    {
+      "manda_witness": "UNVE_R94_DECLARED",
+      "march_u1_u4_inversion": {
+        "id": "2026-03-03-lunar",
+        "nasa_outer_midpoint_ut": "2026-03-03T11:33:30Z",
+        "nasa_outer_duration_minutes": 206.99999999999997,
+        "source_geometry": {
+          "moon_diameter_arcmin": 32.27126814122762,
+          "umbra_diameter_arcmin": 82.81661429863067,
+          "relative_speed_arcmin_day": 736.9803625424254
+        },
+        "outer_radius_arcmin": 57.543941219929145,
+        "inner_radius_arcmin": 25.272673078701523,
+        "derived_absolute_latitude_arcmin": 22.48188518788263,
+        "constant_speed_approx_stage": "TOTAL",
+        "constant_speed_approx_total_half_duration_minutes": 22.556795760315513,
+        "caveat": "NASA predicted U1/U4 plus source size/speed; midpoint=opposition and linear path are assumptions. Hemisphere and nodal branch are unresolved."
+      },
+      "august_u1_u4_posthoc_diagnostic": {
+        "id": "2026-08-28-lunar",
+        "nasa_outer_midpoint_ut": "2026-08-28T04:13:00Z",
+        "nasa_outer_duration_minutes": 198.00000000000003,
+        "source_geometry": {
+          "moon_diameter_arcmin": 30.851205061708626,
+          "umbra_diameter_arcmin": 79.41073114220772,
+          "relative_speed_arcmin_day": 704.3502896361531
+        },
+        "outer_radius_arcmin": 55.130968101958175,
+        "inner_radius_arcmin": 24.27976304024955,
+        "derived_absolute_latitude_arcmin": 26.353972876360388,
+        "constant_speed_approx_stage": "PARTIAL",
+        "constant_speed_approx_total_half_duration_minutes": null,
+        "caveat": "NASA predicted U1/U4 plus source size/speed; midpoint=opposition and linear path are assumptions. Hemisphere and nodal branch are unresolved."
+      },
+      "all_branch_solutions": [
+        {
+          "hemisphere": "NORTH",
+          "latitude_direction": "ASCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.12891395527216787,
+            "node": 175.13960154479952
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:46:36Z",
+                "2026-03-03T13:13:00Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:07:01Z",
+                "2026-03-03T11:52:35Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:29:48Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.8714159353611457,
+              "utc_nominal": "2026-03-03T11:29:48Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:23Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:55:17Z",
+                "2026-08-28T05:12:20Z"
+              ],
+              "inner_totality": [],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:33:48Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": 2.185395311950465,
+              "utc_nominal": "2026-08-28T03:33:48Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.93105046189828,
+            "source_lunar_latitude_arcmin": -27.998855833246093,
+            "source_center_separation_arcmin": 32.71996940270948,
+            "source_moon_diameter_arcmin": 30.851182376130623,
+            "source_umbra_diameter_arcmin": 79.4106555236144,
+            "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+          }
+        },
+        {
+          "hemisphere": "NORTH",
+          "latitude_direction": "DESCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.12891395527216787,
+            "node": 4.691030274454818
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:54:00Z",
+                "2026-03-03T13:20:24Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:14:25Z",
+                "2026-03-03T11:59:59Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:37:12Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.8714158965022243,
+              "utc_nominal": "2026-03-03T11:37:12Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:23Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:55:39Z",
+                "2026-08-28T05:27:29Z"
+              ],
+              "inner_totality": [
+                "2026-08-28T03:09:08Z",
+                "2026-08-28T04:13:59Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:41:34Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -5.942377926127342,
+              "utc_nominal": "2026-08-28T03:41:34Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.93105046189828,
+            "source_lunar_latitude_arcmin": -16.961766138387205,
+            "source_center_separation_arcmin": 23.965850293212732,
+            "source_moon_diameter_arcmin": 30.851182376130623,
+            "source_umbra_diameter_arcmin": 79.4106555236144,
+            "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+          }
+        },
+        {
+          "hemisphere": "SOUTH",
+          "latitude_direction": "ASCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.12891395527216787,
+            "node": -175.30896972554518
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:54:00Z",
+                "2026-03-03T13:20:24Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:14:25Z",
+                "2026-03-03T11:59:59Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:37:12Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.871415896502242,
+              "utc_nominal": "2026-03-03T11:37:12Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:23Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:55:39Z",
+                "2026-08-28T05:27:29Z"
+              ],
+              "inner_totality": [
+                "2026-08-28T03:09:08Z",
+                "2026-08-28T04:13:59Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:41:34Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -5.942377926127293,
+              "utc_nominal": "2026-08-28T03:41:34Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.93105046189828,
+            "source_lunar_latitude_arcmin": 16.96176613838719,
+            "source_center_separation_arcmin": 23.96585029321272,
+            "source_moon_diameter_arcmin": 30.851182376130623,
+            "source_umbra_diameter_arcmin": 79.4106555236144,
+            "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+          }
+        },
+        {
+          "hemisphere": "SOUTH",
+          "latitude_direction": "DESCENDING",
+          "initialization_state_offsets_deg": {
+            "moon_mean": -0.12891395527216787,
+            "node": -4.860398455200482
+          },
+          "march_calibration_replay": {
+            "source_opposition_nominal_ut": "2026-03-03T11:33:30Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-03-03T09:46:36Z",
+                "2026-03-03T13:13:00Z"
+              ],
+              "inner_totality": [
+                "2026-03-03T11:07:01Z",
+                "2026-03-03T11:52:35Z"
+              ],
+              "minimum_source_center_separation_utc_nominal": "2026-03-03T11:29:48Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": -2.8714159353610924,
+              "utc_nominal": "2026-03-03T11:29:48Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_reference_holdout": {
+            "source_opposition_nominal_ut": "2026-08-28T03:38:23Z",
+            "contacts": {
+              "outer_umbral": [
+                "2026-08-28T01:55:17Z",
+                "2026-08-28T05:12:20Z"
+              ],
+              "inner_totality": [],
+              "minimum_source_center_separation_utc_nominal": "2026-08-28T03:33:48Z"
+            },
+            "totality_clearance": {
+              "status": "SAMPLED_LOCAL_MINIMUM",
+              "clearance_arcmin": 2.185395311950444,
+              "utc_nominal": "2026-08-28T03:33:48Z",
+              "sample_interval_minutes": 5,
+              "window_hours": 8
+            }
+          },
+          "august_source_at_nasa_greatest": {
+            "source_longitudinal_offset_arcmin": 16.93105046189828,
+            "source_lunar_latitude_arcmin": 27.99885583324608,
+            "source_center_separation_arcmin": 32.719969402709474,
+            "source_moon_diameter_arcmin": 30.851182376130623,
+            "source_umbra_diameter_arcmin": 79.4106555236144,
+            "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+          }
+        }
+      ]
+    }
+  ]
+}

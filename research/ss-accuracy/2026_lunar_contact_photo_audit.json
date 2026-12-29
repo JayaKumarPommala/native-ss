@@ -1,0 +1,58 @@
+{
+  "source": "https://www.pvamu.edu/pvso/cosmic-corner/total-lunar-eclipse-1/",
+  "qualification": "Reported photo times and stages are qualitative. Contact roots are model calculations; no clock accuracy, optical contact uncertainty, or measured geocentric state is supplied.",
+  "sampling": "Five-minute root brackets over 00:00\u201308:00 UT; tangencies may be missed.",
+  "no_observer_locations": true,
+  "kali_source": {
+    "computed_model_contacts_utc": [
+      {
+        "utc": "2026-08-28T01:30:44",
+        "kind": "INGRESS"
+      },
+      {
+        "utc": "2026-08-28T05:14:49",
+        "kind": "EGRESS"
+      }
+    ],
+    "observed_photo_checks": [
+      {
+        "utc": "2026-08-28T02:37",
+        "observed_stage": "PARTIAL",
+        "model_stage": "TOTAL_UMBRAL_OVERLAP",
+        "model_contact_margin_arcmin": -32.348323876733915,
+        "matches": false
+      },
+      {
+        "utc": "2026-08-28T04:40",
+        "observed_stage": "PARTIAL",
+        "model_stage": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "model_contact_margin_arcmin": -17.01994857602392,
+        "matches": true
+      }
+    ]
+  },
+  "january_ephemeris_reference": {
+    "computed_model_contacts_utc": [
+      {
+        "utc": "2026-08-28T02:41:39",
+        "kind": "EGRESS"
+      }
+    ],
+    "observed_photo_checks": [
+      {
+        "utc": "2026-08-28T02:37",
+        "observed_stage": "PARTIAL",
+        "model_stage": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "model_contact_margin_arcmin": -2.2729867407344386,
+        "matches": true
+      },
+      {
+        "utc": "2026-08-28T04:40",
+        "observed_stage": "PARTIAL",
+        "model_stage": "NO_UMBRAL_OVERLAP",
+        "model_contact_margin_arcmin": 57.94140873046373,
+        "matches": false
+      }
+    ]
+  }
+}

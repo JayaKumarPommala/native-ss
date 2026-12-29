@@ -1,0 +1,262 @@
+{
+  "status": "NASA_CATALOG_COMPARISON",
+  "reference": "https://eclipse.gsfc.nasa.gov/OH/OH2026.html",
+  "reference_type": "PREDICTED_NOT_MEASURED",
+  "qualification": "Source nominal UTC labels; solar envelope is necessary only, not a global eclipse or visibility classification.",
+  "location_used": false,
+  "external_ephemeris_used": false,
+  "runs": {
+    "continuous_baseline": [
+      {
+        "id": "2026-02-17-solar",
+        "kind": "SOLAR",
+        "nasa_type": "ANNULAR",
+        "nasa_greatest_ut": "2026-02-17T12:12:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-02-17T12:00:39Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": 0.0,
+          "source_lunar_latitude_arcmin": -69.52087567780481,
+          "source_center_separation_arcmin": 69.52087567780481,
+          "source_moon_diameter_arcmin": 31.57454922630584,
+          "source_necessary_bound_clearance_arcmin": -11.662342591965555,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": 5.673455117159847,
+          "source_lunar_latitude_arcmin": -69.04869727386736,
+          "source_center_separation_arcmin": 69.28138774724857,
+          "source_moon_diameter_arcmin": 31.5794785619206,
+          "source_necessary_bound_clearance_arcmin": -11.904234200004737,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        }
+      },
+      {
+        "id": "2026-03-03-lunar",
+        "kind": "LUNAR",
+        "nasa_type": "TOTAL",
+        "nasa_greatest_ut": "2026-03-03T11:34:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-03-03T11:18:03Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": -1.693024387350306e-08,
+          "source_lunar_latitude_arcmin": 0.45070831659312566,
+          "source_center_separation_arcmin": 0.450708316593126,
+          "source_moon_diameter_arcmin": 32.304392624601846,
+          "source_umbra_diameter_arcmin": 82.9499312108917,
+          "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": 8.171521656076948,
+          "source_lunar_latitude_arcmin": -0.2462173465458534,
+          "source_center_separation_arcmin": 8.175230220457074,
+          "source_moon_diameter_arcmin": 32.29743017316508,
+          "source_umbra_diameter_arcmin": 82.92692168773266,
+          "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+        },
+        "nasa_umbral_contacts_ut": {
+          "U1": "2026-03-03T09:50:00",
+          "U2": "2026-03-03T11:04:00",
+          "U3": "2026-03-03T12:03:00",
+          "U4": "2026-03-03T13:17:00"
+        },
+        "source_lunar_contacts": {
+          "outer_umbral": [
+            "2026-03-03T09:25:57Z",
+            "2026-03-03T13:10:04Z"
+          ],
+          "inner_totality": [
+            "2026-03-03T10:28:52Z",
+            "2026-03-03T12:07:20Z"
+          ],
+          "minimum_source_center_separation_utc_nominal": "2026-03-03T11:18:07Z"
+        }
+      },
+      {
+        "id": "2026-08-12-solar",
+        "kind": "SOLAR",
+        "nasa_type": "TOTAL",
+        "nasa_greatest_ut": "2026-08-12T17:46:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-08-12T17:53:01Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": 3.410605131648481e-12,
+          "source_lunar_latitude_arcmin": 69.10890520274302,
+          "source_center_separation_arcmin": 69.10890520274302,
+          "source_moon_diameter_arcmin": 34.00986433956583,
+          "source_necessary_bound_clearance_arcmin": -12.392814041834612,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": -3.811489253836271,
+          "source_lunar_latitude_arcmin": 69.42280368478585,
+          "source_center_separation_arcmin": 69.52735520490064,
+          "source_moon_diameter_arcmin": 34.0120287317379,
+          "source_necessary_bound_clearance_arcmin": -11.975412317106944,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        }
+      },
+      {
+        "id": "2026-08-28-lunar",
+        "kind": "LUNAR",
+        "nasa_type": "PARTIAL",
+        "nasa_greatest_ut": "2026-08-28T04:13:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-08-28T03:23:18Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": 0.0,
+          "source_lunar_latitude_arcmin": 3.6436446653009282,
+          "source_center_separation_arcmin": 3.6436446653009282,
+          "source_moon_diameter_arcmin": 30.824797977404636,
+          "source_umbra_diameter_arcmin": 79.32145112051205,
+          "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": 24.29386757067391,
+          "source_lunar_latitude_arcmin": 5.716952975184158,
+          "source_center_separation_arcmin": 24.957474889537774,
+          "source_moon_diameter_arcmin": 30.844680077956298,
+          "source_umbra_diameter_arcmin": 79.3871347593794,
+          "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+        },
+        "nasa_umbral_contacts_ut": {
+          "U1": "2026-08-28T02:34:00",
+          "U4": "2026-08-28T05:52:00"
+        },
+        "source_lunar_contacts": {
+          "outer_umbral": [
+            "2026-08-28T01:30:44Z",
+            "2026-08-28T05:14:50Z"
+          ],
+          "inner_totality": [
+            "2026-08-28T02:33:49Z",
+            "2026-08-28T04:11:35Z"
+          ],
+          "minimum_source_center_separation_utc_nominal": "2026-08-28T03:22:40Z"
+        }
+      }
+    ],
+    "jya_manda": [
+      {
+        "id": "2026-02-17-solar",
+        "kind": "SOLAR",
+        "nasa_type": "ANNULAR",
+        "nasa_greatest_ut": "2026-02-17T12:12:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-02-17T12:00:17Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": -4.3655745685100555e-10,
+          "source_lunar_latitude_arcmin": -69.52452025064585,
+          "source_center_separation_arcmin": 69.52452025064585,
+          "source_moon_diameter_arcmin": 31.54371713470978,
+          "source_necessary_bound_clearance_arcmin": -11.633901093032165,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": 5.84511200407519,
+          "source_lunar_latitude_arcmin": -69.03803324349964,
+          "source_center_separation_arcmin": 69.28502990163709,
+          "source_moon_diameter_arcmin": 31.543720094561024,
+          "source_necessary_bound_clearance_arcmin": -11.873390955102082,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        }
+      },
+      {
+        "id": "2026-03-03-lunar",
+        "kind": "LUNAR",
+        "nasa_type": "TOTAL",
+        "nasa_greatest_ut": "2026-03-03T11:34:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-03-03T11:18:15Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": 6.821210263296962e-12,
+          "source_lunar_latitude_arcmin": 0.4518064269013194,
+          "source_center_separation_arcmin": 0.4518064269013194,
+          "source_moon_diameter_arcmin": 32.27126950308637,
+          "source_umbra_diameter_arcmin": 82.81661582112967,
+          "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": 8.05686164494773,
+          "source_lunar_latitude_arcmin": -0.23543391237078534,
+          "source_center_separation_arcmin": 8.060300781789973,
+          "source_moon_diameter_arcmin": 32.27126809658585,
+          "source_umbra_diameter_arcmin": 82.81661424902363,
+          "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+        },
+        "nasa_umbral_contacts_ut": {
+          "U1": "2026-03-03T09:50:00",
+          "U2": "2026-03-03T11:04:00",
+          "U3": "2026-03-03T12:03:00",
+          "U4": "2026-03-03T13:17:00"
+        },
+        "source_lunar_contacts": {
+          "outer_umbral": [
+            "2026-03-03T09:26:18Z",
+            "2026-03-03T13:10:21Z"
+          ],
+          "inner_totality": [
+            "2026-03-03T10:29:08Z",
+            "2026-03-03T12:07:32Z"
+          ],
+          "minimum_source_center_separation_utc_nominal": "2026-03-03T11:18:20Z"
+        }
+      },
+      {
+        "id": "2026-08-12-solar",
+        "kind": "SOLAR",
+        "nasa_type": "TOTAL",
+        "nasa_greatest_ut": "2026-08-12T17:46:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-08-12T17:53:28Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": 5.784386303275824e-09,
+          "source_lunar_latitude_arcmin": 69.10426041792134,
+          "source_center_separation_arcmin": 69.10426041792134,
+          "source_moon_diameter_arcmin": 34.02612270009142,
+          "source_necessary_bound_clearance_arcmin": -12.4059463488518,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": -4.063456571417419,
+          "source_lunar_latitude_arcmin": 69.43889894807344,
+          "source_center_separation_arcmin": 69.55769092220177,
+          "source_moon_diameter_arcmin": 34.026159627930255,
+          "source_necessary_bound_clearance_arcmin": -11.952532706747576,
+          "source_necessary_bound_status": "NOT_EXCLUDED"
+        }
+      },
+      {
+        "id": "2026-08-28-lunar",
+        "kind": "LUNAR",
+        "nasa_type": "PARTIAL",
+        "nasa_greatest_ut": "2026-08-28T04:13:00Z",
+        "source_longitude_syzygy_utc_nominal": "2026-08-28T03:23:09Z",
+        "source_at_syzygy": {
+          "source_longitudinal_offset_arcmin": -1.7053025658242404e-12,
+          "source_lunar_latitude_arcmin": 3.6469663881724603,
+          "source_center_separation_arcmin": 3.6469663881724603,
+          "source_moon_diameter_arcmin": 30.851125462617734,
+          "source_umbra_diameter_arcmin": 79.41047777482841,
+          "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+        },
+        "source_at_nasa_greatest": {
+          "source_longitudinal_offset_arcmin": 24.38583827375453,
+          "source_lunar_latitude_arcmin": 5.728019537985464,
+          "source_center_separation_arcmin": 25.04953724405412,
+          "source_moon_diameter_arcmin": 30.851205061708626,
+          "source_umbra_diameter_arcmin": 79.41073114220772,
+          "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+        },
+        "nasa_umbral_contacts_ut": {
+          "U1": "2026-08-28T02:34:00",
+          "U4": "2026-08-28T05:52:00"
+        },
+        "source_lunar_contacts": {
+          "outer_umbral": [
+            "2026-08-28T01:30:27Z",
+            "2026-08-28T05:14:34Z"
+          ],
+          "inner_totality": [
+            "2026-08-28T02:33:37Z",
+            "2026-08-28T04:11:25Z"
+          ],
+          "minimum_source_center_separation_utc_nominal": "2026-08-28T03:22:31Z"
+        }
+      }
+    ]
+  }
+}

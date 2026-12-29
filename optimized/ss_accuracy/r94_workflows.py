@@ -34,7 +34,10 @@ class Observer:
 class Core:
     # Minimal R94 native_core protocol: the original callbacks only need
     # these luminary laws, corrected longitude, ayana and finite-difference speed.
-    def __init__(self):
+    def __init__(self,latitude_witness=None):
+        if latitude_witness is not None and latitude_witness not in e.TABLES:
+            raise ValueError('unknown lunar latitude jyā witness')
+        self.latitude_witness=latitude_witness
         self.engine=SimpleNamespace(profile=PROFILE)
         self.kernel=SimpleNamespace(laws={k:SimpleNamespace(rate=r*3600) for k,r in RATES.items()})
     @lru_cache(maxsize=512)
@@ -65,14 +68,14 @@ class Core:
         return float(mean-ref)+self.corrected(t,'Moon')['manda_deg']-self.corrected(t,'Sun')['manda_deg']
 
 class Session:
-    def __init__(self,start,end):
+    def __init__(self,start,end,latitude_witness=None):
         self.start,self.end=rational(start),rational(end)
         self.lo,self.hi=sorted((self.start,self.end))
         if not 0<self.hi-self.lo<=366:raise ValueError('distinct endpoints, at most 366 nominal days')
         # Bound rational day arguments to historically useful range and avoid
         # unsupported float-magnitude regimes in root/contact callbacks.
         if max(abs(self.lo),abs(self.hi))>10_000_000:raise ValueError('nominal date outside supported numeric window')
-        self.core=Core()
+        self.core=Core(latitude_witness)
         self.e=SimpleNamespace(profile=PROFILE,native_core=lambda:self.core)
     def events(self,kind):
         if kind not in ('NEW_MOON','FULL_MOON'):raise ValueError('syzygy stream only')
@@ -107,16 +110,20 @@ def _observer(observer):
 def syzygies(start,end,axis,kind):
     _axis(axis);return Session(start,end).events(kind)
 
-def eclipse_pipeline(start,end,axis,observer=None,**options):
-    _axis(axis);session=Session(start,end)
+def eclipse_pipeline(start,end,axis,observer=None,*,latitude_witness=None,**options):
+    _axis(axis);session=Session(start,end,latitude_witness)
     obs=None if observer is None else _observer(observer)
-    return {'axis':AXIS,'native_profile':PROFILE,'source_result':pipeline.source_eclipse_pipeline(session,obs,**options)}
+    result={'axis':AXIS,'native_profile':PROFILE,'source_result':pipeline.source_eclipse_pipeline(session,obs,**options)}
+    if latitude_witness is not None:result['latitude_witness']=latitude_witness
+    return result
 
-def parallax_rule(rule_id,mid,axis,observer,**options):
+def parallax_rule(rule_id,mid,axis,observer,*,latitude_witness=None,**options):
     _axis(axis);t=rational(mid)
     if abs(t)>10_000_000:raise ValueError('nominal date outside supported numeric window')
     if rule_id not in ('SS-P08','SS-P12','SS-P13'):raise ValueError('unsupported callback rule')
-    return {'axis':AXIS,'native_profile':PROFILE,'source_result':v.SOURCE_RULES[rule_id](Core(),t,_observer(observer),**options)}
+    result={'axis':AXIS,'native_profile':PROFILE,'source_result':v.SOURCE_RULES[rule_id](Core(latitude_witness),t,_observer(observer),**options)}
+    if latitude_witness is not None:result['latitude_witness']=latitude_witness
+    return result
 
 def latitude_callback(spec):
     if not isinstance(spec,dict):raise ValueError('latitude model specification required')

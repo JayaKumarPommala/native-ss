@@ -132,11 +132,25 @@ def eclipse_cause(kind):
     return {'kind':kind,'eclipsed':'Sun' if kind=='solar' else 'Moon',
             'occulter':'Moon' if kind=='solar' else 'Earth umbra'}
 
-def lunar_latitude_arcmin(moon_deg,node_deg,maximum_arcmin=270.):
-    """SS I.68–70 maximum with continuous sinusoidal reconstruction."""
+def lunar_latitude_arcmin(moon_deg,node_deg,maximum_arcmin=270.,*,witness=None):
+    """SS I.68–70 and II.57; an explicit witness selects tabular jyā.
+
+    The legacy continuous reconstruction remains the default for existing
+    continuous-profile callers. Witness names are those of exact.TABLES.
+    """
     _finite(moon_deg,node_deg,maximum_arcmin)
     if maximum_arcmin<0:raise ValueError('nonnegative latitude scale required')
+    if witness is not None:
+        from ss_accuracy import exact
+        return float(exact.sine_sample(moon_deg-node_deg,witness)['jya'])*maximum_arcmin/exact.RADIUS
     return maximum_arcmin*_sin(moon_deg-node_deg)
+
+def lunar_latitude_for_core(core,moon_deg,node_deg):
+    """Use the selected witness, or the received table for a jyā profile."""
+    witness=getattr(core,'latitude_witness',None)
+    if witness is None and getattr(getattr(core,'engine',None),'profile',None)=='SS_RECEIVED_JYA':
+        witness='V4_DECLARED'
+    return lunar_latitude_arcmin(moon_deg,node_deg,witness=witness)
 
 def linear_motion_latitude(moon_deg,node_deg,moon_daily_deg,node_retrograde_daily_deg,maximum_arcmin=270.):
     """Callback for IV.14–15 using true daily motion frozen at syzygy."""

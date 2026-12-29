@@ -109,7 +109,8 @@ def parallax(core,t,observer,*,variant='MERIDIAN_TEXT',latitude_rule='MEAN_MOTIO
     mean_relative_rate=float((core.kernel.laws['Moon'].rate-core.kernel.laws['Sun'].rate)/3600)
     out=scalar_parallax(s+aya,observer.latitude,lst,mean_relative_rate,variant=variant,latitude_rule=latitude_rule)
     if out['status']!='COMPUTED':return {**out,'jd':t}
-    beta=4.5*_sin(m-n)
+    from .ss_source_eclipse_rules import lunar_latitude_for_core
+    beta=lunar_latitude_for_core(core,m,n)/60
     return {**out,'jd':t,'mean_relative_rate_deg_day':mean_relative_rate,
             'true_latitude_deg':beta,'apparent_latitude_deg':beta+out['avanati_deg'],'observer_model':observer.model}
 

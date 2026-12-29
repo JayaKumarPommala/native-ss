@@ -120,7 +120,7 @@ def _state(core, event, jd, observer):
     t = _q(jd)
     moon = core.corrected(t, 'Moon')['longitude_deg']
     node = core.corrected(t, 'Rahu')['longitude_deg']
-    true_beta = iv.lunar_latitude_arcmin(moon,node)
+    true_beta = iv.lunar_latitude_for_core(core,moon,node)
     body = 'Sun' if kind=='solar' else 'Moon'
     lon = (core.corrected(t,body)['longitude_deg']+core.ayana(t))%360
     result = {'jd':t, 'eclipsed_body':body,

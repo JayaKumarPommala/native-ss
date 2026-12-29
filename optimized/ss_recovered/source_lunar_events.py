@@ -35,7 +35,7 @@ def source_lunar_eclipses(session, *, tolerance_ghatika=1e-7, max_iterations=96,
             dt=F(str(h))/60
             if abs(dt)>w:return None
             t=mid+dt
-            return r.lunar_latitude_arcmin(c.corrected(t,'Moon')['longitude_deg'],
+            return r.lunar_latitude_for_core(c,c.corrected(t,'Moon')['longitude_deg'],
                                           c.corrected(t,'Rahu')['longitude_deg'])
         beta=lat(0)
         mag=r.magnitude(dm,sh['diameter_arcmin'],beta)

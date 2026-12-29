@@ -156,7 +156,8 @@ def _latitude_half(core,observer,ctx,initial,side,radius,*,opts,tolerance_second
         p=cp.parallax(core,t,observer,**opts)
         if p['status']!='COMPUTED':return p
         phase=(ctx['moon']-ctx['node'])+side*hours*(ctx['moon_rate']-ctx['node_rate'])
-        beta=4.5*cp._sin(phase)+p['avanati_deg']
+        from .ss_source_eclipse_rules import lunar_latitude_for_core
+        beta=lunar_latitude_for_core(core,phase,0)/60+p['avanati_deg']
         z=radius*radius-beta*beta
         if z<0:return cp._unknown('latitude-only iteration leaves contact triangle',apparent_latitude_deg=beta)
         return _reply(half_days=math.sqrt(z)/v,apparent_latitude_deg=beta)

@@ -60,6 +60,8 @@ def _dispatch(req,info=None):
         ret = observational_intersections.observed_eclipse_intersections(**args)
     elif profile == observational_intersections.PROFILE and op == 'lunar_eclipse_anchor':
         ret = observational_intersections.lunar_eclipse_anchor(**args)
+    elif profile == observational_intersections.PROFILE and op == 'lunar_shadow_series':
+        ret = observational_intersections.lunar_shadow_series(**args)
     elif profile == eclipse_intersections.PROFILE and op == 'eclipse_intersections':
         ret = eclipse_intersections.eclipse_intersections(**args)
     elif profile == "SS_PATA_INVERSE_V1" and op == "recover_pata":

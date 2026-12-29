@@ -126,6 +126,36 @@ class ObservedIntersectionsTest(unittest.TestCase):
         self.assertEqual(result['events'][0]['envelope_status'], 'EXCLUDED_AT_CONJUNCTION_BOUND')
         self.assertAlmostEqual(result['events'][0]['possible_earth_envelope_clearance_arcmin'], 16.0899, places=3)
 
+    def test_lunar_shadow_at_fixed_times_uses_both_offsets(self):
+        anchor = self.anchor_from_core('RANGANATHA_RECURRENCE', 1.2, -2.3, Fraction('2461045.5'))
+        times = ['2461102.99514', '2461280.66667']
+        result = obs.lunar_shadow_series(times, r94_workflows.AXIS, anchor=anchor)
+        self.assertEqual(result['status'], 'COMPUTED')
+        self.assertEqual(len(result['instants']), 2)
+        for row in result['instants']:
+            self.assertAlmostEqual(row['planar_center_separation_arcmin'],
+                                   math.hypot(row['longitude_offset_arcmin'], row['lunar_latitude_arcmin']),
+                                   places=11)
+            self.assertNotIn('observer', row)
+        req = dict(mode='source_accuracy', profile=obs.PROFILE, operation='lunar_shadow_series',
+                   arguments=dict(instants=times, axis=r94_workflows.AXIS, anchor=anchor))
+        self.assertEqual(api.run_accuracy_request(req)['result']['status'], 'COMPUTED')
+
+    def test_shadow_series_same_as_syzygy_intersection(self):
+        result = eclipse_intersections.eclipse_intersections(
+            '2461101', '2461105', r94_workflows.AXIS, kind='LUNAR')
+        event = result['events'][0]
+        instant = obs.lunar_shadow_series([str(event['jd_nominal_ut'])], r94_workflows.AXIS)['instants'][0]
+        self.assertAlmostEqual(instant['lunar_latitude_arcmin'], event['lunar_latitude_arcmin'], places=9)
+        self.assertAlmostEqual(instant['planar_center_separation_arcmin'], abs(event['lunar_latitude_arcmin']), places=8)
+        self.assertEqual(instant['intersection_status'] + '_AT_OPPOSITION', event['intersection_status'])
+
+    def test_shadow_series_rejects_bad_inputs(self):
+        with self.assertRaises(ValueError):
+            obs.lunar_shadow_series([], r94_workflows.AXIS)
+        with self.assertRaises(ValueError):
+            obs.lunar_shadow_series(['2461103'], 'UNKNOWN_AXIS')
+
 
 if __name__ == '__main__':
     unittest.main()

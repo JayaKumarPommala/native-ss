@@ -1,0 +1,27 @@
+{
+  "purpose": "Qualitative holdout evidence only. These are not calibrated geocentric latitude or measured umbral contact records.",
+  "observations": [
+    {
+      "id": "MARCH_STARLING_TOTAL",
+      "source": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_2026-03-03_22.53_Sydney_total_stack.jpg",
+      "attribution": "Tim Starling, CC0",
+      "reported_time_utc_start": "2026-03-03T11:53:00",
+      "reported_time_utc_end": "2026-03-03T11:54:00",
+      "reported_stage": "TOTAL",
+      "evidence": "Nineteen photographs reported between 22:53 and 22:54 UTC+11, approximately ten minutes before the end of totality.",
+      "limitations": "Photographer-reported time and phase; stacked and exposure-adjusted photograph. No calibrated lunar latitude, contact timing, uncertainty budget or shadow diameter is supplied.",
+      "used_for_initialization": false
+    },
+    {
+      "id": "AUGUST_BARTON_PARTIAL",
+      "source": "https://www.oasi.org.uk/archive/observations/20260828_LE/20260828_LE.php",
+      "attribution": "Bill Barton, Orwell Astronomical Society; photograph not redistributed here",
+      "reported_time_utc": "2026-08-28T04:00:00",
+      "time_qualifier": "around 04:00 UT; no numerical time uncertainty stated",
+      "reported_stage": "PARTIAL",
+      "evidence": "Photograph from the reported partial eclipse showing an uneclipsed bright lunar segment.",
+      "limitations": "Approximate time and atmospheric image. Society page lists handbook event times separately; those are predictions, not independently measured contacts. No calibrated lunar latitude or shadow diameter is supplied.",
+      "used_for_initialization": false
+    }
+  ]
+}

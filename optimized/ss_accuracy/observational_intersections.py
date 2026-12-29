@@ -13,6 +13,8 @@ from fractions import Fraction
 from scipy.optimize import brentq
 
 from . import eclipse_intersections as intersections, exact, r94_workflows
+from ss_recovered import ss_source_eclipse_rules as iv
+from ss_recovered.ss_geometry_disks import disks
 
 PROFILE = 'SS_OBSERVED_INTERSECTIONS_V1'
 LOG = logging.getLogger('ss.eclipse.observed_intersections')
@@ -169,3 +171,49 @@ def observed_eclipse_intersections(start, end, axis, *, anchor,
     return dict(status='COMPUTED', axis=axis, witness=witness, initialization=initialization,
                 anchor_window_relation=relation,
                 events=events, qualification='Initialized from declared relative inputs; no observer site or rate change. Holdout validation is separate.')
+
+
+def lunar_shadow_series(instants, axis, *, anchor=None, witness='RANGANATHA_RECURRENCE'):
+    """Planar Earth-shadow/Moon intersections at explicitly supplied instants.
+
+    Evaluates the SS IV source model at each given instant, using both
+    longitude offset from opposition and lunar latitude. Does not assert
+    optical visibility, contact timing, a measurement or a specific site.
+    """
+    if axis != r94_workflows.AXIS or witness not in intersections.WITNESSES:
+        raise ValueError('explicit R94 axis and supported witness required')
+    if not isinstance(instants, list) or not 1 <= len(instants) <= 10000:
+        raise ValueError('one to 10000 explicit nominal instants required')
+    times = [r94_workflows.rational(value) for value in instants]
+    if any(abs(t)>10_000_000 for t in times):
+        raise ValueError('instant outside supported nominal day window')
+    initialization = None
+    if anchor is None:
+        core = r94_workflows.Core(intersections.WITNESSES[witness])
+    else:
+        initialization = _initialize(anchor, witness)
+        if initialization['status'] != 'INITIALIZED':
+            return dict(status='INCOMPATIBLE_OBSERVATION', initialization=initialization, instants=[])
+        core = _AnchoredCore(intersections.WITNESSES[witness],
+                             initialization['moon_mean_phase_offset_deg'],
+                             initialization['lunar_node_phase_offset_deg'])
+    rows = []
+    for t in times:
+        sun = core.corrected(t, 'Sun')['longitude_deg']
+        moon = core.corrected(t, 'Moon')['longitude_deg']
+        node = core.corrected(t, 'Rahu')['longitude_deg']
+        dx = _wrap(moon-sun-180)*60
+        beta = iv.lunar_latitude_for_core(core, moon, node)
+        separation = math.hypot(dx, beta)
+        vs, vm = core.speed(t, 'Sun'), core.speed(t, 'Moon')
+        if not 0 < vs < vm:
+            raise ValueError('positive direct source motions required')
+        d = disks(vs/float(r94_workflows.RATES['Sun']), vm/float(r94_workflows.RATES['Moon']))
+        moon_diameter, umbra_diameter = d['moon_deg']*60, d['umbra_deg']*60
+        state = intersections._lunar_classification(separation, moon_diameter, umbra_diameter)
+        rows.append(dict(jd_nominal_ut=t, longitude_offset_arcmin=dx, lunar_latitude_arcmin=beta,
+                         planar_center_separation_arcmin=separation,
+                         lunar_diameter_arcmin=moon_diameter, umbra_diameter_arcmin=umbra_diameter,
+                         intersection_status=state.removesuffix('_AT_OPPOSITION')))
+    return dict(status='COMPUTED', axis=axis, witness=witness, initialization=initialization,
+                instants=rows, qualification='Geocentric planar SS approximation. No observer location, local visibility or measured-input claim.')

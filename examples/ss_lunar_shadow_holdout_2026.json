@@ -1,0 +1,18 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_OBSERVED_INTERSECTIONS_V1",
+  "operation": "lunar_shadow_series",
+  "arguments": {
+    "axis": "R94_NOMINAL_JD",
+    "witness": "RANGANATHA_RECURRENCE",
+    "instants": ["2461102.995138889", "2461102.995833333", "2461280.666666667"],
+    "anchor": {
+      "jd_nominal_ut": "2461045.5",
+      "moon_minus_sun_deg": -158.46998144550827,
+      "moon_latitude_arcmin": 171.94339546415767,
+      "latitude_direction": "DESCENDING",
+      "source": "Swiss Ephemeris 2.10.03 computed geocentric reference, 2026-01-05; not an observational record",
+      "input_kind": "EPHEMERIS_REFERENCE"
+    }
+  }
+}

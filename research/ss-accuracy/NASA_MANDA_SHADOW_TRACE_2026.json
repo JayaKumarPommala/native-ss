@@ -1,0 +1,360 @@
+{
+  "status": "DIAGNOSTIC_DISCREPANCIES_UNRESOLVED",
+  "qualification": "NASA predicted inputs, March source initialized from NASA geometry; no observer, changed SS constant, external ephemeris, or baseline change.",
+  "march_source_chord_inferred_from_own_contacts": {
+    "outer_radius_arcmin": 57.54394466405717,
+    "inner_radius_arcmin": 25.27267493855573,
+    "outer_duration_minutes": 207.73333333333332,
+    "inner_duration_minutes": 51.266666666666666,
+    "impact_parameter_arcmin": 21.57254627880783,
+    "effective_speed_arcmin_per_minute": 0.5136129611662351
+  },
+  "march_nasa_chord_inferred_from_predicted_contacts": {
+    "outer_radius_arcmin": 57.51466666666667,
+    "inner_radius_arcmin": 26.281333333333336,
+    "outer_duration_minutes": 207.16666666666666,
+    "inner_duration_minutes": 58.31666666666667,
+    "impact_parameter_arcmin": 21.57477400179603,
+    "effective_speed_arcmin_per_minute": 0.5147042536169091
+  },
+  "nasa_published_axis_arcmin": 21.575999999999997,
+  "source_minimum_center_separation_nominal_ut": "2026-03-03T11:33:50Z",
+  "symmetric_duration_decomposition": {
+    "reference_minus_source_minutes": 7.049999999999983,
+    "symmetric_order_average_minutes": {
+      "inner_radius_arcmin": 7.179630512385258,
+      "impact_parameter_arcmin": -0.013328726453015824,
+      "effective_speed_arcmin_per_minute": -0.11630178593225912
+    },
+    "qualification": "All six orders of changing three inferred diagnostic inputs; not an independent prediction or an instruction to change SS constants."
+  },
+  "phase_alternation": [
+    {
+      "nasa_new_moon_utc": "2026-03-19T01:23:00Z",
+      "source_minus_nasa_minutes": 23.703381919604734,
+      "linear_between_adjacent_full_residuals_minutes": -22.926607670078504,
+      "new_minus_interpolated_full_residual_minutes": 46.629989589683234
+    },
+    {
+      "nasa_new_moon_utc": "2026-04-17T11:52:00Z",
+      "source_minus_nasa_minutes": 34.468173467084014,
+      "linear_between_adjacent_full_residuals_minutes": -54.79872917611844,
+      "new_minus_interpolated_full_residual_minutes": 89.26690264320246
+    },
+    {
+      "nasa_new_moon_utc": "2026-05-16T20:01:00Z",
+      "source_minus_nasa_minutes": 54.305160372133344,
+      "linear_between_adjacent_full_residuals_minutes": -65.48934043234962,
+      "new_minus_interpolated_full_residual_minutes": 119.79450080448296
+    },
+    {
+      "nasa_new_moon_utc": "2026-06-15T02:54:00Z",
+      "source_minus_nasa_minutes": 67.98193143211685,
+      "linear_between_adjacent_full_residuals_minutes": -60.050204919606024,
+      "new_minus_interpolated_full_residual_minutes": 128.03213635172287
+    },
+    {
+      "nasa_new_moon_utc": "2026-07-14T09:43:00Z",
+      "source_minus_nasa_minutes": 62.12081829209832,
+      "linear_between_adjacent_full_residuals_minutes": -51.11039985897568,
+      "new_minus_interpolated_full_residual_minutes": 113.231218151074
+    },
+    {
+      "nasa_new_moon_utc": "2026-08-12T17:37:00Z",
+      "source_minus_nasa_minutes": 35.47517939620027,
+      "linear_between_adjacent_full_residuals_minutes": -41.762159282419546,
+      "new_minus_interpolated_full_residual_minutes": 77.2373386786198
+    }
+  ],
+  "source_manda_consistency": {
+    "phase_samples": [
+      {
+        "nasa_phase_utc": "2026-03-03T11:38:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 112.6985760437433,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-03-03T11:38:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": 300.8505503788405,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-03-19T01:23:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 126.01040009919787,
+        "independent_routine_difference_arcmin": 2.6645352591003757e-14
+      },
+      {
+        "nasa_phase_utc": "2026-03-19T01:23:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": -289.22985058110714,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-04-02T02:12:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 130.4177173330219,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-04-02T02:12:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": 283.55955121249576,
+        "independent_routine_difference_arcmin": 1.0658141036401503e-13
+      },
+      {
+        "nasa_phase_utc": "2026-04-17T11:52:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 126.81036374030927,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-04-17T11:52:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": -226.12618703347906,
+        "independent_routine_difference_arcmin": -5.3290705182007514e-14
+      },
+      {
+        "nasa_phase_utc": "2026-05-01T17:23:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 115.7667513214973,
+        "independent_routine_difference_arcmin": -1.3322676295501878e-14
+      },
+      {
+        "nasa_phase_utc": "2026-05-01T17:23:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": 204.2308725291023,
+        "independent_routine_difference_arcmin": 1.0658141036401503e-13
+      },
+      {
+        "nasa_phase_utc": "2026-05-16T20:01:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 96.54525264414403,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-05-16T20:01:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": -128.04797821380382,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-05-31T08:45:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 71.87112527206499,
+        "independent_routine_difference_arcmin": -3.9968028886505635e-14
+      },
+      {
+        "nasa_phase_utc": "2026-05-31T08:45:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": 79.25881216029036,
+        "independent_routine_difference_arcmin": 5.3290705182007514e-14
+      },
+      {
+        "nasa_phase_utc": "2026-06-15T02:54:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 42.023879553718956,
+        "independent_routine_difference_arcmin": 3.9968028886505635e-14
+      },
+      {
+        "nasa_phase_utc": "2026-06-15T02:54:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": -12.161751163625022,
+        "independent_routine_difference_arcmin": -3.164135620181696e-14
+      },
+      {
+        "nasa_phase_utc": "2026-06-29T23:57:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": 8.863670708283529,
+        "independent_routine_difference_arcmin": 4.6629367034256575e-14
+      },
+      {
+        "nasa_phase_utc": "2026-06-29T23:57:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": -63.8517037763896,
+        "independent_routine_difference_arcmin": 3.9968028886505635e-14
+      },
+      {
+        "nasa_phase_utc": "2026-07-14T09:43:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": -24.02135278768487,
+        "independent_routine_difference_arcmin": 1.3322676295501878e-14
+      },
+      {
+        "nasa_phase_utc": "2026-07-14T09:43:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": 105.62268147612744,
+        "independent_routine_difference_arcmin": -3.9968028886505635e-14
+      },
+      {
+        "nasa_phase_utc": "2026-07-29T14:36:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": -56.6758282997781,
+        "independent_routine_difference_arcmin": 6.661338147750939e-15
+      },
+      {
+        "nasa_phase_utc": "2026-07-29T14:36:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": -190.75395300553873,
+        "independent_routine_difference_arcmin": -7.993605777301127e-14
+      },
+      {
+        "nasa_phase_utc": "2026-08-12T17:37:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": -83.3691398229063,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-08-12T17:37:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": 208.74441080323706,
+        "independent_routine_difference_arcmin": 0.0
+      },
+      {
+        "nasa_phase_utc": "2026-08-28T04:18:00Z",
+        "body": "Sun",
+        "source_manda_arcmin": -106.72928814341796,
+        "independent_routine_difference_arcmin": 1.3322676295501878e-14
+      },
+      {
+        "nasa_phase_utc": "2026-08-28T04:18:00Z",
+        "body": "Moon",
+        "source_manda_arcmin": -275.1224922113658,
+        "independent_routine_difference_arcmin": 0.0
+      }
+    ],
+    "quadrant_samples": [
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 0,
+        "difference_arcmin": -0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 1,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 89,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 90,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 91,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 179,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 180,
+        "difference_arcmin": -0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 181,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 269,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 270,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 271,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Sun",
+        "apsis_minus_mean_deg": 359,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 0,
+        "difference_arcmin": -0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 1,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 89,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 90,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 91,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 179,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 180,
+        "difference_arcmin": -0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 181,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 269,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 270,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 271,
+        "difference_arcmin": 0.0
+      },
+      {
+        "body": "Moon",
+        "apsis_minus_mean_deg": 359,
+        "difference_arcmin": 0.0
+      }
+    ],
+    "max_abs_difference_arcmin": 1.0658141036401503e-13,
+    "qualification": "Separate software routines share the same jy\u0101 witness and source arithmetic; agreement checks consistency, not an independent manuscript authentication or astronomical accuracy."
+  },
+  "limitations": [
+    "Inferred impact and speed use the same input contact durations, radii, and fixed straight-chord model; reproducing those durations is not independent validation.",
+    "The source March state was initialized with NASA predicted geometry, so near agreement of impact parameters is not an independent prediction.",
+    "The six-order decomposition is descriptive and model-dependent; NASA shadow radius includes its own shadow treatment and does not identify a historical SS error.",
+    "Removing a local linear trend from predicted phase-time residuals is an arithmetic comparison, not a new SS formula or proof of a particular physical cause.",
+    "Reference-plane and time convention, contact rounding, and variable disk and motion effects remain."
+  ]
+}

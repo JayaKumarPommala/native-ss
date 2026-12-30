@@ -1,0 +1,226 @@
+{
+  "status": "DISCREPANCIES_UNRESOLVED",
+  "rows": [
+    {
+      "scenario": "native_kali",
+      "event": "march",
+      "nasa_greatest_ut": "2026-03-03T11:33:37Z",
+      "nasa_opposition_ut": "2026-03-03T11:37:48.1Z",
+      "source_opposition_nominal_ut": "2026-03-03T11:18:15Z",
+      "source_minus_nasa_opposition_minutes": -19.551666666666666,
+      "phase_at_nasa_greatest": {
+        "relative_mean_deg": 176.99404137722945,
+        "relative_manda_deg": 3.1369698684877343,
+        "source_elongation_deg": -179.8689887542828,
+        "nasa_plane_elongation_deg": 179.96769090420867,
+        "source_minus_nasa_arcmin": 9.799220490513108,
+        "source_relative_speed_deg_per_day": 12.283006038799726
+      },
+      "source_at_nasa_greatest": {
+        "source_longitudinal_offset_arcmin": 7.860674743033087,
+        "source_lunar_latitude_arcmin": -0.21869941217630887,
+        "source_center_separation_arcmin": 7.863716478144704,
+        "source_moon_diameter_arcmin": 32.271268130822136,
+        "source_umbra_diameter_arcmin": 82.81661428701521,
+        "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+      },
+      "source_geometry_arcmin": {
+        "umbra_radius": 41.408307143507606,
+        "moon_radius": 16.135634065411068,
+        "inner_threshold": 25.27267307809654,
+        "outer_threshold": 57.543941208918675,
+        "center_separation": 7.863716478144704,
+        "inner_clearance": -17.408956599951836,
+        "outer_clearance": -49.68022473077397
+      },
+      "nasa_geometry_arcmin": {
+        "umbra_radius_arcmin": 41.898,
+        "moon_radius_arcmin": 15.616666666666667,
+        "axis_arcmin": 21.575999999999997,
+        "classification": "TOTAL",
+        "pdf": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Mar03T.pdf",
+        "inner_threshold": 26.281333333333336,
+        "outer_threshold": 57.51466666666667,
+        "inner_clearance": -4.705333333333339
+      },
+      "source_contacts": {
+        "outer_umbral": [
+          "2026-03-03T09:26:18Z",
+          "2026-03-03T13:10:21Z"
+        ],
+        "inner_totality": [
+          "2026-03-03T10:29:08Z",
+          "2026-03-03T12:07:32Z"
+        ],
+        "minimum_source_center_separation_utc_nominal": "2026-03-03T11:18:20Z"
+      }
+    },
+    {
+      "scenario": "native_kali",
+      "event": "august",
+      "nasa_greatest_ut": "2026-08-28T04:12:49Z",
+      "nasa_opposition_ut": "2026-08-28T04:18:26Z",
+      "source_opposition_nominal_ut": "2026-08-28T03:23:09Z",
+      "source_minus_nasa_opposition_minutes": -55.28333333333333,
+      "phase_at_nasa_greatest": {
+        "relative_mean_deg": -176.78427293128982,
+        "relative_manda_deg": -2.810791001251543,
+        "source_elongation_deg": -179.59506393254128,
+        "nasa_plane_elongation_deg": 179.95755725929223,
+        "source_minus_nasa_arcmin": 26.84272848998944,
+        "source_relative_speed_deg_per_day": 11.739171374784974
+      },
+      "source_at_nasa_greatest": {
+        "source_longitudinal_offset_arcmin": 24.29616404752153,
+        "source_lunar_latitude_arcmin": 5.72036686633689,
+        "source_center_separation_arcmin": 24.96049247329793,
+        "source_moon_diameter_arcmin": 30.851204769043594,
+        "source_umbra_diameter_arcmin": 79.41073021072036,
+        "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+      },
+      "source_geometry_arcmin": {
+        "umbra_radius": 39.70536510536018,
+        "moon_radius": 15.425602384521797,
+        "inner_threshold": 24.279762720838384,
+        "outer_threshold": 55.130967489881975,
+        "center_separation": 24.96049247329793,
+        "inner_clearance": 0.6807297524595448,
+        "outer_clearance": -30.170475016584046
+      },
+      "nasa_geometry_arcmin": {
+        "umbra_radius_arcmin": 41.040000000000006,
+        "moon_radius_arcmin": 15.303333333333333,
+        "axis_arcmin": 27.882,
+        "classification": "PARTIAL",
+        "pdf": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf",
+        "inner_threshold": 25.73666666666667,
+        "outer_threshold": 56.34333333333334,
+        "inner_clearance": 2.1453333333333298
+      },
+      "source_contacts": {
+        "outer_umbral": [
+          "2026-08-28T01:30:27Z",
+          "2026-08-28T05:14:34Z"
+        ],
+        "inner_totality": [
+          "2026-08-28T02:33:37Z",
+          "2026-08-28T04:11:25Z"
+        ],
+        "minimum_source_center_separation_utc_nominal": "2026-08-28T03:22:31Z"
+      }
+    },
+    {
+      "scenario": "march_reference_initialized",
+      "event": "march",
+      "nasa_greatest_ut": "2026-03-03T11:33:37Z",
+      "nasa_opposition_ut": "2026-03-03T11:37:48.1Z",
+      "source_opposition_nominal_ut": "2026-03-03T11:37:24Z",
+      "source_minus_nasa_opposition_minutes": -0.40166666666666667,
+      "phase_at_nasa_greatest": {
+        "relative_mean_deg": 176.8321054943048,
+        "relative_manda_deg": 3.135585409904039,
+        "source_elongation_deg": 179.96769090420884,
+        "nasa_plane_elongation_deg": 179.96769090420867,
+        "source_minus_nasa_arcmin": 1.0231815394945443e-11,
+        "source_relative_speed_deg_per_day": 12.28300669542648
+      },
+      "source_at_nasa_greatest": {
+        "source_longitudinal_offset_arcmin": -1.9385457474697887,
+        "source_lunar_latitude_arcmin": -21.48558130903278,
+        "source_center_separation_arcmin": 21.57285710799782,
+        "source_moon_diameter_arcmin": 32.27126972550144,
+        "source_umbra_diameter_arcmin": 82.8166196026129,
+        "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
+      },
+      "source_geometry_arcmin": {
+        "umbra_radius": 41.40830980130645,
+        "moon_radius": 16.13563486275072,
+        "inner_threshold": 25.27267493855573,
+        "outer_threshold": 57.54394466405717,
+        "center_separation": 21.57285710799782,
+        "inner_clearance": -3.6998178305579117,
+        "outer_clearance": -35.97108755605935
+      },
+      "nasa_geometry_arcmin": {
+        "umbra_radius_arcmin": 41.898,
+        "moon_radius_arcmin": 15.616666666666667,
+        "axis_arcmin": 21.575999999999997,
+        "classification": "TOTAL",
+        "pdf": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Mar03T.pdf",
+        "inner_threshold": 26.281333333333336,
+        "outer_threshold": 57.51466666666667,
+        "inner_clearance": -4.705333333333339
+      },
+      "source_contacts": {
+        "outer_umbral": [
+          "2026-03-03T09:49:58Z",
+          "2026-03-03T13:17:42Z"
+        ],
+        "inner_totality": [
+          "2026-03-03T11:08:12Z",
+          "2026-03-03T11:59:28Z"
+        ],
+        "minimum_source_center_separation_utc_nominal": "2026-03-03T11:33:50Z"
+      }
+    },
+    {
+      "scenario": "march_reference_initialized",
+      "event": "august",
+      "nasa_greatest_ut": "2026-08-28T04:12:49Z",
+      "nasa_opposition_ut": "2026-08-28T04:18:26Z",
+      "source_opposition_nominal_ut": "2026-08-28T03:42:17Z",
+      "source_minus_nasa_opposition_minutes": -36.15,
+      "phase_at_nasa_greatest": {
+        "relative_mean_deg": -176.9462088142144,
+        "relative_manda_deg": -2.8049278928023487,
+        "source_elongation_deg": -179.75113670701683,
+        "nasa_plane_elongation_deg": 179.95755725929223,
+        "source_minus_nasa_arcmin": 17.478362021456633,
+        "source_relative_speed_deg_per_day": 11.739159640981711
+      },
+      "source_at_nasa_greatest": {
+        "source_longitudinal_offset_arcmin": 14.931797578992132,
+        "source_lunar_latitude_arcmin": 26.99679596575487,
+        "source_center_separation_arcmin": 30.85102220926551,
+        "source_moon_diameter_arcmin": 30.85117627240809,
+        "source_umbra_diameter_arcmin": 79.41063522193535,
+        "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
+      },
+      "source_geometry_arcmin": {
+        "umbra_radius": 39.705317610967676,
+        "moon_radius": 15.425588136204045,
+        "inner_threshold": 24.27972947476363,
+        "outer_threshold": 55.130905747171724,
+        "center_separation": 30.85102220926551,
+        "inner_clearance": 6.571292734501878,
+        "outer_clearance": -24.279883537906215
+      },
+      "nasa_geometry_arcmin": {
+        "umbra_radius_arcmin": 41.040000000000006,
+        "moon_radius_arcmin": 15.303333333333333,
+        "axis_arcmin": 27.882,
+        "classification": "PARTIAL",
+        "pdf": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf",
+        "inner_threshold": 25.73666666666667,
+        "outer_threshold": 56.34333333333334,
+        "inner_clearance": 2.1453333333333298
+      },
+      "source_contacts": {
+        "outer_umbral": [
+          "2026-08-28T01:58:26Z",
+          "2026-08-28T05:17:17Z"
+        ],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2026-08-28T03:37:51Z"
+      }
+    }
+  ],
+  "qualifications": [
+    "NASA values are published predictions; source times are nominal UT-like labels.",
+    "March initialization uses NASA predicted geometry and is not an independent Kali validation.",
+    "NASA greatest eclipse and ecliptic conjunction are different instants.",
+    "Source angular geometry is planar; NASA axis/radii and source plane are not identical constructions.",
+    "The sampled 8-hour search may miss tangencies; absence of sampled roots is not global exclusion.",
+    "Constants and baseline unchanged; no observer location or Swiss ephemeris used."
+  ]
+}

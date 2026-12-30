@@ -1,0 +1,117 @@
+"""Source-qualified replay of Burgess's 6 February 1860 lunar example.
+
+The book's printed calendar inputs and printed day disagree. Strict mode stops
+at that boundary; printed-day mode makes the competing witness explicit.
+Neither mode changes SS constants, epochs or default engine behavior.
+"""
+import logging
+from fractions import Fraction as Q
+from . import diagnostics as diag, epoch_rules as ep, exact as e, r94_workflows as r, ss_only
+from ss_recovered import ss_source_eclipse_rules as iv
+
+PRINTED_DAY=1811981
+SIDEREAL_TO_CIVIL=Q(e.CIVIL,e.SIDEREAL)
+MERIDIAN_SIDEREAL_DAYS=Q('0.42453')
+W='V4_DECLARED'
+
+
+def _dms(s,d,m=0,sec=0):return 30*s+d+m/60+sec/3600
+def _wrap(v):return (v+180)%360-180
+
+
+def replay(*,boundary='STRICT_PRINTED'):
+    """Replay the worked example with explicit calendar disagreement handling."""
+    if boundary not in ('STRICT_PRINTED','PRINTED_DAY'):
+        raise ValueError('choose STRICT_PRINTED or PRINTED_DAY')
+    literal=ep.ahargana_calendar(4960,10,14,year_origin='KALI_START',intercalation_adjustment=0)
+    # The .42453 meridian fraction is of a sidereal day in the cited example.
+    local_midnight=r.EPOCH+PRINTED_DAY+MERIDIAN_SIDEREAL_DAYS*SIDEREAL_TO_CIVIL
+    core=r.Core(W,manda_witness=W)
+    sun=core.corrected(local_midnight,'Sun')['longitude_deg']
+    moon=core.corrected(local_midnight,'Moon')['longitude_deg']
+    elapsed_tithis=int(((moon-sun)%360)//12)
+    actual=ep.ahargana_calendar(4960,10,elapsed_tithis,year_origin='KALI_START',intercalation_adjustment=0)
+    calendar={'printed_elapsed_tithis':14,'printed_kali_day':PRINTED_DAY,
+              'literal_calculated_kali_day':literal['kali_ahargana'],
+              'literal_minus_printed_days':literal['kali_ahargana']-PRINTED_DAY,
+              'source_tithis_elapsed_at_printed_washington_midnight':elapsed_tithis,
+              'source_day_from_local_tithi_diagnostic':actual['kali_ahargana'],
+              'status':'CONFLICT' if literal['kali_ahargana']!=PRINTED_DAY else 'MATCH',
+              'qualification':'Source midnight/tithi conventions and printed arithmetic conflict; local computed tithi is a diagnostic, not a general one-day correction.'}
+    diag.event('burgess.calendar',logging.DEBUG,**calendar)
+    if calendar['status']=='CONFLICT' and boundary=='STRICT_PRINTED':
+        return {'status':'BLOCKED_CALENDAR_CONFLICT','boundary':boundary,'calendar':calendar,'stages':[]}
+    rows=[]
+    def check(stage,name,value,printed,unit,tolerance,*,circular=False,conditional=False):
+        difference=_wrap(value-printed) if circular else value-printed
+        row={'stage':stage,'quantity':name,'value':float(value),'printed':float(printed),'unit':unit,
+             'difference':float(difference),'tolerance':float(tolerance),
+             'status':('CONDITIONAL_PASS' if conditional else 'PASS') if abs(difference)<=tolerance else 'DISAGREES'}
+        rows.append(row);diag.event('burgess.stage',logging.DEBUG,comparison=row)
+    uj=r.EPOCH+PRINTED_DAY;p0=core.reduced(uj);p=core.reduced(local_midnight)
+    for key,expect in (('Sun',_dms(9,23,17,1)),('Moon',_dms(3,9,44,19)),('Moon.apsis',_dms(10,13,43,1))):
+        check('II','ujjain_mean_'+key,p0[key],expect,'degrees',2/3600,circular=True)
+    for key,expect in (('Sun',_dms(9,23,42,3)),('Moon',_dms(3,15,19,2)),
+                       ('Moon.apsis',_dms(10,13,45,51)),('Sun.apsis',_dms(2,17,17,24)),('Rahu',_dms(9,22,30,14))):
+        check('II','washington_mean_'+key,p[key],expect,'degrees',3/3600,circular=True)
+    for body,truth,speed in (('Sun',_dms(9,25),60+48/60),('Moon',_dms(3,12,54),849+33/60)):
+        check('III',body+'_true_midnight',core.corrected(local_midnight,body)['longitude_deg'],truth,'degrees',.6/60,circular=True)
+        check('III',body+'_sidereal_daily_midnight',core.traditional_speed(local_midnight,body)*60*float(SIDEREAL_TO_CIVIL),speed,'arcmin/sidereal_day',3/60)
+    session=r.Session(str(local_midnight),str(local_midnight+2),W,manda_witness=W)
+    roots=session.events('FULL_MOON')['events']
+    if len(roots)!=1:raise RuntimeError('expected exactly one source opposition')
+    mid=roots[0]['jd'];nadi=float((mid-local_midnight)/SIDEREAL_TO_CIVIL*60)
+    check('IV','opposition_since_mean_midnight',nadi,55+3/60,'sidereal_ghati',.02)
+    pm=core.reduced(mid);s=core.corrected(mid,'Sun');m=core.corrected(mid,'Moon')
+    for name,val,printed in (('Sun_true_opposition',s['longitude_deg'],_dms(9,25,56)),
+                             ('Moon_true_opposition',m['longitude_deg'],_dms(3,25,56)),
+                             ('Moon_node_opposition',pm['Rahu'],_dms(9,22,27,19))):
+        check('IV/VII',name,val,printed,'degrees',1/60,circular=True)
+    # Stage V is a conditional arithmetic replay of the source's stated
+    # sunrise and equation-of-time components, not an independent site model.
+    sunrise=(55+3/60)-(13/60)-(17+19/60)
+    check('V','opposition_after_sunrise_from_printed_components',sunrise,37+31/60,'sidereal_ghati',1e-9,conditional=True)
+    cara=ss_only.cara('-16.283333333333333','9.68','GRETIL_NUMBER_WORDS',planet_day_prana=21661)
+    check('V','ascensional_difference',abs(float(cara['cara_prana'])),819,'prana',2,conditional=True)
+    vs=core.traditional_speed(mid,'Sun')*float(SIDEREAL_TO_CIVIL)
+    vm=core.traditional_speed(mid,'Moon')*float(SIDEREAL_TO_CIVIL)
+    mean_s=float(r.RATES['Sun']*SIDEREAL_TO_CIVIL);mean_m=float(r.RATES['Moon']*SIDEREAL_TO_CIVIL)
+    ds=iv.corrected_diameter(iv.SUN_D,vs,mean_s)
+    dm=iv.lunar_angular_diameter(iv.corrected_diameter(iv.MOON_D,vm,mean_m))
+    sh=iv.shadow_diameter(ds,vm,mean_m);umbra=sh['diameter_arcmin']
+    check('VI','sun_diameter_yojana',ds,6702.81,'yojana',.4)
+    check('VI','moon_angular_diameter',dm,34+41/60,'arcmin',.03)
+    check('VI','shadow_angular_diameter',umbra,90+30/60,'arcmin',.03)
+    beta=iv.lunar_latitude_for_core(core,m['longitude_deg'],pm['Rahu'])
+    mag=iv.magnitude(dm,umbra,beta)
+    check('VII','moon_latitude',beta,-(16+25/60),'arcmin',.08)
+    check('VII','raw_obscuration',mag['source_obscuration_arcmin'],46+12/60,'arcmin',.08)
+    relative=(vm-vs)*60
+    node_speed=-core.speed(mid,'Rahu')*float(SIDEREAL_TO_CIVIL)
+    lat=iv.linear_motion_latitude(m['longitude_deg'],pm['Rahu'],vm,node_speed,witness=W)
+    durations=iv.refine_durations(dm,umbra,relative,lat)
+    for key,printed in (('external_first',4+39/60+2/360),('external_last',4+26/60+3/360),
+                        ('internal_first',1+42/60+3/360),('internal_last',1+29/60+4/360)):
+        check('VIII',key+'_half_duration',durations[key]['half_ghatika'],printed,'sidereal_ghati',.02)
+    # IX and X check the source projection functions at explicitly printed
+    # intermediate inputs, not a recreation of the full hour-angle pipeline.
+    for label,hour,lon,expected in (('middle',-(26+57/60),136+21/60,-.50),
+                                    ('first',-(49+36/60),135+15/60,10.03),
+                                    ('last',-(5+20/60),137+24/60,-11.93)):
+        z=iv.valana(38+54/60,hour,lon)
+        check('IX',label+'_valana_at_printed_inputs',z['valana_signed_angula'],expected,'angula',.05,conditional=True)
+    scale=iv.projection_scale(2*6416,4495,[dm,umbra])
+    check('X','projection_scale_at_printed_inputs',scale['arcmin_per_angula'],3.7,'arcmin/angula',.005,conditional=True)
+    # The searchable reprint and journal OCR both report 724 for (27′55″)^2.
+    # The scans were not visually collated here; retain the reading as such.
+    printed_inner=27+55/60
+    arithmetic={'half_difference_arcmin':printed_inner,'computed_square_arcmin2':printed_inner**2,
+                'searchable_transcription_square_arcmin2':724,
+                'status':'TRANSCRIPTION_ARITHMETIC_CONFLICT',
+                'qualification':'OCR/transcription reading; page-image collation remains open. Burgess also stops after one contact correction.'}
+    diag.event('burgess.arithmetic_conflict',logging.DEBUG,**arithmetic)
+    return {'status':'CONDITIONAL_REPLAY_CALENDAR_CONFLICT','boundary':boundary,'calendar':calendar,
+            'stages':rows,'source_opposition_nominal_jd':str(mid),'source_classification':mag['classification'],
+            'printed_example_classification':'total','burgess_reported_actual_classification':'partial',
+            'contact_arithmetic':arithmetic,
+            'qualification':'Published rounded worked calculation; conditional replay of printed day, not historical observation or calibration.'}

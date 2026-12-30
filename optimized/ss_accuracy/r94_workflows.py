@@ -207,6 +207,11 @@ def lunar_window_audit(mid,axis,*,latitude_witness=None,manda_witness=None,
             'relative_motion_arcmin_per_day':(vm-vs)*60,'window':data,
             'qualification':'Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate.'}
 
+def burgess_1860_replay(*,boundary='STRICT_PRINTED'):
+    """Opt-in historical replay; strict mode rejects the printed day conflict."""
+    from .burgess_1860 import replay
+    return replay(boundary=boundary)
+
 def latitude_callback(spec):
     if not isinstance(spec,dict):raise ValueError('latitude model specification required')
     if spec.get('model')=='LINEAR_DAILY_MOTION':
@@ -245,4 +250,4 @@ def duration_rule(rule_id,latitude_provider,**args):
         diag.event('eclipse.duration.result',logging.DEBUG,rule=rule_id,status=result.get('status'),branches=branches)
     return result
 
-OPERATORS={f.__name__:f for f in (syzygies,eclipse_pipeline,parallax_rule,duration_rule,lunar_window_audit)}
+OPERATORS={f.__name__:f for f in (syzygies,eclipse_pipeline,parallax_rule,duration_rule,lunar_window_audit,burgess_1860_replay)}

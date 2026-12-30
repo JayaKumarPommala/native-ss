@@ -10,8 +10,18 @@
       "literal_minus_printed_days": 1,
       "source_tithis_elapsed_at_printed_washington_midnight": 13,
       "source_day_from_local_tithi_diagnostic": 1811981,
+      "source_day_from_local_tithi_diagnostic_qualification": "Legacy numerical diagnostic: this uses a local true tithi as a calendar input without proving the date/meridian relationship. It is not evidence of Burgess\u2019s input or a valid general conversion.",
+      "source_tithi_boundary_trace": {
+        "ujjain_midnight_mean": 13.87126156483226,
+        "ujjain_midnight_true": 13.527911072800725,
+        "washington_midnight_mean": 14.301362281626902,
+        "washington_midnight_true": 13.991694314711424,
+        "mean_14_completion_days_after_ujjain_midnight": 0.1267240560586869,
+        "true_14_completion_days_after_ujjain_midnight": 0.43093446360226656,
+        "qualification": "Source-model mean and corrected elongations and distinct meridians; fractional tithi is not a calendar day or independently observed historical time."
+      },
       "status": "CONFLICT",
-      "qualification": "Source midnight/tithi conventions and printed arithmetic conflict; local computed tithi is a diagnostic, not a general one-day correction."
+      "qualification": "Literal elapsed 14 versus printed day conflict; a local true tithi is not automatically the calendar date input at another meridian. Distinct times and origins are diagnostic, not proof of Burgess\u2019s reasoning or a general one-day correction."
     },
     "stages": []
   },
@@ -25,8 +35,18 @@
       "literal_minus_printed_days": 1,
       "source_tithis_elapsed_at_printed_washington_midnight": 13,
       "source_day_from_local_tithi_diagnostic": 1811981,
+      "source_day_from_local_tithi_diagnostic_qualification": "Legacy numerical diagnostic: this uses a local true tithi as a calendar input without proving the date/meridian relationship. It is not evidence of Burgess\u2019s input or a valid general conversion.",
+      "source_tithi_boundary_trace": {
+        "ujjain_midnight_mean": 13.87126156483226,
+        "ujjain_midnight_true": 13.527911072800725,
+        "washington_midnight_mean": 14.301362281626902,
+        "washington_midnight_true": 13.991694314711424,
+        "mean_14_completion_days_after_ujjain_midnight": 0.1267240560586869,
+        "true_14_completion_days_after_ujjain_midnight": 0.43093446360226656,
+        "qualification": "Source-model mean and corrected elongations and distinct meridians; fractional tithi is not a calendar day or independently observed historical time."
+      },
       "status": "CONFLICT",
-      "qualification": "Source midnight/tithi conventions and printed arithmetic conflict; local computed tithi is a diagnostic, not a general one-day correction."
+      "qualification": "Literal elapsed 14 versus printed day conflict; a local true tithi is not automatically the calendar date input at another meridian. Distinct times and origins are diagnostic, not proof of Burgess\u2019s reasoning or a general one-day correction."
     },
     "stages": [
       {

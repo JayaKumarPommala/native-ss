@@ -33,6 +33,15 @@ class BurgessReplayTest(unittest.TestCase):
         json.dumps(result,allow_nan=False)
         with self.assertRaises(ValueError):burgess_1860.replay(boundary='INVALID')
 
+    def test_mean_true_and_meridian_boundaries_are_distinct(self):
+        trace=burgess_1860.replay()['calendar']['source_tithi_boundary_trace']
+        self.assertLess(trace['ujjain_midnight_mean'],14)
+        self.assertGreater(trace['washington_midnight_mean'],14)
+        self.assertLess(trace['washington_midnight_true'],14)
+        washington_offset=float(burgess_1860.MERIDIAN_SIDEREAL_DAYS*burgess_1860.SIDEREAL_TO_CIVIL)
+        self.assertLess(trace['mean_14_completion_days_after_ujjain_midnight'],washington_offset)
+        self.assertGreater(trace['true_14_completion_days_after_ujjain_midnight'],washington_offset)
+
     def test_conditional_example_and_documented_source_disagreements(self):
         x=burgess_1860.replay(boundary='PRINTED_DAY')
         self.assertEqual(x['source_classification'],'total')

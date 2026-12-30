@@ -7,6 +7,7 @@ Neither mode changes SS constants, epochs or default engine behavior.
 import logging
 import math
 from fractions import Fraction as Q
+from scipy.optimize import brentq
 from . import diagnostics as diag, epoch_rules as ep, exact as e, r94_workflows as r, ss_only
 from ss_recovered import ss_source_eclipse_rules as iv
 
@@ -58,15 +59,37 @@ def replay(*,boundary='STRICT_PRINTED'):
     sun=core.corrected(local_midnight,'Sun')['longitude_deg']
     moon=core.corrected(local_midnight,'Moon')['longitude_deg']
     elapsed_tithis=int(((moon-sun)%360)//12)
+    # I.48–50 uses mean intercalation and omitted-day counts. A true tithi
+    # at another meridian and instant is not automatically the dated input.
+    uj=r.EPOCH+PRINTED_DAY
+    def tithi_at(t,kind):
+        if kind=='mean':
+            p=core.reduced(t);s,m=p['Sun'],p['Moon']
+        else:
+            s=core.corrected(t,'Sun')['longitude_deg'];m=core.corrected(t,'Moon')['longitude_deg']
+        return ((m-s)%360)/12
+    def boundary_after_ujjain(kind):
+        root=brentq(lambda dt:tithi_at(uj+Q(str(dt)),kind)-14,0,1,xtol=1e-11)
+        return root
+    tithis={'ujjain_midnight_mean':tithi_at(uj,'mean'),
+            'ujjain_midnight_true':tithi_at(uj,'true'),
+            'washington_midnight_mean':tithi_at(local_midnight,'mean'),
+            'washington_midnight_true':tithi_at(local_midnight,'true'),
+            'mean_14_completion_days_after_ujjain_midnight':boundary_after_ujjain('mean'),
+            'true_14_completion_days_after_ujjain_midnight':boundary_after_ujjain('true'),
+            'qualification':'Source-model mean and corrected elongations and distinct meridians; fractional tithi is not a calendar day or independently observed historical time.'}
     actual=ep.ahargana_calendar(4960,10,elapsed_tithis,year_origin='KALI_START',intercalation_adjustment=0)
     calendar={'printed_elapsed_tithis':14,'printed_kali_day':PRINTED_DAY,
               'literal_calculated_kali_day':literal['kali_ahargana'],
               'literal_minus_printed_days':literal['kali_ahargana']-PRINTED_DAY,
               'source_tithis_elapsed_at_printed_washington_midnight':elapsed_tithis,
               'source_day_from_local_tithi_diagnostic':actual['kali_ahargana'],
+              'source_day_from_local_tithi_diagnostic_qualification':'Legacy numerical diagnostic: this uses a local true tithi as a calendar input without proving the date/meridian relationship. It is not evidence of Burgess’s input or a valid general conversion.',
+              'source_tithi_boundary_trace':tithis,
               'status':'CONFLICT' if literal['kali_ahargana']!=PRINTED_DAY else 'MATCH',
-              'qualification':'Source midnight/tithi conventions and printed arithmetic conflict; local computed tithi is a diagnostic, not a general one-day correction.'}
+              'qualification':'Literal elapsed 14 versus printed day conflict; a local true tithi is not automatically the calendar date input at another meridian. Distinct times and origins are diagnostic, not proof of Burgess’s reasoning or a general one-day correction.'}
     diag.event('burgess.calendar',logging.DEBUG,**calendar)
+    diag.event('burgess.tithi_boundary',logging.DEBUG,**tithis)
     if calendar['status']=='CONFLICT' and boundary=='STRICT_PRINTED':
         return {'status':'BLOCKED_CALENDAR_CONFLICT','boundary':boundary,'calendar':calendar,'stages':[]}
     rows=[]

@@ -11,7 +11,7 @@ The page images of the 1935 Calcutta reprint held in the user's Library were vis
 | 4,960 elapsed Kali years, 10 months, 14 tithis; ahargaṇa 1,811,981 | Literal 14 gives 1,811,982 | One-day mismatch is present in the printed reprint. |
 | Same elapsed year/month, 13 elapsed tithis | 1,811,981 | Reproduces printed day; does not establish whether the source used a different convention or made a mistake. |
 
-The source model at Burgess's printed Washington mean midnight gives 13 completed tithis. It is a model diagnostic, not a dated observation or proof that 14 is a typo. Strict replay stops at the mismatch. Explicit `PRINTED_DAY` replay uses 1,811,981 to examine downstream arithmetic and is conditional. The `.42453` meridian fraction is applied as Burgess's fraction of a sidereal day; it is not an independently certified UTC conversion. No general calendar input or epoch has been changed.
+At Burgess’s printed Washington mean midnight the source model gives 13 completed **true** tithis but 14 completed **mean** tithis. The older diagnostic used the true count at Washington without establishing the date and meridian relationship; that numerical match is not proof of the input. See [mean and true boundary audit](SS_CALENDAR_AUGUST_2026_AUDIT.md). Neither count is an observation or proof that 14 is a typo. Strict replay stops at the mismatch. Explicit `PRINTED_DAY` replay uses 1,811,981 to examine downstream arithmetic and is conditional. The `.42453` meridian fraction is applied as Burgess's fraction of a sidereal day; it is not an independently certified UTC conversion. No general calendar input or epoch has been changed.
 
 ## Inner-duration arithmetic: cause isolated
 

@@ -4,12 +4,15 @@ from contextvars import ContextVar
 import json
 import logging
 from pathlib import Path
+from threading import Lock
 from time import perf_counter_ns
 from uuid import uuid4
 
 LOG = logging.getLogger('native_ss.accuracy')
 LOG.addHandler(logging.NullHandler())
 _request = ContextVar('ss_request', default=None)
+_log_session = ContextVar('ss_log_session', default=None)
+_session_lock = Lock()
 
 
 class JsonLines(logging.Formatter):
@@ -19,21 +22,34 @@ class JsonLines(logging.Formatter):
 
 
 @contextmanager
-def json_log(path):
-    """For a single diagnostic run. Never truncate an existing log."""
-    handler = logging.FileHandler(path, mode='x', encoding='utf-8')
-    handler.setFormatter(JsonLines())
-    level, propagate = LOG.level, LOG.propagate
-    LOG.propagate = False
-    LOG.setLevel(logging.INFO)
-    LOG.addHandler(handler)
+def json_log(path, *, detail=False):
+    """For a single diagnostic run. Detailed numerical traces are opt-in.
+
+    Never truncate an existing log. Detailed records may contain event times
+    and intermediate positions and should be treated as sensitive inputs.
+    """
+    if not _session_lock.acquire(blocking=False):
+        raise RuntimeError('another structured diagnostic session is active')
     try:
-        yield
+        handler = logging.FileHandler(path, mode='x', encoding='utf-8')
+        handler.setFormatter(JsonLines())
+        session = object()
+        handler.addFilter(lambda record: _log_session.get() is session)
+        token = _log_session.set(session)
+        level, propagate = LOG.level, LOG.propagate
+        LOG.propagate = False
+        LOG.setLevel(logging.DEBUG if detail else logging.INFO)
+        LOG.addHandler(handler)
+        try:
+            yield
+        finally:
+            LOG.removeHandler(handler)
+            LOG.setLevel(level)
+            LOG.propagate = propagate
+            _log_session.reset(token)
+            handler.close()
     finally:
-        LOG.removeHandler(handler)
-        LOG.setLevel(level)
-        LOG.propagate = propagate
-        handler.close()
+        _session_lock.release()
 
 
 def event(name, level=logging.INFO, **fields):

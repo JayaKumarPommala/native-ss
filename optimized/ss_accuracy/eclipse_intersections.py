@@ -10,7 +10,7 @@ import math
 from fractions import Fraction
 from scipy.optimize import minimize_scalar
 
-from . import exact, r94_workflows
+from . import exact, r94_workflows, diagnostics as diag
 from ss_recovered import ss_source_eclipse_rules as iv
 from ss_recovered.ss_geometry_disks import disks
 
@@ -119,6 +119,14 @@ def _instant(core, event, kind, witness):
                       umbral_outer_clearance_arcmin=abs(latitude)-(moon_disk+lunar_shadow)/2,
                       intersection_status=status,
                       qualification='Earth-centered planar umbral overlap at longitude opposition; not contact or visibility certification.')
+    diag.event('eclipse.intersection',logging.DEBUG,kind=kind,jd_nominal=str(t),witness=witness,
+               sun_true_deg=sun,moon_true_deg=moon,lunar_node_deg=node,
+               lunar_latitude_arcmin=latitude,phase_residual_deg=phase_residual,
+               sun_rate_deg_day=sun_rate,moon_rate_deg_day=moon_rate,
+               solar_diameter_arcmin=sun_disk,lunar_diameter_arcmin=moon_disk,
+               umbra_diameter_arcmin=lunar_shadow,
+               result=record.get('intersection_status',record.get('envelope_status')),
+               minimum_status=record['minimum_center_separation']['status'])
     LOG.debug('intersection kind=%s jd=%s beta_arcmin=%.6f phase_residual_deg=%.12g',
               kind, t, latitude, phase_residual)
     return record

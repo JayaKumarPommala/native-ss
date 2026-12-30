@@ -9,11 +9,11 @@ import argparse
 import json
 import logging
 import math
-from datetime import datetime,timedelta
+from datetime import datetime,timedelta,timezone
 from fractions import Fraction
 from pathlib import Path
 from scipy.optimize import brentq,minimize_scalar
-from ss_accuracy import r94_workflows as r,eclipse_intersections as ei
+from ss_accuracy import r94_workflows as r,eclipse_intersections as ei,diagnostics as diag
 from ss_recovered import ss_source_eclipse_rules as iv
 from ss_recovered.ss_geometry_disks import disks
 
@@ -23,8 +23,10 @@ FIXTURES=Path(__file__).resolve().parents[1]/'research/ss-accuracy/NASA_ECLIPSE_
 
 def julian(text):
     dt=datetime.fromisoformat(text)
+    if dt.tzinfo is not None:
+        dt=dt.astimezone(timezone.utc).replace(tzinfo=None)
     seconds=dt.hour*3600+dt.minute*60+dt.second
-    return Fraction(dt.toordinal()*2+3442849,2)+Fraction(seconds,86400)
+    return Fraction(dt.toordinal()*2+3442849,2)+Fraction(seconds,86400)+Fraction(dt.microsecond,86400000000)
 
 
 def iso(j):
@@ -55,6 +57,15 @@ def point(core,t,kind):
     return out
 
 
+def contact_roots(samples, values, margin):
+    """Sign-changing brackets and exact sampled roots; off-grid tangencies may be missed."""
+    if len(samples)!=len(values):raise ValueError('sample and value lengths differ')
+    roots=[x for x,v in zip(samples,values) if v==0]
+    roots.extend(brentq(margin,a,b,xtol=1e-9)
+                 for a,b,x,y in zip(samples,samples[1:],values,values[1:]) if x*y<0)
+    return sorted(roots)
+
+
 def lunar_contacts(core,center):
     center=float(center)
     # Search ±4 h using 5-minute brackets; tangencies may not change sign.
@@ -67,14 +78,24 @@ def lunar_contacts(core,center):
     out={}
     for inner,key in ((False,'outer_umbral'),(True,'inner_totality')):
         vals=[margin(v,inner) for v in samples]
-        roots=[brentq(lambda z:margin(z,inner),a,b,xtol=1e-9) for a,b,x,y in zip(samples,samples[1:],vals,vals[1:]) if x*y<0]
+        roots=contact_roots(samples,vals,lambda z:margin(z,inner))
         out[key]=[iso(v) for v in roots]
+        if diag.LOG.isEnabledFor(logging.DEBUG):
+            diag.event('eclipse.contact.search',logging.DEBUG,contact=key,
+                       window_hours=8,sample_interval_minutes=5,roots=len(roots),
+                       root_times_nominal_ut=out[key][:32],
+                       root_residuals_arcmin=[margin(v,inner) for v in roots[:32]],
+                       recorded_roots_truncated=len(roots)>32,
+                       exact_zero_samples=sum(v==0 for v in vals),
+                       exact_sample_roots_included=True,tangencies_may_be_missed=True)
     # Optimize an offset, not an absolute Julian date: scipy's relative
     # stopping tolerance otherwise scales with a ~2.46-million-day origin.
     optimum=minimize_scalar(lambda offset:point(core,Fraction(str(center+offset)),'LUNAR')['source_center_separation_arcmin'],
                             bounds=(-.125,.125),method='bounded',options={'xatol':1e-9})
     if not optimum.success:raise RuntimeError('source minimum search failed')
     out['minimum_source_center_separation_utc_nominal']=iso(center+optimum.x)
+    diag.event('eclipse.contact.minimum',logging.DEBUG,jd_nominal=str(center+optimum.x),
+               offset_minutes=optimum.x*1440,search_window_hours=6)
     return out
 
 
@@ -92,6 +113,32 @@ def run(events,manda):
         if kind=='LUNAR':
             row['nasa_umbral_contacts_ut']=e['nasa_umbral_contacts_ut']
             row['source_lunar_contacts']=lunar_contacts(core,center)
+        source=row['source_at_syzygy']
+        diag.event('nasa.source_comparison',logging.DEBUG,event_id=e['id'],kind=kind,
+                   nasa_type=e['nasa_type'],source_syzygy_nominal_ut=row['source_longitude_syzygy_utc_nominal'],
+                   nasa_greatest_ut=row['nasa_greatest_ut'],
+                   source_latitude_arcmin=source['source_lunar_latitude_arcmin'],
+                   source_separation_arcmin=source['source_center_separation_arcmin'],
+                   source_moon_diameter_arcmin=source['source_moon_diameter_arcmin'],
+                   classification=source.get('source_planar_stage',source.get('source_necessary_bound_status')),
+                   nasa_reference='PREDICTION_NOT_MEASUREMENT')
+        if kind=='LUNAR' and e['nasa_type']=='PARTIAL' and source['source_planar_stage']=='TOTAL_UMBRAL_OVERLAP':
+            diag.event('nasa.reference_discrepancy',logging.DEBUG,event_id=e['id'],
+                       category='TOTALITY_VS_PARTIAL_REFERENCE',
+                       classification='MODEL_REFERENCE_DISAGREEMENT_NOT_PROVEN_BUG',
+                       nasa_reference='PREDICTION_NOT_MEASUREMENT')
+        if diag.LOG.isEnabledFor(logging.DEBUG):
+            try:
+                diag.event('eclipse.motion_and_disks',logging.DEBUG,event_id=e['id'],
+                           sun_true_motion_deg_day=core.speed(center,'Sun'),
+                           moon_true_motion_deg_day=core.speed(center,'Moon'),
+                           sun_mean_motion_deg_day=float(r.RATES['Sun']),
+                           moon_mean_motion_deg_day=float(r.RATES['Moon']),
+                           moon_diameter_arcmin=source['source_moon_diameter_arcmin'],
+                           umbra_diameter_arcmin=source.get('source_umbra_diameter_arcmin'),
+                           latitude_arcmin=source['source_lunar_latitude_arcmin'])
+            except Exception as exc:
+                diag.event('eclipse.instrumentation_limit',logging.DEBUG,event_id=e['id'],error=type(exc).__name__)
         LOG.debug('event=%s source_syzygy=%s nasa_max=%s',e['id'],iso(center),e['nasa_greatest_ut'])
         results.append(row)
     return results

@@ -9,6 +9,7 @@ import numpy as np
 import blind_reverse as b
 from native_model import Native, wrap, mod
 from audit_fit import bound, AYA_LIP
+from ss_accuracy import diagnostics as source_diagnostics
 
 LOG=logging.getLogger('solver_v4')
 SUPPORTED=('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Rahu','Ketu')
@@ -169,6 +170,22 @@ def parse_time(value,ending=False):
     return b.datetime_to_native(d)
 
 def run_request(req,telemetry=None):
+    """Trace all routed modes when structured diagnostics are enabled."""
+    if not source_diagnostics.LOG.isEnabledFor(logging.INFO):
+        return _run_request(req,telemetry)
+    mode=req.get('mode') if isinstance(req,dict) else None
+    known={'time_conversion','physical_obliquity_research','ss_manda_karna','ss_lunar_reverse',
+           'ss_lunar_amplitudes','ss_lunar_axes','ss_lunar_orbit','ss_solar_clock','ss_kapala',
+           'ss_instruments','ss_inference','ss_gati','ss_dynamics','ss_attraction','ss_obliquity_inverse',
+           'ss_obliquity_history','ss_geometry_trace','sky_geometry','birth_workflow','source_accuracy','source_procedure'}
+    safe_mode=mode if isinstance(mode,str) and mode in known else '<other>'
+    with source_diagnostics.trace('route',mode=safe_mode,stage='dispatch') as info:
+        result=_run_request(req,telemetry)
+        if isinstance(result,dict) and isinstance(result.get('status'),str):
+            info['result_status']=result['status'][:80]
+        return result
+
+def _run_request(req,telemetry=None):
     if req.get("mode") == "time_conversion":
         if telemetry:telemetry.mark("time_conversion")
         from ss_accuracy.birth_time import run_time_conversion
@@ -282,6 +299,8 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--input');parser.add_argument('--output',default='solver_v4_results.json');parser.add_argument('--telemetry-dir',help='Write opt-in inverse request stage telemetry to an empty directory')
     parser.add_argument('--log-level',choices=['DEBUG','INFO','WARNING','ERROR'],default='INFO')
     parser.add_argument('--log-file',default='solver_v4.log',help='Path for this run log (overwritten)')
+    parser.add_argument('--trace-json',help='Write opt-in structured request/operation traces to a new JSONL file')
+    parser.add_argument('--trace-detail',action='store_true',help='Include event times and numerical eclipse-stage fields; requires --trace-json')
     args=parser.parse_args()
     logging.basicConfig(level=getattr(logging,args.log_level),format='%(asctime)s %(levelname)s %(name)s %(message)s',
                         handlers=[logging.StreamHandler(),logging.FileHandler(args.log_file,'w')])
@@ -294,8 +313,14 @@ if __name__=='__main__':
     if args.input:
         request_text=Path(args.input).read_text()
         if metrics:metrics.mark('request_json_decode')
-        results=run_request(json.loads(request_text),telemetry=metrics)
+        if args.trace_detail and not args.trace_json:parser.error('--trace-detail requires --trace-json')
+        if args.trace_json:
+            with source_diagnostics.json_log(args.trace_json,detail=args.trace_detail):
+                results=run_request(json.loads(request_text),telemetry=metrics)
+        else:
+            results=run_request(json.loads(request_text),telemetry=metrics)
     else:
+        if args.trace_json or args.trace_detail:parser.error('structured tracing requires --input')
         start=b.datetime_to_native(b.START);end=b.datetime_to_native(b.END)
         results={'synthetic_tests':tests(),'1906_blind':[solve(b.TARGETS,start,end,'tropical',Native(n,s)) for n,s in itertools.product(['table','smooth'],[-1,1])]}
     if metrics:metrics.mark('response_json_encode')

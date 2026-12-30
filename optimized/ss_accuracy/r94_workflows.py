@@ -9,9 +9,11 @@ from fractions import Fraction as Q
 from functools import lru_cache
 from types import SimpleNamespace
 from math import sin, radians, degrees, asin, floor, isfinite
+import logging
 from scipy.optimize import brentq
 from .epoch_rules import AXES, rational, KALI_DAYS, phase_from_creation
 from . import exact as e
+from . import diagnostics as diag
 from ss_recovered import classical_parallax as cp, ss_source_parallax_rules as v
 from ss_recovered import ss_source_eclipse_rules as iv, ss_eclipse_pipeline_r93 as pipeline
 
@@ -96,8 +98,11 @@ class Session:
         def f(x):return self.core.unwrapped_phase_local(self.lo+Q(str(x)),base)
         end=float(self.hi-self.lo);grid=[i/4 for i in range(int(end*4)+1)]
         if grid[-1]<end:grid.append(end)
+        diag.event('phase.search.start',logging.DEBUG,axis=AXIS,kind=kind,
+                   window_days=end,samples=len(grid),nominal_start=str(self.lo),nominal_end=str(self.hi))
         values=[f(x) for x in grid]
         if any(a>=b for a,b in zip(values,values[1:])):
+            diag.event('phase.search.limit',logging.DEBUG,kind=kind,reason='nonmonotone_sampled_phase',axis=AXIS)
             return {'status':'UNKNOWN','reason':'nonmonotone sampled phase stream','events':[]}
         out=[]
         for i in range(1,len(grid)):
@@ -105,7 +110,26 @@ class Session:
                 x=brentq(lambda t:f(t)-k*360,grid[i-1],grid[i],xtol=1e-10)
                 root=self.lo+Q(str(x))
                 if not self.lo<root<=self.hi:continue
-                out.append({'jd':root,'phase_residual_deg':f(x)-k*360})
+                residual=f(x)-k*360
+                out.append({'jd':root,'phase_residual_deg':residual})
+                if diag.LOG.isEnabledFor(logging.DEBUG):
+                    # Observability must not turn a valid calculation into an
+                    # error if a custom core does not support diagnostics.
+                    try:
+                        phases=self.core.reduced(root)
+                        sun=self.core.corrected(root,'Sun');moon=self.core.corrected(root,'Moon')
+                        diag.event('phase.root',logging.DEBUG,axis=AXIS,kind=kind,
+                            jd_nominal=str(root),epoch_jd_nominal=str(EPOCH),
+                            sun_mean_deg=phases['Sun'],moon_mean_deg=phases['Moon'],
+                            sun_apsis_deg=phases['Sun.apsis'],moon_apsis_deg=phases['Moon.apsis'],
+                            lunar_node_deg=phases['Rahu'],sun_manda_deg=sun['manda_deg'],
+                            moon_manda_deg=moon['manda_deg'],sun_true_deg=sun['longitude_deg'],
+                            moon_true_deg=moon['longitude_deg'],phase_residual_deg=residual,
+                            manda_witness=self.core.manda_witness or 'CONTINUOUS_BASELINE')
+                    except Exception as exc:
+                        diag.event('phase.instrumentation_limit',logging.DEBUG,kind=kind,error=type(exc).__name__)
+        diag.event('phase.search.done',logging.DEBUG,axis=AXIS,kind=kind,roots=len(out),
+                   samples=len(grid),window_days=end,ownership='(low,high]')
         return {'status':'COMPUTED','ownership':'(low,high]','events':list(reversed(out)) if self.start>self.end else out,
                 'qualification':'quarter-day brackets, sampled monotonicity, nominal model root; not observation.'}
 

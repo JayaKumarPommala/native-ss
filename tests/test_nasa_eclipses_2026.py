@@ -20,6 +20,23 @@ class NasaEclipseAuditTest(unittest.TestCase):
         self.assertEqual(audit.julian('2000-01-01T12:00:00'),Fraction(2451545))
         self.assertEqual(audit.iso(Fraction(2451545)),'2000-01-01T12:00:00Z')
 
+    def test_catalog_clock_preserves_fraction_and_offset(self):
+        base=audit.julian('2026-03-03T11:37:48Z')
+        self.assertEqual(audit.julian('2026-03-03T11:37:48.5Z')-base,Fraction(1,172800))
+        self.assertEqual(audit.julian('2026-03-03T05:37:48.5-06:00'),base+Fraction(1,172800))
+        self.assertEqual(audit.julian('2026-03-04T01:07:48+13:30'),base)
+
+    def test_contact_roots_include_exact_sample_and_sign_bracket(self):
+        grid=[0.,1.,2.,3.]
+        f=lambda x:(x-1)*(x-2.5)
+        roots=audit.contact_roots(grid,[f(x) for x in grid],f)
+        self.assertEqual(len(roots),2)
+        self.assertEqual(roots[0],1.)
+        self.assertAlmostEqual(roots[1],2.5,places=9)
+        tangent=lambda x:(x-1)**2
+        self.assertEqual(audit.contact_roots(grid,[tangent(x) for x in grid],tangent),[1.])
+        with self.assertRaises(ValueError):audit.contact_roots(grid,[1.],f)
+
     def test_solar_bounds_do_not_assert_totality(self):
         for row in (self.results[0],self.results[2]):
             self.assertIn(row['source_at_nasa_greatest']['source_necessary_bound_status'],('NOT_EXCLUDED','EXCLUDED'))

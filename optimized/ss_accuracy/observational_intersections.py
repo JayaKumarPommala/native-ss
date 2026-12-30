@@ -12,7 +12,7 @@ from fractions import Fraction
 
 from scipy.optimize import brentq
 
-from . import eclipse_intersections as intersections, exact, r94_workflows
+from . import eclipse_intersections as intersections, exact, r94_workflows, diagnostics as diag
 from ss_recovered import ss_source_eclipse_rules as iv
 from ss_recovered.ss_geometry_disks import disks
 
@@ -67,6 +67,7 @@ def _initialize(anchor, witness, manda_witness=None):
     if not math.isfinite(phase) or not math.isfinite(beta) or abs(phase) > 180:
         raise ValueError('elongation must be in [-180,180] and values must be finite')
     if abs(beta) > 270:
+        diag.event('eclipse.anchor.limit',logging.DEBUG,reason='latitude_exceeds_source_limit',latitude_arcmin=beta)
         LOG.debug('source latitude limit exceeded: latitude_arcmin=%.6f', beta)
         return dict(status='INCOMPATIBLE_OBSERVATION', reason='absolute latitude exceeds the SS 270 arcminute limit',
                     observed_latitude_arcmin=beta, allowed_maximum_arcmin=270)
@@ -86,6 +87,10 @@ def _initialize(anchor, witness, manda_witness=None):
     node_offset = _wrap(node - phases['Rahu'])
     LOG.debug('initialized source phases: jd=%s moon_offset_deg=%.9f node_offset_deg=%.9f',
               t, moon_offset, node_offset)
+    diag.event('eclipse.anchor.initialized',logging.DEBUG,jd_nominal=str(t),input_kind=anchor['input_kind'],
+               longitude_difference_deg=phase,latitude_arcmin=beta,branch=anchor['latitude_direction'],
+               moon_mean_offset_deg=moon_offset,node_offset_deg=node_offset,witness=witness,
+               manda_witness=manda_witness or 'CONTINUOUS_BASELINE')
     return dict(status='INITIALIZED', moon_mean_phase_offset_deg=moon_offset,
                 lunar_node_phase_offset_deg=node_offset, source=anchor['source'],
                 input_kind=anchor['input_kind'], anchor_jd_nominal_ut=t,

@@ -101,6 +101,8 @@ def _dispatch(req,info=None):
     else:raise ValueError('operation unavailable or requires a declared native dependency')
     if info is not None:
         info['stage']='serialization'
+        if isinstance(ret,dict) and isinstance(ret.get('status'),str):
+            info['result_status']=ret['status'][:80]
         if op not in ('engine_execute','chapter_execute','chapter_manifest'):
             info['markers']=list(diag.limit_paths(ret,ss_v9.LIMITS))
     return {'status':'SOURCE_ACCURACY_RESULT','profile':profile,'operation':op,

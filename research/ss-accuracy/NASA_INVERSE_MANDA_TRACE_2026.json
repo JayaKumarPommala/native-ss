@@ -1,0 +1,159 @@
+{
+  "status": "DIAGNOSTIC_INVERSE_BRANCHES_NOT_A_CALIBRATION",
+  "qualification": "SS jya source formula and NASA model predictions; four geocentric eclipse instants. Source March state is NASA-initialized; no constants, source state, observer, epoch or baseline is changed.",
+  "source_diameter_ratio": 0.3,
+  "results": [
+    {
+      "id": "2026-02-17",
+      "kind": "SOLAR",
+      "nasa_reference_ut": "2026-02-17T12:11:54Z",
+      "source_mean_moon_deg": 309.39393496448935,
+      "source_apsis_deg": 228.27981096737545,
+      "source_manda_deg": -4.983849772366675,
+      "reference_conditioned_manda_deg": -4.809496862191736,
+      "reference_conditioned_minus_source_manda_deg": 0.17435291017494592,
+      "inverse_status": "SOLVED_QUADRANTS",
+      "candidate_apsides": [
+        {
+          "apsis_deg": 201.78300160305912,
+          "candidate_minus_source_apsis_deg": -26.496809364316334,
+          "replay_manda_deg": -4.809496862191735
+        },
+        {
+          "apsis_deg": 237.00486832591957,
+          "candidate_minus_source_apsis_deg": 8.72505735854412,
+          "replay_manda_deg": -4.809496862191735
+        }
+      ],
+      "source_manda_range_deg": [
+        -5.046037946428571,
+        5.046037946428571
+      ],
+      "radius_parallax_reverse_gap": {
+        "nasa_hp_minus_hp_implied_by_radius_arcmin": 5.233333333333334,
+        "rounding_only_interval_arcmin": [
+          5.2297222222222235,
+          5.236944444444445
+        ],
+        "assumed_printing_increment_arcseconds": 0.1,
+        "qualification": "NASA HP vs SS linearized s\u016bc\u012b proxy assumed comparable; interval addresses displayed rounding only, not physical, frame, model, or source uncertainty."
+      }
+    },
+    {
+      "id": "2026-03-03",
+      "kind": "LUNAR",
+      "nasa_reference_ut": "2026-03-03T11:33:37Z",
+      "source_mean_moon_deg": 133.5125631537261,
+      "source_apsis_deg": 229.83621052562557,
+      "source_manda_deg": 5.013835832352255,
+      "reference_conditioned_manda_deg": 5.013835832352072,
+      "reference_conditioned_minus_source_manda_deg": -1.7053025658242404e-13,
+      "inverse_status": "SOLVED_QUADRANTS",
+      "candidate_apsides": [
+        {
+          "apsis_deg": 217.1889157818063,
+          "candidate_minus_source_apsis_deg": -12.647294743819288,
+          "replay_manda_deg": 5.013835832352081
+        },
+        {
+          "apsis_deg": 229.8362105256459,
+          "candidate_minus_source_apsis_deg": 2.0321522242738865e-11,
+          "replay_manda_deg": 5.013835832352081
+        }
+      ],
+      "source_manda_range_deg": [
+        -5.046037946428571,
+        5.046037946428571
+      ],
+      "radius_parallax_reverse_gap": {
+        "nasa_hp_minus_hp_implied_by_radius_arcmin": 5.25611111111111,
+        "rounding_only_interval_arcmin": [
+          5.2524999999999995,
+          5.259722222222221
+        ],
+        "assumed_printing_increment_arcseconds": 0.1,
+        "qualification": "NASA HP vs SS linearized s\u016bc\u012b proxy assumed comparable; interval addresses displayed rounding only, not physical, frame, model, or source uncertainty."
+      }
+    },
+    {
+      "id": "2026-08-12",
+      "kind": "SOLAR",
+      "nasa_reference_ut": "2026-08-12T17:45:54Z",
+      "source_mean_moon_deg": 111.48809443044095,
+      "source_apsis_deg": 247.90903783894103,
+      "source_manda_deg": 3.4842301926158274,
+      "reference_conditioned_manda_deg": 4.294560956434253,
+      "reference_conditioned_minus_source_manda_deg": 0.8103307638184276,
+      "inverse_status": "SOLVED_QUADRANTS",
+      "candidate_apsides": [
+        {
+          "apsis_deg": 169.75752829517893,
+          "candidate_minus_source_apsis_deg": -78.1515095437621,
+          "replay_manda_deg": 4.2945609564342515
+        },
+        {
+          "apsis_deg": 233.21866056570298,
+          "candidate_minus_source_apsis_deg": -14.690377273238056,
+          "replay_manda_deg": 4.294560956434252
+        }
+      ],
+      "source_manda_range_deg": [
+        -5.046037946428571,
+        5.046037946428571
+      ],
+      "radius_parallax_reverse_gap": {
+        "nasa_hp_minus_hp_implied_by_radius_arcmin": 5.4794444444444395,
+        "rounding_only_interval_arcmin": [
+          5.475833333333329,
+          5.48305555555555
+        ],
+        "assumed_printing_increment_arcseconds": 0.1,
+        "qualification": "NASA HP vs SS linearized s\u016bc\u012b proxy assumed comparable; interval addresses displayed rounding only, not physical, frame, model, or source uncertainty."
+      }
+    },
+    {
+      "id": "2026-08-28",
+      "kind": "LUNAR",
+      "nasa_reference_ut": "2026-08-28T04:12:49Z",
+      "source_mean_moon_deg": 314.86981743832627,
+      "source_apsis_deg": 249.6282730242058,
+      "source_manda_deg": -4.583672148398912,
+      "reference_conditioned_manda_deg": -4.34998775632539,
+      "reference_conditioned_minus_source_manda_deg": 0.23368439207351344,
+      "inverse_status": "SOLVED_QUADRANTS",
+      "candidate_apsides": [
+        {
+          "apsis_deg": 194.33430061781974,
+          "candidate_minus_source_apsis_deg": -55.293972406386075,
+          "replay_manda_deg": -4.349987756325386
+        },
+        {
+          "apsis_deg": 255.40533425883268,
+          "candidate_minus_source_apsis_deg": 5.777061234626871,
+          "replay_manda_deg": -4.349987756325391
+        }
+      ],
+      "source_manda_range_deg": [
+        -5.046037946428571,
+        5.046037946428571
+      ],
+      "radius_parallax_reverse_gap": {
+        "nasa_hp_minus_hp_implied_by_radius_arcmin": 5.153888888888886,
+        "rounding_only_interval_arcmin": [
+          5.1502777777777755,
+          5.157499999999997
+        ],
+        "assumed_printing_increment_arcseconds": 0.1,
+        "qualification": "NASA HP vs SS linearized s\u016bc\u012b proxy assumed comparable; interval addresses displayed rounding only, not physical, frame, model, or source uncertainty."
+      }
+    }
+  ],
+  "limitations": [
+    "NASA values are model predictions, not independently measured observations.",
+    "NASA coordinates are mapped to an assumed SS plane and a single common March origin; frame/time effects are not bounded by the inverse.",
+    "March source state was reference-initialized; its inverse cannot independently certify the epoch or branch.",
+    "Each event has independent conditional candidates; a candidate is not evidence that a physical apsis follows it, nor can candidates be installed as a correction without calibration.",
+    "Rounding-only HP intervals do not account for the non-equivalence of NASA equatorial HP and source linearized s\u016bc\u012b or other model errors.",
+    "The quadrant solver uses the selected jy\u0101-manda witness and verifies the equation, not other readings or physical correctness."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "status": "REFERENCE_CONVENTION_IDENTIFIED_REMAINING_ERRORS_OPEN",
+  "qualification": "NASA predictions, not observations; March reference-initialized SS state. No source constants, baseline, observer or external ephemeris changed.",
+  "references": [
+    "https://eclipse.gsfc.nasa.gov/LEcat5/shadow.html",
+    "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Mar03T.pdf",
+    "https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/04/"
+  ],
+  "march_shadow_threshold": {
+    "nasa_figure_inputs_arcmin": {
+      "moon_horizontal_parallax": 57.31166666666667,
+      "sun_semidiameter": 16.133333333333333,
+      "sun_horizontal_parallax": 0.14833333333333334,
+      "printed_umbra_radius": 41.898,
+      "printed_moon_radius": 15.616666666666667
+    },
+    "nasa_reference_formula": {
+      "spherical_no_enlargement_arcmin": 41.32666666666667,
+      "danjon_effective_arcmin": 41.89978333333333,
+      "net_effective_enlargement_arcmin": 0.5731166666666638
+    },
+    "nasa_formula_minus_printed_umbra_arcmin": 0.001783333333328585,
+    "ss_source_umbra_radius_arcmin": 41.40830980130645,
+    "ss_source_moon_radius_arcmin": 16.13563486275072,
+    "ss_inner_threshold_arcmin": 25.27267493855573,
+    "nasa_inner_threshold_arcmin": 26.281333333333336,
+    "nasa_minus_ss_inner_threshold_arcmin": 1.0086583947776049,
+    "arithmetic_components_arcmin": {
+      "nasa_convention_net_vs_unit_parallax_arcmin": 0.5731166666666638,
+      "reference_unenlarged_approx_minus_ss_umbra_arcmin": -0.08342646797311204,
+      "ss_moon_minus_nasa_moon_radius_arcmin": 0.5189681960840531
+    },
+    "fixed_chord_sensitivity_minutes": {
+      "all_ss": 52.00184151531055,
+      "nasa_moon_ss_shadow": 55.75741940804529,
+      "nasa_moon_approx_unenlarged_nasa_shadow": 55.16591212456281,
+      "nasa_moon_nasa_published_shadow": 59.146425506277915
+    },
+    "qualification": "NASA 1.01 combines an empirical atmospheric enlargement with an oblateness term; unit-parallax reference is a comparison convention, not an SS correction. Printed/rounded input differences limit precision."
+  },
+  "phase_numerical_control": [
+    {
+      "nasa_predicted_utc_minute": "2026-03-03T11:38:00Z",
+      "kind": "FULL_MOON",
+      "continuous_source_nominal_ut": "2026-03-03T11:37:24Z",
+      "jya_source_nominal_ut": "2026-03-03T11:37:24Z",
+      "continuous_minus_nasa_minutes": -0.600024404480976,
+      "jya_minus_nasa_minutes": -0.595571957425728,
+      "jya_minus_continuous_minutes": 0.004452447055248
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-03-19T01:23:00Z",
+      "kind": "NEW_MOON",
+      "continuous_source_nominal_ut": "2026-03-19T01:47:15Z",
+      "jya_source_nominal_ut": "2026-03-19T01:46:42Z",
+      "continuous_minus_nasa_minutes": 24.245472066685778,
+      "jya_minus_nasa_minutes": 23.703381919604734,
+      "jya_minus_continuous_minutes": -0.54209014708104
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-04-02T02:12:00Z",
+      "kind": "FULL_MOON",
+      "continuous_source_nominal_ut": "2026-04-02T01:29:03Z",
+      "jya_source_nominal_ut": "2026-04-02T01:28:57Z",
+      "continuous_minus_nasa_minutes": -42.94951296597964,
+      "jya_minus_nasa_minutes": -43.05092877228586,
+      "jya_minus_continuous_minutes": -0.101415806306208
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-04-17T11:52:00Z",
+      "kind": "NEW_MOON",
+      "continuous_source_nominal_ut": "2026-04-17T12:27:12Z",
+      "jya_source_nominal_ut": "2026-04-17T12:26:28Z",
+      "continuous_minus_nasa_minutes": 35.20585503212832,
+      "jya_minus_nasa_minutes": 34.468173467084014,
+      "jya_minus_continuous_minutes": -0.7376815650443039
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-05-01T17:23:00Z",
+      "kind": "FULL_MOON",
+      "continuous_source_nominal_ut": "2026-05-01T16:17:13Z",
+      "jya_source_nominal_ut": "2026-05-01T16:17:21Z",
+      "continuous_minus_nasa_minutes": -65.78644183826113,
+      "jya_minus_nasa_minutes": -65.65193828680076,
+      "jya_minus_continuous_minutes": 0.134503551460368
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-05-16T20:01:00Z",
+      "kind": "NEW_MOON",
+      "continuous_source_nominal_ut": "2026-05-16T20:55:51Z",
+      "jya_source_nominal_ut": "2026-05-16T20:55:18Z",
+      "continuous_minus_nasa_minutes": 54.85439558649197,
+      "jya_minus_nasa_minutes": 54.305160372133344,
+      "jya_minus_continuous_minutes": -0.549235214358624
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-05-31T08:45:00Z",
+      "kind": "FULL_MOON",
+      "continuous_source_nominal_ut": "2026-05-31T07:39:53Z",
+      "jya_source_nominal_ut": "2026-05-31T07:39:40Z",
+      "continuous_minus_nasa_minutes": -65.11257820303459,
+      "jya_minus_nasa_minutes": -65.33297507218161,
+      "jya_minus_continuous_minutes": -0.220396869147024
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-06-15T02:54:00Z",
+      "kind": "NEW_MOON",
+      "continuous_source_nominal_ut": "2026-06-15T04:02:12Z",
+      "jya_source_nominal_ut": "2026-06-15T04:01:59Z",
+      "continuous_minus_nasa_minutes": 68.19729478566092,
+      "jya_minus_nasa_minutes": 67.98193143211685,
+      "jya_minus_continuous_minutes": -0.215363353544064
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-06-29T23:57:00Z",
+      "kind": "FULL_MOON",
+      "continuous_source_nominal_ut": "2026-06-29T23:02:26Z",
+      "jya_source_nominal_ut": "2026-06-29T23:02:17Z",
+      "continuous_minus_nasa_minutes": -54.559791967355565,
+      "jya_minus_nasa_minutes": -54.72417616631755,
+      "jya_minus_continuous_minutes": -0.164384198961984
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-07-14T09:43:00Z",
+      "kind": "NEW_MOON",
+      "continuous_source_nominal_ut": "2026-07-14T10:45:09Z",
+      "jya_source_nominal_ut": "2026-07-14T10:45:07Z",
+      "continuous_minus_nasa_minutes": 62.1440742644689,
+      "jya_minus_nasa_minutes": 62.12081829209832,
+      "jya_minus_continuous_minutes": -0.023255972370576
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-07-29T14:36:00Z",
+      "kind": "FULL_MOON",
+      "continuous_source_nominal_ut": "2026-07-29T13:49:09Z",
+      "jya_source_nominal_ut": "2026-07-29T13:48:42Z",
+      "continuous_minus_nasa_minutes": -46.85796029943173,
+      "jya_minus_nasa_minutes": -47.29682593163376,
+      "jya_minus_continuous_minutes": -0.438865632202032
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-08-12T17:37:00Z",
+      "kind": "NEW_MOON",
+      "continuous_source_nominal_ut": "2026-08-12T18:12:13Z",
+      "jya_source_nominal_ut": "2026-08-12T18:12:29Z",
+      "continuous_minus_nasa_minutes": 35.21969598136205,
+      "jya_minus_nasa_minutes": 35.47517939620027,
+      "jya_minus_continuous_minutes": 0.255483414838224
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-08-28T04:18:00Z",
+      "kind": "FULL_MOON",
+      "continuous_source_nominal_ut": "2026-08-28T03:42:39Z",
+      "jya_source_nominal_ut": "2026-08-28T03:42:17Z",
+      "continuous_minus_nasa_minutes": -35.3447100308988,
+      "jya_minus_nasa_minutes": -35.71051379079312,
+      "jya_minus_continuous_minutes": -0.36580375989432
+    }
+  ],
+  "limitations": [
+    "NASA atmospheric and oblateness effects are combined in the 1.01 coefficient; they are not separately measured by this comparison.",
+    "The 2009 NASA figure is a prediction; rounded input values and the published radius are not an independent observational data set.",
+    "Fixed-chord arithmetic changes reference inputs only for sensitivity; it is not a recalculation of the SS engine.",
+    "Continuous and selected jy\u0101 manda paths differ numerically but share the same source parameters; agreement does not exclude other textual or physical differences.",
+    "Frame and time conventions and the March NASA-state initialization remain limitations."
+  ]
+}

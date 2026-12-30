@@ -1,0 +1,357 @@
+{
+  "status": "CONTACT_METHOD_COMPARISON",
+  "reference_type": "NASA_PREDICTED_NOT_MEASURED",
+  "scenarios": [
+    {
+      "scenario": "native_kali",
+      "events": [
+        {
+          "event": "march",
+          "source_opposition_nominal_ut": "2026-03-03T11:18:15Z",
+          "jya_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T09:26:18Z",
+                "iterations": 4,
+                "residual_ghatika": 8.08828559684116e-11
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T10:29:08Z",
+                "iterations": 4,
+                "residual_ghatika": 6.425748821925481e-11
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T12:07:32Z",
+                "iterations": 4,
+                "residual_ghatika": 4.75353090223507e-12
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T13:10:21Z",
+                "iterations": 4,
+                "residual_ghatika": 2.653344211012154e-11
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "continuous_latitude_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T09:26:18Z",
+                "iterations": 4,
+                "residual_ghatika": 8.08464406532039e-11
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T10:29:08Z",
+                "iterations": 4,
+                "residual_ghatika": 6.428502175026551e-11
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T12:07:32Z",
+                "iterations": 4,
+                "residual_ghatika": 4.757971794333571e-12
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T13:10:21Z",
+                "iterations": 4,
+                "residual_ghatika": 2.653077757486244e-11
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "dynamic_sampled_contacts": {
+            "external_first": "2026-03-03T09:26:18Z",
+            "external_last": "2026-03-03T13:10:21Z",
+            "internal_first": "2026-03-03T10:29:08Z",
+            "internal_last": "2026-03-03T12:07:32Z"
+          },
+          "nasa_predicted_contacts": {
+            "external_first": "2026-03-03T09:50:00Z",
+            "internal_first": "2026-03-03T11:04:26Z",
+            "internal_last": "2026-03-03T12:02:45Z",
+            "external_last": "2026-03-03T13:17:10Z"
+          },
+          "limitations": [
+            "NASA is a computed reference, not measured contacts.",
+            "Fixed-point no-seed cannot establish no global contact; dynamic search can miss off-grid tangencies.",
+            "Jya and continuous latitude compare different numerical treatments of the same source values."
+          ]
+        },
+        {
+          "event": "august",
+          "source_opposition_nominal_ut": "2026-08-28T03:23:09Z",
+          "jya_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T01:30:27Z",
+                "iterations": 3,
+                "residual_ghatika": 4.1174175180458406e-11
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T02:33:37Z",
+                "iterations": 4,
+                "residual_ghatika": 1.8286261393996028e-11
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T04:11:25Z",
+                "iterations": 5,
+                "residual_ghatika": 1.2328982279541378e-10
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T05:14:34Z",
+                "iterations": 4,
+                "residual_ghatika": 1.2509859814713309e-09
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "continuous_latitude_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T01:30:27Z",
+                "iterations": 3,
+                "residual_ghatika": 4.119371510569181e-11
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T02:33:37Z",
+                "iterations": 4,
+                "residual_ghatika": 1.829691953503243e-11
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T04:11:25Z",
+                "iterations": 5,
+                "residual_ghatika": 1.2318990272319752e-10
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T05:14:34Z",
+                "iterations": 4,
+                "residual_ghatika": 1.248272596399147e-09
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "dynamic_sampled_contacts": {
+            "external_first": "2026-08-28T01:30:27Z",
+            "external_last": "2026-08-28T05:14:34Z",
+            "internal_first": "2026-08-28T02:33:37Z",
+            "internal_last": "2026-08-28T04:11:25Z"
+          },
+          "nasa_predicted_contacts": {
+            "external_first": "2026-08-28T02:33:48Z",
+            "internal_first": null,
+            "internal_last": null,
+            "external_last": "2026-08-28T05:51:55Z"
+          },
+          "limitations": [
+            "NASA is a computed reference, not measured contacts.",
+            "Fixed-point no-seed cannot establish no global contact; dynamic search can miss off-grid tangencies.",
+            "Jya and continuous latitude compare different numerical treatments of the same source values."
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "march_reference_initialized",
+      "events": [
+        {
+          "event": "march",
+          "source_opposition_nominal_ut": "2026-03-03T11:37:24Z",
+          "jya_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T09:49:58Z",
+                "iterations": 5,
+                "residual_ghatika": 1.6826247062340371e-09
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T11:08:12Z",
+                "iterations": 8,
+                "residual_ghatika": 4.50060499979088e-09
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T11:59:28Z",
+                "iterations": 10,
+                "residual_ghatika": 3.40097405793216e-09
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T13:17:42Z",
+                "iterations": 6,
+                "residual_ghatika": 1.0741034728312115e-09
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "continuous_latitude_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T09:49:58Z",
+                "iterations": 5,
+                "residual_ghatika": 1.6628414201136366e-09
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T11:08:11Z",
+                "iterations": 8,
+                "residual_ghatika": 4.533239561510527e-09
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T11:59:29Z",
+                "iterations": 10,
+                "residual_ghatika": 3.4210636545850548e-09
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-03-03T13:17:42Z",
+                "iterations": 6,
+                "residual_ghatika": 1.0733778310623165e-09
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "dynamic_sampled_contacts": {
+            "external_first": "2026-03-03T09:49:58Z",
+            "external_last": "2026-03-03T13:17:42Z",
+            "internal_first": "2026-03-03T11:08:12Z",
+            "internal_last": "2026-03-03T11:59:28Z"
+          },
+          "nasa_predicted_contacts": {
+            "external_first": "2026-03-03T09:50:00Z",
+            "internal_first": "2026-03-03T11:04:26Z",
+            "internal_last": "2026-03-03T12:02:45Z",
+            "external_last": "2026-03-03T13:17:10Z"
+          },
+          "limitations": [
+            "NASA is a computed reference, not measured contacts.",
+            "Fixed-point no-seed cannot establish no global contact; dynamic search can miss off-grid tangencies.",
+            "Jya and continuous latitude compare different numerical treatments of the same source values."
+          ]
+        },
+        {
+          "event": "august",
+          "source_opposition_nominal_ut": "2026-08-28T03:42:17Z",
+          "jya_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T01:58:26Z",
+                "iterations": 6,
+                "residual_ghatika": 3.5558400668378454e-10
+              },
+              "internal_first": {
+                "status": "NO_SEED",
+                "nominal_ut": null,
+                "iterations": null,
+                "residual_ghatika": null
+              },
+              "internal_last": {
+                "status": "NO_SEED",
+                "nominal_ut": null,
+                "iterations": null,
+                "residual_ghatika": null
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T05:17:17Z",
+                "iterations": 6,
+                "residual_ghatika": 5.289372051464625e-09
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "continuous_latitude_iv": {
+            "status": "COMPUTED",
+            "contacts_status": "COMPUTED",
+            "inner_kind": "total",
+            "branches": {
+              "external_first": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T01:58:25Z",
+                "iterations": 6,
+                "residual_ghatika": 3.582014684866408e-10
+              },
+              "internal_first": {
+                "status": "NO_SEED",
+                "nominal_ut": null,
+                "iterations": null,
+                "residual_ghatika": null
+              },
+              "internal_last": {
+                "status": "NO_SEED",
+                "nominal_ut": null,
+                "iterations": null,
+                "residual_ghatika": null
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "nominal_ut": "2026-08-28T05:17:17Z",
+                "iterations": 6,
+                "residual_ghatika": 5.229316979438181e-09
+              }
+            },
+            "qualification": "SS IV.12\u201315 fixed syzygy disks/rate and propagated source latitude; NO_SEED does not prove global exclusion."
+          },
+          "dynamic_sampled_contacts": {
+            "external_first": "2026-08-28T01:58:26Z",
+            "external_last": "2026-08-28T05:17:17Z",
+            "internal_first": null,
+            "internal_last": null
+          },
+          "nasa_predicted_contacts": {
+            "external_first": "2026-08-28T02:33:48Z",
+            "internal_first": null,
+            "internal_last": null,
+            "external_last": "2026-08-28T05:51:55Z"
+          },
+          "limitations": [
+            "NASA is a computed reference, not measured contacts.",
+            "Fixed-point no-seed cannot establish no global contact; dynamic search can miss off-grid tangencies.",
+            "Jya and continuous latitude compare different numerical treatments of the same source values."
+          ]
+        }
+      ]
+    }
+  ],
+  "qualification": "No SS constants, baseline or observer location changed. March-reference-initialized scenario is not an independent Kali epoch validation."
+}

@@ -169,25 +169,39 @@ def parallax_rule(rule_id,mid,axis,observer,*,latitude_witness=None,manda_witnes
 def latitude_callback(spec):
     if not isinstance(spec,dict):raise ValueError('latitude model specification required')
     if spec.get('model')=='LINEAR_DAILY_MOTION':
-        if set(spec)!={'model','moon_deg','node_deg','moon_daily_deg','node_daily_deg'}:
+        required={'model','moon_deg','node_deg','moon_daily_deg','node_daily_deg'}
+        if not required<=set(spec) or set(spec)-required-{'latitude_witness'}:
             raise ValueError('explicit lunar and signed (retrograde-negative) node daily motions required')
         m,n,vm,vn=(float(spec[k]) for k in ('moon_deg','node_deg','moon_daily_deg','node_daily_deg'))
         if not all(map(isfinite,(m,n,vm,vn))) or vm<=0 or vn>0:raise ValueError('positive lunar and nonpositive signed node rate required')
-        return lambda h:iv.lunar_latitude_arcmin(m+h*vm/60,n+h*vn/60) if abs(h)<=120 else None
+        witness=spec.get('latitude_witness')
+        if witness is not None and witness not in e.TABLES:raise ValueError('unknown lunar latitude jyā witness')
+        diag.event('eclipse.latitude_provider',logging.DEBUG,model='LINEAR_DAILY_MOTION',
+                   latitude_witness=witness or 'CONTINUOUS_BASELINE')
+        return lambda h:iv.lunar_latitude_arcmin(m+h*vm/60,n+h*vn/60,witness=witness) if abs(h)<=120 else None
     if spec.get('model')=='R94_CORRECTED_LUMINARIES':
-        if set(spec) not in ({'model','axis','mid'},{'model','axis','mid','manda_witness'}):
+        required={'model','axis','mid'}
+        if not required<=set(spec) or set(spec)-required-{'manda_witness','latitude_witness'}:
             raise ValueError('explicit R94 day axis and midpoint required')
-        _axis(spec['axis']);t=rational(spec['mid']);c=Core(manda_witness=spec.get('manda_witness'))
+        _axis(spec['axis']);t=rational(spec['mid']);c=Core(spec.get('latitude_witness'),manda_witness=spec.get('manda_witness'))
         if abs(t)>10_000_000:raise ValueError('nominal date outside supported numeric window')
+        diag.event('eclipse.latitude_provider',logging.DEBUG,model='R94_CORRECTED_LUMINARIES',
+                   latitude_witness=c.latitude_witness or 'CONTINUOUS_BASELINE',
+                   manda_witness=c.manda_witness or 'CONTINUOUS_BASELINE')
         def lat(h):
             if abs(h)>120:return None
             at=t+Q(str(h))/60
-            return iv.lunar_latitude_arcmin(c.corrected(at,'Moon')['longitude_deg'],c.corrected(at,'Rahu')['longitude_deg'])
+            return iv.lunar_latitude_for_core(c,c.corrected(at,'Moon')['longitude_deg'],c.corrected(at,'Rahu')['longitude_deg'])
         return lat
     raise ValueError('supported explicit lunar latitude model required')
 
 def duration_rule(rule_id,latitude_provider,**args):
     if rule_id not in ('SS-E11','SS-E14'):raise ValueError('unsupported callback rule')
-    return iv.SOURCE_RULES[rule_id](latitude_at_offset_ghatika=latitude_callback(latitude_provider),**args)
+    result=iv.SOURCE_RULES[rule_id](latitude_at_offset_ghatika=latitude_callback(latitude_provider),**args)
+    if diag.LOG.isEnabledFor(logging.DEBUG):
+        branches={key:{'status':value.get('status'),'iterations':value.get('iterations')}
+                  for key,value in result.items() if isinstance(value,dict) and 'status' in value}
+        diag.event('eclipse.duration.result',logging.DEBUG,rule=rule_id,status=result.get('status'),branches=branches)
+    return result
 
 OPERATORS={f.__name__:f for f in (syzygies,eclipse_pipeline,parallax_rule,duration_rule)}

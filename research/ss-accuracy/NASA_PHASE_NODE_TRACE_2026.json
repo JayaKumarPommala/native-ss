@@ -1,0 +1,461 @@
+{
+  "status": "TRACE_WITH_UNRESOLVED_DISCREPANCIES",
+  "reference": "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026",
+  "qualification": "NASA predicted values rounded to minutes; March NASA model state initialization; SS nominal time labels assumed comparable to UTC. No observer locations, external ephemeris, or changed SS constants.",
+  "phase_rows": [
+    {
+      "nasa_utc_minute": "2026-03-03T11:38:00Z",
+      "kind": "FULL_MOON",
+      "source_nominal_ut": "2026-03-03T11:37:24Z",
+      "source_minus_nasa_minutes": -0.595571957425728,
+      "conditional_ii46_root_shift_minutes": -7.512800611549059,
+      "at_nasa_time": {
+        "sun_mean_deg": 316.68345781564994,
+        "moon_mean_deg": 133.55267172565357,
+        "sun_mandocca_deg": 77.29534186955976,
+        "moon_mandocca_deg": 229.83654957314207,
+        "sun_manda_deg": 1.878309600729055,
+        "moon_manda_deg": 5.014175839647342,
+        "sun_true_deg": 318.561767416379,
+        "moon_true_deg": 138.56684756530092,
+        "moon_node_deg": 313.96290507849477,
+        "moon_minus_node_deg": -175.39605751319385,
+        "moon_latitude_arcmin": -21.67608622082885,
+        "sun_true_daily_deg": 1.005043719047194,
+        "moon_true_daily_deg": 13.288050279939512,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-03-19T01:23:00Z",
+      "kind": "NEW_MOON",
+      "source_nominal_ut": "2026-03-19T01:46:42Z",
+      "source_minus_nasa_minutes": 23.703381919604734,
+      "conditional_ii46_root_shift_minutes": -8.401141471964852,
+      "at_nasa_time": {
+        "sun_mean_deg": 332.03216582200884,
+        "moon_mean_deg": 338.74690567406424,
+        "sun_mandocca_deg": 77.29534324454819,
+        "moon_mandocca_deg": 231.57110635435237,
+        "sun_manda_deg": 2.100173334986631,
+        "moon_manda_deg": -4.820497509685119,
+        "sun_true_deg": 334.13233915699544,
+        "moon_true_deg": 333.9264081643791,
+        "moon_node_deg": 313.13777701136956,
+        "moon_minus_node_deg": 20.788631153009533,
+        "moon_latitude_arcmin": 95.7458124006702,
+        "sun_true_daily_deg": 0.9961668400677581,
+        "moon_true_daily_deg": 13.506640646880896,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-04-02T02:12:00Z",
+      "kind": "FULL_MOON",
+      "source_nominal_ut": "2026-04-02T01:28:57Z",
+      "source_minus_nasa_minutes": -43.05092877228586,
+      "conditional_ii46_root_shift_minutes": -8.694352764577856,
+      "at_nasa_time": {
+        "sun_mean_deg": 345.8641408543614,
+        "moon_mean_deg": 163.66419770810796,
+        "sun_mandocca_deg": 77.29534448366262,
+        "moon_mandocca_deg": 233.13425721238931,
+        "sun_manda_deg": 2.1736286222170316,
+        "moon_manda_deg": 4.725992520208263,
+        "sun_true_deg": 348.03776947657843,
+        "moon_true_deg": 168.39019022831621,
+        "moon_node_deg": 312.39418668322986,
+        "moon_minus_node_deg": -144.00399645491365,
+        "moon_latitude_arcmin": -158.60772039268696,
+        "sun_true_daily_deg": 0.9867383724468937,
+        "moon_true_daily_deg": 12.77476379690512,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-04-17T11:52:00Z",
+      "kind": "NEW_MOON",
+      "source_nominal_ut": "2026-04-17T12:26:28Z",
+      "source_minus_nasa_minutes": 34.468173467084014,
+      "conditional_ii46_root_shift_minutes": -8.45344272258406,
+      "at_nasa_time": {
+        "sun_mean_deg": 1.045159520182568,
+        "moon_mean_deg": 6.616621742700972,
+        "sun_mandocca_deg": 77.29534584362888,
+        "moon_mandocca_deg": 234.8498634289888,
+        "sun_manda_deg": 2.113506062338488,
+        "moon_manda_deg": -3.7687697838913174,
+        "sun_true_deg": 3.158665582521056,
+        "moon_true_deg": 2.8478519588096547,
+        "moon_node_deg": 311.57807339320374,
+        "moon_minus_node_deg": 51.26977856560592,
+        "moon_latitude_arcmin": 210.55661434307106,
+        "sun_true_daily_deg": 0.977316427068331,
+        "moon_true_daily_deg": 13.962362927507854,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-05-01T17:23:00Z",
+      "kind": "FULL_MOON",
+      "source_nominal_ut": "2026-05-01T16:17:21Z",
+      "source_minus_nasa_minutes": -65.65193828680076,
+      "conditional_ii46_root_shift_minutes": -7.721314006364774,
+      "at_nasa_time": {
+        "sun_mean_deg": 15.070148405725472,
+        "moon_mean_deg": 194.11428273877155,
+        "sun_mandocca_deg": 77.29534710003412,
+        "moon_mandocca_deg": 236.43482677363897,
+        "sun_manda_deg": 1.9294458553582883,
+        "moon_manda_deg": 3.4038478754850385,
+        "sun_true_deg": 16.99959426108376,
+        "moon_true_deg": 197.5181306142566,
+        "moon_node_deg": 310.824106872648,
+        "moon_minus_node_deg": -113.30597625839138,
+        "moon_latitude_arcmin": -247.93286299412776,
+        "sun_true_daily_deg": 0.9683059917193759,
+        "moon_true_daily_deg": 12.341739773390259,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-05-16T20:01:00Z",
+      "kind": "NEW_MOON",
+      "source_nominal_ut": "2026-05-16T20:55:18Z",
+      "source_minus_nasa_minutes": 54.305160372133344,
+      "conditional_ii46_root_shift_minutes": -6.432978700338356,
+      "at_nasa_time": {
+        "sun_mean_deg": 29.962330738049054,
+        "moon_mean_deg": 33.2053035748705,
+        "sun_mandocca_deg": 77.29534843412546,
+        "moon_mandocca_deg": 238.11779160956198,
+        "sun_manda_deg": 1.609087544069067,
+        "moon_manda_deg": -2.1341329702300635,
+        "sun_true_deg": 31.57141828211812,
+        "moon_true_deg": 31.071170604640436,
+        "moon_node_deg": 310.02352107623733,
+        "moon_minus_node_deg": 81.0476495284031,
+        "moon_latitude_arcmin": 266.5971315717469,
+        "sun_true_daily_deg": 0.9602867395628323,
+        "moon_true_daily_deg": 14.225176233480852,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-05-31T08:45:00Z",
+      "kind": "FULL_MOON",
+      "source_nominal_ut": "2026-05-31T07:39:40Z",
+      "source_minus_nasa_minutes": -65.33297507218161,
+      "conditional_ii46_root_shift_minutes": -4.797585915373141,
+      "at_nasa_time": {
+        "sun_mean_deg": 44.28368486625654,
+        "moon_mean_deg": 224.66502045944327,
+        "sun_mandocca_deg": 77.2953497170801,
+        "moon_mandocca_deg": 239.73624717656506,
+        "sun_manda_deg": 1.1978520878677499,
+        "moon_manda_deg": 1.320980202671506,
+        "sun_true_deg": 45.481536954124294,
+        "moon_true_deg": 225.98600066211478,
+        "moon_node_deg": 309.25362231697187,
+        "moon_minus_node_deg": -83.2676216548571,
+        "moon_latitude_arcmin": -268.0761817048556,
+        "sun_true_daily_deg": 0.9539094229396028,
+        "moon_true_daily_deg": 12.072648571745503,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-06-15T02:54:00Z",
+      "kind": "NEW_MOON",
+      "source_nominal_ut": "2026-06-15T04:01:59Z",
+      "source_minus_nasa_minutes": 67.98193143211685,
+      "conditional_ii46_root_shift_minutes": -2.79505880546014,
+      "at_nasa_time": {
+        "sun_mean_deg": 58.827484038034456,
+        "moon_mean_deg": 59.098566821529246,
+        "sun_mandocca_deg": 77.29535101996211,
+        "moon_mandocca_deg": 241.37984124764364,
+        "sun_manda_deg": 0.7003979925619827,
+        "moon_manda_deg": -0.2026958527270837,
+        "sun_true_deg": 59.52788203059644,
+        "moon_true_deg": 58.895870968802164,
+        "moon_node_deg": 308.47176517992204,
+        "moon_minus_node_deg": 110.42410578888013,
+        "moon_latitude_arcmin": 252.9370815220622,
+        "sun_true_daily_deg": 0.949529528554649,
+        "moon_true_daily_deg": 14.336719498565742,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-06-29T23:57:00Z",
+      "kind": "FULL_MOON",
+      "source_nominal_ut": "2026-06-29T23:02:17Z",
+      "source_minus_nasa_minutes": -54.72417616631755,
+      "conditional_ii46_root_shift_minutes": -0.5967564988016999,
+      "at_nasa_time": {
+        "sun_mean_deg": 73.49037686390854,
+        "moon_mean_deg": 255.12425573465305,
+        "sun_mandocca_deg": 77.29535233351292,
+        "moon_mandocca_deg": 243.03689408705804,
+        "sun_manda_deg": 0.1477278451380588,
+        "moon_manda_deg": -1.0641950629398267,
+        "sun_true_deg": 73.6381047090466,
+        "moon_true_deg": 254.06006067171322,
+        "moon_node_deg": 307.68350571138143,
+        "moon_minus_node_deg": -53.62344503966821,
+        "moon_latitude_arcmin": -217.32295916641962,
+        "sun_true_daily_deg": 0.9475646712928665,
+        "moon_true_daily_deg": 12.050921462339659,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-07-14T09:43:00Z",
+      "kind": "NEW_MOON",
+      "source_nominal_ut": "2026-07-14T10:45:07Z",
+      "source_minus_nasa_minutes": 62.12081829209832,
+      "conditional_ii46_root_shift_minutes": 1.6080602564683395,
+      "at_nasa_time": {
+        "sun_mean_deg": 87.68989955286823,
+        "moon_mean_deg": 84.95522909000321,
+        "sun_mandocca_deg": 77.2953536055535,
+        "moon_mandocca_deg": 244.64158148875205,
+        "sun_manda_deg": -0.4003558797947478,
+        "moon_manda_deg": 1.7603780246021241,
+        "sun_true_deg": 87.28954367307348,
+        "moon_true_deg": 86.71560711460533,
+        "moon_node_deg": 306.92015646364104,
+        "moon_minus_node_deg": 139.7954506509643,
+        "moon_latitude_arcmin": 174.22704893680026,
+        "sun_true_daily_deg": 0.9481096674903711,
+        "moon_true_daily_deg": 14.25242771978219,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-07-29T14:36:00Z",
+      "kind": "FULL_MOON",
+      "source_nominal_ut": "2026-07-29T13:48:42Z",
+      "source_minus_nasa_minutes": -47.29682593163376,
+      "conditional_ii46_root_shift_minutes": 3.7742541251943758,
+      "at_nasa_time": {
+        "sun_mean_deg": 102.67448213405952,
+        "moon_mean_deg": 285.2815329398384,
+        "sun_mandocca_deg": 77.29535494792236,
+        "moon_mandocca_deg": 246.33498847252181,
+        "sun_manda_deg": -0.944597138329635,
+        "moon_manda_deg": -3.1792325500923124,
+        "sun_true_deg": 101.72988499572988,
+        "moon_true_deg": 282.1023003897461,
+        "moon_node_deg": 306.11460334107375,
+        "moon_minus_node_deg": -24.012302951327626,
+        "moon_latitude_arcmin": -109.7648608381605,
+        "sun_true_daily_deg": 0.95139287908097,
+        "moon_true_daily_deg": 12.29001231354232,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-08-12T17:37:00Z",
+      "kind": "NEW_MOON",
+      "source_nominal_ut": "2026-08-12T18:12:29Z",
+      "source_minus_nasa_minutes": 35.47517939620027,
+      "conditional_ii46_root_shift_minutes": 5.5612171229516765,
+      "at_nasa_time": {
+        "sun_mean_deg": 116.59680407641608,
+        "moon_mean_deg": 111.40665725397983,
+        "sun_mandocca_deg": 77.29535619513037,
+        "moon_mandocca_deg": 247.9083494306756,
+        "sun_manda_deg": -1.3894856637151052,
+        "moon_manda_deg": 3.4790735133872843,
+        "sun_true_deg": 115.20731841270097,
+        "moon_true_deg": 114.88573076736711,
+        "moon_node_deg": 305.3661560718031,
+        "moon_minus_node_deg": 169.51957469556396,
+        "moon_latitude_arcmin": 49.1184171221946,
+        "sun_true_daily_deg": 0.9568551737686448,
+        "moon_true_daily_deg": 14.010700314742053,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-08-28T04:18:00Z",
+      "kind": "FULL_MOON",
+      "source_nominal_ut": "2026-08-28T03:42:17Z",
+      "source_minus_nasa_minutes": -35.71051379079312,
+      "conditional_ii46_root_shift_minutes": 7.113583293832625,
+      "at_nasa_time": {
+        "sun_mean_deg": 131.8195739657997,
+        "moon_mean_deg": 314.9172462058907,
+        "sun_mandocca_deg": 77.29535755883684,
+        "moon_mandocca_deg": 249.62867395111698,
+        "sun_manda_deg": -1.778821469056966,
+        "moon_manda_deg": -4.58537487018943,
+        "sun_true_deg": 130.04075249674273,
+        "moon_true_deg": 310.3318713357013,
+        "moon_node_deg": 304.54779828625436,
+        "moon_minus_node_deg": 5.784073049446931,
+        "moon_latitude_arcmin": 27.212196085363615,
+        "sun_true_daily_deg": 0.9641517316865134,
+        "moon_true_daily_deg": 12.703314741969507,
+        "mean_relative_daily_deg": 12.190749491931085
+      }
+    }
+  ],
+  "node_rows": [
+    {
+      "nasa_utc_minute": "2026-03-03T04:35:00Z",
+      "direction": "DESCENDING",
+      "source_nominal_ut": "2026-03-03T03:23:07Z",
+      "source_minus_nasa_hours": -1.197968667749342,
+      "source_latitude_at_nasa_time_arcmin": -3.1557775823798795
+    },
+    {
+      "nasa_utc_minute": "2026-03-17T15:22:00Z",
+      "direction": "ASCENDING",
+      "source_nominal_ut": "2026-03-17T12:03:48Z",
+      "source_minus_nasa_hours": -3.3033570414886317,
+      "source_latitude_at_nasa_time_arcmin": 8.55703543012274
+    },
+    {
+      "nasa_utc_minute": "2026-03-30T11:34:00Z",
+      "direction": "DESCENDING",
+      "source_nominal_ut": "2026-03-30T08:38:03Z",
+      "source_minus_nasa_hours": -2.932586844145423,
+      "source_latitude_at_nasa_time_arcmin": -7.770384986170383
+    },
+    {
+      "nasa_utc_minute": "2026-04-13T23:43:00Z",
+      "direction": "ASCENDING",
+      "source_nominal_ut": "2026-04-13T17:05:32Z",
+      "source_minus_nasa_hours": -6.624444444989758,
+      "source_latitude_at_nasa_time_arcmin": 17.056867211465338
+    },
+    {
+      "nasa_utc_minute": "2026-04-26T14:36:00Z",
+      "direction": "DESCENDING",
+      "source_nominal_ut": "2026-04-26T13:56:08Z",
+      "source_minus_nasa_hours": -0.6643790971732708,
+      "source_latitude_at_nasa_time_arcmin": -1.7780223618477802
+    },
+    {
+      "nasa_utc_minute": "2026-05-11T04:36:00Z",
+      "direction": "ASCENDING",
+      "source_nominal_ut": "2026-05-10T22:03:30Z",
+      "source_minus_nasa_hours": -6.541622421009244,
+      "source_latitude_at_nasa_time_arcmin": 16.725644025899495
+    },
+    {
+      "nasa_utc_minute": "2026-05-23T15:26:00Z",
+      "direction": "DESCENDING",
+      "source_nominal_ut": "2026-05-23T19:17:05Z",
+      "source_minus_nasa_hours": 3.8513601969278017,
+      "source_latitude_at_nasa_time_arcmin": 10.361158330307278
+    },
+    {
+      "nasa_utc_minute": "2026-06-07T06:19:00Z",
+      "direction": "ASCENDING",
+      "source_nominal_ut": "2026-06-07T02:58:14Z",
+      "source_minus_nasa_hours": -3.346213668767762,
+      "source_latitude_at_nasa_time_arcmin": 8.47594757405581
+    },
+    {
+      "nasa_utc_minute": "2026-06-19T17:57:00Z",
+      "direction": "DESCENDING",
+      "source_nominal_ut": "2026-06-20T00:40:46Z",
+      "source_minus_nasa_hours": 6.729341440569368,
+      "source_latitude_at_nasa_time_arcmin": 18.23280292914544
+    },
+    {
+      "nasa_utc_minute": "2026-07-04T07:51:00Z",
+      "direction": "ASCENDING",
+      "source_nominal_ut": "2026-07-04T07:49:39Z",
+      "source_minus_nasa_hours": -0.022522803772277864,
+      "source_latitude_at_nasa_time_arcmin": 0.056724325280381425
+    },
+    {
+      "nasa_utc_minute": "2026-07-17T00:27:00Z",
+      "direction": "DESCENDING",
+      "source_nominal_ut": "2026-07-17T06:07:01Z",
+      "source_minus_nasa_hours": 5.666987823316024,
+      "source_latitude_at_nasa_time_arcmin": 15.433315210545926
+    },
+    {
+      "nasa_utc_minute": "2026-07-31T11:54:00Z",
+      "direction": "ASCENDING",
+      "source_nominal_ut": "2026-07-31T12:37:42Z",
+      "source_minus_nasa_hours": 0.7284334124940904,
+      "source_latitude_at_nasa_time_arcmin": -1.8209337537593102
+    },
+    {
+      "nasa_utc_minute": "2026-08-13T09:56:00Z",
+      "direction": "DESCENDING",
+      "source_nominal_ut": "2026-08-13T11:35:42Z",
+      "source_minus_nasa_hours": 1.6617850353033676,
+      "source_latitude_at_nasa_time_arcmin": 4.536837487911675
+    },
+    {
+      "nasa_utc_minute": "2026-08-27T18:47:00Z",
+      "direction": "ASCENDING",
+      "source_nominal_ut": "2026-08-27T17:22:09Z",
+      "source_minus_nasa_hours": -1.4141680172103546,
+      "source_latitude_at_nasa_time_arcmin": 3.507496020015525
+    }
+  ],
+  "reference_frame_sensitivity": [
+    {
+      "reference_plane_tilt_offset_deg": -1,
+      "events": [
+        {
+          "event": "march",
+          "reference_relative_longitude_deg": 179.96172327040222,
+          "reference_relative_latitude_arcmin": -21.450259967906334
+        },
+        {
+          "event": "august",
+          "reference_relative_longitude_deg": 179.95024963544353,
+          "reference_relative_latitude_arcmin": 27.729192208781676
+        }
+      ],
+      "change_march_to_august_arcmin": -0.6884180975214349
+    },
+    {
+      "reference_plane_tilt_offset_deg": 0,
+      "events": [
+        {
+          "event": "march",
+          "reference_relative_longitude_deg": 179.96769090420867,
+          "reference_relative_latitude_arcmin": -21.485581309032053
+        },
+        {
+          "event": "august",
+          "reference_relative_longitude_deg": 179.95755725929223,
+          "reference_relative_latitude_arcmin": 27.772898046224817
+        }
+      ],
+      "change_march_to_august_arcmin": -0.6080186949861854
+    },
+    {
+      "reference_plane_tilt_offset_deg": 1,
+      "events": [
+        {
+          "event": "march",
+          "reference_relative_longitude_deg": 179.97366739688346,
+          "reference_relative_latitude_arcmin": -21.514926707218017
+        },
+        {
+          "event": "august",
+          "reference_relative_longitude_deg": 179.96487489068755,
+          "reference_relative_latitude_arcmin": 27.809672800565448
+        }
+      ],
+      "change_march_to_august_arcmin": -0.5275503717541596
+    }
+  ],
+  "limitations": [
+    "NASA ecliptic-of-date and SS plane need not match; node crossing times include both longitude and node differences.",
+    "A \u00b11 degree reference-only rotation is a sensitivity test, not a replacement SS constant or a complete uncertainty bound.",
+    "The March initialized reference model is not a Kali-epoch validation, and NASA inputs are calculated predictions rather than measured observations."
+  ]
+}

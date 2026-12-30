@@ -1,0 +1,22 @@
+{
+  "source": "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026",
+  "source_description": "NASA SKYCAL model-predicted geocentric events, UTC, published to the nearest minute; not measured observations. Adjacent-month calendar overflow entries are listed once.",
+  "phase_events": [
+    ["2026-03-03T11:38:00", "FULL_MOON"], ["2026-03-19T01:23:00", "NEW_MOON"],
+    ["2026-04-02T02:12:00", "FULL_MOON"], ["2026-04-17T11:52:00", "NEW_MOON"],
+    ["2026-05-01T17:23:00", "FULL_MOON"], ["2026-05-16T20:01:00", "NEW_MOON"],
+    ["2026-05-31T08:45:00", "FULL_MOON"], ["2026-06-15T02:54:00", "NEW_MOON"],
+    ["2026-06-29T23:57:00", "FULL_MOON"], ["2026-07-14T09:43:00", "NEW_MOON"],
+    ["2026-07-29T14:36:00", "FULL_MOON"], ["2026-08-12T17:37:00", "NEW_MOON"],
+    ["2026-08-28T04:18:00", "FULL_MOON"]
+  ],
+  "node_events": [
+    ["2026-03-03T04:35:00", "DESCENDING"], ["2026-03-17T15:22:00", "ASCENDING"],
+    ["2026-03-30T11:34:00", "DESCENDING"], ["2026-04-13T23:43:00", "ASCENDING"],
+    ["2026-04-26T14:36:00", "DESCENDING"], ["2026-05-11T04:36:00", "ASCENDING"],
+    ["2026-05-23T15:26:00", "DESCENDING"], ["2026-06-07T06:19:00", "ASCENDING"],
+    ["2026-06-19T17:57:00", "DESCENDING"], ["2026-07-04T07:51:00", "ASCENDING"],
+    ["2026-07-17T00:27:00", "DESCENDING"], ["2026-07-31T11:54:00", "ASCENDING"],
+    ["2026-08-13T09:56:00", "DESCENDING"], ["2026-08-27T18:47:00", "ASCENDING"]
+  ]
+}

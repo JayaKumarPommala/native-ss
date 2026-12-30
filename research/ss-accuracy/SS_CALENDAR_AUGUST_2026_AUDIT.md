@@ -6,6 +6,8 @@ The prior calendar audit treated the source model’s **true** tithi at Washingt
 
 The unmodified source still predicts August 2026 **totality**; NASA's catalog predicts **partial**. The node-to-opposition interval and the threshold trace make the mismatch more specific but do not establish a source-authenticated change that resolves it. No SS constants, epoch, baseline, or observer locations were changed. NASA is a post-hoc model reference, not an initializer or a measurement.
 
+See also the later [Burgess calendar-anchor and August axis audit](SS_BURGESS_CALENDAR_AUGUST_AXIS_2026.md), which checks his January 1 worked example and date-naming note.
+
 ## Burgess's two clocks and two definitions of tithi
 
 The image of the 1935 reprint, appendix pp. 339–340 (PDF pp. 392–393; SHA-256 `f765db0ab38947af21e394d2ceac308712d05d571e01b7827128c13656d2d231`), states 4,960 elapsed Kali years, 10 months, 14 days and day count 1,811,981. The original 1860 printing is not independently collated here. [SS I.48–50](https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.1) describes counting elapsed months/days and subtracting the mean omitted-tithi quotient; it identifies a Laṅkā midnight convention. The appendix then uses its printed Ujjain midnight and applies `.42453` of a sidereal day for Washington. No claim is made that all these axes are interchangeable.

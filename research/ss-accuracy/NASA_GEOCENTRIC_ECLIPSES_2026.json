@@ -1,0 +1,25 @@
+{
+  "description": "NASA geocentric model predictions at greatest eclipse, not measured observations. Solar eclipse times are rounded to the nearest second from NASA UT; lunar eclipse times are NASA UT. All positions use NASA's printed precision; no observer site is used.",
+  "events": [
+    {"id":"2026-02-17","kind":"SOLAR","at_ut":"2026-02-17T12:11:54","source_time_utc":"12:11:54.1 UT",
+     "sun_ra_hours":22.06508333333333,"sun_dec_deg":-11.878388888888889,
+     "moon_ra_hours":22.092777777777776,"moon_dec_deg":-12.708222222222222,
+     "moon_semidiameter_arcmin":15.54,"moon_horizontal_parallax_arcmin":57.03333333333333,
+     "source":"https://eclipse.gsfc.nasa.gov/SEbeselm/SEbeselm2001/SE2026Feb17Abeselm.html"},
+    {"id":"2026-03-03","kind":"LUNAR","at_ut":"2026-03-03T11:33:37","source_time_utc":"11:33:37 UT",
+     "sun_ra_hours":22.948888888888888,"sun_dec_deg":-6.718416666666667,
+     "moon_ra_hours":10.9375,"moon_dec_deg":6.4014444444444445,
+     "moon_semidiameter_arcmin":15.616666666666667,"moon_horizontal_parallax_arcmin":57.31166666666667,
+     "source":"https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Mar03T.pdf"},
+    {"id":"2026-08-12","kind":"SOLAR","at_ut":"2026-08-12T17:45:54","source_time_utc":"17:45:53.8 UT",
+     "sun_ra_hours":9.496472222222223,"sun_dec_deg":14.80125,
+     "moon_ra_hours":9.521472222222223,"moon_dec_deg":15.61625,
+     "moon_semidiameter_arcmin":16.281666666666666,"moon_horizontal_parallax_arcmin":59.751666666666665,
+     "source":"https://eclipse.gsfc.nasa.gov/SEbeselm/SEbeselm2001/SE2026Aug12Tbeselm.html"},
+    {"id":"2026-08-28","kind":"LUNAR","at_ut":"2026-08-28T04:12:49","source_time_utc":"04:12:49 UT",
+     "sun_ra_hours":10.449416666666666,"sun_dec_deg":9.714611111111111,
+     "moon_ra_hours":22.435083333333335,"moon_dec_deg":-9.300972222222223,
+     "moon_semidiameter_arcmin":15.303333333333333,"moon_horizontal_parallax_arcmin":56.165,
+     "source":"https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf"}
+  ]
+}

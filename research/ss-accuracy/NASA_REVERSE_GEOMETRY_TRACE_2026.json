@@ -1,0 +1,178 @@
+{
+  "status": "REVERSE_IDENTIFIABILITY_TRACE_NOT_A_CALIBRATION",
+  "scope": "SS IV.1\u20135 and source manda; NASA geocentric eclipse predictions at four dates. March source state is NASA-reference initialized; source parameters, constants, epoch, and baseline are unchanged.",
+  "fixtures": {
+    "description": "NASA geocentric model predictions at greatest eclipse, not measured observations. Solar eclipse times are rounded to the nearest second from NASA UT; lunar eclipse times are NASA UT. All positions use NASA's printed precision; no observer site is used.",
+    "events": [
+      {
+        "id": "2026-02-17",
+        "kind": "SOLAR",
+        "at_ut": "2026-02-17T12:11:54",
+        "source_time_utc": "12:11:54.1 UT",
+        "sun_ra_hours": 22.06508333333333,
+        "sun_dec_deg": -11.878388888888889,
+        "moon_ra_hours": 22.092777777777776,
+        "moon_dec_deg": -12.708222222222222,
+        "moon_semidiameter_arcmin": 15.54,
+        "moon_horizontal_parallax_arcmin": 57.03333333333333,
+        "source": "https://eclipse.gsfc.nasa.gov/SEbeselm/SEbeselm2001/SE2026Feb17Abeselm.html"
+      },
+      {
+        "id": "2026-03-03",
+        "kind": "LUNAR",
+        "at_ut": "2026-03-03T11:33:37",
+        "source_time_utc": "11:33:37 UT",
+        "sun_ra_hours": 22.948888888888888,
+        "sun_dec_deg": -6.718416666666667,
+        "moon_ra_hours": 10.9375,
+        "moon_dec_deg": 6.4014444444444445,
+        "moon_semidiameter_arcmin": 15.616666666666667,
+        "moon_horizontal_parallax_arcmin": 57.31166666666667,
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Mar03T.pdf"
+      },
+      {
+        "id": "2026-08-12",
+        "kind": "SOLAR",
+        "at_ut": "2026-08-12T17:45:54",
+        "source_time_utc": "17:45:53.8 UT",
+        "sun_ra_hours": 9.496472222222224,
+        "sun_dec_deg": 14.80125,
+        "moon_ra_hours": 9.521472222222222,
+        "moon_dec_deg": 15.61625,
+        "moon_semidiameter_arcmin": 16.281666666666666,
+        "moon_horizontal_parallax_arcmin": 59.751666666666665,
+        "source": "https://eclipse.gsfc.nasa.gov/SEbeselm/SEbeselm2001/SE2026Aug12Tbeselm.html"
+      },
+      {
+        "id": "2026-08-28",
+        "kind": "LUNAR",
+        "at_ut": "2026-08-28T04:12:49",
+        "source_time_utc": "04:12:49 UT",
+        "sun_ra_hours": 10.449416666666666,
+        "sun_dec_deg": 9.714611111111111,
+        "moon_ra_hours": 22.435083333333335,
+        "moon_dec_deg": -9.300972222222223,
+        "moon_semidiameter_arcmin": 15.303333333333333,
+        "moon_horizontal_parallax_arcmin": 56.165,
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf"
+      }
+    ]
+  },
+  "comparison_rows": [
+    {
+      "id": "2026-02-17",
+      "kind": "SOLAR",
+      "nasa_reference_ut": "2026-02-17T12:11:54Z",
+      "nasa_predicted_moon_radius_arcmin": 15.54,
+      "nasa_predicted_lunar_hp_arcmin": 57.03333333333333,
+      "source_moon_radius_arcmin": 15.77185777936809,
+      "source_minus_nasa_moon_radius_arcmin": 0.2318577793680916,
+      "source_true_lunar_motion_deg_per_day": 12.988472006611573,
+      "source_lunar_node_deg": 314.7034451004242,
+      "reverse_scaling": {
+        "q_implied_by_nasa_moon_radius": 0.97125,
+        "q_implied_by_nasa_hp_proxy": 1.069375,
+        "implied_motion_deg_per_day_from_radius": 12.797532022307564,
+        "implied_motion_deg_per_day_from_hp_proxy": 14.090461576684842,
+        "hp_implied_by_nasa_radius_via_ss_ratio_arcmin": 51.8,
+        "moon_radius_implied_by_nasa_hp_via_ss_ratio_arcmin": 17.11,
+        "nasa_radius_to_hp_angular_ratio": 0.27247223845704266,
+        "nasa_sine_radius_to_hp_ratio": 0.27248381002317457,
+        "qualification": "q is a reverse diagnostic; NASA angular HP and SS s\u016bc\u012b radius are only approximately comparable. No q is fitted or installed."
+      },
+      "change_relative_to_march_common_frame_deg": {
+        "sun": -0.027484188078915395,
+        "moon": -0.17435291017511645,
+        "moon_minus_sun": -0.14686872209620105
+      }
+    },
+    {
+      "id": "2026-03-03",
+      "kind": "LUNAR",
+      "nasa_reference_ut": "2026-03-03T11:33:37Z",
+      "nasa_predicted_moon_radius_arcmin": 15.616666666666667,
+      "nasa_predicted_lunar_hp_arcmin": 57.31166666666667,
+      "source_moon_radius_arcmin": 16.13563486275072,
+      "source_minus_nasa_moon_radius_arcmin": 0.5189681960840531,
+      "source_true_lunar_motion_deg_per_day": 13.288050441204291,
+      "source_lunar_node_deg": 313.9630663632823,
+      "reverse_scaling": {
+        "q_implied_by_nasa_moon_radius": 0.9760416666666667,
+        "q_implied_by_nasa_hp_proxy": 1.07459375,
+        "implied_motion_deg_per_day_from_radius": 12.860668709676307,
+        "implied_motion_deg_per_day_from_hp_proxy": 14.159225664449492,
+        "hp_implied_by_nasa_radius_via_ss_ratio_arcmin": 52.05555555555556,
+        "moon_radius_implied_by_nasa_hp_via_ss_ratio_arcmin": 17.1935,
+        "nasa_radius_to_hp_angular_ratio": 0.2724866955535522,
+        "nasa_sine_radius_to_hp_ratio": 0.27249838086217804,
+        "qualification": "q is a reverse diagnostic; NASA angular HP and SS s\u016bc\u012b radius are only approximately comparable. No q is fitted or installed."
+      },
+      "change_relative_to_march_common_frame_deg": {
+        "sun": 0.0,
+        "moon": 0.0,
+        "moon_minus_sun": 0.0
+      }
+    },
+    {
+      "id": "2026-08-12",
+      "kind": "SOLAR",
+      "nasa_reference_ut": "2026-08-12T17:45:54Z",
+      "nasa_predicted_moon_radius_arcmin": 16.281666666666666,
+      "nasa_predicted_lunar_hp_arcmin": 59.751666666666665,
+      "source_moon_radius_arcmin": 17.013124172475962,
+      "source_minus_nasa_moon_radius_arcmin": 0.7314575058092956,
+      "source_true_lunar_motion_deg_per_day": 14.010682200563451,
+      "source_lunar_node_deg": 305.3658285962269,
+      "reverse_scaling": {
+        "q_implied_by_nasa_moon_radius": 1.0176041666666666,
+        "q_implied_by_nasa_hp_proxy": 1.12034375,
+        "implied_motion_deg_per_day_from_radius": 13.408310845766044,
+        "implied_motion_deg_per_day_from_hp_proxy": 14.762043775152783,
+        "hp_implied_by_nasa_radius_via_ss_ratio_arcmin": 54.272222222222226,
+        "moon_radius_implied_by_nasa_hp_via_ss_ratio_arcmin": 17.9255,
+        "nasa_radius_to_hp_angular_ratio": 0.27248891244316753,
+        "nasa_sine_radius_to_hp_ratio": 0.27250161403961276,
+        "qualification": "q is a reverse diagnostic; NASA angular HP and SS s\u016bc\u012b radius are only approximately comparable. No q is fitted or installed."
+      },
+      "change_relative_to_march_common_frame_deg": {
+        "sun": -0.49015823428763383,
+        "moon": -0.8103307638185981,
+        "moon_minus_sun": -0.3201725295309643
+      }
+    },
+    {
+      "id": "2026-08-28",
+      "kind": "LUNAR",
+      "nasa_reference_ut": "2026-08-28T04:12:49Z",
+      "nasa_predicted_moon_radius_arcmin": 15.303333333333333,
+      "nasa_predicted_lunar_hp_arcmin": 56.165,
+      "source_moon_radius_arcmin": 15.425588136204045,
+      "source_minus_nasa_moon_radius_arcmin": 0.122254802870712,
+      "source_true_lunar_motion_deg_per_day": 12.703311334362866,
+      "source_lunar_node_deg": 304.5479890070488,
+      "reverse_scaling": {
+        "q_implied_by_nasa_moon_radius": 0.9564583333333333,
+        "q_implied_by_nasa_hp_proxy": 1.05309375,
+        "implied_motion_deg_per_day_from_radius": 12.602631813473623,
+        "implied_motion_deg_per_day_from_hp_proxy": 13.875934093299312,
+        "hp_implied_by_nasa_radius_via_ss_ratio_arcmin": 51.01111111111111,
+        "moon_radius_implied_by_nasa_hp_via_ss_ratio_arcmin": 16.8495,
+        "nasa_radius_to_hp_angular_ratio": 0.2724709932045461,
+        "nasa_sine_radius_to_hp_ratio": 0.2724822150448492,
+        "qualification": "q is a reverse diagnostic; NASA angular HP and SS s\u016bc\u012b radius are only approximately comparable. No q is fitted or installed."
+      },
+      "change_relative_to_march_common_frame_deg": {
+        "sun": -0.5249904257645142,
+        "moon": -0.2336843920737124,
+        "moon_minus_sun": 0.29130603369080177
+      }
+    }
+  ],
+  "limitations": [
+    "NASA model values are predictions, not independent measurements. All four dates share NASA model assumptions, including its lunar-radius convention.",
+    "NASA equatorial horizontal parallax and the SS s\u016bc\u012b linear Earth-radius proxy are not exactly the same observable. The reverse q comparison is conditional on treating them as approximately comparable.",
+    "NASA RA/declination are rotated into an assumed SS plane; equinox, plane and time conventions remain uncertain. One common origin is removed using March, so these are changes, not absolute SS-minus-NASA longitudes.",
+    "The two implied q values are diagnostic inverse inputs, not new constants or proof of a unique source implementation error.",
+    "The March eclipse source state used NASA predicted geometry, so March comparisons are not independent and do not validate the Kali epoch."
+  ]
+}

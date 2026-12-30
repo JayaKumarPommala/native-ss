@@ -1,0 +1,680 @@
+{
+  "status": "SOURCE_READING_COMPARISON",
+  "rows": [
+    {
+      "scenario": "native_kali",
+      "event": "march",
+      "source_opposition_nominal_ut": "2026-03-03T11:18:15Z",
+      "nasa_predicted_conjunction_ut": "2026-03-03T11:37:48.1Z",
+      "nasa_predicted_contacts": {
+        "external_first": "2026-03-03T09:50:00Z",
+        "internal_first": "2026-03-03T11:04:26Z",
+        "internal_last": "2026-03-03T12:02:45Z",
+        "external_last": "2026-03-03T13:17:10Z"
+      },
+      "inputs": {
+        "moon_true_deg": 138.54798822743604,
+        "node_deg": 318.6438715913673,
+        "sun_daily_deg": 1.0050438394131334,
+        "moon_daily_deg": 13.288050349622438,
+        "node_retrograde_daily_deg": 0.052984812337135215,
+        "latitude_arcmin": 0.4518064269013194,
+        "moon_diameter_arcmin": 32.27126950308637,
+        "umbra_diameter_arcmin": 82.81661582112967,
+        "relative_arcmin_per_day": 736.9803906125583,
+        "latitude_witness": "UNVE_R94_DECLARED"
+      },
+      "magnitude_at_opposition": {
+        "status": "COMPUTED",
+        "classification": "total",
+        "boundary": null,
+        "source_obscuration_arcmin": 57.0921362352067,
+        "clamped_obscuration_arcmin": 32.27126950308637,
+        "inner_containment": "eclipsed_within_occulter",
+        "qualification": "linear source extent, not visible or area magnitude"
+      },
+      "seed": {
+        "status": "COMPUTED",
+        "external": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.6846974238132795
+        },
+        "internal": {
+          "status": "COMPUTED",
+          "half_ghatika": 2.057202711919576
+        },
+        "internal_kind": "total",
+        "qualification": "no seed is not a global exclusion"
+      },
+      "linear_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "iterations": 4,
+          "offset_ghatika": -4.66463337183687,
+          "nominal_ut": "2026-03-03T09:26:18Z",
+          "latitude_arcmin": 5.339060706848325
+        },
+        "internal_first": {
+          "status": "COMPUTED",
+          "iterations": 4,
+          "offset_ghatika": -2.046646807838112,
+          "nominal_ut": "2026-03-03T10:29:08Z",
+          "latitude_arcmin": 2.5961300154468847
+        },
+        "internal_last": {
+          "status": "COMPUTED",
+          "iterations": 4,
+          "offset_ghatika": 2.0528765779143723,
+          "nominal_ut": "2026-03-03T12:07:32Z",
+          "latitude_arcmin": -1.6990442492076754
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "iterations": 4,
+          "offset_ghatika": 4.670863141918213,
+          "nominal_ut": "2026-03-03T13:10:21Z",
+          "latitude_arcmin": -4.441974940614204
+        }
+      },
+      "zero_obscuration_inverse": {
+        "status": "COMPUTED",
+        "first": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.66463337183687,
+          "offset_ghatika": -4.66463337183687,
+          "latitude_arcmin": 5.339060706848325,
+          "iterations": 4,
+          "residual_ghatika": 8.08828559684116e-11,
+          "forward_raw_obscuration_arcmin": -9.892033858704963e-10,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "last": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.670863141918213,
+          "offset_ghatika": 4.670863141918213,
+          "latitude_arcmin": -4.441974940614204,
+          "iterations": 4,
+          "residual_ghatika": 2.653344211012154e-11,
+          "forward_raw_obscuration_arcmin": -3.249240876357362e-10,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "source_obscuration_arcmin": 0
+      },
+      "ii47_49_daily_motion_reading": {
+        "sun": {
+          "traditional_arcmin_per_day": 60.327548214613834,
+          "centered_derivative_arcmin_per_day": 60.302630364788,
+          "mean_arcmin_per_day": 59.13615927533585,
+          "apsis_rate_subtracted_arcmin_per_day": 0.0,
+          "traditional_minus_derivative_arcmin_per_day": 0.024917849825833116,
+          "manda_argument_deg": 120.6253967030743,
+          "jya_segment_index_zero_based": 15
+        },
+        "moon": {
+          "traditional_arcmin_per_day": 797.3237515470096,
+          "centered_derivative_arcmin_per_day": 797.2830209773463,
+          "mean_arcmin_per_day": 790.5811287912009,
+          "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+          "traditional_minus_derivative_arcmin_per_day": 0.040730569663310234,
+          "manda_argument_deg": 96.30106319625501,
+          "jya_segment_index_zero_based": 22
+        },
+        "moon_diameter_arcmin": 32.27291813620164,
+        "umbra_diameter_arcmin": 82.80862761619301,
+        "linear_contacts": {
+          "external_first": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T09:26:19Z"
+          },
+          "internal_first": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T10:29:09Z"
+          },
+          "internal_last": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T12:07:31Z"
+          },
+          "external_last": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T13:10:21Z"
+          }
+        },
+        "qualification": "Source alternative, same phase root; not an independently established correction."
+      },
+      "recomputed_source_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T09:26:18Z",
+          "iterations": 4,
+          "residual_ghatika": 8.08828559684116e-11
+        },
+        "internal_first": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T10:29:08Z",
+          "iterations": 4,
+          "residual_ghatika": 6.425748821925481e-11
+        },
+        "internal_last": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T12:07:32Z",
+          "iterations": 4,
+          "residual_ghatika": 4.75353090223507e-12
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T13:10:21Z",
+          "iterations": 4,
+          "residual_ghatika": 2.653344211012154e-11
+        }
+      }
+    },
+    {
+      "scenario": "native_kali",
+      "event": "august",
+      "source_opposition_nominal_ut": "2026-08-28T03:23:09Z",
+      "nasa_predicted_conjunction_ut": "2026-08-28T04:18:26Z",
+      "nasa_predicted_contacts": {
+        "external_first": "2026-08-28T02:33:48Z",
+        "internal_first": null,
+        "internal_last": null,
+        "external_last": "2026-08-28T05:51:55Z"
+      },
+      "inputs": {
+        "moon_true_deg": 310.0040240909744,
+        "node_deg": 309.2300567797067,
+        "sun_daily_deg": 0.96415132627925,
+        "moon_daily_deg": 12.703290412872548,
+        "node_retrograde_daily_deg": 0.052984812337135215,
+        "latitude_arcmin": 3.6469663881724603,
+        "moon_diameter_arcmin": 30.851125462617734,
+        "umbra_diameter_arcmin": 79.41047777482841,
+        "relative_arcmin_per_day": 704.3483451955979,
+        "latitude_witness": "UNVE_R94_DECLARED"
+      },
+      "magnitude_at_opposition": {
+        "status": "COMPUTED",
+        "classification": "total",
+        "boundary": null,
+        "source_obscuration_arcmin": 51.48383523055061,
+        "clamped_obscuration_arcmin": 30.851125462617734,
+        "inner_containment": "eclipsed_within_occulter",
+        "qualification": "linear source extent, not visible or area magnitude"
+      },
+      "seed": {
+        "status": "COMPUTED",
+        "external": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.68603731792354
+        },
+        "internal": {
+          "status": "COMPUTED",
+          "half_ghatika": 2.044801944426202
+        },
+        "internal_kind": "total",
+        "qualification": "no seed is not a global exclusion"
+      },
+      "linear_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "iterations": 3,
+          "offset_ghatika": -4.695460922952753,
+          "nominal_ut": "2026-08-28T01:30:27Z",
+          "latitude_arcmin": -1.056954437146954
+        },
+        "internal_first": {
+          "status": "COMPUTED",
+          "iterations": 4,
+          "offset_ghatika": -2.063886784348585,
+          "nominal_ut": "2026-08-28T02:33:37Z",
+          "latitude_arcmin": 1.5793610592596137
+        },
+        "internal_last": {
+          "status": "COMPUTED",
+          "iterations": 5,
+          "offset_ghatika": 2.0112463252440267,
+          "nominal_ut": "2026-08-28T04:11:25Z",
+          "latitude_arcmin": 5.661836414651767
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "iterations": 4,
+          "offset_ghatika": 4.642820465144409,
+          "nominal_ut": "2026-08-28T05:14:34Z",
+          "latitude_arcmin": 8.298151912357133
+        }
+      },
+      "zero_obscuration_inverse": {
+        "status": "COMPUTED",
+        "first": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.695460922952753,
+          "offset_ghatika": -4.695460922952753,
+          "latitude_arcmin": -1.056954437146954,
+          "iterations": 3,
+          "residual_ghatika": 4.1176839715717506e-11,
+          "forward_raw_obscuration_arcmin": -4.832898525819473e-10,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "last": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.642820465144409,
+          "offset_ghatika": 4.642820465144409,
+          "latitude_arcmin": 8.298151912357133,
+          "iterations": 4,
+          "residual_ghatika": 1.2509451252640247e-09,
+          "forward_raw_obscuration_arcmin": -1.4517716806494718e-08,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "source_obscuration_arcmin": 0
+      },
+      "ii47_49_daily_motion_reading": {
+        "sun": {
+          "traditional_arcmin_per_day": 57.82313963942765,
+          "centered_derivative_arcmin_per_day": 57.849079576755,
+          "mean_arcmin_per_day": 59.13615927533585,
+          "apsis_rate_subtracted_arcmin_per_day": 0.0,
+          "traditional_minus_derivative_arcmin_per_day": -0.025939937327351004,
+          "manda_argument_deg": 305.51332915500836,
+          "jya_segment_index_zero_based": 14
+        },
+        "moon": {
+          "traditional_arcmin_per_day": 762.051852254688,
+          "centered_derivative_arcmin_per_day": 762.1974247723529,
+          "mean_arcmin_per_day": 790.5811287912009,
+          "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+          "traditional_minus_derivative_arcmin_per_day": -0.1455725176648457,
+          "manda_argument_deg": 295.0471890364802,
+          "jya_segment_index_zero_based": 17
+        },
+        "moon_diameter_arcmin": 30.84523318869969,
+        "umbra_diameter_arcmin": 79.40487358658514,
+        "linear_contacts": {
+          "external_first": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-08-28T01:30:27Z"
+          },
+          "internal_first": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-08-28T02:33:36Z"
+          },
+          "internal_last": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-08-28T04:11:25Z"
+          },
+          "external_last": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-08-28T05:14:35Z"
+          }
+        },
+        "qualification": "Source alternative, same phase root; not an independently established correction."
+      },
+      "recomputed_source_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-08-28T01:30:27Z",
+          "iterations": 3,
+          "residual_ghatika": 4.1174175180458406e-11
+        },
+        "internal_first": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-08-28T02:33:37Z",
+          "iterations": 4,
+          "residual_ghatika": 1.8286261393996028e-11
+        },
+        "internal_last": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-08-28T04:11:25Z",
+          "iterations": 5,
+          "residual_ghatika": 1.2328982279541378e-10
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-08-28T05:14:34Z",
+          "iterations": 4,
+          "residual_ghatika": 1.2509859814713309e-09
+        }
+      }
+    },
+    {
+      "scenario": "march_reference_initialized",
+      "event": "march",
+      "source_opposition_nominal_ut": "2026-03-03T11:37:24Z",
+      "nasa_predicted_conjunction_ut": "2026-03-03T11:37:48.1Z",
+      "nasa_predicted_contacts": {
+        "external_first": "2026-03-03T09:50:00Z",
+        "internal_first": "2026-03-03T11:04:26Z",
+        "internal_last": "2026-03-03T12:02:45Z",
+        "external_last": "2026-03-03T13:17:10Z"
+      },
+      "inputs": {
+        "moon_true_deg": 138.56135173869106,
+        "node_deg": 313.96292699257054,
+        "sun_daily_deg": 1.0050437226851727,
+        "moon_daily_deg": 13.28805030185265,
+        "node_retrograde_daily_deg": 0.052984812337135215,
+        "latitude_arcmin": -21.650201950387316,
+        "moon_diameter_arcmin": 32.271269387072984,
+        "umbra_diameter_arcmin": 82.81661922427702,
+        "relative_arcmin_per_day": 736.9803947500486,
+        "latitude_witness": "UNVE_R94_DECLARED"
+      },
+      "magnitude_at_opposition": {
+        "status": "COMPUTED",
+        "classification": "total",
+        "boundary": null,
+        "source_obscuration_arcmin": 35.893742355287685,
+        "clamped_obscuration_arcmin": 32.271269387072984,
+        "inner_containment": "eclipsed_within_occulter",
+        "qualification": "linear source extent, not visible or area magnitude"
+      },
+      "seed": {
+        "status": "COMPUTED",
+        "external": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.3406145988561216
+        },
+        "internal": {
+          "status": "COMPUTED",
+          "half_ghatika": 1.0614271881317028
+        },
+        "internal_kind": "total",
+        "qualification": "no seed is not a global exclusion"
+      },
+      "linear_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "iterations": 5,
+          "offset_ghatika": -4.476288596671246,
+          "nominal_ut": "2026-03-03T09:49:58Z",
+          "latitude_arcmin": -16.978049326004605
+        },
+        "internal_first": {
+          "status": "COMPUTED",
+          "iterations": 8,
+          "offset_ghatika": -1.2166191971149498,
+          "nominal_ut": "2026-03-03T11:08:12Z",
+          "latitude_arcmin": -20.38118452903845
+        },
+        "internal_last": {
+          "status": "COMPUTED",
+          "iterations": 10,
+          "offset_ghatika": 0.9194013556899105,
+          "nominal_ut": "2026-03-03T11:59:28Z",
+          "latitude_arcmin": -22.609200740106495
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "iterations": 6,
+          "offset_ghatika": 4.178991328665463,
+          "nominal_ut": "2026-03-03T13:17:42Z",
+          "latitude_arcmin": -26.00917706134967
+        }
+      },
+      "zero_obscuration_inverse": {
+        "status": "COMPUTED",
+        "first": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.476288596671246,
+          "offset_ghatika": -4.476288596671246,
+          "latitude_arcmin": -16.978049326004605,
+          "iterations": 5,
+          "residual_ghatika": 1.6826229298771977e-09,
+          "forward_raw_obscuration_arcmin": 1.9747616875065432e-08,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "last": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.178991328665463,
+          "offset_ghatika": 4.178991328665463,
+          "latitude_arcmin": -26.00917706134967,
+          "iterations": 6,
+          "residual_ghatika": 1.0741096900801494e-09,
+          "forward_raw_obscuration_arcmin": -1.1768733543249255e-08,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "source_obscuration_arcmin": 0
+      },
+      "ii47_49_daily_motion_reading": {
+        "sun": {
+          "traditional_arcmin_per_day": 60.32754471160645,
+          "centered_derivative_arcmin_per_day": 60.30262336111036,
+          "mean_arcmin_per_day": 59.13615927533585,
+          "apsis_rate_subtracted_arcmin_per_day": 0.0,
+          "traditional_minus_derivative_arcmin_per_day": 0.024921350496086347,
+          "manda_argument_deg": 120.61229169089884,
+          "jya_segment_index_zero_based": 15
+        },
+        "moon": {
+          "traditional_arcmin_per_day": 797.3237501201779,
+          "centered_derivative_arcmin_per_day": 797.283018111159,
+          "mean_arcmin_per_day": 790.5811287912009,
+          "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+          "traditional_minus_derivative_arcmin_per_day": 0.0407320090189387,
+          "manda_argument_deg": 96.28928140963743,
+          "jya_segment_index_zero_based": 22
+        },
+        "moon_diameter_arcmin": 32.2729180784484,
+        "umbra_diameter_arcmin": 82.80862931924389,
+        "linear_contacts": {
+          "external_first": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T09:49:59Z"
+          },
+          "internal_first": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T11:08:13Z"
+          },
+          "internal_last": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T11:59:27Z"
+          },
+          "external_last": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-03-03T13:17:41Z"
+          }
+        },
+        "qualification": "Source alternative, same phase root; not an independently established correction."
+      },
+      "recomputed_source_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T09:49:58Z",
+          "iterations": 5,
+          "residual_ghatika": 1.6826247062340371e-09
+        },
+        "internal_first": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T11:08:12Z",
+          "iterations": 8,
+          "residual_ghatika": 4.50060499979088e-09
+        },
+        "internal_last": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T11:59:28Z",
+          "iterations": 10,
+          "residual_ghatika": 3.40097405793216e-09
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-03-03T13:17:42Z",
+          "iterations": 6,
+          "residual_ghatika": 1.0741034728312115e-09
+        }
+      }
+    },
+    {
+      "scenario": "march_reference_initialized",
+      "event": "august",
+      "source_opposition_nominal_ut": "2026-08-28T03:42:17Z",
+      "nasa_predicted_conjunction_ut": "2026-08-28T04:18:26Z",
+      "nasa_predicted_contacts": {
+        "external_first": "2026-08-28T02:33:48Z",
+        "internal_first": null,
+        "internal_last": null,
+        "external_last": "2026-08-28T05:51:55Z"
+      },
+      "inputs": {
+        "moon_true_deg": 310.0168425321604,
+        "node_deg": 304.54911225491526,
+        "sun_daily_deg": 0.964151467769625,
+        "moon_daily_deg": 12.703291265239613,
+        "node_retrograde_daily_deg": 0.052984812337135215,
+        "latitude_arcmin": 25.72820067231234,
+        "moon_diameter_arcmin": 30.85112753267065,
+        "umbra_diameter_arcmin": 79.41048008117382,
+        "relative_arcmin_per_day": 704.3483878481993,
+        "latitude_witness": "UNVE_R94_DECLARED"
+      },
+      "magnitude_at_opposition": {
+        "status": "COMPUTED",
+        "classification": "partial",
+        "boundary": null,
+        "source_obscuration_arcmin": 29.40260313460989,
+        "clamped_obscuration_arcmin": 29.40260313460989,
+        "inner_containment": null,
+        "qualification": "linear source extent, not visible or area magnitude"
+      },
+      "seed": {
+        "status": "COMPUTED",
+        "external": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.153563090150171
+        },
+        "internal": {
+          "status": "NO_SEED",
+          "half_ghatika": null
+        },
+        "internal_kind": "total",
+        "qualification": "no seed is not a global exclusion"
+      },
+      "linear_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "iterations": 6,
+          "offset_ghatika": -4.3276477262552895,
+          "nominal_ut": "2026-08-28T01:58:26Z",
+          "latitude_arcmin": 21.412024095549768
+        },
+        "internal_first": {
+          "status": "NO_SEED",
+          "iterations": null,
+          "offset_ghatika": null,
+          "nominal_ut": null,
+          "latitude_arcmin": null
+        },
+        "internal_last": {
+          "status": "NO_SEED",
+          "iterations": null,
+          "offset_ghatika": null,
+          "nominal_ut": null,
+          "latitude_arcmin": null
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "iterations": 6,
+          "offset_ghatika": 3.95791266049335,
+          "nominal_ut": "2026-08-28T05:17:17Z",
+          "latitude_arcmin": 29.67562222754967
+        }
+      },
+      "zero_obscuration_inverse": {
+        "status": "COMPUTED",
+        "first": {
+          "status": "COMPUTED",
+          "half_ghatika": 4.3276477262552895,
+          "offset_ghatika": -4.3276477262552895,
+          "latitude_arcmin": 21.412024095549768,
+          "iterations": 6,
+          "residual_ghatika": 3.5560354660901794e-10,
+          "forward_raw_obscuration_arcmin": 3.846764684567461e-09,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "last": {
+          "status": "COMPUTED",
+          "half_ghatika": 3.95791266049335,
+          "offset_ghatika": 3.95791266049335,
+          "latitude_arcmin": 29.67562222754967,
+          "iterations": 6,
+          "residual_ghatika": 5.289167326338884e-09,
+          "forward_raw_obscuration_arcmin": -5.232770661223185e-08,
+          "offset_minus_direct_ghatika": 0.0
+        },
+        "source_obscuration_arcmin": 0
+      },
+      "ii47_49_daily_motion_reading": {
+        "sun": {
+          "traditional_arcmin_per_day": 57.82314388409928,
+          "centered_derivative_arcmin_per_day": 57.8490880661775,
+          "mean_arcmin_per_day": 59.13615927533585,
+          "apsis_rate_subtracted_arcmin_per_day": 0.0,
+          "traditional_minus_derivative_arcmin_per_day": -0.025944182078220024,
+          "manda_argument_deg": 305.500225519451,
+          "jya_segment_index_zero_based": 14
+        },
+        "moon": {
+          "traditional_arcmin_per_day": 762.0518777124429,
+          "centered_derivative_arcmin_per_day": 762.1974759143768,
+          "mean_arcmin_per_day": 790.5811287912009,
+          "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+          "traditional_minus_derivative_arcmin_per_day": -0.1455982019339217,
+          "manda_argument_deg": 295.03542549806235,
+          "jya_segment_index_zero_based": 17
+        },
+        "moon_diameter_arcmin": 30.845234219141894,
+        "umbra_diameter_arcmin": 79.40487472449846,
+        "linear_contacts": {
+          "external_first": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-08-28T01:58:25Z"
+          },
+          "internal_first": {
+            "status": "NO_SEED",
+            "nominal_ut": null
+          },
+          "internal_last": {
+            "status": "NO_SEED",
+            "nominal_ut": null
+          },
+          "external_last": {
+            "status": "COMPUTED",
+            "nominal_ut": "2026-08-28T05:17:17Z"
+          }
+        },
+        "qualification": "Source alternative, same phase root; not an independently established correction."
+      },
+      "recomputed_source_contacts": {
+        "external_first": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-08-28T01:58:26Z",
+          "iterations": 6,
+          "residual_ghatika": 3.5558400668378454e-10
+        },
+        "internal_first": {
+          "status": "NO_SEED",
+          "nominal_ut": null,
+          "iterations": null,
+          "residual_ghatika": null
+        },
+        "internal_last": {
+          "status": "NO_SEED",
+          "nominal_ut": null,
+          "iterations": null,
+          "residual_ghatika": null
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "nominal_ut": "2026-08-28T05:17:17Z",
+          "iterations": 6,
+          "residual_ghatika": 5.289372051464625e-09
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "NASA is a prediction, not a measured contact.",
+    "The NASA-initialized March case is not an independent Kali prediction.",
+    "Source times use a nominal UT-like coordinate, not a verified time conversion.",
+    "NO_SEED does not prove there is no contact.",
+    "Comparison of two source interpretations is not manuscript authentication."
+  ]
+}

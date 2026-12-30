@@ -152,14 +152,17 @@ def lunar_latitude_for_core(core,moon_deg,node_deg):
         witness='V4_DECLARED'
     return lunar_latitude_arcmin(moon_deg,node_deg,witness=witness)
 
-def linear_motion_latitude(moon_deg,node_deg,moon_daily_deg,node_retrograde_daily_deg,maximum_arcmin=270.):
-    """Callback for IV.14–15 using true daily motion frozen at syzygy."""
+def linear_motion_latitude(moon_deg,node_deg,moon_daily_deg,node_retrograde_daily_deg,maximum_arcmin=270.,*,witness=None):
+    """IV.14–15: fixed syzygy motions; optional explicit jyā latitude witness.
+
+    Omission of witness preserves the original continuous-latitude behavior.
+    """
     _positive(moon_daily_deg);_finite(node_retrograde_daily_deg)
     if node_retrograde_daily_deg<0:raise ValueError('nonnegative node retrograde magnitude required')
-    lunar_latitude_arcmin(moon_deg,node_deg,maximum_arcmin)
+    lunar_latitude_arcmin(moon_deg,node_deg,maximum_arcmin,witness=witness)
     return lambda offset_ghatika:lunar_latitude_arcmin(
         moon_deg+moon_daily_deg*offset_ghatika/60,
-        node_deg-node_retrograde_daily_deg*offset_ghatika/60,maximum_arcmin)
+        node_deg-node_retrograde_daily_deg*offset_ghatika/60,maximum_arcmin,witness=witness)
 
 def magnitude(eclipsed_arcmin,occulter_arcmin,latitude_arcmin):
     """E09, IV.10–11; linear obscuration, not an area fraction.

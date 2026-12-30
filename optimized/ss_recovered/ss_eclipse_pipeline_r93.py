@@ -364,10 +364,15 @@ def source_eclipse_pipeline(session, observer=None, *,kind='both',
         threshold_variant=None,colour_variant=None,
         hemisphere='EASTERN',collinear_fallback=False,tolerance_seconds=.001,
         tolerance_ghatika=1e-7,max_iterations=96,window_days=1.,
-        obscuration_arcmin=(),sample_fractions=()):
+        obscuration_arcmin=(),sample_fractions=(),lunar_motion_mode='DERIVATIVE',
+        lunar_latitude_mode='RECOMPUTED'):
     """Bounded SS-source contact and projection stream with no new ephemeris."""
     if kind not in ('solar','lunar','both'):
         raise ValueError('kind must be solar, lunar or both')
+    if lunar_motion_mode not in ('DERIVATIVE','SS_II_47_49') or lunar_latitude_mode not in ('RECOMPUTED','SS_IV_FIXED_MOTION'):
+        raise ValueError('unsupported lunar source motion or latitude mode')
+    if kind=='solar' and (lunar_motion_mode!='DERIVATIVE' or lunar_latitude_mode!='RECOMPUTED'):
+        raise ValueError('lunar source modes require a lunar calculation')
     _,_,obsc,samples=_options(threshold_variant,colour_variant,hemisphere,
                              collinear_fallback,obscuration_arcmin,sample_fractions)
     iv._iteration_control(tolerance_ghatika,max_iterations)
@@ -383,7 +388,8 @@ def source_eclipse_pipeline(session, observer=None, *,kind='both',
     streams={}
     if kind in ('lunar','both'):
         streams['lunar']=lun.source_lunar_eclipses(session,tolerance_ghatika=tolerance_ghatika,
-                max_iterations=max_iterations,window_days=window_days)
+                max_iterations=max_iterations,window_days=window_days,
+                motion_mode=lunar_motion_mode,latitude_mode=lunar_latitude_mode)
     if kind in ('solar','both'):
         streams['solar']=v.source_solar_eclipses(session,observer,
                 variant=variant,latitude_rule=latitude_rule,tolerance_seconds=tolerance_seconds,

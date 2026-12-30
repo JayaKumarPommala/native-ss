@@ -74,6 +74,14 @@ class Core:
         if body=='Rahu':return float(RATES[body])
         a,b=[self.corrected(t+i*h,body)['longitude_deg'] for i in (-1,1)]
         return ((b-a+180)%360-180)/(2*float(h))
+    def traditional_speed(self,t,body):
+        """Opt-in II.47–49 luminary daily motion; does not alter phase roots."""
+        if body not in ('Sun','Moon') or self.manda_witness is None:
+            raise ValueError('Sun or Moon and explicit manda jyā witness required')
+        from . import luminary_motion
+        p=self.reduced(Q(t))
+        return float(luminary_motion.luminary_traditional_motion(
+            body.upper(),p[body],p[body+'.apsis'],self.manda_witness)['traditional_arcmin_per_day'])/60
     def ayana(self,t):
         x=self.reduced(Q(t))['Ayana.argument'];return .3*(90-abs((x+90)%360-180))
     def unwrapped_phase_local(self,t,ref):

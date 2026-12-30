@@ -1,0 +1,108 @@
+{
+  "status": "OPEN_DISCREPANCIES",
+  "scenarios": [
+    {
+      "event": "march",
+      "mode": "DEFAULT_DERIVATIVE_RECOMPUTED",
+      "source_opposition_nominal_ut": "2026-03-03T11:18:15Z",
+      "nasa_ecliptic_conjunction_ut": "2026-03-03T11:37:48.1Z",
+      "source_minus_nasa_opposition_minutes": -19.551666666666666,
+      "source_classification_at_opposition": "total",
+      "latitude_arcmin": 0.4518064269013194,
+      "moon_diameter_arcmin": 32.27126950308637,
+      "shadow_diameter_arcmin": 82.81661582112966,
+      "relative_arcmin_per_day": 736.9803906125583,
+      "source_contacts_nominal_ut": {
+        "external_first": "2026-03-03T09:26:18Z",
+        "internal_first": "2026-03-03T10:29:08Z",
+        "internal_last": "2026-03-03T12:07:32Z",
+        "external_last": "2026-03-03T13:10:21Z"
+      },
+      "nasa_predicted_contacts_ut": {
+        "external_first": "2026-03-03T09:50:00Z",
+        "internal_first": "2026-03-03T11:04:26Z",
+        "internal_last": "2026-03-03T12:02:45Z",
+        "external_last": "2026-03-03T13:17:10Z"
+      }
+    },
+    {
+      "event": "march",
+      "mode": "SS_II_47_49_AND_IV_FIXED_MOTION",
+      "source_opposition_nominal_ut": "2026-03-03T11:18:15Z",
+      "nasa_ecliptic_conjunction_ut": "2026-03-03T11:37:48.1Z",
+      "source_minus_nasa_opposition_minutes": -19.551666666666666,
+      "source_classification_at_opposition": "total",
+      "latitude_arcmin": 0.4518064269013194,
+      "moon_diameter_arcmin": 32.27291813620163,
+      "shadow_diameter_arcmin": 82.80862761619301,
+      "relative_arcmin_per_day": 736.9962033323957,
+      "source_contacts_nominal_ut": {
+        "external_first": "2026-03-03T09:26:19Z",
+        "internal_first": "2026-03-03T10:29:09Z",
+        "internal_last": "2026-03-03T12:07:31Z",
+        "external_last": "2026-03-03T13:10:21Z"
+      },
+      "nasa_predicted_contacts_ut": {
+        "external_first": "2026-03-03T09:50:00Z",
+        "internal_first": "2026-03-03T11:04:26Z",
+        "internal_last": "2026-03-03T12:02:45Z",
+        "external_last": "2026-03-03T13:17:10Z"
+      }
+    },
+    {
+      "event": "august",
+      "mode": "DEFAULT_DERIVATIVE_RECOMPUTED",
+      "source_opposition_nominal_ut": "2026-08-28T03:23:09Z",
+      "nasa_ecliptic_conjunction_ut": "2026-08-28T04:18:26Z",
+      "source_minus_nasa_opposition_minutes": -55.28333333333333,
+      "source_classification_at_opposition": "total",
+      "latitude_arcmin": 3.6469663881724603,
+      "moon_diameter_arcmin": 30.851125462617738,
+      "shadow_diameter_arcmin": 79.41047777482842,
+      "relative_arcmin_per_day": 704.3483451955979,
+      "source_contacts_nominal_ut": {
+        "external_first": "2026-08-28T01:30:27Z",
+        "internal_first": "2026-08-28T02:33:37Z",
+        "internal_last": "2026-08-28T04:11:25Z",
+        "external_last": "2026-08-28T05:14:34Z"
+      },
+      "nasa_predicted_contacts_ut": {
+        "external_first": "2026-08-28T02:33:48Z",
+        "internal_first": null,
+        "internal_last": null,
+        "external_last": "2026-08-28T05:51:55Z"
+      }
+    },
+    {
+      "event": "august",
+      "mode": "SS_II_47_49_AND_IV_FIXED_MOTION",
+      "source_opposition_nominal_ut": "2026-08-28T03:23:09Z",
+      "nasa_ecliptic_conjunction_ut": "2026-08-28T04:18:26Z",
+      "source_minus_nasa_opposition_minutes": -55.28333333333333,
+      "source_classification_at_opposition": "total",
+      "latitude_arcmin": 3.6469663881724603,
+      "moon_diameter_arcmin": 30.84523318869969,
+      "shadow_diameter_arcmin": 79.40487358658514,
+      "relative_arcmin_per_day": 704.2287126152603,
+      "source_contacts_nominal_ut": {
+        "external_first": "2026-08-28T01:30:27Z",
+        "internal_first": "2026-08-28T02:33:36Z",
+        "internal_last": "2026-08-28T04:11:25Z",
+        "external_last": "2026-08-28T05:14:35Z"
+      },
+      "nasa_predicted_contacts_ut": {
+        "external_first": "2026-08-28T02:33:48Z",
+        "internal_first": null,
+        "internal_last": null,
+        "external_last": "2026-08-28T05:51:55Z"
+      }
+    }
+  ],
+  "qualifications": [
+    "NASA contact times are predictions, not measured observations.",
+    "Source nominal time compared with UT by convention, not independently validated.",
+    "No observer, NASA state, adjusted SS constant or altered baseline is used.",
+    "Classification is at opposition; no-seed and sampled methods do not establish global absence.",
+    "Selected source daily speeds affect contact propagation and disks, not the syzygy phase root."
+  ]
+}

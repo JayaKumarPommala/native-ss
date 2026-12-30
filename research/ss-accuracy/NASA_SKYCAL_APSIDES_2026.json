@@ -1,0 +1,13 @@
+{
+  "source":"https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026",
+  "description":"NASA SKYCAL model-predicted geocentric lunar apsides, UTC, rounded to the nearest minute. Sky Events Calendar by Fred Espenak and Sumit Dutta (NASA's GSFC).",
+  "events":[
+    ["2026-03-10T13:43:00","APOGEE"], ["2026-03-22T11:40:00","PERIGEE"],
+    ["2026-04-07T08:32:00","APOGEE"], ["2026-04-19T06:57:00","PERIGEE"],
+    ["2026-05-04T22:30:00","APOGEE"], ["2026-05-17T13:48:00","PERIGEE"],
+    ["2026-06-01T04:32:00","APOGEE"], ["2026-06-14T23:18:00","PERIGEE"],
+    ["2026-06-28T07:11:00","APOGEE"], ["2026-07-13T07:50:00","PERIGEE"],
+    ["2026-07-25T16:45:00","APOGEE"], ["2026-08-10T11:18:00","PERIGEE"],
+    ["2026-08-22T08:20:00","APOGEE"]
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "status": "DIAGNOSTIC_REMAINING_ERRORS_OPEN",
+  "scope": "SS disk and mean apsis rules; Burgess commentary; NASA predicted lunar geometry and SKYCAL. No SS constant, baseline, observer location or external ephemeris library changed.",
+  "lunar_radius_comparison": [
+    {
+      "id": "2026-03-03",
+      "nasa_predicted_greatest_ut": "2026-03-03T11:33:37Z",
+      "source_moon_radius_arcmin": 16.13563486275072,
+      "nasa_predicted_moon_radius_arcmin": 15.616666666666667,
+      "source_earth_radius_proxy_arcmin": 53.785449542502406,
+      "nasa_equatorial_lunar_hp_arcmin": 57.31166666666667,
+      "source_moon_earth_diameter_ratio": 0.3,
+      "nasa_angular_radius_to_parallax_ratio": 0.2724866955535522,
+      "source_minus_nasa_moon_radius_arcmin": 0.5189681960840531,
+      "algebraic_radius_difference_terms_arcmin": {
+        "scale_proxy_term": -1.0578651372492784,
+        "moon_to_earth_ratio_term": 1.5768333333333333
+      },
+      "source_lunar_true_deg_per_day": 13.288050441204291,
+      "source_lunar_mean_deg_per_day": 13.176352146520015,
+      "reference": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Mar03T.pdf",
+      "qualification": "SS s\u016bc\u012b Earth-radius angular proxy is linearized and not identical to NASA equatorial horizontal parallax. Decomposition is algebraic, not separate physical measurements."
+    },
+    {
+      "id": "2026-08-28",
+      "nasa_predicted_greatest_ut": "2026-08-28T04:12:49Z",
+      "source_moon_radius_arcmin": 15.425588136204045,
+      "nasa_predicted_moon_radius_arcmin": 15.303333333333333,
+      "source_earth_radius_proxy_arcmin": 51.41862712068015,
+      "nasa_equatorial_lunar_hp_arcmin": 56.165,
+      "source_moon_earth_diameter_ratio": 0.3,
+      "nasa_angular_radius_to_parallax_ratio": 0.2724709932045461,
+      "source_minus_nasa_moon_radius_arcmin": 0.122254802870712,
+      "algebraic_radius_difference_terms_arcmin": {
+        "scale_proxy_term": -1.423911863795955,
+        "moon_to_earth_ratio_term": 1.5461666666666678
+      },
+      "source_lunar_true_deg_per_day": 12.703311334362866,
+      "source_lunar_mean_deg_per_day": 13.176352146520015,
+      "reference": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf",
+      "qualification": "SS s\u016bc\u012b Earth-radius angular proxy is linearized and not identical to NASA equatorial horizontal parallax. Decomposition is algebraic, not separate physical measurements."
+    }
+  ],
+  "source_apsis_alignment_vs_nasa_predicted_distance_extrema": [
+    {
+      "nasa_predicted_utc_minute": "2026-03-10T13:43:00Z",
+      "kind": "APOGEE",
+      "source_mean_anomaly_minus_target_deg": -3.6949812815451537,
+      "source_mean_apsis_alignment_nominal_ut": "2026-03-10T20:30:15Z",
+      "source_alignment_minus_nasa_hours": 6.787582056579275,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-03-22T11:40:00Z",
+      "kind": "PERIGEE",
+      "source_mean_anomaly_minus_target_deg": -28.031316569943954,
+      "source_mean_apsis_alignment_nominal_ut": "2026-03-24T15:09:34Z",
+      "source_alignment_minus_nasa_hours": 51.49278084918488,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-04-07T08:32:00Z",
+      "kind": "APOGEE",
+      "source_mean_anomaly_minus_target_deg": -0.6975131084116128,
+      "source_mean_apsis_alignment_nominal_ut": "2026-04-07T09:48:53Z",
+      "source_alignment_minus_nasa_hours": 1.281312975123834,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-04-19T06:57:00Z",
+      "kind": "PERIGEE",
+      "source_mean_anomaly_minus_target_deg": -24.77980732832964,
+      "source_mean_apsis_alignment_nominal_ut": "2026-04-21T04:28:11Z",
+      "source_alignment_minus_nasa_hours": 45.519845101062785,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-05-04T22:30:00Z",
+      "kind": "APOGEE",
+      "source_mean_anomaly_minus_target_deg": -0.34025746841766136,
+      "source_mean_apsis_alignment_nominal_ut": "2026-05-04T23:07:30Z",
+      "source_alignment_minus_nasa_hours": 0.625043893668392,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-05-17T13:48:00Z",
+      "kind": "PERIGEE",
+      "source_mean_anomaly_minus_target_deg": -15.231708746512993,
+      "source_mean_apsis_alignment_nominal_ut": "2026-05-18T17:46:49Z",
+      "source_alignment_minus_nasa_hours": 27.980242686274018,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-06-01T04:32:00Z",
+      "kind": "APOGEE",
+      "source_mean_anomaly_minus_target_deg": -4.301699992597065,
+      "source_mean_apsis_alignment_nominal_ut": "2026-06-01T12:26:08Z",
+      "source_alignment_minus_nasa_hours": 7.9021081455462925,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-06-14T23:18:00Z",
+      "kind": "PERIGEE",
+      "source_mean_anomaly_minus_target_deg": -4.241019811537569,
+      "source_mean_apsis_alignment_nominal_ut": "2026-06-15T07:05:26Z",
+      "source_alignment_minus_nasa_hours": 7.790640271485188,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-06-28T07:11:00Z",
+      "kind": "APOGEE",
+      "source_mean_anomaly_minus_target_deg": -10.104940263262165,
+      "source_mean_apsis_alignment_nominal_ut": "2026-06-29T01:44:45Z",
+      "source_alignment_minus_nasa_hours": 18.562505730757533,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-07-13T07:50:00Z",
+      "kind": "PERIGEE",
+      "source_mean_anomaly_minus_target_deg": 6.223441195870464,
+      "source_mean_apsis_alignment_nominal_ut": "2026-07-12T20:24:04Z",
+      "source_alignment_minus_nasa_hours": -11.432295476636886,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-07-25T16:45:00Z",
+      "kind": "APOGEE",
+      "source_mean_anomaly_minus_target_deg": -12.142928983229922,
+      "source_mean_apsis_alignment_nominal_ut": "2026-07-26T15:03:22Z",
+      "source_alignment_minus_nasa_hours": 22.30623664930212,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-08-10T11:18:00Z",
+      "kind": "PERIGEE",
+      "source_mean_anomaly_minus_target_deg": 13.929742031201386,
+      "source_mean_apsis_alignment_nominal_ut": "2026-08-09T09:42:41Z",
+      "source_alignment_minus_nasa_hours": -25.588564558092266,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    },
+    {
+      "nasa_predicted_utc_minute": "2026-08-22T08:20:00Z",
+      "kind": "APOGEE",
+      "source_mean_anomaly_minus_target_deg": -10.905602498856098,
+      "source_mean_apsis_alignment_nominal_ut": "2026-08-23T04:22:00Z",
+      "source_alignment_minus_nasa_hours": 20.03330090118,
+      "qualification": "Source mean-longitude/mandocca alignment is a proxy, not the same definition as NASA physical radial apsis."
+    }
+  ],
+  "source_vs_nasa_interval_mean_elongation_rates": [
+    {
+      "from_nasa_utc_minute": "2026-03-03T11:38:00Z",
+      "to_nasa_utc_minute": "2026-03-19T01:23:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 11.558528428093647,
+      "source_mean_phase_rate_same_interval_deg_per_day": 11.544978548770786,
+      "source_minus_nasa_deg_per_day": -0.013549879322861003,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-03-19T01:23:00Z",
+      "to_nasa_utc_minute": "2026-04-02T02:12:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 12.825968627839082,
+      "source_mean_phase_rate_same_interval_deg_per_day": 12.865754194263443,
+      "source_minus_nasa_deg_per_day": 0.03978556642436182,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-04-02T02:12:00Z",
+      "to_nasa_utc_minute": "2026-04-17T11:52:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 11.686203787195671,
+      "source_mean_phase_rate_same_interval_deg_per_day": 11.643144386805824,
+      "source_minus_nasa_deg_per_day": -0.04305940038984701,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-04-17T11:52:00Z",
+      "to_nasa_utc_minute": "2026-05-01T17:23:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 12.64945585866966,
+      "source_mean_phase_rate_same_interval_deg_per_day": 12.707738224914026,
+      "source_minus_nasa_deg_per_day": 0.05828236624436656,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-05-01T17:23:00Z",
+      "to_nasa_utc_minute": "2026-05-16T20:01:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 11.912859637834359,
+      "source_mean_phase_rate_same_interval_deg_per_day": 11.845433909176544,
+      "source_minus_nasa_deg_per_day": -0.06742572865781504,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-05-16T20:01:00Z",
+      "to_nasa_utc_minute": "2026-05-31T08:45:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 12.387688778436246,
+      "source_mean_phase_rate_same_interval_deg_per_day": 12.456833511521419,
+      "source_minus_nasa_deg_per_day": 0.06914473308517266,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-05-31T08:45:00Z",
+      "to_nasa_utc_minute": "2026-06-15T02:54:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 12.198221092757306,
+      "source_mean_phase_rate_same_interval_deg_per_day": 12.121204589934111,
+      "source_minus_nasa_deg_per_day": -0.07701650282319505,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-06-15T02:54:00Z",
+      "to_nasa_utc_minute": "2026-06-29T23:57:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 12.099145777902255,
+      "source_mean_phase_rate_same_interval_deg_per_day": 12.169990781647002,
+      "source_minus_nasa_deg_per_day": 0.070845003744747,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-06-29T23:57:00Z",
+      "to_nasa_utc_minute": "2026-07-14T09:43:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 12.493974742118962,
+      "source_mean_phase_rate_same_interval_deg_per_day": 12.424848875424946,
+      "source_minus_nasa_deg_per_day": -0.06912586669401577,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-07-14T09:43:00Z",
+      "to_nasa_utc_minute": "2026-07-29T14:36:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 11.839400721691865,
+      "source_mean_phase_rate_same_interval_deg_per_day": 11.901646499409743,
+      "source_minus_nasa_deg_per_day": 0.062245777717878426,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-07-29T14:36:00Z",
+      "to_nasa_utc_minute": "2026-08-12T17:37:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 12.742736345312423,
+      "source_mean_phase_rate_same_interval_deg_per_day": 12.693605802238624,
+      "source_minus_nasa_deg_per_day": -0.04913054307379916,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    },
+    {
+      "from_nasa_utc_minute": "2026-08-12T17:37:00Z",
+      "to_nasa_utc_minute": "2026-08-28T04:18:00Z",
+      "nasa_mean_phase_rate_deg_per_day": 11.654152241356053,
+      "source_mean_phase_rate_same_interval_deg_per_day": 11.693822100507221,
+      "source_minus_nasa_deg_per_day": 0.03966985915116794,
+      "qualification": "Rates averaged between consecutive NASA phase instants; NASA times rounded to minutes and reference target assumed half a circle."
+    }
+  ],
+  "limitations": [
+    "NASA geocentric radii, parallax and apsides are predictions, not measured observations.",
+    "March source state is initialized using NASA predicted geometry; the results do not validate the Kali epoch.",
+    "SS s\u016bc\u012b small-angle Earth-radius proxy and NASA equatorial horizontal parallax are not identical: flattening, geometry and approximations remain.",
+    "A fixed source mean-apsis alignment is not equivalent to the physical radial extremum predicted by NASA, and inferred differences cannot be assigned uniquely to manda error.",
+    "Radius terms are an algebraic identity under the chosen proxy and do not establish independently measured physical causal contributions."
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "status": "DIAGNOSTIC_DISCREPANCIES_REMAIN_OPEN",
+  "source": "SS I, II.34\u201349, IV.1\u201315; Ra\u1e45gan\u0101tha and Burgess commentaries; NASA SKYCAL predicted events",
+  "qualification": "March initialized from NASA predicted geometry; NASA phases are not measurements. No constants, epoch, baseline, external ephemeris library or observer location changed.",
+  "phase_intervals": [
+    {
+      "from_nasa_utc_minute": "2026-03-03T11:38:00Z",
+      "to_nasa_utc_minute": "2026-03-19T01:23:00Z",
+      "from_kind": "FULL_MOON",
+      "to_kind": "NEW_MOON",
+      "elapsed_days": 15.572916666666666,
+      "mean_relative_increment_minus_180_deg": 9.845525942051779,
+      "lunar_manda_change_deg": -9.83467334933246,
+      "negative_solar_manda_change_deg": -0.22186373425757622,
+      "source_residual_start_arcmin": 0.30480893531603215,
+      "source_residual_end_arcmin": -12.355859556980704,
+      "residual_change_arcmin": -12.660668492296736,
+      "component_sum_change_arcmin": -12.66066849229503
+    },
+    {
+      "from_nasa_utc_minute": "2026-03-19T01:23:00Z",
+      "to_nasa_utc_minute": "2026-04-02T02:12:00Z",
+      "from_kind": "NEW_MOON",
+      "to_kind": "FULL_MOON",
+      "elapsed_days": 14.034027777777778,
+      "mean_relative_increment_minus_180_deg": -8.91468299830882,
+      "lunar_manda_change_deg": 9.54649002989338,
+      "negative_solar_manda_change_deg": -0.0734552872304004,
+      "source_residual_start_arcmin": -12.355859556980704,
+      "source_residual_end_arcmin": 21.145245104266905,
+      "residual_change_arcmin": 33.50110466124761,
+      "component_sum_change_arcmin": 33.501104661249315
+    },
+    {
+      "from_nasa_utc_minute": "2026-04-02T02:12:00Z",
+      "to_nasa_utc_minute": "2026-04-17T11:52:00Z",
+      "from_kind": "FULL_MOON",
+      "to_kind": "NEW_MOON",
+      "elapsed_days": 15.402777777777779,
+      "mean_relative_increment_minus_180_deg": 7.771405368771838,
+      "lunar_manda_change_deg": -8.49476230409958,
+      "negative_solar_manda_change_deg": 0.06012255987854376,
+      "source_residual_start_arcmin": 21.145245104266905,
+      "source_residual_end_arcmin": -18.648817422683805,
+      "residual_change_arcmin": -39.79406252695071,
+      "component_sum_change_arcmin": -39.794062526952416
+    },
+    {
+      "from_nasa_utc_minute": "2026-04-17T11:52:00Z",
+      "to_nasa_utc_minute": "2026-05-01T17:23:00Z",
+      "from_kind": "NEW_MOON",
+      "to_kind": "FULL_MOON",
+      "elapsed_days": 14.229861111111111,
+      "mean_relative_increment_minus_180_deg": -6.527327889472332,
+      "lunar_manda_change_deg": 7.172617659376356,
+      "negative_solar_manda_change_deg": 0.18406020698019954,
+      "source_residual_start_arcmin": -18.648817422683805,
+      "source_residual_end_arcmin": 31.112181190370052,
+      "residual_change_arcmin": 49.76099861305386,
+      "component_sum_change_arcmin": 49.76099861305386
+    },
+    {
+      "from_nasa_utc_minute": "2026-05-01T17:23:00Z",
+      "to_nasa_utc_minute": "2026-05-16T20:01:00Z",
+      "from_kind": "FULL_MOON",
+      "to_kind": "NEW_MOON",
+      "elapsed_days": 15.109722222222222,
+      "mean_relative_increment_minus_180_deg": 4.198838503775363,
+      "lunar_manda_change_deg": -5.5379808457151025,
+      "negative_solar_manda_change_deg": 0.3203583112892212,
+      "source_residual_start_arcmin": 31.112181190370052,
+      "source_residual_end_arcmin": -30.014860648661283,
+      "residual_change_arcmin": -61.127041839031335,
+      "component_sum_change_arcmin": -61.127041839031335
+    },
+    {
+      "from_nasa_utc_minute": "2026-05-16T20:01:00Z",
+      "to_nasa_utc_minute": "2026-05-31T08:45:00Z",
+      "from_kind": "NEW_MOON",
+      "to_kind": "FULL_MOON",
+      "elapsed_days": 14.530555555555555,
+      "mean_relative_increment_minus_180_deg": -2.8616372436347035,
+      "lunar_manda_change_deg": 3.4551131729015694,
+      "negative_solar_manda_change_deg": 0.4112354562013172,
+      "source_residual_start_arcmin": -30.014860648661283,
+      "source_residual_end_arcmin": 30.2678224794289,
+      "residual_change_arcmin": 60.282683128090184,
+      "component_sum_change_arcmin": 60.282683128090184
+    },
+    {
+      "from_nasa_utc_minute": "2026-05-31T08:45:00Z",
+      "to_nasa_utc_minute": "2026-06-15T02:54:00Z",
+      "from_kind": "FULL_MOON",
+      "to_kind": "NEW_MOON",
+      "elapsed_days": 14.75625,
+      "mean_relative_increment_minus_180_deg": -0.11025280969192863,
+      "lunar_manda_change_deg": -1.5236760553985897,
+      "negative_solar_manda_change_deg": 0.49745409530576723,
+      "source_residual_start_arcmin": 30.2678224794289,
+      "source_residual_end_arcmin": -37.92066370765724,
+      "residual_change_arcmin": -68.18848618708614,
+      "component_sum_change_arcmin": -68.18848618708444
+    },
+    {
+      "from_nasa_utc_minute": "2026-06-15T02:54:00Z",
+      "to_nasa_utc_minute": "2026-06-29T23:57:00Z",
+      "from_kind": "NEW_MOON",
+      "to_kind": "FULL_MOON",
+      "elapsed_days": 14.877083333333333,
+      "mean_relative_increment_minus_180_deg": 1.362796087249734,
+      "lunar_manda_change_deg": -0.861499210212743,
+      "negative_solar_manda_change_deg": 0.5526701474239238,
+      "source_residual_start_arcmin": -37.92066370765724,
+      "source_residual_end_arcmin": 25.317357759997776,
+      "residual_change_arcmin": 63.23802146765502,
+      "component_sum_change_arcmin": 63.23802146765502
+    },
+    {
+      "from_nasa_utc_minute": "2026-06-29T23:57:00Z",
+      "to_nasa_utc_minute": "2026-07-14T09:43:00Z",
+      "from_kind": "FULL_MOON",
+      "to_kind": "NEW_MOON",
+      "elapsed_days": 14.406944444444445,
+      "mean_relative_increment_minus_180_deg": -4.368549333609536,
+      "lunar_manda_change_deg": 2.8245730875419506,
+      "negative_solar_manda_change_deg": 0.5480837249328065,
+      "source_residual_start_arcmin": 25.317357759997776,
+      "source_residual_end_arcmin": -34.43619350808888,
+      "residual_change_arcmin": -59.75355126808665,
+      "component_sum_change_arcmin": -59.75355126808665
+    },
+    {
+      "from_nasa_utc_minute": "2026-07-14T09:43:00Z",
+      "to_nasa_utc_minute": "2026-07-29T14:36:00Z",
+      "from_kind": "NEW_MOON",
+      "to_kind": "FULL_MOON",
+      "elapsed_days": 15.203472222222222,
+      "mean_relative_increment_minus_180_deg": 5.341721268643909,
+      "lunar_manda_change_deg": -4.939610574694436,
+      "negative_solar_manda_change_deg": 0.5442412585348873,
+      "source_residual_start_arcmin": -34.43619350808888,
+      "source_residual_end_arcmin": 22.344923640973775,
+      "residual_change_arcmin": 56.78111714906265,
+      "component_sum_change_arcmin": 56.78111714906095
+    },
+    {
+      "from_nasa_utc_minute": "2026-07-29T14:36:00Z",
+      "to_nasa_utc_minute": "2026-08-12T17:37:00Z",
+      "from_kind": "FULL_MOON",
+      "to_kind": "NEW_MOON",
+      "elapsed_days": 14.125694444444445,
+      "mean_relative_increment_minus_180_deg": -7.7971976282151445,
+      "lunar_manda_change_deg": 6.658306063479596,
+      "negative_solar_manda_change_deg": 0.4448885253854702,
+      "source_residual_start_arcmin": 22.344923640973775,
+      "source_residual_end_arcmin": -19.295258720031825,
+      "residual_change_arcmin": -41.6401823610056,
+      "component_sum_change_arcmin": -41.640182361003895
+    },
+    {
+      "from_nasa_utc_minute": "2026-08-12T17:37:00Z",
+      "to_nasa_utc_minute": "2026-08-28T04:18:00Z",
+      "from_kind": "NEW_MOON",
+      "to_kind": "FULL_MOON",
+      "elapsed_days": 15.44513888888889,
+      "mean_relative_increment_minus_180_deg": 8.287819062527262,
+      "lunar_manda_change_deg": -8.064448383576714,
+      "negative_solar_manda_change_deg": 0.38933580534186074,
+      "source_residual_start_arcmin": -19.295258720031825,
+      "source_residual_end_arcmin": 17.46713033751405,
+      "residual_change_arcmin": 36.762389057545874,
+      "component_sum_change_arcmin": 36.76238905754417
+    }
+  ],
+  "daily_motion_samples": [
+    {
+      "nasa_utc_minute": "2026-03-03T11:38:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 60.32754460264391,
+        "centered_derivative_arcmin_per_day": 60.302623142831635,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": 0.024921459812276225,
+        "manda_argument_deg": 120.61188405390982,
+        "jya_segment_index_zero_based": 15
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 797.3237494657802,
+        "centered_derivative_arcmin_per_day": 797.2830167963707,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": 0.040732669409521804,
+        "manda_argument_deg": 96.2838778474885,
+        "jya_segment_index_zero_based": 22
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-03-19T01:23:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 59.785269466192915,
+        "centered_derivative_arcmin_per_day": 59.77001040406549,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": 0.015259062127427114,
+        "manda_argument_deg": 105.26317742253936,
+        "jya_segment_index_zero_based": 19
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 810.5106105246495,
+        "centered_derivative_arcmin_per_day": 810.3984388128538,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": 0.11217171179566776,
+        "manda_argument_deg": 252.82420068028813,
+        "jya_segment_index_zero_based": 19
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-04-02T02:12:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 59.20600454029135,
+        "centered_derivative_arcmin_per_day": 59.20430234681362,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": 0.0017021934777332604,
+        "manda_argument_deg": 91.43120362930122,
+        "jya_segment_index_zero_based": 23
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 766.3543411092696,
+        "centered_derivative_arcmin_per_day": 766.4858278143072,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": -0.13148670503755966,
+        "manda_argument_deg": 69.47005950428135,
+        "jya_segment_index_zero_based": 18
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-04-17T11:52:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 58.62693528102191,
+        "centered_derivative_arcmin_per_day": 58.63898562409986,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.012050343077952164,
+        "manda_argument_deg": 76.25018632344631,
+        "jya_segment_index_zero_based": 20
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 837.9026390781003,
+        "centered_derivative_arcmin_per_day": 837.7417756504713,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": 0.1608634276290104,
+        "manda_argument_deg": 228.23324168628784,
+        "jya_segment_index_zero_based": 12
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-05-01T17:23:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 58.075542920687425,
+        "centered_derivative_arcmin_per_day": 58.098359503162555,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.022816582475130076,
+        "manda_argument_deg": 62.225198694308645,
+        "jya_segment_index_zero_based": 16
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 740.1483285044472,
+        "centered_derivative_arcmin_per_day": 740.5043864034155,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": -0.3560578989682881,
+        "manda_argument_deg": 42.32054403486742,
+        "jya_segment_index_zero_based": 11
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-05-16T20:01:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 57.58965978498889,
+        "centered_derivative_arcmin_per_day": 57.61720437376994,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.027544588781047707,
+        "manda_argument_deg": 47.3330176960764,
+        "jya_segment_index_zero_based": 12
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 853.7888877665018,
+        "centered_derivative_arcmin_per_day": 853.5105740088511,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": 0.2783137576507215,
+        "manda_argument_deg": 204.91248803469148,
+        "jya_segment_index_zero_based": 6
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-05-31T08:45:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 57.20925057454958,
+        "centered_derivative_arcmin_per_day": 57.23456537637617,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.025314801826588962,
+        "manda_argument_deg": 33.01166485082356,
+        "jya_segment_index_zero_based": 8
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 724.1785443832299,
+        "centered_derivative_arcmin_per_day": 724.3589143047302,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": -0.18036992150030073,
+        "manda_argument_deg": 15.07122671712179,
+        "jya_segment_index_zero_based": 4
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-06-15T02:54:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 56.95520095657579,
+        "centered_derivative_arcmin_per_day": 56.97177171327894,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.016570756703153222,
+        "manda_argument_deg": 18.467866981927653,
+        "jya_segment_index_zero_based": 4
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 860.2320673155787,
+        "centered_derivative_arcmin_per_day": 860.2031699139445,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": 0.028897401634139896,
+        "manda_argument_deg": 182.2812744261144,
+        "jya_segment_index_zero_based": 0
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-06-29T23:57:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 56.8502604427853,
+        "centered_derivative_arcmin_per_day": 56.85388027757199,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.003619834786690035,
+        "manda_argument_deg": 3.80497546960438,
+        "jya_segment_index_zero_based": 1
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 722.9073547815491,
+        "centered_derivative_arcmin_per_day": 723.0552877403795,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": -0.1479329588304381,
+        "manda_argument_deg": 347.912638352405,
+        "jya_segment_index_zero_based": 3
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-07-14T09:43:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 56.876831394938506,
+        "centered_derivative_arcmin_per_day": 56.886580049422264,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.009748654483757946,
+        "manda_argument_deg": 349.6054540526853,
+        "jya_segment_index_zero_based": 2
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 855.3806527544846,
+        "centered_derivative_arcmin_per_day": 855.1456631869314,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": 0.23498956755315703,
+        "manda_argument_deg": 159.68635239874885,
+        "jya_segment_index_zero_based": 5
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-07-29T14:36:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 57.06220680016256,
+        "centered_derivative_arcmin_per_day": 57.0835727448582,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.02136594469563846,
+        "manda_argument_deg": 334.62087281386283,
+        "jya_segment_index_zero_based": 6
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 737.0480639103667,
+        "centered_derivative_arcmin_per_day": 737.4007388125392,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": -0.3526749021724527,
+        "manda_argument_deg": 321.0534555326834,
+        "jya_segment_index_zero_based": 10
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-08-12T17:37:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 57.384502156241496,
+        "centered_derivative_arcmin_per_day": 57.41131042611869,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.026808269877193425,
+        "manda_argument_deg": 320.6985521187143,
+        "jya_segment_index_zero_based": 10
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 841.0060029309727,
+        "centered_derivative_arcmin_per_day": 840.6420188845232,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": 0.3639840464495592,
+        "manda_argument_deg": 136.50169217669577,
+        "jya_segment_index_zero_based": 11
+      }
+    },
+    {
+      "nasa_utc_minute": "2026-08-28T04:18:00Z",
+      "sun": {
+        "traditional_arcmin_per_day": 57.82315180159295,
+        "centered_derivative_arcmin_per_day": 57.8491039011908,
+        "mean_arcmin_per_day": 59.13615927533585,
+        "apsis_rate_subtracted_arcmin_per_day": 0.0,
+        "traditional_minus_derivative_arcmin_per_day": -0.02595209959785194,
+        "manda_argument_deg": 305.47578359303714,
+        "jya_segment_index_zero_based": 14
+      },
+      "moon": {
+        "traditional_arcmin_per_day": 762.0525788837298,
+        "centered_derivative_arcmin_per_day": 762.1988845181704,
+        "mean_arcmin_per_day": 790.5811287912009,
+        "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+        "traditional_minus_derivative_arcmin_per_day": -0.14630563444063682,
+        "manda_argument_deg": 294.7114277452263,
+        "jya_segment_index_zero_based": 17
+      }
+    }
+  ],
+  "march_disk_sensitivity": {
+    "reference_instant": "2026-03-03T11:33:37Z",
+    "source_latitude_magnitude_arcmin": 21.48558130903278,
+    "sun_motion": {
+      "traditional_arcmin_per_day": 60.32754540459422,
+      "centered_derivative_arcmin_per_day": 60.3026247466687,
+      "mean_arcmin_per_day": 59.13615927533585,
+      "apsis_rate_subtracted_arcmin_per_day": 0.0,
+      "traditional_minus_derivative_arcmin_per_day": 0.024920657925520118,
+      "manda_argument_deg": 120.6148842098697,
+      "jya_segment_index_zero_based": 15
+    },
+    "moon_motion": {
+      "traditional_arcmin_per_day": 797.3237542820632,
+      "centered_derivative_arcmin_per_day": 797.2830264722575,
+      "mean_arcmin_per_day": 790.5811287912009,
+      "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+      "traditional_minus_derivative_arcmin_per_day": 0.04072780980573043,
+      "manda_argument_deg": 96.32364737189947,
+      "jya_segment_index_zero_based": 22
+    },
+    "source_derivative_speed_geometry": {
+      "moon_radius_arcmin": 16.13563486275072,
+      "umbra_radius_arcmin": 41.40830980130645,
+      "inner_threshold_arcmin": 25.27267493855573,
+      "fixed_chord_totality_minutes": 52.00184151531055
+    },
+    "ii47_49_speed_sensitivity_geometry": {
+      "moon_radius_arcmin": 16.136459123453587,
+      "umbra_radius_arcmin": 41.404314752890386,
+      "inner_threshold_arcmin": 25.2678556294368,
+      "fixed_chord_totality_minutes": 51.96495039966471
+    },
+    "qualification": "Two existing SS interpretations applied to the same input state; II.47\u201349 is a sensitivity, not a change to the baseline, and fixed-chord duration is not the iterated event prediction."
+  },
+  "august_disk_sensitivity": {
+    "reference_instant": "2026-08-28T04:12:49Z",
+    "source_latitude_magnitude_arcmin": 26.99679596575487,
+    "sun_motion": {
+      "traditional_arcmin_per_day": 57.823150652379326,
+      "centered_derivative_arcmin_per_day": 57.84910160286927,
+      "mean_arcmin_per_day": 59.13615927533585,
+      "apsis_rate_subtracted_arcmin_per_day": 0.0,
+      "traditional_minus_derivative_arcmin_per_day": -0.02595095048994267,
+      "manda_argument_deg": 305.4793313059783,
+      "jya_segment_index_zero_based": 14
+    },
+    "moon_motion": {
+      "traditional_arcmin_per_day": 762.0524771096549,
+      "centered_derivative_arcmin_per_day": 762.1986800617719,
+      "mean_arcmin_per_day": 790.5811287912009,
+      "apsis_rate_subtracted_arcmin_per_day": 6.682974621920553,
+      "traditional_minus_derivative_arcmin_per_day": -0.1462029521170507,
+      "manda_argument_deg": 294.7584555858795,
+      "jya_segment_index_zero_based": 17
+    },
+    "source_derivative_speed_geometry": {
+      "moon_radius_arcmin": 15.425588136204045,
+      "umbra_radius_arcmin": 39.705317610967676,
+      "inner_threshold_arcmin": 24.27972947476363,
+      "fixed_chord_totality_minutes": null
+    },
+    "ii47_49_speed_sensitivity_geometry": {
+      "moon_radius_arcmin": 15.422629240337848,
+      "umbra_radius_arcmin": 39.70247596689923,
+      "inner_threshold_arcmin": 24.27984672656138,
+      "fixed_chord_totality_minutes": null
+    },
+    "qualification": "Two existing SS interpretations applied to the same input state; II.47\u201349 is a sensitivity, not a change to the baseline, and fixed-chord duration is not the iterated event prediction."
+  },
+  "limitations": [
+    "Source mean and manda component changes sum to the residual difference, but NASA does not supply a unique corresponding mean/manda decomposition.",
+    "Traditional II.47\u201349 and centered derivative are distinct definitions/approximations, not proof of an implementation bug.",
+    "NASA event time rounding, plane mapping and R94 nominal-time-to-UTC convention remain unresolved.",
+    "Fixed-chord disk sensitivity holds latitude and speeds fixed at one instant and is not the iterated contact prediction."
+  ]
+}

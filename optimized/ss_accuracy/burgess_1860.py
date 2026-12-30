@@ -5,6 +5,7 @@ at that boundary; printed-day mode makes the competing witness explicit.
 Neither mode changes SS constants, epochs or default engine behavior.
 """
 import logging
+import math
 from fractions import Fraction as Q
 from . import diagnostics as diag, epoch_rules as ep, exact as e, r94_workflows as r, ss_only
 from ss_recovered import ss_source_eclipse_rules as iv
@@ -17,6 +18,33 @@ W='V4_DECLARED'
 
 def _dms(s,d,m=0,sec=0):return 30*s+d+m/60+sec/3600
 def _wrap(v):return (v+180)%360-180
+
+
+def visual_collation():
+    """Readings checked against the 1935 reprint, not a second manuscript.
+
+    The printed 724 propagates into the one-pass inner half-durations.  This
+    reconstructs the arithmetic using Burgess's own rounded inputs; it does
+    not change the eclipse algorithm, constants, or the uncollated 1860 original.
+    """
+    radius=27+55/60
+    speed=793+48/60
+    latitudes=(14+36/60,18+13/60)
+    printed=(1+42/60+3/360,1+29/60+4/360)
+    def duration(square,latitude):return 60*math.sqrt(square-latitude**2)/speed
+    contacts=[{'side':side,'printed_latitude_arcmin':lat,'printed_half_ghati':target,
+               'reconstructed_from_printed_724_ghati':duration(724,lat),
+               'corrected_square_same_latitude_ghati':duration(radius**2,lat)}
+              for side,lat,target in zip(('immersion','emergence'),latitudes,printed)]
+    result={'source':'1935 Calcutta reprint, Appendix pp. 339–340, 347–350; PDF pages 392–393, 400–403',
+            'source_sha256':'f765db0ab38947af21e394d2ceac308712d05d571e01b7827128c13656d2d231',
+            'printed_calendar':{'elapsed_kali_years':4960,'elapsed_months':10,'elapsed_tithis':14,'ahargana':1811981},
+            'half_difference_arcmin':radius,'printed_square_arcmin2':724,
+            'correct_square_arcmin2':radius**2,'one_pass_contacts':contacts,
+            'status':'PRINTED_SQUARE_ARITHMETIC_ERROR',
+            'qualification':'Visual collation of this reprint only. Same-latitude correction isolates the arithmetic; a complete corrected contact calculation must recompute latitude and iterate. Original 1860 journal image not collated.'}
+    diag.event('burgess.visual_collation',logging.DEBUG,collation=result)
+    return result
 
 
 def replay(*,boundary='STRICT_PRINTED'):
@@ -49,7 +77,7 @@ def replay(*,boundary='STRICT_PRINTED'):
              'status':('CONDITIONAL_PASS' if conditional else 'PASS') if abs(difference)<=tolerance else 'DISAGREES'}
         rows.append(row);diag.event('burgess.stage',logging.DEBUG,comparison=row)
     uj=r.EPOCH+PRINTED_DAY;p0=core.reduced(uj);p=core.reduced(local_midnight)
-    for key,expect in (('Sun',_dms(9,23,17,1)),('Moon',_dms(3,9,44,19)),('Moon.apsis',_dms(10,13,43,1))):
+    for key,expect in (('Sun',_dms(9,23,17,1)),('Moon',_dms(3,9,44,19)),('Moon.apsis',_dms(10,13,43,1)),('Rahu',_dms(9,22,31,35))):
         check('II','ujjain_mean_'+key,p0[key],expect,'degrees',2/3600,circular=True)
     for key,expect in (('Sun',_dms(9,23,42,3)),('Moon',_dms(3,15,19,2)),
                        ('Moon.apsis',_dms(10,13,45,51)),('Sun.apsis',_dms(2,17,17,24)),('Rahu',_dms(9,22,30,14))):
@@ -83,6 +111,10 @@ def replay(*,boundary='STRICT_PRINTED'):
     check('VI','moon_angular_diameter',dm,34+41/60,'arcmin',.03)
     check('VI','shadow_angular_diameter',umbra,90+30/60,'arcmin',.03)
     beta=iv.lunar_latitude_for_core(core,m['longitude_deg'],pm['Rahu'])
+    nodal_arc=abs(_wrap(m['longitude_deg']-pm['Rahu']+180))
+    check('VII','moon_node_bhuja',nodal_arc,3+29/60,'degrees',1/60)
+    jya=float(e.sine_sample(str(nodal_arc),W)['jya'])
+    check('VII','moon_node_bhuja_jya',jya,209,'radius_units',1)
     mag=iv.magnitude(dm,umbra,beta)
     check('VII','moon_latitude',beta,-(16+25/60),'arcmin',.08)
     check('VII','raw_obscuration',mag['source_obscuration_arcmin'],46+12/60,'arcmin',.08)
@@ -102,13 +134,13 @@ def replay(*,boundary='STRICT_PRINTED'):
         check('IX',label+'_valana_at_printed_inputs',z['valana_signed_angula'],expected,'angula',.05,conditional=True)
     scale=iv.projection_scale(2*6416,4495,[dm,umbra])
     check('X','projection_scale_at_printed_inputs',scale['arcmin_per_angula'],3.7,'arcmin/angula',.005,conditional=True)
-    # The searchable reprint and journal OCR both report 724 for (27′55″)^2.
-    # The scans were not visually collated here; retain the reading as such.
-    printed_inner=27+55/60
-    arithmetic={'half_difference_arcmin':printed_inner,'computed_square_arcmin2':printed_inner**2,
+    evidence=visual_collation()
+    arithmetic={'half_difference_arcmin':evidence['half_difference_arcmin'],
+                'computed_square_arcmin2':evidence['correct_square_arcmin2'],
                 'searchable_transcription_square_arcmin2':724,
-                'status':'TRANSCRIPTION_ARITHMETIC_CONFLICT',
-                'qualification':'OCR/transcription reading; page-image collation remains open. Burgess also stops after one contact correction.'}
+                'visually_confirmed_printed_square_arcmin2':724,
+                'status':evidence['status'],'one_pass_contacts':evidence['one_pass_contacts'],
+                'qualification':evidence['qualification']}
     diag.event('burgess.arithmetic_conflict',logging.DEBUG,**arithmetic)
     return {'status':'CONDITIONAL_REPLAY_CALENDAR_CONFLICT','boundary':boundary,'calendar':calendar,
             'stages':rows,'source_opposition_nominal_jd':str(mid),'source_classification':mag['classification'],

@@ -12,7 +12,7 @@ Burgess's worked example is a historical commentator's own connection of the SS 
 
 ## Step-by-step results, conditional on the printed day
 
-The tool stores 31 quantity-level comparisons with their units, declared tolerances and statuses in `SS_BURGESS_1860_NASA_2026_REPLAY.json`. Tolerances reflect a **working comparison** to rounded published figures, not independent accuracy certification. Only stages V, IX and X replay selected printed intermediate inputs rather than reconstructing the entire observer/time/visualization pipeline.
+The tool stores 34 quantity-level comparisons with their units, declared tolerances and statuses in `SS_BURGESS_1860_NASA_2026_REPLAY.json`. Tolerances reflect a **working comparison** to rounded published figures, not independent accuracy certification. Only stages V, IX and X replay selected printed intermediate inputs rather than reconstructing the entire observer/time/visualization pipeline.
 
 | Burgess stage | Published reading / procedure | Source replay | Status |
 |---|---|---|---|
@@ -23,11 +23,11 @@ The tool stores 31 quantity-level comparisons with their units, declared toleran
 | V. Local time | 37 ghaṭī 31 vināḍī after sunrise; ascensional difference 819 prāṇa | Printed-component arithmetic reproduces 37:31; source cara gives about 817.91 prāṇa | Conditional: printed declination, shadow and timing inputs supplied |
 | VI. Diameters | Corrected Sun about 6702.81 yojana; Moon 34′41″; umbra 90′30″ | About 6702.63; 34.687′; 90.503′ | Pass |
 | VII. Pāta, latitude, obscuration | Pāta 9s22°27′19″, latitude 16′25″ south; obscuration 46′12″ | Latitude −16.389′; obscuration 46.213′; total at opposition | Pass within declared tolerance |
-| VIII. Contact durations | External half-durations about 4:39:2 and 4:26:3 ghaṭī; printed inner half-durations 1:42:3 and 1:29:4 | External values agree within working tolerance; iterated inner values about 1.809 and 1.600 ghaṭī | **Inner durations disagree**; printed arithmetic and iteration choices require collation |
+| VIII. Contact durations | External half-durations about 4:39:2 and 4:26:3 ghaṭī; printed inner half-durations 1:42:3 and 1:29:4 | External values agree within working tolerance; iterated inner values about 1.809 and 1.600 ghaṭī | **Printed square is arithmetically inconsistent**; using 724 closely reconstructs the printed one-pass results |
 | IX. Valana | Middle −0.50, first +10.03, last −11.93 aṅgula | About −0.498, +10.026, −11.944 | Conditional: Burgess's printed corrected hour angles and longitudes supplied |
 | X. Projection scale | About 3.7 arcminutes/aṅgula | 3.70059 | Conditional: printed half-day and altitude inputs supplied |
 
-The journal's searchable transcription and the reprint OCR both report `724` as the square of the inner half-difference `27′55″`; ordinary arithmetic gives approximately **779.34** in squared arcminutes. The same transcript reports other rounded or inconsistent entries, and Burgess says he stopped the contact correction after one iteration. **The page image has not been visually collated in this run**, so this is an arithmetic/transcription conflict, not a confirmed typographical diagnosis or a reason to change the SS formula. In particular it does not justify forcing the engine to reproduce the printed inner durations.
+Visual collation of the 1935 reprint confirms that the table prints `724` as the square of `27′55″`. Its correct square is **779.3403 square arcminutes**. Reconstructing the subsequent calculation with the printed 724 and the two printed contact latitudes reproduces the printed inner half-times within about 3.5 seconds of sidereal time. Thus the square explains the inner-duration discrepancy; it is not necessary to change the engine formula to match the mistaken printed value. See [visual collation and node trace](SS_BURGESS_1860_VISUAL_COLLATION_2026.md). Burgess stops after one correction, whereas the engine iterates. The 1860 journal page image has not been independently collated.
 
 Burgess explicitly says his uncorrected source calculation gives a **total** eclipse whereas the actual 1860 eclipse was **partial**, and attributes much of the disagreement in his historical comparison to the Moon's node and latitude. This is Burgess's report, not a new independent observation. [Appendix discussion and printed node/latitude](https://upload.wikimedia.org/wikipedia/commons/a/a3/Journal_Of_The_American_Oriental_Society_Vol._6_%28IA_in.ernet.dli.2015.55129%29.pdf#page=180). He discusses a bīja; it is **not applied here**.
 

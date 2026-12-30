@@ -61,6 +61,16 @@
       },
       {
         "stage": "II",
+        "quantity": "ujjain_mean_Rahu",
+        "value": 292.5267565453985,
+        "printed": 292.52638888888885,
+        "unit": "degrees",
+        "difference": 0.00036765650963843655,
+        "tolerance": 0.0005555555555555556,
+        "status": "PASS"
+      },
+      {
+        "stage": "II",
         "quantity": "washington_mean_Sun",
         "value": 293.7009401898384,
         "printed": 293.7008333333333,
@@ -241,6 +251,26 @@
       },
       {
         "stage": "VII",
+        "quantity": "moon_node_bhuja",
+        "value": 3.478189560376393,
+        "printed": 3.4833333333333334,
+        "unit": "degrees",
+        "difference": -0.005143772956940573,
+        "tolerance": 0.016666666666666666,
+        "status": "PASS"
+      },
+      {
+        "stage": "VII",
+        "quantity": "moon_node_bhuja_jya",
+        "value": 208.69137362258357,
+        "printed": 209.0,
+        "unit": "radius_units",
+        "difference": -0.30862637741643084,
+        "tolerance": 1.0,
+        "status": "PASS"
+      },
+      {
+        "stage": "VII",
         "quantity": "moon_latitude",
         "value": -16.389374891825966,
         "printed": -16.416666666666668,
@@ -348,8 +378,25 @@
       "half_difference_arcmin": 27.916666666666668,
       "computed_square_arcmin2": 779.3402777777778,
       "searchable_transcription_square_arcmin2": 724,
-      "status": "TRANSCRIPTION_ARITHMETIC_CONFLICT",
-      "qualification": "OCR/transcription reading; page-image collation remains open. Burgess also stops after one contact correction."
+      "visually_confirmed_printed_square_arcmin2": 724,
+      "status": "PRINTED_SQUARE_ARITHMETIC_ERROR",
+      "one_pass_contacts": [
+        {
+          "side": "immersion",
+          "printed_latitude_arcmin": 14.6,
+          "printed_half_ghati": 1.7083333333333333,
+          "reconstructed_from_printed_724_ghati": 1.7083726260169945,
+          "corrected_square_same_latitude_ghati": 1.7985293291907298
+        },
+        {
+          "side": "emergence",
+          "printed_latitude_arcmin": 18.216666666666665,
+          "printed_half_ghati": 1.4944444444444445,
+          "reconstructed_from_printed_724_ghati": 1.4968144166648691,
+          "corrected_square_same_latitude_ghati": 1.5989446884025877
+        }
+      ],
+      "qualification": "Visual collation of this reprint only. Same-latitude correction isolates the arithmetic; a complete corrected contact calculation must recompute latitude and iterate. Original 1860 journal image not collated."
     },
     "qualification": "Published rounded worked calculation; conditional replay of printed day, not historical observation or calibration."
   },
@@ -366,6 +413,14 @@
         "source_lunar_latitude_arcmin": -69.52452025064585,
         "source_center_separation_arcmin": 69.52452025064585,
         "source_moon_diameter_arcmin": 31.54371713470978,
+        "source_sun_mean_longitude_deg": 302.90027548347706,
+        "source_sun_true_longitude_deg": 304.46495336311983,
+        "source_moon_mean_longitude_deg": 309.4496167800496,
+        "source_moon_true_longitude_deg": 304.46495336311256,
+        "source_moon_mandocca_deg": 228.2789127758935,
+        "source_moon_manda_deg": -4.98466341693707,
+        "source_lunar_node_deg": 319.3841124588584,
+        "source_moon_minus_node_deg": 345.08084090425416,
         "source_necessary_bound_clearance_arcmin": -11.633901093032165,
         "source_necessary_bound_status": "NOT_EXCLUDED"
       },
@@ -374,6 +429,14 @@
         "source_lunar_latitude_arcmin": -69.03803324349964,
         "source_center_separation_arcmin": 69.28502990163709,
         "source_moon_diameter_arcmin": 31.543720094561024,
+        "source_sun_mean_longitude_deg": 302.9082918251938,
+        "source_sun_true_longitude_deg": 304.47317581960266,
+        "source_moon_mean_longitude_deg": 309.5567858718686,
+        "source_moon_true_longitude_deg": 304.5705943530039,
+        "source_moon_mandocca_deg": 228.2798187022998,
+        "source_moon_manda_deg": -4.986191518864708,
+        "source_lunar_node_deg": 319.383681509977,
+        "source_moon_minus_node_deg": 345.1869128430269,
         "source_necessary_bound_clearance_arcmin": -11.873390955102082,
         "source_necessary_bound_status": "NOT_EXCLUDED"
       }
@@ -389,6 +452,14 @@
         "source_lunar_latitude_arcmin": 0.4518064269013194,
         "source_center_separation_arcmin": 0.4518064269013194,
         "source_moon_diameter_arcmin": 32.27126950308637,
+        "source_sun_mean_longitude_deg": 316.66994516527495,
+        "source_sun_true_longitude_deg": 318.54798822743595,
+        "source_moon_mean_longitude_deg": 133.53395931289378,
+        "source_moon_true_longitude_deg": 138.54798822743604,
+        "source_moon_mandocca_deg": 229.83502250914879,
+        "source_moon_manda_deg": 5.014028914542239,
+        "source_lunar_node_deg": 318.6438715913673,
+        "source_moon_minus_node_deg": 179.90411663606872,
         "source_umbra_diameter_arcmin": 82.81661582112967,
         "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
       },
@@ -397,6 +468,14 @@
         "source_lunar_latitude_arcmin": -0.23543391237078534,
         "source_center_separation_arcmin": 8.060300781789973,
         "source_moon_diameter_arcmin": 32.27126809658585,
+        "source_sun_mean_longitude_deg": 316.6807200304983,
+        "source_sun_true_longitude_deg": 318.5589756282367,
+        "source_moon_mean_longitude_deg": 133.67800663039344,
+        "source_moon_true_longitude_deg": 138.69325665565245,
+        "source_moon_mandocca_deg": 229.83624017616884,
+        "source_moon_manda_deg": 5.015250025259018,
+        "source_lunar_node_deg": 318.64329234758264,
+        "source_moon_minus_node_deg": 180.0499643080698,
         "source_umbra_diameter_arcmin": 82.81661424902363,
         "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
       },
@@ -429,6 +508,14 @@
         "source_lunar_latitude_arcmin": 69.10426041792134,
         "source_center_separation_arcmin": 69.10426041792134,
         "source_moon_diameter_arcmin": 34.02612270009142,
+        "source_sun_mean_longitude_deg": 116.60807749407115,
+        "source_sun_true_longitude_deg": 115.21826301514254,
+        "source_moon_mean_longitude_deg": 111.71930551600218,
+        "source_moon_true_longitude_deg": 115.21826301523896,
+        "source_moon_mandocca_deg": 247.90962343908288,
+        "source_moon_manda_deg": 3.4989574992367753,
+        "source_lunar_node_deg": 310.0457901154935,
+        "source_moon_minus_node_deg": 165.17247289974546,
         "source_necessary_bound_clearance_arcmin": -12.4059463488518,
         "source_necessary_bound_status": "NOT_EXCLUDED"
       },
@@ -437,6 +524,14 @@
         "source_lunar_latitude_arcmin": 69.43889894807344,
         "source_center_separation_arcmin": 69.55769092220177,
         "source_moon_diameter_arcmin": 34.026159627930255,
+        "source_sun_mean_longitude_deg": 116.60296409300726,
+        "source_sun_true_longitude_deg": 115.21329875790374,
+        "source_moon_mean_longitude_deg": 111.65094533782022,
+        "source_moon_true_longitude_deg": 115.14557448171344,
+        "source_moon_mandocca_deg": 247.90904557386537,
+        "source_moon_manda_deg": 3.494629143893227,
+        "source_lunar_node_deg": 310.04606500577967,
+        "source_moon_minus_node_deg": 165.09950947593376,
         "source_necessary_bound_clearance_arcmin": -11.952532706747576,
         "source_necessary_bound_status": "NOT_EXCLUDED"
       }
@@ -452,6 +547,14 @@
         "source_lunar_latitude_arcmin": 3.6469663881724603,
         "source_center_separation_arcmin": 3.6469663881724603,
         "source_moon_diameter_arcmin": 30.851125462617734,
+        "source_sun_mean_longitude_deg": 131.782028400465,
+        "source_sun_true_longitude_deg": 130.0040240909744,
+        "source_moon_mean_longitude_deg": 314.57724189203657,
+        "source_moon_true_longitude_deg": 310.0040240909744,
+        "source_moon_mandocca_deg": 249.62443092851672,
+        "source_moon_manda_deg": -4.573217801062159,
+        "source_lunar_node_deg": 309.2300567797067,
+        "source_moon_minus_node_deg": 0.773967311267711,
         "source_umbra_diameter_arcmin": 79.41047777482841,
         "source_planar_stage": "TOTAL_UMBRAL_OVERLAP"
       },
@@ -460,6 +563,14 @@
         "source_lunar_latitude_arcmin": 5.728019537985464,
         "source_center_separation_arcmin": 25.04953724405412,
         "source_moon_diameter_arcmin": 30.851205061708626,
+        "source_sun_mean_longitude_deg": 131.81615173436015,
+        "source_sun_true_longitude_deg": 130.03740474773852,
+        "source_moon_mean_longitude_deg": 315.03343086608436,
+        "source_moon_true_longitude_deg": 310.44383538563443,
+        "source_moon_mandocca_deg": 249.62828720490043,
+        "source_moon_manda_deg": -4.5895954804499475,
+        "source_lunar_node_deg": 309.22822235035085,
+        "source_moon_minus_node_deg": 1.2156130352835817,
         "source_umbra_diameter_arcmin": 79.41073114220772,
         "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP"
       },

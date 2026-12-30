@@ -12,6 +12,14 @@ audit=importlib.util.module_from_spec(spec);spec.loader.exec_module(audit)
 
 
 class BurgessReplayTest(unittest.TestCase):
+    def test_visually_collated_inner_square_and_one_pass(self):
+        evidence=burgess_1860.visual_collation()
+        self.assertEqual(evidence['printed_square_arcmin2'],724)
+        self.assertAlmostEqual(evidence['correct_square_arcmin2'],779.3402777777778)
+        for side in evidence['one_pass_contacts']:
+            self.assertLess(abs(side['reconstructed_from_printed_724_ghati']-side['printed_half_ghati']),.003)
+            self.assertGreater(side['corrected_square_same_latitude_ghati']-side['reconstructed_from_printed_724_ghati'],.09)
+
     def test_conflicting_boundary_is_not_silently_corrected(self):
         strict=burgess_1860.replay()
         self.assertEqual(strict['status'],'BLOCKED_CALENDAR_CONFLICT')
@@ -42,9 +50,11 @@ class BurgessReplayTest(unittest.TestCase):
             logs=[json.loads(line) for line in path.read_text().splitlines()]
         self.assertEqual(len([x for x in logs if x['event']=='burgess.stage']),len(out['burgess_conditional_printed_day']['stages']))
         self.assertEqual(len(out['nasa_2026_events']),4)
+        self.assertEqual(len([x for x in logs if x['event']=='nasa.source_node_latitude']),4)
         august=next(x for x in out['nasa_2026_events'] if x['id']=='2026-08-28-lunar')
         self.assertEqual(august['nasa_type'],'PARTIAL')
         self.assertEqual(len(august['source_lunar_contacts']['inner_totality']),2)
+        self.assertIn('source_moon_minus_node_deg',august['source_at_syzygy'])
         solar=[x for x in out['nasa_2026_events'] if x['kind']=='SOLAR']
         self.assertTrue(all('source_necessary_bound_status' in x['source_at_syzygy'] for x in solar))
 

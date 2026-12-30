@@ -37,7 +37,9 @@ def iso(j):
 
 
 def point(core,t,kind):
-    sun=core.corrected(t,'Sun')['longitude_deg'];moon=core.corrected(t,'Moon')['longitude_deg'];node=core.corrected(t,'Rahu')['longitude_deg']
+    sun_state=core.corrected(t,'Sun');moon_state=core.corrected(t,'Moon')
+    sun=sun_state['longitude_deg'];moon=moon_state['longitude_deg'];node=core.corrected(t,'Rahu')['longitude_deg']
+    mean=core.reduced(t)
     dx=((moon-sun-(0 if kind=='SOLAR' else 180)+180)%360-180)*60
     beta=iv.lunar_latitude_for_core(core,moon,node)
     vs=core.speed(t,'Sun');vm=core.speed(t,'Moon')
@@ -46,7 +48,11 @@ def point(core,t,kind):
     md=d['moon_deg']*60;sd=d['sun_deg']*60;ud=d['umbra_deg']*60
     sep=math.hypot(dx,beta)
     out=dict(source_longitudinal_offset_arcmin=dx,source_lunar_latitude_arcmin=beta,
-             source_center_separation_arcmin=sep,source_moon_diameter_arcmin=md)
+             source_center_separation_arcmin=sep,source_moon_diameter_arcmin=md,
+             source_sun_mean_longitude_deg=mean['Sun'],source_sun_true_longitude_deg=sun,
+             source_moon_mean_longitude_deg=mean['Moon'],source_moon_true_longitude_deg=moon,
+             source_moon_mandocca_deg=moon_state['apsis_deg'],source_moon_manda_deg=moon_state['manda_deg'],
+             source_lunar_node_deg=node,source_moon_minus_node_deg=(moon-node)%360)
     if kind=='LUNAR':
         out['source_umbra_diameter_arcmin']=ud
         out['source_planar_stage']=ei._lunar_classification(sep,md,ud).removesuffix('_AT_OPPOSITION')
@@ -122,6 +128,11 @@ def run(events,manda):
                    source_moon_diameter_arcmin=source['source_moon_diameter_arcmin'],
                    classification=source.get('source_planar_stage',source.get('source_necessary_bound_status')),
                    nasa_reference='PREDICTION_NOT_MEASUREMENT')
+        diag.event('nasa.source_node_latitude',logging.DEBUG,event_id=e['id'],
+                   node_deg=source['source_lunar_node_deg'],moon_deg=source['source_moon_true_longitude_deg'],
+                   moon_minus_node_deg=source['source_moon_minus_node_deg'],
+                   mandocca_deg=source['source_moon_mandocca_deg'],
+                   manda_deg=source['source_moon_manda_deg'],latitude_arcmin=source['source_lunar_latitude_arcmin'])
         if kind=='LUNAR' and e['nasa_type']=='PARTIAL' and source['source_planar_stage']=='TOTAL_UMBRAL_OVERLAP':
             diag.event('nasa.reference_discrepancy',logging.DEBUG,event_id=e['id'],
                        category='TOTALITY_VS_PARTIAL_REFERENCE',

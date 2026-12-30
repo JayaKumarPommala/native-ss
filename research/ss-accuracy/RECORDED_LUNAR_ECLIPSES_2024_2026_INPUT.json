@@ -1,0 +1,12 @@
+{
+  "description": "Five NASA-published photographic records plus 2024 penumbral catalog context; catalog times are predictions, not measured contacts.",
+  "source_text": ["https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.2", "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.2.57", "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.4", "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.4.15"],
+  "events": [
+    {"id":"2024-03-25","reference_type":"PENUMBRAL","nasa_greatest_ut":"2024-03-25T07:13:00", "nasa_prediction_source":"https://eclipse.gsfc.nasa.gov/OH/OH2024.html", "observed_record":null,"evidence_status":"CATALOG_ONLY_NO_PHOTOGRAPH_VERIFIED"},
+    {"id":"2024-09-18","reference_type":"PARTIAL","nasa_greatest_ut":"2024-09-18T02:44:00", "nasa_prediction_source":"https://eclipse.gsfc.nasa.gov/OH/OH2024.html", "observed_record":"https://science.nasa.gov/image-article/apod-2024-september-20-a-hazy-harvest-moon/","evidence_status":"POST_EVENT_PHOTOGRAPHIC_SEQUENCE"},
+    {"id":"2025-03-14","reference_type":"TOTAL","nasa_greatest_ut":"2025-03-14T06:59:00", "nasa_prediction_source":"https://eclipse.gsfc.nasa.gov/OH/OH2025.html", "observed_record":"https://science.nasa.gov/image-article/apod-2025-march-15-tololo-totality/","evidence_status":"POST_EVENT_TOTALITY_IMAGES"},
+    {"id":"2025-09-07","reference_type":"TOTAL","nasa_greatest_ut":"2025-09-07T18:12:00", "nasa_prediction_source":"https://eclipse.gsfc.nasa.gov/OH/OH2025.html", "observed_record":"https://science.nasa.gov/image-article/apod-2025-september-12-lunar-eclipse-in-two-hemispheres/","evidence_status":"POST_EVENT_TOTALITY_IMAGES"},
+    {"id":"2026-03-03","reference_type":"TOTAL","nasa_greatest_ut":"2026-03-03T11:34:00", "nasa_prediction_source":"https://eclipse.gsfc.nasa.gov/OH/OH2026.html", "observed_record":"https://science.nasa.gov/resource/march-2026-total-lunar-eclipse-as-seen-from-knolls-utah/","evidence_status":"POST_EVENT_TOTALITY_IMAGES"},
+    {"id":"2026-08-28","reference_type":"PARTIAL","nasa_greatest_ut":"2026-08-28T04:13:00", "nasa_prediction_source":"https://eclipse.gsfc.nasa.gov/OH/OH2026.html", "observed_record":"https://www.nasa.gov/image-article/rising-over-louisiana/","evidence_status":"POST_EVENT_PARTIAL_IMAGE_AND_REPORT"}
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "status": "DISCREPANCIES_UNRESOLVED",
+  "source_witness": "UNVE_R94_DECLARED",
+  "source_text": [
+    "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.2",
+    "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.2.57",
+    "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta.4",
+    "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.4.15"
+  ],
+  "events": [
+    {
+      "id": "2024-03-25",
+      "evidence_status": "CATALOG_ONLY_NO_PHOTOGRAPH_VERIFIED",
+      "observed_record": null,
+      "reference_classification": "PENUMBRAL",
+      "nasa_predicted_greatest_ut": "2024-03-25T07:13:00Z",
+      "source_opposition_nominal_ut_like": "2024-03-25T05:58:04Z",
+      "source_minimum_nominal_ut_like": "2024-03-25T06:10:46Z",
+      "source_minimum_minus_nasa_greatest_minutes": -62.233333333333334,
+      "source_at_opposition": {
+        "source_longitudinal_offset_arcmin": -3.410605131648481e-12,
+        "source_lunar_latitude_arcmin": 71.58119409591413,
+        "source_center_separation_arcmin": 71.58119409591413,
+        "source_moon_diameter_arcmin": 29.228067177372647,
+        "source_sun_mean_longitude_deg": 338.64411404537725,
+        "source_sun_true_longitude_deg": 340.7944720650256,
+        "source_moon_mean_longitude_deg": 161.74683863078488,
+        "source_moon_true_longitude_deg": 160.79447206502556,
+        "source_moon_mandocca_deg": 150.95115565029982,
+        "source_moon_manda_deg": -0.9523665657593169,
+        "source_lunar_node_deg": 356.16890005609486,
+        "source_moon_minus_node_deg": 164.6255720089307,
+        "source_umbra_diameter_arcmin": 73.10880217283238,
+        "source_planar_stage": "NO_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.29527933686855,
+        "source_sun_manda_deg": 2.1503580196483547,
+        "source_true_elongation_deg": 179.99999999999994
+      },
+      "source_at_minimum": {
+        "source_longitudinal_offset_arcmin": 5.842594188100065,
+        "source_lunar_latitude_arcmin": 71.10127171138181,
+        "source_center_separation_arcmin": 71.34091915459574,
+        "source_moon_diameter_arcmin": 29.228182182185353,
+        "source_sun_mean_longitude_deg": 338.6528047264068,
+        "source_sun_true_longitude_deg": 340.8032157079816,
+        "source_moon_mean_longitude_deg": 161.86302284874114,
+        "source_moon_true_longitude_deg": 160.90059227778332,
+        "source_moon_mandocca_deg": 150.95213778376063,
+        "source_moon_manda_deg": -0.96243057095781,
+        "source_lunar_node_deg": 356.1684328555437,
+        "source_moon_minus_node_deg": 164.73215942223962,
+        "source_umbra_diameter_arcmin": 73.10918576536069,
+        "source_planar_stage": "NO_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.29527933764709,
+        "source_sun_manda_deg": 2.150410981574803,
+        "source_true_elongation_deg": 180.0973765698017
+      },
+      "source_minimum_outer_margin_arcmin": 20.172235180822717,
+      "source_minimum_inner_margin_arcmin": 49.40041736300807,
+      "source_minimum_bounded_classification": "NO_UMBRAL_OVERLAP",
+      "source_contacts": {
+        "outer_umbral": [],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2024-03-25T06:10:46Z"
+      },
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "NO_UMBRAL_OVERLAP",
+          "opposition_latitude_arcmin": 71.58119409591413,
+          "qualification": "No overlap at opposition is not by itself a global exclusion."
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "NO_UMBRAL_OVERLAP",
+          "opposition_latitude_arcmin": 71.58119409591413,
+          "qualification": "No overlap at opposition is not by itself a global exclusion."
+        }
+      },
+      "comparison": "PENUMBRAL_NOT_IMPLEMENTED",
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2024-09-18",
+      "evidence_status": "POST_EVENT_PHOTOGRAPHIC_SEQUENCE",
+      "observed_record": "https://science.nasa.gov/image-article/apod-2024-september-20-a-hazy-harvest-moon/",
+      "reference_classification": "PARTIAL",
+      "nasa_predicted_greatest_ut": "2024-09-18T02:44:00Z",
+      "source_opposition_nominal_ut_like": "2024-09-18T03:13:56Z",
+      "source_minimum_nominal_ut_like": "2024-09-18T03:24:40Z",
+      "source_minimum_minus_nasa_greatest_minutes": 40.666666666666664,
+      "source_at_opposition": {
+        "source_longitudinal_offset_arcmin": 0.0,
+        "source_lunar_latitude_arcmin": -74.04654594445303,
+        "source_center_separation_arcmin": 74.04654594445303,
+        "source_moon_diameter_arcmin": 34.67752319028768,
+        "source_sun_mean_longitude_deg": 152.98344275133132,
+        "source_sun_true_longitude_deg": 150.8746621612578,
+        "source_moon_mean_longitude_deg": 332.4592989940748,
+        "source_moon_true_longitude_deg": 330.8746621612578,
+        "source_moon_mandocca_deg": 170.6532351160945,
+        "source_moon_manda_deg": -1.5846368328169917,
+        "source_lunar_node_deg": 346.7966275977584,
+        "source_moon_minus_node_deg": 344.0780345634994,
+        "source_umbra_diameter_arcmin": 91.73772954470951,
+        "source_planar_stage": "NO_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.29529495476675,
+        "source_sun_manda_deg": -2.108780590073538,
+        "source_true_elongation_deg": 180.0
+      },
+      "source_at_minimum": {
+        "source_longitudinal_offset_arcmin": 5.947875450849551,
+        "source_lunar_latitude_arcmin": -73.56562277539952,
+        "source_center_separation_arcmin": 73.80567780808737,
+        "source_moon_diameter_arcmin": 34.67761435841352,
+        "source_sun_mean_longitude_deg": 152.9907880602259,
+        "source_sun_true_longitude_deg": 150.88194570934792,
+        "source_moon_mean_longitude_deg": 332.5574971636609,
+        "source_moon_true_longitude_deg": 330.9810769668621,
+        "source_moon_mandocca_deg": 170.65406520911262,
+        "source_moon_manda_deg": -1.5764201967988485,
+        "source_lunar_node_deg": 346.79623272279383,
+        "source_moon_minus_node_deg": 344.18484424406824,
+        "source_umbra_diameter_arcmin": 91.73803304812624,
+        "source_planar_stage": "NO_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.29529495542477,
+        "source_sun_manda_deg": -2.108842350877968,
+        "source_true_elongation_deg": 180.09913125751416
+      },
+      "source_minimum_outer_margin_arcmin": 10.597854104817486,
+      "source_minimum_inner_margin_arcmin": 45.27546846323101,
+      "source_minimum_bounded_classification": "NO_UMBRAL_OVERLAP",
+      "source_contacts": {
+        "outer_umbral": [],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2024-09-18T03:24:40Z"
+      },
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "NO_UMBRAL_OVERLAP",
+          "opposition_latitude_arcmin": -74.04654594445303,
+          "qualification": "No overlap at opposition is not by itself a global exclusion."
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "NO_UMBRAL_OVERLAP",
+          "opposition_latitude_arcmin": -74.04654594445303,
+          "qualification": "No overlap at opposition is not by itself a global exclusion."
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2025-03-14",
+      "evidence_status": "POST_EVENT_TOTALITY_IMAGES",
+      "observed_record": "https://science.nasa.gov/image-article/apod-2025-march-15-tololo-totality/",
+      "reference_classification": "TOTAL",
+      "nasa_predicted_greatest_ut": "2025-03-14T06:59:00Z",
+      "source_opposition_nominal_ut_like": "2025-03-14T05:45:04Z",
+      "source_minimum_nominal_ut_like": "2025-03-14T05:51:36Z",
+      "source_minimum_minus_nasa_greatest_minutes": -67.4,
+      "source_at_opposition": {
+        "source_longitudinal_offset_arcmin": 1.3983481039758772e-10,
+        "source_lunar_latitude_arcmin": 36.7706888266176,
+        "source_center_separation_arcmin": 36.7706888266176,
+        "source_moon_diameter_arcmin": 29.974157089282805,
+        "source_sun_mean_longitude_deg": 327.53854917435643,
+        "source_sun_true_longitude_deg": 329.58820387615,
+        "source_moon_mean_longitude_deg": 146.05645449516877,
+        "source_moon_true_longitude_deg": 149.5882038761523,
+        "source_moon_mandocca_deg": 190.37969961170563,
+        "source_moon_manda_deg": 3.531749380983536,
+        "source_lunar_node_deg": 337.4127551890847,
+        "source_moon_minus_node_deg": 172.17544868706761,
+        "source_umbra_diameter_arcmin": 75.37341858103349,
+        "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "source_sun_mandocca_deg": 77.29531059199503,
+        "source_sun_manda_deg": 2.0496547017935343,
+        "source_true_elongation_deg": 180.00000000000233
+      },
+      "source_at_minimum": {
+        "source_longitudinal_offset_arcmin": 3.091471634916161,
+        "source_lunar_latitude_arcmin": 36.50893664200719,
+        "source_center_separation_arcmin": 36.639591313217274,
+        "source_moon_diameter_arcmin": 29.974124759391103,
+        "source_sun_mean_longitude_deg": 327.5430258970368,
+        "source_sun_true_longitude_deg": 329.5927389866502,
+        "source_moon_mean_longitude_deg": 146.1163030296911,
+        "source_moon_true_longitude_deg": 149.64426351389878,
+        "source_moon_mandocca_deg": 190.3802055259285,
+        "source_moon_manda_deg": 3.5279604842076844,
+        "source_lunar_node_deg": 337.41251452586204,
+        "source_moon_minus_node_deg": 172.23174898803674,
+        "source_umbra_diameter_arcmin": 75.3733113859288,
+        "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "source_sun_mandocca_deg": 77.29531059239606,
+        "source_sun_manda_deg": 2.049713089613426,
+        "source_true_elongation_deg": 180.05152452724857
+      },
+      "source_minimum_outer_margin_arcmin": -16.034126759442678,
+      "source_minimum_inner_margin_arcmin": 13.939997999948424,
+      "source_minimum_bounded_classification": "PARTIAL_OR_CONTAINED",
+      "source_contacts": {
+        "outer_umbral": [
+          "2025-03-14T04:31:35Z",
+          "2025-03-14T07:11:25Z"
+        ],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2025-03-14T05:51:36Z"
+      },
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": 36.7706888266176,
+          "moon_diameter_arcmin": 29.974157089282805,
+          "umbra_diameter_arcmin": 75.37341858103349,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-03-14T04:31:49Z",
+            "external_last": "2025-03-14T07:11:25Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": 36.7706888266176,
+          "moon_diameter_arcmin": 29.95919955615288,
+          "umbra_diameter_arcmin": 75.31377171291396,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-03-14T04:31:53Z",
+            "external_last": "2025-03-14T07:11:21Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2025-09-07",
+      "evidence_status": "POST_EVENT_TOTALITY_IMAGES",
+      "observed_record": "https://science.nasa.gov/image-article/apod-2025-september-12-lunar-eclipse-in-two-hemispheres/",
+      "reference_classification": "TOTAL",
+      "nasa_predicted_greatest_ut": "2025-09-07T18:12:00Z",
+      "source_opposition_nominal_ut_like": "2025-09-07T18:11:19Z",
+      "source_minimum_nominal_ut_like": "2025-09-07T18:16:54Z",
+      "source_minimum_minus_nasa_greatest_minutes": 4.9,
+      "source_at_opposition": {
+        "source_longitudinal_offset_arcmin": -1.0231815394945443e-11,
+        "source_lunar_latitude_arcmin": -35.18944627475307,
+        "source_center_separation_arcmin": 35.18944627475307,
+        "source_moon_diameter_arcmin": 33.14885691554567,
+        "source_sun_mean_longitude_deg": 142.50099406124676,
+        "source_sun_true_longitude_deg": 140.5224041316074,
+        "source_moon_mean_longitude_deg": 325.09924776694163,
+        "source_moon_true_longitude_deg": 320.52240413160723,
+        "source_moon_mandocca_deg": 210.15219740825992,
+        "source_moon_manda_deg": -4.576843635334382,
+        "source_lunar_node_deg": 328.0069847549084,
+        "source_moon_minus_node_deg": 352.51541937669884,
+        "source_umbra_diameter_arcmin": 86.86525415024892,
+        "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "source_sun_mandocca_deg": 77.29532626571405,
+        "source_sun_manda_deg": -1.9785899296393517,
+        "source_true_elongation_deg": 179.99999999999983
+      },
+      "source_at_minimum": {
+        "source_longitudinal_offset_arcmin": 2.9480953617445493,
+        "source_lunar_latitude_arcmin": -34.94034406159792,
+        "source_center_separation_arcmin": 35.06449642308842,
+        "source_moon_diameter_arcmin": 33.148865825228725,
+        "source_sun_mean_longitude_deg": 142.50481357765608,
+        "source_sun_true_longitude_deg": 140.5261649061201,
+        "source_moon_mean_longitude_deg": 325.1503102240125,
+        "source_moon_true_longitude_deg": 320.57529982881584,
+        "source_moon_mandocca_deg": 210.15262905163252,
+        "source_moon_manda_deg": -4.575010395196688,
+        "source_lunar_node_deg": 328.0067794223038,
+        "source_moon_minus_node_deg": 352.56852040651205,
+        "source_umbra_diameter_arcmin": 86.86528317440933,
+        "source_planar_stage": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "source_sun_mandocca_deg": 77.29532626605622,
+        "source_sun_manda_deg": -1.9786486715359657,
+        "source_true_elongation_deg": 180.04913492269574
+      },
+      "source_minimum_outer_margin_arcmin": -24.942578076730605,
+      "source_minimum_inner_margin_arcmin": 8.20628774849812,
+      "source_minimum_bounded_classification": "PARTIAL_OR_CONTAINED",
+      "source_contacts": {
+        "outer_umbral": [
+          "2025-09-07T16:45:00Z",
+          "2025-09-07T19:48:45Z"
+        ],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2025-09-07T18:16:54Z"
+      },
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": -35.18944627475307,
+          "moon_diameter_arcmin": 33.14885691554568,
+          "umbra_diameter_arcmin": 86.8652541502489,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-09-07T16:45:00Z",
+            "external_last": "2025-09-07T19:48:45Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": -35.18944627475307,
+          "moon_diameter_arcmin": 33.15475803952471,
+          "umbra_diameter_arcmin": 86.89603909331348,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-09-07T16:44:59Z",
+            "external_last": "2025-09-07T19:48:47Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2026-03-03",
+      "evidence_status": "POST_EVENT_TOTALITY_IMAGES",
+      "observed_record": "https://science.nasa.gov/resource/march-2026-total-lunar-eclipse-as-seen-from-knolls-utah/",
+      "reference_classification": "TOTAL",
+      "nasa_predicted_greatest_ut": "2026-03-03T11:34:00Z",
+      "source_opposition_nominal_ut_like": "2026-03-03T11:18:15Z",
+      "source_minimum_nominal_ut_like": "2026-03-03T11:18:20Z",
+      "source_minimum_minus_nasa_greatest_minutes": -15.666666666666666,
+      "source_at_opposition": {
+        "source_longitudinal_offset_arcmin": 6.821210263296962e-12,
+        "source_lunar_latitude_arcmin": 0.4518064269013194,
+        "source_center_separation_arcmin": 0.4518064269013194,
+        "source_moon_diameter_arcmin": 32.27126950308637,
+        "source_sun_mean_longitude_deg": 316.66994516527495,
+        "source_sun_true_longitude_deg": 318.54798822743595,
+        "source_moon_mean_longitude_deg": 133.53395931289378,
+        "source_moon_true_longitude_deg": 138.54798822743604,
+        "source_moon_mandocca_deg": 229.83502250914879,
+        "source_moon_manda_deg": 5.014028914542239,
+        "source_lunar_node_deg": 318.6438715913673,
+        "source_moon_minus_node_deg": 179.90411663606872,
+        "source_umbra_diameter_arcmin": 82.81661582112967,
+        "source_planar_stage": "TOTAL_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.29534186834925,
+        "source_sun_manda_deg": 1.8780430621609956,
+        "source_true_elongation_deg": 180.00000000000009
+      },
+      "source_at_minimum": {
+        "source_longitudinal_offset_arcmin": 0.03878810924334175,
+        "source_lunar_latitude_arcmin": 0.44849784912210466,
+        "source_center_separation_arcmin": 0.45017200944286573,
+        "source_moon_diameter_arcmin": 32.27126949630469,
+        "source_sun_mean_longitude_deg": 316.6699970386544,
+        "source_sun_true_longitude_deg": 318.5480411240269,
+        "source_moon_mean_longitude_deg": 133.53465279916972,
+        "source_moon_true_longitude_deg": 138.5486875925143,
+        "source_moon_mandocca_deg": 229.835028371357,
+        "source_moon_manda_deg": 5.014034793344587,
+        "source_lunar_node_deg": 318.6438688027169,
+        "source_moon_minus_node_deg": 179.90481878979742,
+        "source_umbra_diameter_arcmin": 82.81661581236575,
+        "source_planar_stage": "TOTAL_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.2953418683539,
+        "source_sun_manda_deg": 1.878044085372471,
+        "source_true_elongation_deg": 180.00064646848742
+      },
+      "source_minimum_outer_margin_arcmin": -57.09377064489236,
+      "source_minimum_inner_margin_arcmin": -24.822501148587666,
+      "source_minimum_bounded_classification": "TOTAL",
+      "source_contacts": {
+        "outer_umbral": [
+          "2026-03-03T09:26:18Z",
+          "2026-03-03T13:10:21Z"
+        ],
+        "inner_totality": [
+          "2026-03-03T10:29:08Z",
+          "2026-03-03T12:07:32Z"
+        ],
+        "minimum_source_center_separation_utc_nominal": "2026-03-03T11:18:20Z"
+      },
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "TOTAL",
+          "opposition_latitude_arcmin": 0.4518064269013194,
+          "moon_diameter_arcmin": 32.27126950308637,
+          "umbra_diameter_arcmin": 82.81661582112966,
+          "contacts_nominal_ut_like": {
+            "external_first": "2026-03-03T09:26:18Z",
+            "external_last": "2026-03-03T13:10:21Z",
+            "internal_first": "2026-03-03T10:29:08Z",
+            "internal_last": "2026-03-03T12:07:32Z"
+          }
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "TOTAL",
+          "opposition_latitude_arcmin": 0.4518064269013194,
+          "moon_diameter_arcmin": 32.27291813620163,
+          "umbra_diameter_arcmin": 82.80862761619301,
+          "contacts_nominal_ut_like": {
+            "external_first": "2026-03-03T09:26:19Z",
+            "external_last": "2026-03-03T13:10:21Z",
+            "internal_first": "2026-03-03T10:29:09Z",
+            "internal_last": "2026-03-03T12:07:31Z"
+          }
+        }
+      },
+      "comparison": "CLASSIFICATION_MATCH",
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2026-08-28",
+      "evidence_status": "POST_EVENT_PARTIAL_IMAGE_AND_REPORT",
+      "observed_record": "https://www.nasa.gov/image-article/rising-over-louisiana/",
+      "reference_classification": "PARTIAL",
+      "nasa_predicted_greatest_ut": "2026-08-28T04:13:00Z",
+      "source_opposition_nominal_ut_like": "2026-08-28T03:23:09Z",
+      "source_minimum_nominal_ut_like": "2026-08-28T03:22:31Z",
+      "source_minimum_minus_nasa_greatest_minutes": -50.483333333333334,
+      "source_at_opposition": {
+        "source_longitudinal_offset_arcmin": -1.7053025658242404e-12,
+        "source_lunar_latitude_arcmin": 3.6469663881724603,
+        "source_center_separation_arcmin": 3.6469663881724603,
+        "source_moon_diameter_arcmin": 30.851125462617734,
+        "source_sun_mean_longitude_deg": 131.782028400465,
+        "source_sun_true_longitude_deg": 130.0040240909744,
+        "source_moon_mean_longitude_deg": 314.57724189203657,
+        "source_moon_true_longitude_deg": 310.0040240909744,
+        "source_moon_mandocca_deg": 249.62443092851672,
+        "source_moon_manda_deg": -4.573217801062159,
+        "source_lunar_node_deg": 309.2300567797067,
+        "source_moon_minus_node_deg": 0.773967311267711,
+        "source_umbra_diameter_arcmin": 79.41047777482841,
+        "source_planar_stage": "TOTAL_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.29535755547337,
+        "source_sun_manda_deg": -1.7780043094905962,
+        "source_true_elongation_deg": 179.99999999999997
+      },
+      "source_at_minimum": {
+        "source_longitudinal_offset_arcmin": -0.30714836235574694,
+        "source_lunar_latitude_arcmin": 3.6207547762666703,
+        "source_center_separation_arcmin": 3.6337591095662525,
+        "source_moon_diameter_arcmin": 30.851124459998413,
+        "source_sun_mean_longitude_deg": 131.78159860425887,
+        "source_sun_true_longitude_deg": 130.003603649147,
+        "source_moon_mean_longitude_deg": 314.57149602057734,
+        "source_moon_true_longitude_deg": 309.9984845097744,
+        "source_moon_mandocca_deg": 249.62438235726736,
+        "source_moon_manda_deg": -4.5730115108029405,
+        "source_lunar_node_deg": 309.2300798850334,
+        "source_moon_minus_node_deg": 0.7684046247410379,
+        "source_umbra_diameter_arcmin": 79.41047458340789,
+        "source_planar_stage": "TOTAL_UMBRAL_OVERLAP",
+        "source_sun_mandocca_deg": 77.29535755543488,
+        "source_sun_manda_deg": -1.7779949551118546,
+        "source_true_elongation_deg": 179.9948808606274
+      },
+      "source_minimum_outer_margin_arcmin": -51.4970404121369,
+      "source_minimum_inner_margin_arcmin": -20.645915952138484,
+      "source_minimum_bounded_classification": "TOTAL",
+      "source_contacts": {
+        "outer_umbral": [
+          "2026-08-28T01:30:27Z",
+          "2026-08-28T05:14:34Z"
+        ],
+        "inner_totality": [
+          "2026-08-28T02:33:37Z",
+          "2026-08-28T04:11:25Z"
+        ],
+        "minimum_source_center_separation_utc_nominal": "2026-08-28T03:22:31Z"
+      },
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "TOTAL",
+          "opposition_latitude_arcmin": 3.6469663881724603,
+          "moon_diameter_arcmin": 30.851125462617738,
+          "umbra_diameter_arcmin": 79.41047777482842,
+          "contacts_nominal_ut_like": {
+            "external_first": "2026-08-28T01:30:27Z",
+            "external_last": "2026-08-28T05:14:34Z",
+            "internal_first": "2026-08-28T02:33:37Z",
+            "internal_last": "2026-08-28T04:11:25Z"
+          }
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "TOTAL",
+          "opposition_latitude_arcmin": 3.6469663881724603,
+          "moon_diameter_arcmin": 30.84523318869969,
+          "umbra_diameter_arcmin": 79.40487358658514,
+          "contacts_nominal_ut_like": {
+            "external_first": "2026-08-28T01:30:27Z",
+            "external_last": "2026-08-28T05:14:35Z",
+            "internal_first": "2026-08-28T02:33:36Z",
+            "internal_last": "2026-08-28T04:11:25Z"
+          }
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    }
+  ],
+  "source_fixture": "research/ss-accuracy/RECORDED_LUNAR_ECLIPSES_2024_2026_INPUT.json",
+  "qualifications": [
+    "Five photographic records support event classification; their exposed pages do not provide independently measured contact times.",
+    "March 2024 is catalog-only context and penumbral behavior is not implemented; no invented source rule is added.",
+    "NASA predictions only select event windows and provide reference times; they do not initialize source positions or adjust constants.",
+    "Nominal source timestamps are not independently certified UT; frames and umbral conventions differ.",
+    "No Swiss data, observer site, source epoch, baseline or SS constant is changed."
+  ]
+}

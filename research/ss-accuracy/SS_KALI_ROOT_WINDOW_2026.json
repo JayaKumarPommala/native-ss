@@ -1,0 +1,256 @@
+{
+  "status": "DISCREPANCIES_OPEN",
+  "kali_epoch": {
+    "jd_nominal": "6355425127/10800",
+    "elapsed_civil_days_since_kali": "0",
+    "phase_components": {
+      "Sun": {
+        "kali_phase_deg": 0.0,
+        "elapsed_turns_floor": 0,
+        "current_mean_deg": 0.0
+      },
+      "Moon": {
+        "kali_phase_deg": 0.0,
+        "elapsed_turns_floor": 0,
+        "current_mean_deg": 0.0
+      },
+      "Sun.apsis": {
+        "kali_phase_deg": 77.13,
+        "elapsed_turns_floor": 0,
+        "current_mean_deg": 77.13
+      },
+      "Moon.apsis": {
+        "kali_phase_deg": 90.0,
+        "elapsed_turns_floor": 0,
+        "current_mean_deg": 90.0
+      },
+      "Rahu": {
+        "kali_phase_deg": 180.0,
+        "elapsed_turns_floor": 0,
+        "current_mean_deg": 180.0
+      }
+    },
+    "relative_mean_deg": 0.0,
+    "solar_manda_deg": 2.120902251376123,
+    "lunar_manda_deg": 5.046037946428571,
+    "relative_true_deg": 2.925135695052461,
+    "identity_residual_deg": 0.0
+  },
+  "events": [
+    {
+      "event": "march",
+      "source_opposition_nominal_ut": "2026-03-03T11:18:15Z",
+      "nasa_conjunction_ut": "2026-03-03T11:37:48.1Z",
+      "source_minus_nasa_minutes": -19.551666666666666,
+      "independent_root_minus_session_seconds": -5.998842854268576e-10,
+      "source_state_at_root": {
+        "jd_nominal": "66449780217328959544943/27000000000000000",
+        "elapsed_civil_days_since_kali": "50561217399828959544943/27000000000000000",
+        "phase_components": {
+          "Sun": {
+            "kali_phase_deg": 0.0,
+            "elapsed_turns_floor": 5126,
+            "current_mean_deg": 316.66994516527495
+          },
+          "Moon": {
+            "kali_phase_deg": 0.0,
+            "elapsed_turns_floor": 68540,
+            "current_mean_deg": 133.53395931289378
+          },
+          "Sun.apsis": {
+            "kali_phase_deg": 77.13,
+            "elapsed_turns_floor": 0,
+            "current_mean_deg": 77.29534186834925
+          },
+          "Moon.apsis": {
+            "kali_phase_deg": 90.0,
+            "elapsed_turns_floor": 579,
+            "current_mean_deg": 229.83502250914879
+          },
+          "Rahu": {
+            "kali_phase_deg": 180.0,
+            "elapsed_turns_floor": -276,
+            "current_mean_deg": 318.6438715913673
+          }
+        },
+        "relative_mean_deg": 176.86401414761883,
+        "solar_manda_deg": 1.8780430621609956,
+        "lunar_manda_deg": 5.014028914542239,
+        "relative_true_deg": -179.99999999999991,
+        "identity_residual_deg": 0.0
+      },
+      "shadow_window": {
+        "axis": "R94_NOMINAL_JD",
+        "mid_nominal_jd": "66449780217328959544943/27000000000000000",
+        "source_phase_residual_deg": 1.1368683772161603e-13,
+        "motion_mode": "SS_II_47_49",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "moon_diameter_arcmin": 32.27291813620163,
+        "shadow_diameter_arcmin": 82.80862761619301,
+        "relative_motion_arcmin_per_day": 736.9962033323957,
+        "window": {
+          "opposition_separation_arcmin": 0.4518064269013194,
+          "outer_threshold_arcmin": 57.54077287619732,
+          "inner_threshold_arcmin": 25.267854739995688,
+          "outer_contact_offsets_ghatika": [
+            -4.664275075365034,
+            4.670504892508232
+          ],
+          "inner_totality_offsets_ghatika": [
+            -2.046211452217525,
+            2.0524412693611347
+          ],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.003114903827823729,
+            "separation_arcmin": 0.4501716019096983
+          },
+          "samples": 145,
+          "half_window_ghatika": 15.0,
+          "actual_sample_step_ghatika": 0.20833333333333334,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate."
+      },
+      "source_contact_labels_nominal_ut": {
+        "outer": [
+          "2026-03-03T09:26:19Z",
+          "2026-03-03T13:10:21Z"
+        ],
+        "inner_totality": [
+          "2026-03-03T10:29:09Z",
+          "2026-03-03T12:07:31Z"
+        ]
+      },
+      "nasa_predicted_contacts_ut": {
+        "external_first": "2026-03-03T09:50:00Z",
+        "internal_first": "2026-03-03T11:04:26Z",
+        "internal_last": "2026-03-03T12:02:45Z",
+        "external_last": "2026-03-03T13:17:10Z"
+      }
+    },
+    {
+      "event": "august",
+      "source_opposition_nominal_ut": "2026-08-28T03:23:09Z",
+      "nasa_conjunction_ut": "2026-08-28T04:18:26Z",
+      "source_minus_nasa_minutes": -55.28333333333333,
+      "independent_root_minus_session_seconds": 2.0975416533070088e-10,
+      "source_state_at_root": {
+        "jd_nominal": "166136443272403780210697/67500000000000000",
+        "elapsed_civil_days_since_kali": "126415036228653780210697/67500000000000000",
+        "phase_components": {
+          "Sun": {
+            "kali_phase_deg": 0.0,
+            "elapsed_turns_floor": 5127,
+            "current_mean_deg": 131.782028400465
+          },
+          "Moon": {
+            "kali_phase_deg": 0.0,
+            "elapsed_turns_floor": 68546,
+            "current_mean_deg": 314.57724189203657
+          },
+          "Sun.apsis": {
+            "kali_phase_deg": 77.13,
+            "elapsed_turns_floor": 0,
+            "current_mean_deg": 77.29535755547337
+          },
+          "Moon.apsis": {
+            "kali_phase_deg": 90.0,
+            "elapsed_turns_floor": 579,
+            "current_mean_deg": 249.62443092851672
+          },
+          "Rahu": {
+            "kali_phase_deg": 180.0,
+            "elapsed_turns_floor": -276,
+            "current_mean_deg": 309.2300567797067
+          }
+        },
+        "relative_mean_deg": -177.20478650842847,
+        "solar_manda_deg": -1.7780043094905962,
+        "lunar_manda_deg": -4.573217801062159,
+        "relative_true_deg": -180.0,
+        "identity_residual_deg": -2.842170943040401e-14
+      },
+      "shadow_window": {
+        "axis": "R94_NOMINAL_JD",
+        "mid_nominal_jd": "166136443272403780210697/67500000000000000",
+        "source_phase_residual_deg": -2.842170943040401e-14,
+        "motion_mode": "SS_II_47_49",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "moon_diameter_arcmin": 30.84523318869969,
+        "shadow_diameter_arcmin": 79.40487358658514,
+        "relative_motion_arcmin_per_day": 704.2287126152603,
+        "window": {
+          "opposition_separation_arcmin": 3.6469663881724603,
+          "outer_threshold_arcmin": 55.12505338764242,
+          "inner_threshold_arcmin": 24.279820198942723,
+          "outer_contact_offsets_ghatika": [
+            -4.695769695089312,
+            4.643121349696617
+          ],
+          "inner_totality_offsets_ghatika": [
+            -2.064249524416706,
+            2.011601179020487
+          ],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": -0.026324209637904505,
+            "separation_arcmin": 3.6337591809012015
+          },
+          "samples": 145,
+          "half_window_ghatika": 15.0,
+          "actual_sample_step_ghatika": 0.20833333333333334,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate."
+      },
+      "source_contact_labels_nominal_ut": {
+        "outer": [
+          "2026-08-28T01:30:27Z",
+          "2026-08-28T05:14:35Z"
+        ],
+        "inner_totality": [
+          "2026-08-28T02:33:36Z",
+          "2026-08-28T04:11:25Z"
+        ]
+      },
+      "nasa_predicted_contacts_ut": {
+        "external_first": "2026-08-28T02:33:48Z",
+        "internal_first": null,
+        "internal_last": null,
+        "external_last": "2026-08-28T05:51:55Z"
+      }
+    }
+  ],
+  "synthetic_no_overlap_at_opposition": {
+    "classification_at_opposition": "none",
+    "legacy_fixed_point_first_status": "NO_SEED",
+    "bounded_window": {
+      "opposition_separation_arcmin": 55.12167455741061,
+      "outer_threshold_arcmin": 55.0,
+      "inner_threshold_arcmin": 23.0,
+      "outer_contact_offsets_ghatika": [
+        0.1509676285341064,
+        0.6122488820011022
+      ],
+      "inner_totality_offsets_ghatika": [],
+      "minimum": {
+        "status": "SAMPLED_LOCAL_MINIMUM",
+        "offset_ghatika": 0.38160832178482107,
+        "separation_arcmin": 54.929851573252144
+      },
+      "samples": 49,
+      "half_window_ghatika": 5,
+      "actual_sample_step_ghatika": 0.20833333333333334,
+      "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+    },
+    "qualification": "Synthetic counterexample only, not evidence of a missed 2026 eclipse."
+  },
+  "limitations": [
+    "NASA values are predicted rather than measured contacts.",
+    "R94 nominal JD is compared to UT by convention, not independently validated.",
+    "The bounded IV.20 search is sampled; off-grid tangencies and multiple minima can be missed.",
+    "Source mean conjunction is not proof of a physical conjunction at the epoch.",
+    "No observer, source constant, baseline file, NASA-initialized source state or Swiss ephemeris used."
+  ]
+}

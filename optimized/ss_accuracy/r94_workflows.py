@@ -174,6 +174,39 @@ def parallax_rule(rule_id,mid,axis,observer,*,latitude_witness=None,manda_witnes
     if manda_witness is not None:result['manda_witness']=manda_witness
     return result
 
+def lunar_window_audit(mid,axis,*,latitude_witness=None,manda_witness=None,
+                       motion_mode='DERIVATIVE',half_window_ghatika=15.,sample_step_ghatika=5/24):
+    """Opt-in IV.20 window search; a source opposition is required as input."""
+    from ss_recovered import lunar_window
+    _axis(axis);t=rational(mid)
+    if abs(t)>10_000_000:raise ValueError('nominal date outside supported numeric window')
+    if motion_mode not in ('DERIVATIVE','SS_II_47_49'):raise ValueError('unsupported source daily motion')
+    core=Core(latitude_witness,manda_witness=manda_witness)
+    sun=core.corrected(t,'Sun')['longitude_deg'];moon=core.corrected(t,'Moon')['longitude_deg']
+    residual=(moon-sun-180+180)%360-180
+    if abs(residual)>1e-5:raise ValueError('mid must be a source true opposition')
+    node=core.corrected(t,'Rahu')['longitude_deg']
+    speed=core.traditional_speed if motion_mode=='SS_II_47_49' else core.speed
+    vs,vm=(speed(t,b) for b in ('Sun','Moon'))
+    if not 0<vs<vm:raise ValueError('positive ordered source motions required')
+    ds=iv.corrected_diameter(iv.SUN_D,vs,float(RATES['Sun']))
+    dm=iv.lunar_angular_diameter(iv.corrected_diameter(iv.MOON_D,vm,float(RATES['Moon'])))
+    shadow=iv.shadow_diameter(ds,vm,float(RATES['Moon']))
+    if shadow['status']!='COMPUTED':raise ValueError('positive source umbra required')
+    latitude=iv.linear_motion_latitude(moon,node,vm,-core.speed(t,'Rahu'),witness=latitude_witness)
+    data=lunar_window.search(dm,shadow['diameter_arcmin'],(vm-vs)*60,latitude,
+                             half_window_ghatika=half_window_ghatika,sample_step_ghatika=sample_step_ghatika)
+    diag.event('eclipse.iv_window',logging.DEBUG,mid_nominal=str(t),motion_mode=motion_mode,
+               latitude_witness=latitude_witness or 'CONTINUOUS_BASELINE',phase_residual_deg=residual,
+               moon_diameter_arcmin=dm,shadow_diameter_arcmin=shadow['diameter_arcmin'],
+               outer_contacts=len(data['outer_contact_offsets_ghatika']),
+               inner_contacts=len(data['inner_totality_offsets_ghatika']),minimum=data['minimum'])
+    return {'axis':axis,'mid_nominal_jd':str(t),'source_phase_residual_deg':residual,
+            'motion_mode':motion_mode,'latitude_witness':latitude_witness,
+            'moon_diameter_arcmin':dm,'shadow_diameter_arcmin':shadow['diameter_arcmin'],
+            'relative_motion_arcmin_per_day':(vm-vs)*60,'window':data,
+            'qualification':'Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate.'}
+
 def latitude_callback(spec):
     if not isinstance(spec,dict):raise ValueError('latitude model specification required')
     if spec.get('model')=='LINEAR_DAILY_MOTION':
@@ -212,4 +245,4 @@ def duration_rule(rule_id,latitude_provider,**args):
         diag.event('eclipse.duration.result',logging.DEBUG,rule=rule_id,status=result.get('status'),branches=branches)
     return result
 
-OPERATORS={f.__name__:f for f in (syzygies,eclipse_pipeline,parallax_rule,duration_rule)}
+OPERATORS={f.__name__:f for f in (syzygies,eclipse_pipeline,parallax_rule,duration_rule,lunar_window_audit)}

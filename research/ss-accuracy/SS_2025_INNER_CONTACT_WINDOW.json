@@ -1,0 +1,235 @@
+{
+  "source_event": {
+    "syzygy_jd": "492149747924909911483/200000000000000",
+    "syzygy_ut_like": "2025-03-14T05:45:03Z",
+    "state_deg": {
+      "Sun": 327.53854917435643,
+      "Moon": 146.05645449516888,
+      "Sun.apsis": 77.29531059199503,
+      "Moon.apsis": 190.37969961170563,
+      "Rahu": 337.4127551890847,
+      "Ayana.argument": 256.2954914651631
+    },
+    "sun_true_deg": 329.58820387615,
+    "moon_true_deg": 149.58820387615242,
+    "sun_manda_deg": 2.0496547017935343,
+    "moon_manda_deg": 3.5317493809835296,
+    "opposition_residual_deg": 2.4442670110147446e-12,
+    "latitude_arcmin": 36.77068882661705,
+    "inner_threshold_arcmin": 22.699630745875343,
+    "inner_radicand_arcmin_squared": -836.8103207848105,
+    "internal_first_original_status": "NO_SEED",
+    "internal_last_original_status": "NO_SEED",
+    "swiss_opposition_ut": "2025-03-14T06:54:39Z",
+    "source_minus_swiss_opposition_minutes": -69.59722526371479
+  },
+  "bounded_linear_latitude_scans": [
+    {
+      "motion_mode": "DERIVATIVE",
+      "requested_step_minutes": 5.0,
+      "result": {
+        "axis": "R94_NOMINAL_JD",
+        "mid_nominal_jd": "492149747924909911483/200000000000000",
+        "source_phase_residual_deg": 2.4442670110147446e-12,
+        "motion_mode": "DERIVATIVE",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "moon_diameter_arcmin": 29.974157089282805,
+        "shadow_diameter_arcmin": 75.37341858103349,
+        "relative_motion_arcmin_per_day": 680.6238967379841,
+        "window": {
+          "opposition_separation_arcmin": 36.77068882661705,
+          "outer_threshold_arcmin": 52.67378783515815,
+          "inner_threshold_arcmin": 22.699630745875343,
+          "outer_contact_offsets_ghatika": [
+            -3.0516040209996493,
+            3.5979622469925445
+          ],
+          "inner_totality_offsets_ghatika": [],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.2725010571226702,
+            "separation_arcmin": 36.63959132482733
+          },
+          "samples": 145,
+          "half_window_ghatika": 15,
+          "actual_sample_step_ghatika": 0.20833333333333334,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate."
+      },
+      "minimum_minus_inner_threshold_arcmin": 13.939960578951986,
+      "minimum_nominal_ut_like": "2025-03-14T05:51:35Z"
+    },
+    {
+      "motion_mode": "DERIVATIVE",
+      "requested_step_minutes": 1.0,
+      "result": {
+        "axis": "R94_NOMINAL_JD",
+        "mid_nominal_jd": "492149747924909911483/200000000000000",
+        "source_phase_residual_deg": 2.4442670110147446e-12,
+        "motion_mode": "DERIVATIVE",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "moon_diameter_arcmin": 29.974157089282805,
+        "shadow_diameter_arcmin": 75.37341858103349,
+        "relative_motion_arcmin_per_day": 680.6238967379841,
+        "window": {
+          "opposition_separation_arcmin": 36.77068882661705,
+          "outer_threshold_arcmin": 52.67378783515815,
+          "inner_threshold_arcmin": 22.699630745875343,
+          "outer_contact_offsets_ghatika": [
+            -3.051604020995213,
+            3.597962246997486
+          ],
+          "inner_totality_offsets_ghatika": [],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.27250132547396233,
+            "separation_arcmin": 36.63959132482729
+          },
+          "samples": 721,
+          "half_window_ghatika": 15,
+          "actual_sample_step_ghatika": 0.041666666666666664,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate."
+      },
+      "minimum_minus_inner_threshold_arcmin": 13.93996057895195,
+      "minimum_nominal_ut_like": "2025-03-14T05:51:35Z"
+    },
+    {
+      "motion_mode": "SS_II_47_49",
+      "requested_step_minutes": 5.0,
+      "result": {
+        "axis": "R94_NOMINAL_JD",
+        "mid_nominal_jd": "492149747924909911483/200000000000000",
+        "source_phase_residual_deg": 2.4442670110147446e-12,
+        "motion_mode": "SS_II_47_49",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "moon_diameter_arcmin": 29.95919955615288,
+        "shadow_diameter_arcmin": 75.31377171291396,
+        "relative_motion_arcmin_per_day": 680.2362719490031,
+        "window": {
+          "opposition_separation_arcmin": 36.77068882661705,
+          "outer_threshold_arcmin": 52.63648563453342,
+          "inner_threshold_arcmin": 22.67728607838054,
+          "outer_contact_offsets_ghatika": [
+            -3.04875840078334,
+            3.595466189623105
+          ],
+          "inner_totality_offsets_ghatika": [],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.27267606411292644,
+            "separation_arcmin": 36.63957237114532
+          },
+          "samples": 145,
+          "half_window_ghatika": 15,
+          "actual_sample_step_ghatika": 0.20833333333333334,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate."
+      },
+      "minimum_minus_inner_threshold_arcmin": 13.96228629276478,
+      "minimum_nominal_ut_like": "2025-03-14T05:51:36Z"
+    },
+    {
+      "motion_mode": "SS_II_47_49",
+      "requested_step_minutes": 1.0,
+      "result": {
+        "axis": "R94_NOMINAL_JD",
+        "mid_nominal_jd": "492149747924909911483/200000000000000",
+        "source_phase_residual_deg": 2.4442670110147446e-12,
+        "motion_mode": "SS_II_47_49",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "moon_diameter_arcmin": 29.95919955615288,
+        "shadow_diameter_arcmin": 75.31377171291396,
+        "relative_motion_arcmin_per_day": 680.2362719490031,
+        "window": {
+          "opposition_separation_arcmin": 36.77068882661705,
+          "outer_threshold_arcmin": 52.63648563453342,
+          "inner_threshold_arcmin": 22.67728607838054,
+          "outer_contact_offsets_ghatika": [
+            -3.0487584007783495,
+            3.595466189627694
+          ],
+          "inner_totality_offsets_ghatika": [],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.2726761501623741,
+            "separation_arcmin": 36.63957237114531
+          },
+          "samples": 721,
+          "half_window_ghatika": 15,
+          "actual_sample_step_ghatika": 0.041666666666666664,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate."
+      },
+      "minimum_minus_inner_threshold_arcmin": 13.962286292764773,
+      "minimum_nominal_ut_like": "2025-03-14T05:51:36Z"
+    }
+  ],
+  "bounded_corrected_latitude_scan": {
+    "opposition_separation_arcmin": 36.77068882661705,
+    "outer_threshold_arcmin": 52.67378783515815,
+    "inner_threshold_arcmin": 22.699630745875343,
+    "outer_contact_offsets_ghatika": [
+      -3.051602396891451,
+      3.59796033598075
+    ],
+    "inner_totality_offsets_ghatika": [],
+    "minimum": {
+      "status": "SAMPLED_LOCAL_MINIMUM",
+      "offset_ghatika": 0.27250091054333136,
+      "separation_arcmin": 36.6395914648582
+    },
+    "samples": 721,
+    "half_window_ghatika": 15,
+    "actual_sample_step_ghatika": 0.041666666666666664,
+    "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed.",
+    "minimum_minus_inner_threshold_arcmin": 13.939960718982856
+  },
+  "visual_contact_comparison": [
+    {
+      "contact": "U1",
+      "reported_observed_ut": "05:09:15",
+      "swiss_ut": "2025-03-14T05:09:38Z",
+      "swiss_minus_reported_seconds": 23.753240704536438,
+      "source_ut_like": "2025-03-14T04:31:49Z",
+      "source_minus_reported_minutes": -37.4291056394577
+    },
+    {
+      "contact": "U2",
+      "reported_observed_ut": "06:26:05",
+      "swiss_ut": "2025-03-14T06:26:06Z",
+      "swiss_minus_reported_seconds": 1.522381603717804,
+      "source_ut_like": null,
+      "source_minus_reported_minutes": null
+    },
+    {
+      "contact": "U3",
+      "reported_observed_ut": "07:31:35",
+      "swiss_ut": "2025-03-14T07:31:26Z",
+      "swiss_minus_reported_seconds": -8.508503437042236,
+      "source_ut_like": null,
+      "source_minus_reported_minutes": null
+    },
+    {
+      "contact": "U4",
+      "reported_observed_ut": "08:47:50",
+      "swiss_ut": "2025-03-14T08:47:53Z",
+      "swiss_minus_reported_seconds": 3.6174416542053223,
+      "source_ut_like": "2025-03-14T07:11:24Z",
+      "source_minus_reported_minutes": -96.42293438315392
+    }
+  ],
+  "source_constants_changed": false,
+  "baseline_changed": false,
+  "limits": [
+    "The fixed-diameter IV window is sampled and refines one local minimum; off-grid tangencies or other minima can be missed, and no global exclusion is claimed.",
+    "The corrected-position callback changes only latitude propagation; fixed speeds and diameters remain source values at opposition.",
+    "SS nominal JD is treated as UT-like; source and Swiss physical planes and clocks are not independently authenticated.",
+    "Visual U1\u2013U4 measurements have no reported quantified clock, edge or observation uncertainty.",
+    "No new formula, parameter fitting, source constant change, or production baseline modification."
+  ]
+}

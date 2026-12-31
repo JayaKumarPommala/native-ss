@@ -1,0 +1,2296 @@
+{
+  "anchor": {
+    "clock_input": "UT",
+    "sun_true_deg": 351.1605373257434,
+    "moon_true_deg": 0.4589638333729255,
+    "moon_latitude_arcmin": 66.12599060074997,
+    "mean_lunar_node_deg": 193.7270617567355,
+    "mean_lunar_apogee_deg": 91.57760665255655,
+    "mean_solar_apogee_deg": 63.01863785817221,
+    "solar_apogee_tropical_deg": 16.376056171594755,
+    "lahiri_ayanamsa_deg": 313.35741831342256,
+    "solar_apogee_conversion": "Explicit tropical solar apogee minus matching Lahiri ayanamsha, modulo 360; installed binding returned identical values with and without SIDEREAL.",
+    "source_mean_inferred_deg": {
+      "Sun": 349.06880012655915,
+      "Moon": 355.4435074738906
+    },
+    "inferred_epoch_offsets_deg": {
+      "Sun.apsis": -14.111362141827783,
+      "Moon.apsis": 1.5776066525565398,
+      "Rahu": 13.727061756735509,
+      "Sun": -10.931199873440846,
+      "Moon": -4.556492526109423
+    },
+    "source_epoch_longitude_closure_deg": {
+      "Sun": 0.0,
+      "Moon": 5.684341886080802e-14
+    },
+    "source_epoch_latitude_arcmin": 61.952114035945606,
+    "qualification": "Swiss mean node and mean apsides are modeled; maps mean apsides to SS mandoccas and assumes common physical plane and Lahiri origin; Kali JD and time scale not authenticated."
+  },
+  "swiss_model_reference": {
+    "2018_ESA": {
+      "flags": 4,
+      "type": "total",
+      "greatest_utc": "2018-07-27T20:21:45Z",
+      "U1_utc": "2018-07-27T18:24:29Z",
+      "U2_utc": "2018-07-27T19:30:18Z",
+      "U3_utc": "2018-07-27T21:13:13Z",
+      "U4_utc": "2018-07-27T22:19:02Z",
+      "qualification": "Swiss eclipse search gives model reference times; these are not independently measured contacts."
+    },
+    "2022_NASA_USGS": {
+      "flags": 4,
+      "type": "total",
+      "greatest_utc": "2022-05-16T04:11:33Z",
+      "U1_utc": "2022-05-16T02:27:53Z",
+      "U2_utc": "2022-05-16T03:29:05Z",
+      "U3_utc": "2022-05-16T04:54:01Z",
+      "U4_utc": "2022-05-16T05:55:13Z",
+      "qualification": "Swiss eclipse search gives model reference times; these are not independently measured contacts."
+    }
+  },
+  "scenarios": [
+    {
+      "seeded_parameters": [],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T18:36:44",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -103.61168101429939,
+          "at_source_opposition": {
+            "latitude_arcmin": 26.633647238926876,
+            "moon_diameter_arcmin": 29.180294923885967,
+            "shadow_diameter_arcmin": 74.25676816781673,
+            "inner_threshold_arcmin": 22.538236621965382,
+            "outer_threshold_arcmin": 51.71853154585135,
+            "window_minimum_arcmin": 26.537318463785766,
+            "minimum_minus_inner_arcmin": 3.9990818418203844,
+            "minimum_minus_outer_arcmin": -25.181213082065582,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.1237377925872352,
+            "source_latitude_arcmin": 20.88354774808773,
+            "fixed_diameter_separation_arcmin": 70.58437803017361,
+            "minus_inner_arcmin": 48.04614140820823,
+            "minus_outer_arcmin": 18.86584648432226,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T04:42:24",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 28.23980323970318,
+          "at_source_opposition": {
+            "latitude_arcmin": 5.446698540797121,
+            "moon_diameter_arcmin": 34.15129656137142,
+            "shadow_diameter_arcmin": 90.53623353727295,
+            "inner_threshold_arcmin": 28.192468487950766,
+            "outer_threshold_arcmin": 62.34376504932219,
+            "window_minimum_arcmin": 5.427307569832833,
+            "minimum_minus_inner_arcmin": -22.76516091811793,
+            "minimum_minus_outer_arcmin": -56.91645747948935,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -0.1798097540701349,
+            "source_latitude_arcmin": 6.359496490350801,
+            "fixed_diameter_separation_arcmin": 12.523448693643806,
+            "minus_inner_arcmin": -15.66901979430696,
+            "minus_outer_arcmin": -49.82031635567838,
+            "classification": "total"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T18:18:30",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -121.85227543115616,
+          "at_source_opposition": {
+            "latitude_arcmin": 26.693327166067373,
+            "moon_diameter_arcmin": 29.182082388724112,
+            "shadow_diameter_arcmin": 74.26273710249832,
+            "inner_threshold_arcmin": 22.540327356887104,
+            "outer_threshold_arcmin": 51.722409745611216,
+            "window_minimum_arcmin": 26.59678360925637,
+            "minimum_minus_inner_arcmin": 4.056456252369266,
+            "minimum_minus_outer_arcmin": -25.125626136354846,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.2639487602451709,
+            "source_latitude_arcmin": 20.225804151116453,
+            "fixed_diameter_separation_arcmin": 78.48772158911491,
+            "minus_inner_arcmin": 55.94739423222781,
+            "minus_outer_arcmin": 26.765311843503696,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T04:53:37",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 39.46675568819046,
+          "at_source_opposition": {
+            "latitude_arcmin": 5.409473252529581,
+            "moon_diameter_arcmin": 34.026846702408214,
+            "shadow_diameter_arcmin": 90.12140439678866,
+            "inner_threshold_arcmin": 28.047278847190224,
+            "outer_threshold_arcmin": 62.074125549598435,
+            "window_minimum_arcmin": 5.390204008752462,
+            "minimum_minus_inner_arcmin": -22.65707483843776,
+            "minimum_minus_outer_arcmin": -56.68392154084597,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -0.2808553121074624,
+            "source_latitude_arcmin": 6.8356273920972415,
+            "fixed_diameter_separation_arcmin": 18.184959297835082,
+            "minus_inner_arcmin": -9.862319549355142,
+            "minus_outer_arcmin": -43.889166251763356,
+            "classification": "total"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T17:36:50",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -163.51690292358398,
+          "at_source_opposition": {
+            "latitude_arcmin": 28.988841775734617,
+            "moon_diameter_arcmin": 29.180852270481086,
+            "shadow_diameter_arcmin": 74.08077073995642,
+            "inner_threshold_arcmin": 22.44995923473767,
+            "outer_threshold_arcmin": 51.63081150521875,
+            "window_minimum_arcmin": 28.883891755571312,
+            "minimum_minus_inner_arcmin": 6.433932520833643,
+            "minimum_minus_outer_arcmin": -22.74691974964744,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.5832283785832715,
+            "source_latitude_arcmin": 20.88354774808773,
+            "fixed_diameter_separation_arcmin": 97.2621515392897,
+            "minus_inner_arcmin": 74.81219230455204,
+            "minus_outer_arcmin": 45.63134003407095,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T03:58:18",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -15.853454545140266,
+          "at_source_opposition": {
+            "latitude_arcmin": 7.480438960974644,
+            "moon_diameter_arcmin": 34.0274327400126,
+            "shadow_diameter_arcmin": 90.28700490933916,
+            "inner_threshold_arcmin": 28.12978608466328,
+            "outer_threshold_arcmin": 62.15721882467588,
+            "window_minimum_arcmin": 7.453813199045827,
+            "minimum_minus_inner_arcmin": -20.675972885617455,
+            "minimum_minus_outer_arcmin": -54.703405625630054,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 0.2208533551805374,
+            "source_latitude_arcmin": 6.359496490350801,
+            "fixed_diameter_separation_arcmin": 14.698215258696761,
+            "minus_inner_arcmin": -13.431570825966519,
+            "minus_outer_arcmin": -47.45900356597912,
+            "classification": "total"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T17:18:35",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -181.76254525780678,
+          "at_source_opposition": {
+            "latitude_arcmin": 29.04886381801033,
+            "moon_diameter_arcmin": 29.182639782290593,
+            "shadow_diameter_arcmin": 74.08673683632576,
+            "inner_threshold_arcmin": 22.45204852701758,
+            "outer_threshold_arcmin": 51.634688309308174,
+            "window_minimum_arcmin": 28.943697666250262,
+            "minimum_minus_inner_arcmin": 6.491649139232681,
+            "minimum_minus_outer_arcmin": -22.690990643057912,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.7234393462412072,
+            "source_latitude_arcmin": 20.225804151116453,
+            "fixed_diameter_separation_arcmin": 105.36583223312797,
+            "minus_inner_arcmin": 82.9137837061104,
+            "minus_outer_arcmin": 53.7311439238198,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T04:09:25",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -4.737250506877899,
+          "at_source_opposition": {
+            "latitude_arcmin": 7.443764240039057,
+            "moon_diameter_arcmin": 34.02662820566609,
+            "shadow_diameter_arcmin": 90.28432833335707,
+            "inner_threshold_arcmin": 28.128850063845487,
+            "outer_threshold_arcmin": 62.155478269511576,
+            "window_minimum_arcmin": 7.4172689223506545,
+            "minimum_minus_inner_arcmin": -20.711581141494833,
+            "minimum_minus_outer_arcmin": -54.73820934716092,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 0.11980779714320988,
+            "source_latitude_arcmin": 6.8356273920972415,
+            "fixed_diameter_separation_arcmin": 9.919670940424428,
+            "minus_inner_arcmin": -18.20917912342106,
+            "minus_outer_arcmin": -52.23580732908715,
+            "classification": "total"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Rahu"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T18:36:44",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -103.61168101429939,
+          "at_source_opposition": {
+            "latitude_arcmin": 89.58511431611603,
+            "moon_diameter_arcmin": 29.180294923885967,
+            "shadow_diameter_arcmin": 74.25676816781673,
+            "inner_threshold_arcmin": 22.538236621965382,
+            "outer_threshold_arcmin": 51.71853154585135,
+            "window_minimum_arcmin": 89.300151996819,
+            "minimum_minus_inner_arcmin": 66.76191537485361,
+            "minimum_minus_outer_arcmin": 37.58162045096765,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.1237377925872352,
+            "source_latitude_arcmin": 84.13283155134512,
+            "fixed_diameter_separation_arcmin": 107.816349410499,
+            "minus_inner_arcmin": 85.27811278853362,
+            "minus_outer_arcmin": 56.09781786464765,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T04:42:24",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 28.23980323970318,
+          "at_source_opposition": {
+            "latitude_arcmin": 69.35855324061826,
+            "moon_diameter_arcmin": 34.15129656137142,
+            "shadow_diameter_arcmin": 90.53623353727295,
+            "inner_threshold_arcmin": 28.192468487950766,
+            "outer_threshold_arcmin": 62.34376504932219,
+            "window_minimum_arcmin": 69.12455530568681,
+            "minimum_minus_inner_arcmin": 40.93208681773605,
+            "minimum_minus_outer_arcmin": 6.780790256364625,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -0.1798097540701349,
+            "source_latitude_arcmin": 70.2405857662496,
+            "fixed_diameter_separation_arcmin": 71.0642910353534,
+            "minus_inner_arcmin": 42.871822547402644,
+            "minus_outer_arcmin": 8.72052598603122,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Rahu",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T18:18:30",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -121.85227543115616,
+          "at_source_opposition": {
+            "latitude_arcmin": 89.64106424781035,
+            "moon_diameter_arcmin": 29.182082388724112,
+            "shadow_diameter_arcmin": 74.26273710249832,
+            "inner_threshold_arcmin": 22.540327356887104,
+            "outer_threshold_arcmin": 51.722409745611216,
+            "window_minimum_arcmin": 89.35592711621133,
+            "minimum_minus_inner_arcmin": 66.81559975932423,
+            "minimum_minus_outer_arcmin": 37.63351737060012,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.2639487602451709,
+            "source_latitude_arcmin": 83.5015151524665,
+            "fixed_diameter_separation_arcmin": 112.79956701800184,
+            "minus_inner_arcmin": 90.25923966111473,
+            "minus_outer_arcmin": 61.07715727239062,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T04:53:37",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 39.46675568819046,
+          "at_source_opposition": {
+            "latitude_arcmin": 69.32232062670461,
+            "moon_diameter_arcmin": 34.026846702408214,
+            "shadow_diameter_arcmin": 90.12140439678866,
+            "inner_threshold_arcmin": 28.047278847190224,
+            "outer_threshold_arcmin": 62.074125549598435,
+            "window_minimum_arcmin": 69.0883137789995,
+            "minimum_minus_inner_arcmin": 41.04103493180928,
+            "minimum_minus_outer_arcmin": 7.014188229401071,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -0.2808553121074624,
+            "source_latitude_arcmin": 70.69555529458509,
+            "fixed_diameter_separation_arcmin": 72.67618923161882,
+            "minus_inner_arcmin": 44.62891038442859,
+            "minus_outer_arcmin": 10.602063682020386,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Rahu",
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T17:36:50",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -163.51690292358398,
+          "at_source_opposition": {
+            "latitude_arcmin": 91.79310919437337,
+            "moon_diameter_arcmin": 29.180852270481086,
+            "shadow_diameter_arcmin": 74.08077073995642,
+            "inner_threshold_arcmin": 22.44995923473767,
+            "outer_threshold_arcmin": 51.63081150521875,
+            "window_minimum_arcmin": 91.50083651681273,
+            "minimum_minus_inner_arcmin": 69.05087728207505,
+            "minimum_minus_outer_arcmin": 39.870025011593974,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.5832283785832715,
+            "source_latitude_arcmin": 84.13283155134512,
+            "fixed_diameter_separation_arcmin": 126.89419569212812,
+            "minus_inner_arcmin": 104.44423645739045,
+            "minus_outer_arcmin": 75.26338418690938,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T03:58:18",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -15.853454545140266,
+          "at_source_opposition": {
+            "latitude_arcmin": 71.3117085715124,
+            "moon_diameter_arcmin": 34.0274327400126,
+            "shadow_diameter_arcmin": 90.28700490933916,
+            "inner_threshold_arcmin": 28.12978608466328,
+            "outer_threshold_arcmin": 62.15721882467588,
+            "window_minimum_arcmin": 71.07983587108477,
+            "minimum_minus_inner_arcmin": 42.95004978642149,
+            "minimum_minus_outer_arcmin": 8.922617046408888,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 0.2208533551805374,
+            "source_latitude_arcmin": 70.2405857662496,
+            "fixed_diameter_separation_arcmin": 71.47960705660088,
+            "minus_inner_arcmin": 43.3498209719376,
+            "minus_outer_arcmin": 9.322388231925004,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Rahu",
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T17:18:35",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -181.76254525780678,
+          "at_source_opposition": {
+            "latitude_arcmin": 91.84937985900682,
+            "moon_diameter_arcmin": 29.182639782290593,
+            "shadow_diameter_arcmin": 74.08673683632576,
+            "inner_threshold_arcmin": 22.45204852701758,
+            "outer_threshold_arcmin": 51.634688309308174,
+            "window_minimum_arcmin": 91.55693126832533,
+            "minimum_minus_inner_arcmin": 69.10488274130775,
+            "minimum_minus_outer_arcmin": 39.922242959017154,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 1.7234393462412072,
+            "source_latitude_arcmin": 83.5015151524665,
+            "fixed_diameter_separation_arcmin": 132.91116763228717,
+            "minus_inner_arcmin": 110.4591191052696,
+            "minus_outer_arcmin": 81.276479322979,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T04:09:25",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -4.737250506877899,
+          "at_source_opposition": {
+            "latitude_arcmin": 71.27666383817389,
+            "moon_diameter_arcmin": 34.02662820566609,
+            "shadow_diameter_arcmin": 90.28432833335707,
+            "inner_threshold_arcmin": 28.128850063845487,
+            "outer_threshold_arcmin": 62.155478269511576,
+            "window_minimum_arcmin": 71.04490425377982,
+            "minimum_minus_inner_arcmin": 42.91605418993433,
+            "minimum_minus_outer_arcmin": 8.889425984268243,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 0.11980779714320988,
+            "source_latitude_arcmin": 70.69555529458509,
+            "fixed_diameter_separation_arcmin": 71.06008449286033,
+            "minus_inner_arcmin": 42.931234429014836,
+            "minus_outer_arcmin": 8.90460622334875,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T03:37:05",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 436.7253164201975,
+          "at_source_opposition": {
+            "latitude_arcmin": 24.8657534714572,
+            "moon_diameter_arcmin": 29.179940191225867,
+            "shadow_diameter_arcmin": 74.25526822229565,
+            "inner_threshold_arcmin": 22.537664015534894,
+            "outer_threshold_arcmin": 51.71760420676076,
+            "window_minimum_arcmin": 24.7758184638695,
+            "minimum_minus_inner_arcmin": 2.2381544483346048,
+            "minimum_minus_outer_arcmin": -26.941785742891263,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -3.0280485185353427,
+            "source_latitude_arcmin": 40.3144706042546,
+            "fixed_diameter_separation_arcmin": 186.1019525160228,
+            "minus_inner_arcmin": 163.56428850048792,
+            "minus_outer_arcmin": 134.38434830926204,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T13:37:09",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 562.9886689782143,
+          "at_source_opposition": {
+            "latitude_arcmin": 3.6736321283428897,
+            "moon_diameter_arcmin": 34.1514776143663,
+            "shadow_diameter_arcmin": 90.53701437102306,
+            "inner_threshold_arcmin": 28.19276837832838,
+            "outer_threshold_arcmin": 62.34424599269468,
+            "window_minimum_arcmin": 3.6605535315918747,
+            "minimum_minus_inner_arcmin": -24.532214846736508,
+            "minimum_minus_outer_arcmin": -58.68369246110281,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -5.024662405851814,
+            "source_latitude_arcmin": 29.13745183111924,
+            "fixed_diameter_separation_arcmin": 302.88451157697176,
+            "minus_inner_arcmin": 274.6917431986434,
+            "minus_outer_arcmin": 240.54026558427708,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T03:18:50",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 418.48216988146305,
+          "at_source_opposition": {
+            "latitude_arcmin": 24.925442320961242,
+            "moon_diameter_arcmin": 29.18172767984305,
+            "shadow_diameter_arcmin": 74.26123723739417,
+            "inner_threshold_arcmin": 22.53975477877556,
+            "outer_threshold_arcmin": 51.72148245861861,
+            "window_minimum_arcmin": 24.835292427806696,
+            "minimum_minus_inner_arcmin": 2.295537649031136,
+            "minimum_minus_outer_arcmin": -26.886190030811914,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -2.8886782028682774,
+            "source_latitude_arcmin": 39.666508089530296,
+            "fixed_diameter_separation_arcmin": 177.8018396952952,
+            "minus_inner_arcmin": 155.26208491651965,
+            "minus_outer_arcmin": 126.08035723667659,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T13:48:30",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 574.343393817544,
+          "at_source_opposition": {
+            "latitude_arcmin": 3.6359833692899692,
+            "moon_diameter_arcmin": 34.0270081743005,
+            "shadow_diameter_arcmin": 90.12212000264464,
+            "inner_threshold_arcmin": 28.04755591417207,
+            "outer_threshold_arcmin": 62.07456408847257,
+            "window_minimum_arcmin": 3.6230315467416254,
+            "minimum_minus_inner_arcmin": -24.424524367430443,
+            "minimum_minus_outer_arcmin": -58.45153254173094,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -5.119192769194143,
+            "source_latitude_arcmin": 29.58090316910225,
+            "fixed_diameter_separation_arcmin": 308.572705244178,
+            "minus_inner_arcmin": 280.52514933000595,
+            "minus_outer_arcmin": 246.4981411557054,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon",
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T02:37:26",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 377.08689719438553,
+          "at_source_opposition": {
+            "latitude_arcmin": 27.21043007066131,
+            "moon_diameter_arcmin": 29.18049505562117,
+            "shadow_diameter_arcmin": 74.07935117239961,
+            "inner_threshold_arcmin": 22.449428058389223,
+            "outer_threshold_arcmin": 51.62992311401039,
+            "window_minimum_arcmin": 27.111918186540954,
+            "minimum_minus_inner_arcmin": 4.662490128151731,
+            "minimum_minus_outer_arcmin": -24.518004927469434,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -2.5685579325393064,
+            "source_latitude_arcmin": 40.3144706042546,
+            "fixed_diameter_separation_arcmin": 159.29915257219497,
+            "minus_inner_arcmin": 136.84972451380574,
+            "minus_outer_arcmin": 107.66922945818459,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T12:52:52",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 518.7164106220007,
+          "at_source_opposition": {
+            "latitude_arcmin": 5.718497747346566,
+            "moon_diameter_arcmin": 34.15123127953677,
+            "shadow_diameter_arcmin": 90.74300987760701,
+            "inner_threshold_arcmin": 28.295889299035117,
+            "outer_threshold_arcmin": 62.44712057857189,
+            "window_minimum_arcmin": 5.698158822243392,
+            "minimum_minus_inner_arcmin": -22.597730476791725,
+            "minimum_minus_outer_arcmin": -56.7489617563285,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -4.623999296601141,
+            "source_latitude_arcmin": 29.13745183111924,
+            "fixed_diameter_separation_arcmin": 278.9658066521685,
+            "minus_inner_arcmin": 250.6699173531334,
+            "minus_outer_arcmin": 216.51868607359663,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon",
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T02:19:11",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 358.8386879861355,
+          "at_source_opposition": {
+            "latitude_arcmin": 27.27046098388893,
+            "moon_diameter_arcmin": 29.18228259127873,
+            "shadow_diameter_arcmin": 74.08531734918529,
+            "inner_threshold_arcmin": 22.451517378953277,
+            "outer_threshold_arcmin": 51.63379997023201,
+            "window_minimum_arcmin": 27.17173286371896,
+            "minimum_minus_inner_arcmin": 4.720215484765685,
+            "minimum_minus_outer_arcmin": -24.46206710651305,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -2.429187616872241,
+            "source_latitude_arcmin": 39.666508089530296,
+            "fixed_diameter_separation_arcmin": 151.05251002446914,
+            "minus_inner_arcmin": 128.60099264551587,
+            "minus_outer_arcmin": 99.41871005423712,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T13:04:03",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 529.8918358236551,
+          "at_source_opposition": {
+            "latitude_arcmin": 5.681676466883497,
+            "moon_diameter_arcmin": 34.026788453938984,
+            "shadow_diameter_arcmin": 90.32820615919228,
+            "inner_threshold_arcmin": 28.150708852626646,
+            "outer_threshold_arcmin": 62.17749730656563,
+            "window_minimum_arcmin": 5.661457248958995,
+            "minimum_minus_inner_arcmin": -22.48925160366765,
+            "minimum_minus_outer_arcmin": -56.51604005760663,
+            "classification": "total_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -4.718529659943471,
+            "source_latitude_arcmin": 29.58090316910225,
+            "fixed_diameter_separation_arcmin": 284.6529634109898,
+            "minus_inner_arcmin": 256.5022545583632,
+            "minus_outer_arcmin": 222.47546610442419,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon",
+        "Rahu"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T03:37:05",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 436.7253164201975,
+          "at_source_opposition": {
+            "latitude_arcmin": 87.92771390911327,
+            "moon_diameter_arcmin": 29.179940191225867,
+            "shadow_diameter_arcmin": 74.25526822229565,
+            "inner_threshold_arcmin": 22.537664015534894,
+            "outer_threshold_arcmin": 51.71760420676076,
+            "window_minimum_arcmin": 87.64802250488358,
+            "minimum_minus_inner_arcmin": 65.1103584893487,
+            "minimum_minus_outer_arcmin": 35.930418298122824,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -3.0280485185353427,
+            "source_latitude_arcmin": 102.45356097195155,
+            "fixed_diameter_separation_arcmin": 208.57951084899997,
+            "minus_inner_arcmin": 186.0418468334651,
+            "minus_outer_arcmin": 156.8619066422392,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T13:37:09",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 562.9886689782143,
+          "at_source_opposition": {
+            "latitude_arcmin": 67.6327685991629,
+            "moon_diameter_arcmin": 34.1514776143663,
+            "shadow_diameter_arcmin": 90.53701437102306,
+            "inner_threshold_arcmin": 28.19276837832838,
+            "outer_threshold_arcmin": 62.34424599269468,
+            "window_minimum_arcmin": 67.40459340238635,
+            "minimum_minus_inner_arcmin": 39.21182502405797,
+            "minimum_minus_outer_arcmin": 5.060347409691673,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -5.024662405851814,
+            "source_latitude_arcmin": 91.93243112129643,
+            "fixed_diameter_separation_arcmin": 315.1850379473649,
+            "minus_inner_arcmin": 286.9922695690365,
+            "minus_outer_arcmin": 252.8407919546702,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon",
+        "Rahu",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T03:18:50",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 418.48216988146305,
+          "at_source_opposition": {
+            "latitude_arcmin": 87.9836722055233,
+            "moon_diameter_arcmin": 29.18172767984305,
+            "shadow_diameter_arcmin": 74.26123723739417,
+            "inner_threshold_arcmin": 22.53975477877556,
+            "outer_threshold_arcmin": 51.72148245861861,
+            "window_minimum_arcmin": 87.70380590342045,
+            "minimum_minus_inner_arcmin": 65.16405112464489,
+            "minimum_minus_outer_arcmin": 35.982323444801835,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -2.8886782028682774,
+            "source_latitude_arcmin": 101.84062345802313,
+            "fixed_diameter_separation_arcmin": 201.02630405330925,
+            "minus_inner_arcmin": 178.48654927453367,
+            "minus_outer_arcmin": 149.30482159469062,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T13:48:30",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 574.343393817544,
+          "at_source_opposition": {
+            "latitude_arcmin": 67.59612380701802,
+            "moon_diameter_arcmin": 34.0270081743005,
+            "shadow_diameter_arcmin": 90.12212000264464,
+            "inner_threshold_arcmin": 28.04755591417207,
+            "outer_threshold_arcmin": 62.07456408847257,
+            "window_minimum_arcmin": 67.36794433487321,
+            "minimum_minus_inner_arcmin": 39.32038842070115,
+            "minimum_minus_outer_arcmin": 5.293380246400645,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -5.119192769194143,
+            "source_latitude_arcmin": 92.3481667506555,
+            "fixed_diameter_separation_arcmin": 320.7339528201176,
+            "minus_inner_arcmin": 292.68639690594557,
+            "minus_outer_arcmin": 258.65938873164504,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon",
+        "Rahu",
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T02:37:26",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 377.08689719438553,
+          "at_source_opposition": {
+            "latitude_arcmin": 90.12584822086713,
+            "moon_diameter_arcmin": 29.18049505562117,
+            "shadow_diameter_arcmin": 74.07935117239961,
+            "inner_threshold_arcmin": 22.449428058389223,
+            "outer_threshold_arcmin": 51.62992311401039,
+            "window_minimum_arcmin": 89.83888313853527,
+            "minimum_minus_inner_arcmin": 67.38945508014604,
+            "minimum_minus_outer_arcmin": 38.20896002452488,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -2.5685579325393064,
+            "source_latitude_arcmin": 102.45356097195155,
+            "fixed_diameter_separation_arcmin": 185.06132936394772,
+            "minus_inner_arcmin": 162.6119013055585,
+            "minus_outer_arcmin": 133.43140624993734,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T12:52:52",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 518.7164106220007,
+          "at_source_opposition": {
+            "latitude_arcmin": 69.62310446832643,
+            "moon_diameter_arcmin": 34.15123127953677,
+            "shadow_diameter_arcmin": 90.74300987760701,
+            "inner_threshold_arcmin": 28.295889299035117,
+            "outer_threshold_arcmin": 62.44712057857189,
+            "window_minimum_arcmin": 69.38844121324,
+            "minimum_minus_inner_arcmin": 41.09255191420488,
+            "minimum_minus_outer_arcmin": 6.941320634668109,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -4.623999296601141,
+            "source_latitude_arcmin": 91.93243112129643,
+            "fixed_diameter_separation_arcmin": 292.27470310267387,
+            "minus_inner_arcmin": 263.97881380363873,
+            "minus_outer_arcmin": 229.82758252410198,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Moon",
+        "Rahu",
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -0.0,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-28T02:19:11",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": 358.8386879861355,
+          "at_source_opposition": {
+            "latitude_arcmin": 90.18212720201797,
+            "moon_diameter_arcmin": 29.18228259127873,
+            "shadow_diameter_arcmin": 74.08531734918529,
+            "inner_threshold_arcmin": 22.451517378953277,
+            "outer_threshold_arcmin": 51.63379997023201,
+            "window_minimum_arcmin": 89.89498612052724,
+            "minimum_minus_inner_arcmin": 67.44346874157395,
+            "minimum_minus_outer_arcmin": 38.261186150295224,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -2.429187616872241,
+            "source_latitude_arcmin": 101.84062345802313,
+            "fixed_diameter_separation_arcmin": 177.8059096514917,
+            "minus_inner_arcmin": 155.35439227253843,
+            "minus_outer_arcmin": 126.17210968125968,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-16T13:04:03",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": 529.8918358236551,
+          "at_source_opposition": {
+            "latitude_arcmin": 69.58726508867572,
+            "moon_diameter_arcmin": 34.026788453938984,
+            "shadow_diameter_arcmin": 90.32820615919228,
+            "inner_threshold_arcmin": 28.150708852626646,
+            "outer_threshold_arcmin": 62.17749730656563,
+            "window_minimum_arcmin": 69.35259200362277,
+            "minimum_minus_inner_arcmin": 41.201883150996125,
+            "minimum_minus_outer_arcmin": 7.175094697057148,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": -4.718529659943471,
+            "source_latitude_arcmin": 92.3481667506555,
+            "fixed_diameter_separation_arcmin": 297.7926521064033,
+            "minus_inner_arcmin": 269.6419432537767,
+            "minus_outer_arcmin": 235.61515479983768,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T19:47:38",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1472.719658240676,
+          "at_source_opposition": {
+            "latitude_arcmin": 79.56538445192271,
+            "moon_diameter_arcmin": 29.267769541011944,
+            "shadow_diameter_arcmin": 74.63564360339709,
+            "inner_threshold_arcmin": 22.68393703119257,
+            "outer_threshold_arcmin": 51.951706572204515,
+            "window_minimum_arcmin": 79.3004295713205,
+            "minimum_minus_inner_arcmin": 56.616492540127936,
+            "minimum_minus_outer_arcmin": 27.348722999115992,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 11.658579855802827,
+            "source_latitude_arcmin": 20.88354774808773,
+            "fixed_diameter_separation_arcmin": 699.8264541166045,
+            "minus_inner_arcmin": 677.1425170854119,
+            "minus_outer_arcmin": 647.8747475444,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T08:58:25",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1155.7397031784058,
+          "at_source_opposition": {
+            "latitude_arcmin": 59.261961433212036,
+            "moon_diameter_arcmin": 33.77107192240975,
+            "shadow_diameter_arcmin": 89.07828334759924,
+            "inner_threshold_arcmin": 27.653605712594743,
+            "outer_threshold_arcmin": 61.4246776350045,
+            "window_minimum_arcmin": 59.06150059659094,
+            "minimum_minus_inner_arcmin": 31.407894883996196,
+            "minimum_minus_outer_arcmin": -2.3631770384135606,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.507957196924991,
+            "source_latitude_arcmin": 6.359496490350801,
+            "fixed_diameter_separation_arcmin": 630.5095044678379,
+            "minus_inner_arcmin": 602.8558987552432,
+            "minus_outer_arcmin": 569.0848268328334,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T19:30:01",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1490.3329389542341,
+          "at_source_opposition": {
+            "latitude_arcmin": 79.62054845782446,
+            "moon_diameter_arcmin": 29.269457416218902,
+            "shadow_diameter_arcmin": 74.64128166544394,
+            "inner_threshold_arcmin": 22.68591212461252,
+            "outer_threshold_arcmin": 51.95536954083142,
+            "window_minimum_arcmin": 79.35541263046797,
+            "minimum_minus_inner_arcmin": 56.669500505855446,
+            "minimum_minus_outer_arcmin": 27.400043089636547,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 11.798790823460763,
+            "source_latitude_arcmin": 20.225804151116453,
+            "fixed_diameter_separation_arcmin": 708.2163206100056,
+            "minus_inner_arcmin": 685.5304084853931,
+            "minus_outer_arcmin": 656.2609510691742,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T09:07:50",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1146.3267581909895,
+          "at_source_opposition": {
+            "latitude_arcmin": 59.23140718107532,
+            "moon_diameter_arcmin": 33.6219054014844,
+            "shadow_diameter_arcmin": 88.5810634751976,
+            "inner_threshold_arcmin": 27.4795790368566,
+            "outer_threshold_arcmin": 61.101484438341,
+            "window_minimum_arcmin": 59.030910873882455,
+            "minimum_minus_inner_arcmin": 31.551331837025856,
+            "minimum_minus_outer_arcmin": -2.0705735644585417,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.406911638887664,
+            "source_latitude_arcmin": 6.8356273920972415,
+            "fixed_diameter_separation_arcmin": 624.452112892942,
+            "minus_inner_arcmin": 596.9725338560853,
+            "minus_outer_arcmin": 563.350628454601,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T18:41:31",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1538.8340210169554,
+          "at_source_opposition": {
+            "latitude_arcmin": 82.06770410779193,
+            "moon_diameter_arcmin": 29.268352287618743,
+            "shadow_diameter_arcmin": 74.54840585952088,
+            "inner_threshold_arcmin": 22.640026785951072,
+            "outer_threshold_arcmin": 51.90837907356981,
+            "window_minimum_arcmin": 81.79428285186154,
+            "minimum_minus_inner_arcmin": 59.15425606591047,
+            "minimum_minus_outer_arcmin": 29.885903778291727,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 12.164641385936392,
+            "source_latitude_arcmin": 20.88354774808773,
+            "fixed_diameter_separation_arcmin": 730.1771858534871,
+            "minus_inner_arcmin": 707.5371590675361,
+            "minus_outer_arcmin": 678.2688067799173,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T08:22:47",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1191.378942579031,
+          "at_source_opposition": {
+            "latitude_arcmin": 60.846407739827555,
+            "moon_diameter_arcmin": 33.77093738886699,
+            "shadow_diameter_arcmin": 89.26950593318965,
+            "inner_threshold_arcmin": 27.74928427216133,
+            "outer_threshold_arcmin": 61.520221661028316,
+            "window_minimum_arcmin": 60.64077391522169,
+            "minimum_minus_inner_arcmin": 32.89148964306037,
+            "minimum_minus_outer_arcmin": -0.8794477458066225,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.833522318911434,
+            "source_latitude_arcmin": 6.359496490350801,
+            "fixed_diameter_separation_arcmin": 650.0424479980354,
+            "minus_inner_arcmin": 622.2931637258741,
+            "minus_outer_arcmin": 588.522226337007,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T18:24:00",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1556.358727812767,
+          "at_source_opposition": {
+            "latitude_arcmin": 82.12274121846325,
+            "moon_diameter_arcmin": 29.319894088680076,
+            "shadow_diameter_arcmin": 74.72022216082529,
+            "inner_threshold_arcmin": 22.700164036072607,
+            "outer_threshold_arcmin": 52.02005812475268,
+            "window_minimum_arcmin": 81.84922277491147,
+            "minimum_minus_inner_arcmin": 59.14905873883886,
+            "minimum_minus_outer_arcmin": 29.829164650158788,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 12.304852353594327,
+            "source_latitude_arcmin": 20.225804151116453,
+            "fixed_diameter_separation_arcmin": 738.5681365663431,
+            "minus_inner_arcmin": 715.8679725302705,
+            "minus_outer_arcmin": 686.5480784415904,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T08:32:01",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1182.1402010321617,
+          "at_source_opposition": {
+            "latitude_arcmin": 60.816592698037454,
+            "moon_diameter_arcmin": 33.6217919477446,
+            "shadow_diameter_arcmin": 88.77235752641224,
+            "inner_threshold_arcmin": 27.57528278933382,
+            "outer_threshold_arcmin": 61.19707473707842,
+            "window_minimum_arcmin": 60.61091813530468,
+            "minimum_minus_inner_arcmin": 33.03563534597086,
+            "minimum_minus_outer_arcmin": -0.5861566017737374,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.732476760874079,
+            "source_latitude_arcmin": 6.8356273920972415,
+            "fixed_diameter_separation_arcmin": 643.9848853222965,
+            "minus_inner_arcmin": 616.4096025329626,
+            "minus_outer_arcmin": 582.787810585218,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Rahu"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T19:47:38",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1472.719658240676,
+          "at_source_opposition": {
+            "latitude_arcmin": 138.49889088888267,
+            "moon_diameter_arcmin": 29.267769541011944,
+            "shadow_diameter_arcmin": 74.63564360339709,
+            "inner_threshold_arcmin": 22.68393703119257,
+            "outer_threshold_arcmin": 51.951706572204515,
+            "window_minimum_arcmin": 138.13452312981946,
+            "minimum_minus_inner_arcmin": 115.45058609862689,
+            "minimum_minus_outer_arcmin": 86.18281655761494,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 11.658579855802827,
+            "source_latitude_arcmin": 84.13283155134512,
+            "fixed_diameter_separation_arcmin": 704.5560848220107,
+            "minus_inner_arcmin": 681.8721477908181,
+            "minus_outer_arcmin": 652.6043782498061,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T08:58:25",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1155.7397031784058,
+          "at_source_opposition": {
+            "latitude_arcmin": 120.03273340974248,
+            "moon_diameter_arcmin": 33.77107192240975,
+            "shadow_diameter_arcmin": 89.07828334759924,
+            "inner_threshold_arcmin": 27.653605712594743,
+            "outer_threshold_arcmin": 61.4246776350045,
+            "window_minimum_arcmin": 119.6966077066896,
+            "minimum_minus_inner_arcmin": 92.04300199409487,
+            "minimum_minus_outer_arcmin": 58.271930071685105,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.507957196924991,
+            "source_latitude_arcmin": 70.2405857662496,
+            "fixed_diameter_separation_arcmin": 634.3780670211208,
+            "minus_inner_arcmin": 606.7244613085261,
+            "minus_outer_arcmin": 572.9533893861163,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Rahu",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T19:30:01",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1490.3329389542341,
+          "at_source_opposition": {
+            "latitude_arcmin": 138.5478970522652,
+            "moon_diameter_arcmin": 29.269457416218902,
+            "shadow_diameter_arcmin": 74.64128166544394,
+            "inner_threshold_arcmin": 22.68591212461252,
+            "outer_threshold_arcmin": 51.95536954083142,
+            "window_minimum_arcmin": 138.18340415145454,
+            "minimum_minus_inner_arcmin": 115.49749202684202,
+            "minimum_minus_outer_arcmin": 86.22803461062313,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 11.798790823460763,
+            "source_latitude_arcmin": 83.5015151524665,
+            "fixed_diameter_separation_arcmin": 712.8350276589756,
+            "minus_inner_arcmin": 690.1491155343631,
+            "minus_outer_arcmin": 660.8796581181442,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T09:07:50",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1146.3267581909895,
+          "at_source_opposition": {
+            "latitude_arcmin": 120.00496950026663,
+            "moon_diameter_arcmin": 33.6219054014844,
+            "shadow_diameter_arcmin": 88.5810634751976,
+            "inner_threshold_arcmin": 27.4795790368566,
+            "outer_threshold_arcmin": 61.101484438341,
+            "window_minimum_arcmin": 119.66784476842935,
+            "minimum_minus_inner_arcmin": 92.18826573157276,
+            "minimum_minus_outer_arcmin": 58.56636033008835,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.406911638887664,
+            "source_latitude_arcmin": 70.69555529458509,
+            "fixed_diameter_separation_arcmin": 628.4039918977485,
+            "minus_inner_arcmin": 600.9244128608918,
+            "minus_outer_arcmin": 567.3025074594075,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Rahu",
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T18:41:31",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1538.8340210169554,
+          "at_source_opposition": {
+            "latitude_arcmin": 140.7218818389804,
+            "moon_diameter_arcmin": 29.268352287618743,
+            "shadow_diameter_arcmin": 74.54840585952088,
+            "inner_threshold_arcmin": 22.640026785951072,
+            "outer_threshold_arcmin": 51.90837907356981,
+            "window_minimum_arcmin": 140.35148459483895,
+            "minimum_minus_inner_arcmin": 117.71145780888787,
+            "minimum_minus_outer_arcmin": 88.44310552126913,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 12.164641385936392,
+            "source_latitude_arcmin": 84.13283155134512,
+            "fixed_diameter_separation_arcmin": 734.7114627656345,
+            "minus_inner_arcmin": 712.0714359796834,
+            "minus_outer_arcmin": 682.8030836920647,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T08:22:47",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1191.378942579031,
+          "at_source_opposition": {
+            "latitude_arcmin": 121.47248142351638,
+            "moon_diameter_arcmin": 33.77093738886699,
+            "shadow_diameter_arcmin": 89.26950593318965,
+            "inner_threshold_arcmin": 27.74928427216133,
+            "outer_threshold_arcmin": 61.520221661028316,
+            "window_minimum_arcmin": 121.13321621291026,
+            "minimum_minus_inner_arcmin": 93.38393194074892,
+            "minimum_minus_outer_arcmin": 59.61299455188194,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.833522318911434,
+            "source_latitude_arcmin": 70.2405857662496,
+            "fixed_diameter_separation_arcmin": 653.7954426978317,
+            "minus_inner_arcmin": 626.0461584256705,
+            "minus_outer_arcmin": 592.2752210368034,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Rahu",
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -0.0,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-26T18:24:00",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1556.358727812767,
+          "at_source_opposition": {
+            "latitude_arcmin": 140.77077527218148,
+            "moon_diameter_arcmin": 29.319894088680076,
+            "shadow_diameter_arcmin": 74.72022216082529,
+            "inner_threshold_arcmin": 22.700164036072607,
+            "outer_threshold_arcmin": 52.02005812475268,
+            "window_minimum_arcmin": 140.40036612793568,
+            "minimum_minus_inner_arcmin": 117.70020209186308,
+            "minimum_minus_outer_arcmin": 88.380308003183,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 12.304852353594327,
+            "source_latitude_arcmin": 83.5015151524665,
+            "fixed_diameter_separation_arcmin": 742.9981912698568,
+            "minus_inner_arcmin": 720.2980272337842,
+            "minus_outer_arcmin": 690.978133145104,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T08:32:01",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -1182.1402010321617,
+          "at_source_opposition": {
+            "latitude_arcmin": 121.44538921659294,
+            "moon_diameter_arcmin": 33.6217919477446,
+            "shadow_diameter_arcmin": 88.77235752641224,
+            "inner_threshold_arcmin": 27.57528278933382,
+            "outer_threshold_arcmin": 61.19707473707842,
+            "window_minimum_arcmin": 121.10596599410093,
+            "minimum_minus_inner_arcmin": 93.53068320476712,
+            "minimum_minus_outer_arcmin": 59.90889125702251,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 10.732476760874079,
+            "source_latitude_arcmin": 70.69555529458509,
+            "fixed_diameter_separation_arcmin": 647.8176195968565,
+            "minus_inner_arcmin": 620.2423368075226,
+            "minus_outer_arcmin": 586.6205448597781,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T04:47:43",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -932.6371843367815,
+          "at_source_opposition": {
+            "latitude_arcmin": 77.87386067888367,
+            "moon_diameter_arcmin": 29.267435718681742,
+            "shadow_diameter_arcmin": 74.63416868256802,
+            "inner_threshold_arcmin": 22.68336648194314,
+            "outer_threshold_arcmin": 51.95080220062488,
+            "window_minimum_arcmin": 77.6145375479963,
+            "minimum_minus_inner_arcmin": 54.93117106605317,
+            "minimum_minus_outer_arcmin": 25.66373534737143,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 7.506793544680249,
+            "source_latitude_arcmin": 40.3144706042546,
+            "fixed_diameter_separation_arcmin": 452.20821985113486,
+            "minus_inner_arcmin": 429.5248533691917,
+            "minus_outer_arcmin": 400.25741765051,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T17:53:48",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -620.3545229136944,
+          "at_source_opposition": {
+            "latitude_arcmin": 57.52411441180079,
+            "moon_diameter_arcmin": 33.771197157090555,
+            "shadow_diameter_arcmin": 89.07880680391992,
+            "inner_threshold_arcmin": 27.65380482341468,
+            "outer_threshold_arcmin": 61.425001980505236,
+            "window_minimum_arcmin": 57.32953227145054,
+            "minimum_minus_inner_arcmin": 29.675727448035857,
+            "minimum_minus_outer_arcmin": -4.095469709054697,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.663104545143312,
+            "source_latitude_arcmin": 29.13745183111924,
+            "fixed_diameter_separation_arcmin": 341.0332860886354,
+            "minus_inner_arcmin": 313.3794812652207,
+            "minus_outer_arcmin": 279.6082841081302,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T04:30:06",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -950.2528542280197,
+          "at_source_opposition": {
+            "latitude_arcmin": 77.92903280794172,
+            "moon_diameter_arcmin": 29.269123614906743,
+            "shadow_diameter_arcmin": 74.63980681652056,
+            "inner_threshold_arcmin": 22.685341600806908,
+            "outer_threshold_arcmin": 51.954465215713654,
+            "window_minimum_arcmin": 77.66952864419548,
+            "minimum_minus_inner_arcmin": 54.98418704338857,
+            "minimum_minus_outer_arcmin": 25.715063428481827,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 7.646163860347315,
+            "source_latitude_arcmin": 39.666508089530296,
+            "fixed_diameter_separation_arcmin": 460.4814765758006,
+            "minus_inner_arcmin": 437.7961349749937,
+            "minus_outer_arcmin": 408.527011360087,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T18:03:22",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -610.7833403348923,
+          "at_source_opposition": {
+            "latitude_arcmin": 57.493046653275826,
+            "moon_diameter_arcmin": 33.622011000895405,
+            "shadow_diameter_arcmin": 88.58152151176276,
+            "inner_threshold_arcmin": 27.479755255433677,
+            "outer_threshold_arcmin": 61.101766256329086,
+            "window_minimum_arcmin": 57.298434836514694,
+            "minimum_minus_inner_arcmin": 29.818679581081017,
+            "minimum_minus_outer_arcmin": -3.8033314198143913,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.568574181800983,
+            "source_latitude_arcmin": 29.58090316910225,
+            "fixed_diameter_separation_arcmin": 335.42137102142664,
+            "minus_inner_arcmin": 307.94161576599294,
+            "minus_outer_arcmin": 274.31960476509755,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon",
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T03:41:44",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -998.6187529563904,
+          "at_source_opposition": {
+            "latitude_arcmin": 80.37112587358286,
+            "moon_diameter_arcmin": 29.268017294697433,
+            "shadow_diameter_arcmin": 74.54697178487527,
+            "inner_threshold_arcmin": 22.63947724508892,
+            "outer_threshold_arcmin": 51.90749453978635,
+            "window_minimum_arcmin": 80.10335598798859,
+            "minimum_minus_inner_arcmin": 57.463878742899674,
+            "minimum_minus_outer_arcmin": 28.195861448202244,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 8.012855074813814,
+            "source_latitude_arcmin": 40.3144706042546,
+            "fixed_diameter_separation_arcmin": 482.45860315678016,
+            "minus_inner_arcmin": 459.81912591169123,
+            "minus_outer_arcmin": 430.5511086169938,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T17:17:55",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -656.2378185242414,
+          "at_source_opposition": {
+            "latitude_arcmin": 59.11941684123393,
+            "moon_diameter_arcmin": 33.77106170222239,
+            "shadow_diameter_arcmin": 89.27009776492017,
+            "inner_threshold_arcmin": 27.749518031348888,
+            "outer_threshold_arcmin": 61.52057973357128,
+            "window_minimum_arcmin": 58.91961976635174,
+            "minimum_minus_inner_arcmin": 31.17010173500285,
+            "minimum_minus_outer_arcmin": -2.600959967219545,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.988669667129727,
+            "source_latitude_arcmin": 29.13745183111924,
+            "fixed_diameter_separation_arcmin": 360.4996295066191,
+            "minus_inner_arcmin": 332.7501114752702,
+            "minus_outer_arcmin": 298.9790497730478,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon",
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 0.0,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T03:24:08",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1016.2160108238459,
+          "at_source_opposition": {
+            "latitude_arcmin": 80.42639137358478,
+            "moon_diameter_arcmin": 29.31957183762813,
+            "shadow_diameter_arcmin": 74.71883060152544,
+            "inner_threshold_arcmin": 22.699629381948654,
+            "outer_threshold_arcmin": 52.019201219576786,
+            "window_minimum_arcmin": 80.15877901630626,
+            "minimum_minus_inner_arcmin": 57.4591496343576,
+            "minimum_minus_outer_arcmin": 28.13957779672947,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 8.15222539048088,
+            "source_latitude_arcmin": 39.666508089530296,
+            "fixed_diameter_separation_arcmin": 490.7392745704595,
+            "minus_inner_arcmin": 468.0396451885108,
+            "minus_outer_arcmin": 438.72007335088267,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T17:27:19",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -646.8420980125666,
+          "at_source_opposition": {
+            "latitude_arcmin": 59.08909534401683,
+            "moon_diameter_arcmin": 33.62189677002295,
+            "shadow_diameter_arcmin": 88.77288444002302,
+            "inner_threshold_arcmin": 27.575493835000035,
+            "outer_threshold_arcmin": 61.19739060502299,
+            "window_minimum_arcmin": 58.8892632449113,
+            "minimum_minus_inner_arcmin": 31.313769409911263,
+            "minimum_minus_outer_arcmin": -2.3081273601116905,
+            "classification": "partial_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.894139303787426,
+            "source_latitude_arcmin": 29.58090316910225,
+            "fixed_diameter_separation_arcmin": 354.88334859376823,
+            "minus_inner_arcmin": 327.3078547587682,
+            "minus_outer_arcmin": 293.68595798874526,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon",
+        "Rahu"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T04:47:43",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -932.6371843367815,
+          "at_source_opposition": {
+            "latitude_arcmin": 136.9961883742294,
+            "moon_diameter_arcmin": 29.267435718681742,
+            "shadow_diameter_arcmin": 74.63416868256802,
+            "inner_threshold_arcmin": 22.68336648194314,
+            "outer_threshold_arcmin": 51.95080220062488,
+            "window_minimum_arcmin": 136.6357724956691,
+            "minimum_minus_inner_arcmin": 113.95240601372596,
+            "minimum_minus_outer_arcmin": 84.68497029504422,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 7.506793544680249,
+            "source_latitude_arcmin": 102.45356097195155,
+            "fixed_diameter_separation_arcmin": 461.91314087895836,
+            "minus_inner_arcmin": 439.2297743970152,
+            "minus_outer_arcmin": 409.9623386783335,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T17:53:48",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -620.3545229136944,
+          "at_source_opposition": {
+            "latitude_arcmin": 118.42591145063527,
+            "moon_diameter_arcmin": 33.771197157090555,
+            "shadow_diameter_arcmin": 89.07880680391992,
+            "inner_threshold_arcmin": 27.65380482341468,
+            "outer_threshold_arcmin": 61.425001980505236,
+            "window_minimum_arcmin": 118.07468098322069,
+            "minimum_minus_inner_arcmin": 90.420876159806,
+            "minimum_minus_outer_arcmin": 56.64967900271545,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.663104545143312,
+            "source_latitude_arcmin": 91.93243112129643,
+            "fixed_diameter_separation_arcmin": 352.0032429013604,
+            "minus_inner_arcmin": 324.3494380779457,
+            "minus_outer_arcmin": 290.5782409208552,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon",
+        "Rahu",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -0.0,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T04:30:06",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -950.2528542280197,
+          "at_source_opposition": {
+            "latitude_arcmin": 137.04520175399728,
+            "moon_diameter_arcmin": 29.269123614906743,
+            "shadow_diameter_arcmin": 74.63980681652056,
+            "inner_threshold_arcmin": 22.685341600806908,
+            "outer_threshold_arcmin": 51.954465215713654,
+            "window_minimum_arcmin": 136.68466067331914,
+            "minimum_minus_inner_arcmin": 113.99931907251224,
+            "minimum_minus_outer_arcmin": 84.73019545760549,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 7.646163860347315,
+            "source_latitude_arcmin": 101.84062345802313,
+            "fixed_diameter_separation_arcmin": 469.93751817846135,
+            "minus_inner_arcmin": 447.25217657765444,
+            "minus_outer_arcmin": 417.9830529627477,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T18:03:22",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -610.7833403348923,
+          "at_source_opposition": {
+            "latitude_arcmin": 118.39682975886532,
+            "moon_diameter_arcmin": 33.622011000895405,
+            "shadow_diameter_arcmin": 88.58152151176276,
+            "inner_threshold_arcmin": 27.479755255433677,
+            "outer_threshold_arcmin": 61.101766256329086,
+            "window_minimum_arcmin": 118.04544210577735,
+            "minimum_minus_inner_arcmin": 90.56568685034368,
+            "minimum_minus_outer_arcmin": 56.94367584944827,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.568574181800983,
+            "source_latitude_arcmin": 92.3481667506555,
+            "fixed_diameter_separation_arcmin": 346.641962560508,
+            "minus_inner_arcmin": 319.1622073050743,
+            "minus_outer_arcmin": 285.5401963041789,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon",
+        "Rahu",
+        "Sun.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 0.0
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T03:41:44",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -998.6187529563904,
+          "at_source_opposition": {
+            "latitude_arcmin": 139.2146890820784,
+            "moon_diameter_arcmin": 29.268017294697433,
+            "shadow_diameter_arcmin": 74.54697178487527,
+            "inner_threshold_arcmin": 22.63947724508892,
+            "outer_threshold_arcmin": 51.90749453978635,
+            "window_minimum_arcmin": 138.84825753266296,
+            "minimum_minus_inner_arcmin": 116.20878028757403,
+            "minimum_minus_outer_arcmin": 86.94076299287661,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 8.012855074813814,
+            "source_latitude_arcmin": 102.45356097195155,
+            "fixed_diameter_separation_arcmin": 491.56665812046646,
+            "minus_inner_arcmin": 468.92718087537753,
+            "minus_outer_arcmin": 439.6591635806801,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T17:17:55",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -656.2378185242414,
+          "at_source_opposition": {
+            "latitude_arcmin": 119.90320658872126,
+            "moon_diameter_arcmin": 33.77106170222239,
+            "shadow_diameter_arcmin": 89.27009776492017,
+            "inner_threshold_arcmin": 27.749518031348888,
+            "outer_threshold_arcmin": 61.52057973357128,
+            "window_minimum_arcmin": 119.56389444447028,
+            "minimum_minus_inner_arcmin": 91.8143764131214,
+            "minimum_minus_outer_arcmin": 58.043314710899,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.988669667129727,
+            "source_latitude_arcmin": 91.93243112129643,
+            "fixed_diameter_separation_arcmin": 370.8942755922107,
+            "minus_inner_arcmin": 343.1447575608618,
+            "minus_outer_arcmin": 309.3736958586394,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    },
+    {
+      "seeded_parameters": [
+        "Sun",
+        "Moon",
+        "Rahu",
+        "Sun.apsis",
+        "Moon.apsis"
+      ],
+      "offsets_deg": {
+        "Sun": -10.931199873440846,
+        "Moon": -4.556492526109423,
+        "Rahu": 13.727061756735509,
+        "Sun.apsis": -14.111362141827783,
+        "Moon.apsis": 1.5776066525565398
+      },
+      "events": {
+        "2018_ESA": {
+          "label": "2018_ESA",
+          "source_opposition_ut_like": "2018-07-27T03:24:08",
+          "swiss_opposition_utc": "2018-07-27T20:20:21",
+          "source_minus_swiss_opposition_minutes": -1016.2160108238459,
+          "at_source_opposition": {
+            "latitude_arcmin": 139.26378540998712,
+            "moon_diameter_arcmin": 29.31957183762813,
+            "shadow_diameter_arcmin": 74.71883060152544,
+            "inner_threshold_arcmin": 22.699629381948654,
+            "outer_threshold_arcmin": 52.019201219576786,
+            "window_minimum_arcmin": 138.8980022596516,
+            "minimum_minus_inner_arcmin": 116.19837287770295,
+            "minimum_minus_outer_arcmin": 86.87880104007482,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 8.15222539048088,
+            "source_latitude_arcmin": 101.84062345802313,
+            "fixed_diameter_separation_arcmin": 499.6229741797738,
+            "minus_inner_arcmin": 476.92334479782517,
+            "minus_outer_arcmin": 447.60377296019703,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        },
+        "2022_NASA_USGS": {
+          "label": "2022_NASA_USGS",
+          "source_opposition_ut_like": "2022-05-15T17:27:19",
+          "swiss_opposition_utc": "2022-05-16T04:14:09",
+          "source_minus_swiss_opposition_minutes": -646.8420980125666,
+          "at_source_opposition": {
+            "latitude_arcmin": 119.87565417800796,
+            "moon_diameter_arcmin": 33.62189677002295,
+            "shadow_diameter_arcmin": 88.77288444002302,
+            "inner_threshold_arcmin": 27.575493835000035,
+            "outer_threshold_arcmin": 61.19739060502299,
+            "window_minimum_arcmin": 119.53535070132696,
+            "minimum_minus_inner_arcmin": 91.95985686632693,
+            "minimum_minus_outer_arcmin": 58.33796009630397,
+            "classification": "no_umbral_candidate"
+          },
+          "at_evidence_time": {
+            "source_phase_deg": 5.894139303787426,
+            "source_latitude_arcmin": 92.3481667506555,
+            "fixed_diameter_separation_arcmin": 365.50697008269634,
+            "minus_inner_arcmin": 337.9314762476963,
+            "minus_outer_arcmin": 304.30957947767337,
+            "classification": "no_umbra"
+          },
+          "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+        }
+      },
+      "both_image_instants_total_in_source_geometry": false,
+      "both_windows_total_candidate": false
+    }
+  ],
+  "parameter_order": [
+    "Sun",
+    "Moon",
+    "Rahu",
+    "Sun.apsis",
+    "Moon.apsis"
+  ],
+  "decision": "UNRESOLVED_NO_SOURCE_AUTHENTICATED_CORRECTION",
+  "baseline_changed": false,
+  "ss_constants_changed": false,
+  "limitations": [
+    "All 32 original-versus-seeded input subsets are diagnostics, not source-backed interventions or independent predictions; results cannot be chosen against these two target images and declared validation.",
+    "The observed image time is an eclipse-state observation, not a U1\u2013U4 limb-contact measurement; Swiss eclipse contacts are computed model results.",
+    "Source clock UT, apsis correspondence and a common physical ecliptic plane remain unverified.",
+    "Per scenario, the source window uses a bounded sampled \u00b16-hour latitude trace, fixed opposition disk diameters and local relative longitude rate; a no-candidate result does not prove global nonexistence.",
+    "The calculation uses the unchanged existing source constants and interpolated jy\u0101 witness; it does not prove all rules or manuscripts are implemented.",
+    "There is no parameter fitting or automatic promotion; post-hoc selection would require new predeclared held-out eclipses and a historical source basis."
+  ]
+}

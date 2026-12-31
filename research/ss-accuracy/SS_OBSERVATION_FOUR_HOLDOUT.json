@@ -1,0 +1,166 @@
+{
+  "status": "REFERENCE_INITIALIZED_PILOT_NOT_MEASURED_VALIDATION",
+  "source_reference": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2023Oct28P.pdf",
+  "anchor_precedes_all_holdouts": true,
+  "anchor_type": "EPHEMERIS_REFERENCE_NOT_A_MEASUREMENT",
+  "projection": {
+    "reference_plane_tilt_deg": 23.438266059355975,
+    "sun_latitude_arcmin": 0.0,
+    "moon_latitude_arcmin": 55.914075118613766,
+    "moon_minus_sun_deg": 179.90884043363485,
+    "qualification": "Reference-only geometric trial plane from equatorial x-axis and modeled Sun, not SS obliquity or an authenticated SS physical frame."
+  },
+  "constants_changed": false,
+  "baseline_changed": false,
+  "cases": [
+    {
+      "branch": "ASCENDING",
+      "initialization": {
+        "status": "INITIALIZED",
+        "moon_mean_phase_offset_deg": 0.030487842178757774,
+        "lunar_node_phase_offset_deg": -5.673880849724355,
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2023Oct28P.pdf",
+        "input_kind": "EPHEMERIS_REFERENCE",
+        "anchor_jd_nominal_ut": "708550946813/288000",
+        "input_moon_minus_sun_deg": 179.90884043363485,
+        "input_moon_latitude_arcmin": 55.914075118613766,
+        "source_sun_longitude_deg": 190.40100431277017,
+        "derived_moon_longitude_deg": 10.30984474640502,
+        "derived_lunar_node_deg": 358.3582598746525,
+        "source_apogee_deg": 134.4213126272919,
+        "latitude_branch": "ASCENDING",
+        "qualification": "State initialization only; offsets are derived from input and are not SS revolution constants."
+      },
+      "results": [
+        {
+          "id": "2024-09-18",
+          "source_opposition_nominal_ut_like": "2024-09-18T03:10:21Z",
+          "source_opposition_minus_nasa_minutes_conditional": 35.97416768950636,
+          "source_classification_bounded_minimum": "PARTIAL_OR_CONTAINED_OVERLAP",
+          "nasa_classification": "PARTIAL",
+          "classification_agrees_conditionally": true,
+          "source_lunar_pata_deg": 341.1228784402669,
+          "source_latitude_arcmin": -48.050120876441724,
+          "baseline_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+          "outer_margin_arcmin": -15.324227200427472,
+          "inner_margin_arcmin": 19.35335519575479
+        },
+        {
+          "id": "2025-03-14",
+          "source_opposition_nominal_ut_like": "2025-03-14T05:41:26Z",
+          "source_opposition_minus_nasa_minutes_conditional": -73.12207868369397,
+          "source_classification_bounded_minimum": "TOTAL_UMBRAL_OVERLAP",
+          "nasa_classification": "TOTAL",
+          "classification_agrees_conditionally": true,
+          "source_lunar_pata_deg": 331.73900765123494,
+          "source_latitude_arcmin": 10.146514868915796,
+          "baseline_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+          "outer_margin_arcmin": -42.56441011343852,
+          "inner_margin_arcmin": -12.590260764317543
+        },
+        {
+          "id": "2025-09-07",
+          "source_opposition_nominal_ut_like": "2025-09-07T18:07:44Z",
+          "source_opposition_minus_nasa_minutes_conditional": -1.0734466399143148,
+          "source_classification_bounded_minimum": "TOTAL_UMBRAL_OVERLAP",
+          "nasa_classification": "TOTAL",
+          "classification_agrees_conditionally": true,
+          "source_lunar_pata_deg": 322.3332359256521,
+          "source_latitude_arcmin": -8.54410909113113,
+          "baseline_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+          "outer_margin_arcmin": -51.493558810031885,
+          "inner_margin_arcmin": -18.34470008206826
+        },
+        {
+          "id": "2026-08-28",
+          "source_opposition_nominal_ut_like": "2026-08-28T03:19:32Z",
+          "source_opposition_minus_nasa_minutes_conditional": -58.893144947329915,
+          "source_classification_bounded_minimum": "PARTIAL_OR_CONTAINED_OVERLAP",
+          "nasa_classification": "PARTIAL",
+          "classification_agrees_conditionally": true,
+          "source_lunar_pata_deg": 303.5563085548528,
+          "source_latitude_arcmin": 30.31408778240271,
+          "baseline_classification_bounded_minimum": "TOTAL",
+          "outer_margin_arcmin": -24.92551208479758,
+          "inner_margin_arcmin": 5.925604641527336
+        }
+      ],
+      "classification_agreements": 4
+    },
+    {
+      "branch": "DESCENDING",
+      "initialization": {
+        "status": "INITIALIZED",
+        "moon_mean_phase_offset_deg": 0.030487842178757774,
+        "lunar_node_phase_offset_deg": -161.77071110621932,
+        "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2023Oct28P.pdf",
+        "input_kind": "EPHEMERIS_REFERENCE",
+        "anchor_jd_nominal_ut": "708550946813/288000",
+        "input_moon_minus_sun_deg": 179.90884043363485,
+        "input_moon_latitude_arcmin": 55.914075118613766,
+        "source_sun_longitude_deg": 190.40100431277017,
+        "derived_moon_longitude_deg": 10.30984474640502,
+        "derived_lunar_node_deg": 202.26142961815756,
+        "source_apogee_deg": 134.4213126272919,
+        "latitude_branch": "DESCENDING",
+        "qualification": "State initialization only; offsets are derived from input and are not SS revolution constants."
+      },
+      "results": [
+        {
+          "id": "2024-09-18",
+          "source_opposition_nominal_ut_like": "2024-09-18T03:10:21Z",
+          "source_opposition_minus_nasa_minutes_conditional": 35.97416768950636,
+          "source_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+          "nasa_classification": "PARTIAL",
+          "classification_agrees_conditionally": false,
+          "source_lunar_pata_deg": 185.02604818377193,
+          "source_latitude_arcmin": 151.54760556088885,
+          "baseline_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+          "outer_margin_arcmin": 87.98200991619312,
+          "inner_margin_arcmin": 122.65969036057987
+        },
+        {
+          "id": "2025-03-14",
+          "source_opposition_nominal_ut_like": "2025-03-14T05:41:26Z",
+          "source_opposition_minus_nasa_minutes_conditional": -73.12207868369397,
+          "source_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+          "nasa_classification": "TOTAL",
+          "classification_agrees_conditionally": false,
+          "source_lunar_pata_deg": 175.64217739473997,
+          "source_latitude_arcmin": -118.54093327211348,
+          "baseline_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+          "outer_margin_arcmin": 65.50668504592035,
+          "inner_margin_arcmin": 95.48074709842867
+        },
+        {
+          "id": "2025-09-07",
+          "source_opposition_nominal_ut_like": "2025-09-07T18:07:44Z",
+          "source_opposition_minus_nasa_minutes_conditional": -1.0734466399143148,
+          "source_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+          "nasa_classification": "TOTAL",
+          "classification_agrees_conditionally": false,
+          "source_lunar_pata_deg": 166.23640566915714,
+          "source_latitude_arcmin": 117.08096356346522,
+          "baseline_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+          "outer_margin_arcmin": 56.725354807659365,
+          "inner_margin_arcmin": 89.8742385592771
+        },
+        {
+          "id": "2026-08-28",
+          "source_opposition_nominal_ut_like": "2026-08-28T03:19:32Z",
+          "source_opposition_minus_nasa_minutes_conditional": -58.893144947329915,
+          "source_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+          "nasa_classification": "PARTIAL",
+          "classification_agrees_conditionally": false,
+          "source_lunar_pata_deg": 147.45947829835785,
+          "source_latitude_arcmin": 80.9621261360425,
+          "baseline_classification_bounded_minimum": "TOTAL",
+          "outer_margin_arcmin": 25.56342781620676,
+          "inner_margin_arcmin": 56.41457429707463
+        }
+      ],
+      "classification_agreements": 0
+    }
+  ],
+  "qualification": "NASA 2023 state and 2024\u201326 NASA outcomes are model predictions from related reference products, not independent measured observations. Both branches and trial frame are unresolved, source clock treated UT-like. No event used to choose an anchor or branch."
+}

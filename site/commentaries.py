@@ -17,6 +17,7 @@ ITEMS = [
     ('commentary-grahas', 'Mean and true conjunctions'),
     ('commentary-calendar', 'Ahargaṇa and weekdays'),
     ('commentary-eclipses', 'Eclipses and dated observations'),
+    ('commentary-kali-drift', 'Kali-forward drift experiment'),
 ]
 EDITION = 'https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/'
 BOOK = 'https://classicalastrologer.com/wp-content/uploads/2018/04/surya_siddhanta_english.pdf#page='
@@ -148,6 +149,7 @@ def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navc
         'Recompute the recurrence and all seven corrected longitudes.',
         'Inspect every dated input, weekday and Julian calendar result.',
         'Check the 1854 and 1860 calculations and the limits of the evidence.',
+        'Compare Kali-forward Sun–Moon drift against a held-out modern ephemeris.',
     ]
     add('commentaries', 'What does Kali 0 mean, and how securely can we date it?',
         callout('A calendar date and a physical event are different claims',
@@ -156,7 +158,7 @@ def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navc
         metric(weekday, 'Weekday from SS I.51–52')+metric('0°', 'Seven mean longitudes')+
         metric('11.71°', 'Corrected span · Raṅganātha table')+'</div>'+
         '<div class="topic-grid">'+''.join(navcard(label, desc, '#'+key,
-         'Text and interpretation' if key not in ('commentary-grahas', 'commentary-calendar', 'commentary-eclipses') else 'Reproduce the calculation', str(i+1))
+         'Text and interpretation' if key not in ('commentary-grahas', 'commentary-calendar', 'commentary-eclipses', 'commentary-kali-drift') else 'Reproduce the calculation', str(i+1))
          for i, ((key, label), desc) in enumerate(zip(ITEMS[1:], descriptions, strict=True)))+'</div>'+
         panel('How to read the evidence', '<p>Start with the Sanskrit verse. Follow the links to its translation and formulas, then compare the named glosses. A copying date dates the manuscript. An eclipse prediction tests a calculation. Only a separately recorded sighting can test an observed event.</p><p>'+
               link('#corpus', 'Browse all 500 verse records')+' · '+link('#library','Source audit')+' · '+link('#issues','Issue ledger')+'</p>'))
@@ -266,4 +268,14 @@ def build_pages(out, rows, page, panel, metric, link, callout, verse_links, navc
                 ('data/accuracy-DATE_REVIEW_13.tsv','Manuscript date register (TSV)'),
                 ('data/accuracy-DATE_REVIEW_14.csv','Dated calculations and their provenance (CSV)'),
                 ('data/accuracy-ACCURACY15_REPORT.md','Washington midnight assessment')))
+    add('commentary-kali-drift','Kali-forward drift · Historical fit and modern holdout',
+        panel('Epoch and experiment', '<p>The existing SS calculation starts with mean Sun 0°, mean Moon 0°, solar mandocca 77.13°, lunar mandocca 90° and lunar pāta 180°. It uses its declared nominal Kali epoch; the calendar-to-UT conversion remains an assumption. We compared its Sun-relative angles with cached NASA/JPL geometric vectors, using 1400–1900 for the trend and 2000–2026 for validation.</p>')+
+        panel('Results',table(['Quantity','1400–1900 trend','2000–2026 raw RMS','RMS about historical trend'],[
+            ('Moon − Sun','+0.03096° per century','1.439°','1.433°'),
+            ('Pāta − Sun','+0.5263° per century','4.374°','1.073°'),
+            ('Moon − pāta','−0.4954° per century','4.452°','1.783°')])+
+            '<p>All residuals are SS minus JPL. The phase trend is small compared with the variation from date to date, so a simple time drift does not resolve the eclipse timing errors. The node comparison mixes SS mean pāta with JPL osculating node and does not identify a single physical rate error.</p>')+
+        callout('Limits of the test','DE441 gives fitted model positions, not individual measurements. A common longitude zero cancels in the relative angles, but the ecliptic planes and clocks are not fully reconciled. No trend was applied to the SS engine, and the result does not independently authenticate Kali 0.')+
+        '<p>'+link('https://github.com/JayaKumarPommala/native-ss/blob/feature/native-ss-engine-optimization/research/ss-accuracy/SS_KALI_DRIFT_HOLDOUT.md','Read methods, results and references')+'</p>'+
+        sources('SS.1.29; SS.1.53; SS.1.57; SS.2.57',one,(refs['RT'],'Raṅganātha · commentary transcription'),('https://ssd.jpl.nasa.gov/doc/de440_de441.html','NASA/JPL · DE440 and DE441')))
     return pages

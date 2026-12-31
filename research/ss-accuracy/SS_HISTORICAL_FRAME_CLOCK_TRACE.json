@@ -1,0 +1,154 @@
+{
+  "status": "SOURCE_INTERNAL_CLOCK_AND_RELATIVE_FRAME_CHECKED_PHYSICAL_MAPPING_UNVERIFIED",
+  "source_witness": "UNVE_R94_DECLARED",
+  "source_constants_changed": false,
+  "baseline_changed": false,
+  "observer_location_used": false,
+  "clock_check": {
+    "burgess_day": 1811945,
+    "local_date": "1860-01-01T00:00:00",
+    "nominal_ut_like_date": "1859-12-31T18:56:56",
+    "meridian_deg": "2273/30",
+    "local_minus_nominal_ut_seconds": 18184,
+    "clock_identity_exact": true,
+    "qualification": "Burgess worked mean-state count checked against model arithmetic; neither a measured event nor proof of modern UT equivalence."
+  },
+  "source_frame": "SS III.9\u201312 ayana and II.57 lunar latitude; same angular zero shift cancels in relative angles",
+  "limitations": [
+    "SS does not identify its ecliptic with JPL J2000 or define a modern UT absolute epoch.",
+    "Ranganatha II.57 leaves lunar pata as calculated; no source-proven conversion to instantaneous node is applied.",
+    "NASA eclipse phases and DE441 vectors are separate predicted reference products; no star identification.",
+    "Burgess arithmetic example is not a historical sky observation or calibration.",
+    "Phase components describe source state and do not independently assign cause to individual SS terms."
+  ],
+  "events": [
+    {
+      "id": "2024-09-18",
+      "nasa_opposition_ut": "2024-09-18T02:34:22.9Z",
+      "source_at_nasa_opposition_nominal_ut_like": {
+        "elapsed_kali_days": 1872106.3176724536,
+        "pata_deg": 346.7980829597996,
+        "pata_unwrapped_kali_deg": -99013.2019170402,
+        "pata_completed_floor_turns": -276,
+        "mandocca_deg": 170.6501757024128,
+        "moon_true_minus_pata_deg": -16.315623720173903,
+        "sun_mean_deg": 152.9563706786384,
+        "moon_mean_deg": 332.09737711665554,
+        "sun_manda_deg": -2.108552961978767,
+        "moon_manda_deg": -1.6149178770298362,
+        "sun_true_deg": 150.84781771665962,
+        "moon_true_deg": 330.4824592396257,
+        "mean_minus_180_deg": -0.8589935619828566,
+        "true_phase_minus_180_deg": -0.365358477033908,
+        "source_node_minus_sun_deg": -164.04973475686,
+        "source_ayana_deg": -22.881373182111606,
+        "same_zero_shift_node_minus_sun_deg": {
+          "-1": -164.04973475686006,
+          "1": -164.04973475686
+        }
+      },
+      "source_opposition_nominal_ut_like": "2024-09-18T03:13:56Z",
+      "source_minus_nasa_opposition_minutes": 39.553246428783844,
+      "source_local_linear_phase_estimate_minutes": 39.55345207255144,
+      "source_minus_reference_node_sun_deg_at_nasa_greatest": 5.011524615964021,
+      "reference_node_definition": "geometric instantaneous osculating J2000 plane",
+      "qualification": "NASA phase and JPL vectors are modeled reference; nodal and phase rows have explicitly different reference times."
+    },
+    {
+      "id": "2025-03-14",
+      "nasa_opposition_ut": "2025-03-14T06:54:33.5Z",
+      "source_at_nasa_opposition_nominal_ut_like": {
+        "elapsed_kali_days": 1872283.4983506945,
+        "pata_deg": 337.4101979734476,
+        "pata_unwrapped_kali_deg": -99022.58980202656,
+        "pata_completed_floor_turns": -276,
+        "mandocca_deg": 190.38507530537183,
+        "moon_true_minus_pata_deg": 172.7736758039718,
+        "sun_mean_deg": 327.5861174945797,
+        "moon_mean_deg": 146.69238717591193,
+        "sun_manda_deg": 2.0502751092728064,
+        "moon_manda_deg": 3.4914866015074932,
+        "sun_true_deg": 329.6363926038525,
+        "moon_true_deg": 150.18387377741942,
+        "mean_minus_180_deg": -0.8937303186677354,
+        "true_phase_minus_180_deg": 0.5474811735668936,
+        "source_node_minus_sun_deg": 7.773805369595095,
+        "source_ayana_deg": -22.888649421562274,
+        "same_zero_shift_node_minus_sun_deg": {
+          "-1": 7.773805369595095,
+          "1": 7.773805369595095
+        }
+      },
+      "source_opposition_nominal_ut_like": "2025-03-14T05:45:04Z",
+      "source_minus_nasa_opposition_minutes": -69.49898197070746,
+      "source_local_linear_phase_estimate_minutes": -69.499414714959,
+      "source_minus_reference_node_sun_deg_at_nasa_greatest": 4.332991947628159,
+      "reference_node_definition": "geometric instantaneous osculating J2000 plane",
+      "qualification": "NASA phase and JPL vectors are modeled reference; nodal and phase rows have explicitly different reference times."
+    },
+    {
+      "id": "2025-09-07",
+      "nasa_opposition_ut": "2025-09-07T18:08:48.3Z",
+      "source_at_nasa_opposition_nominal_ut_like": {
+        "elapsed_kali_days": 1872460.9665775462,
+        "pata_deg": 328.00707727789813,
+        "pata_unwrapped_kali_deg": -99031.9929227221,
+        "pata_completed_floor_turns": -276,
+        "mandocca_deg": 210.15200290950793,
+        "moon_true_minus_pata_deg": -7.508507973235567,
+        "sun_mean_deg": 142.49927298495547,
+        "moon_mean_deg": 325.0762389944111,
+        "sun_manda_deg": -1.9785634604806195,
+        "moon_manda_deg": -4.57766968974852,
+        "sun_true_deg": 140.52070952447485,
+        "moon_true_deg": 320.49856930466257,
+        "mean_minus_180_deg": 2.5769660094556173,
+        "true_phase_minus_180_deg": -0.022140219812285977,
+        "source_node_minus_sun_deg": -172.51363224657672,
+        "source_ayana_deg": -22.895937469707707,
+        "same_zero_shift_node_minus_sun_deg": {
+          "-1": -172.51363224657678,
+          "1": -172.51363224657672
+        }
+      },
+      "source_opposition_nominal_ut_like": "2025-09-07T18:11:19Z",
+      "source_minus_nasa_opposition_minutes": 2.5145527438707838,
+      "source_local_linear_phase_estimate_minutes": 2.514552906866669,
+      "source_minus_reference_node_sun_deg_at_nasa_greatest": 4.538140156233794,
+      "reference_node_definition": "geometric instantaneous osculating J2000 plane",
+      "qualification": "NASA phase and JPL vectors are modeled reference; nodal and phase rows have explicitly different reference times."
+    },
+    {
+      "id": "2026-08-28",
+      "nasa_opposition_ut": "2026-08-28T04:18:26.0Z",
+      "source_at_nasa_opposition_nominal_ut_like": {
+        "elapsed_kali_days": 1872815.3899305556,
+        "pata_deg": 309.2280224308043,
+        "pata_unwrapped_kali_deg": -99050.7719775692,
+        "pata_completed_floor_turns": -276,
+        "mandocca_deg": 249.62870746912242,
+        "moon_true_minus_pata_deg": 1.2637444819335428,
+        "sun_mean_deg": 131.81987055919112,
+        "moon_mean_deg": 315.08314719478534,
+        "sun_manda_deg": -1.77882792419532,
+        "moon_manda_deg": -4.591380282047493,
+        "sun_true_deg": 130.0410426349958,
+        "moon_true_deg": 310.49176691273783,
+        "mean_minus_180_deg": 3.2632766355942238,
+        "true_phase_minus_180_deg": 0.45072427774204016,
+        "source_node_minus_sun_deg": 179.1869797958085,
+        "source_ayana_deg": -22.910492494606626,
+        "same_zero_shift_node_minus_sun_deg": {
+          "-1": 179.1869797958085,
+          "1": 179.1869797958085
+        }
+      },
+      "source_opposition_nominal_ut_like": "2026-08-28T03:23:09Z",
+      "source_minus_nasa_opposition_minutes": -55.28871935550533,
+      "source_local_linear_phase_estimate_minutes": -55.28863472306274,
+      "source_minus_reference_node_sun_deg_at_nasa_greatest": 4.269447903687137,
+      "reference_node_definition": "geometric instantaneous osculating J2000 plane",
+      "qualification": "NASA phase and JPL vectors are modeled reference; nodal and phase rows have explicitly different reference times."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "status": "UNRESOLVED_FRAME_AND_NODE_DEFINITION",
+  "source_witness": "UNVE_R94_DECLARED",
+  "source_clock": "R94_NOMINAL_JD; comparison with NASA UT is conditional",
+  "source_constants_changed": false,
+  "observer_location_used": false,
+  "reference": "NASA JPL Horizons DE441 Earth-centered geometric vectors; NASA eclipse sheets are separately calculated predictions",
+  "reference_j2000_obliquity_deg": 23.439291111111114,
+  "projections": "Hypothetical aligned-equator planes, NOT established SS frame transformations. SS source remains unchanged.",
+  "time_sensitivity": "Evaluate source at the NASA greatest time plus/minus the NASA sheet Delta T as a scale check, not as a correction or validated time conversion.",
+  "events": [
+    {
+      "id": "2024-09-18",
+      "nasa_greatest_ut": "2024-09-18T02:44:10.5Z",
+      "nasa_opposition_ut": "2024-09-18T02:34:22.9Z",
+      "nasa_delta_t_seconds": 74,
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2024Sep18P.pdf",
+      "source_opposition_nominal_ut_like": "2024-09-18T03:13:56Z",
+      "source_minus_nasa_opposition_minutes": 39.55324642878373,
+      "source_minus_reference_node_sun_j2000_deg": 5.011524615964021,
+      "source_minus_reference_moon_sun_j2000_deg": -0.3651678137730414,
+      "assumed_reference_plane_projections": {
+        "SINE_NORMALIZED": {
+          "assumed_tilt_deg": 23.975181903708638,
+          "source_minus_reference_node_sun_deg": 4.30680590086385,
+          "difference_from_j2000_node_residual_deg": -0.7047187151001708,
+          "reference_sun_latitude_arcmin": -2.6064832881145743,
+          "source_moon_latitude_arcmin": -75.38017337998964
+        },
+        "JYA_TABLE_INVERSE": {
+          "assumed_tilt_deg": 24.0,
+          "source_minus_reference_node_sun_deg": 4.270327661764867,
+          "difference_from_j2000_node_residual_deg": -0.7411969541991539,
+          "reference_sun_latitude_arcmin": -2.727281014606058,
+          "source_moon_latitude_arcmin": -75.38017337998964
+        }
+      },
+      "source_sensitivity_at_greatest_to_plus_minus_nasa_delta_t": {
+        "max_abs_mean_pata_change_arcsec": 0.16336983810560923,
+        "max_abs_moon_minus_pata_change_arcmin": 0.7364919197641484,
+        "max_abs_latitude_change_arcmin": 0.05526902713762638
+      }
+    },
+    {
+      "id": "2025-03-14",
+      "nasa_greatest_ut": "2025-03-14T06:58:41.7Z",
+      "nasa_opposition_ut": "2025-03-14T06:54:33.5Z",
+      "nasa_delta_t_seconds": 75,
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+      "source_opposition_nominal_ut_like": "2025-03-14T05:45:04Z",
+      "source_minus_nasa_opposition_minutes": -69.49898197066845,
+      "source_minus_reference_node_sun_j2000_deg": 4.332991947628159,
+      "source_minus_reference_moon_sun_j2000_deg": 0.5545163363217398,
+      "assumed_reference_plane_projections": {
+        "SINE_NORMALIZED": {
+          "assumed_tilt_deg": 23.975181903708638,
+          "source_minus_reference_node_sun_deg": 4.666481453266329,
+          "difference_from_j2000_node_residual_deg": 0.3334895056381697,
+          "reference_sun_latitude_arcmin": 3.587593329416235,
+          "source_moon_latitude_arcmin": 33.81090364000633
+        },
+        "JYA_TABLE_INVERSE": {
+          "assumed_tilt_deg": 24.0,
+          "source_minus_reference_node_sun_deg": 4.683769512736944,
+          "difference_from_j2000_node_residual_deg": 0.35077756510878544,
+          "reference_sun_latitude_arcmin": 3.753612031605622,
+          "source_moon_latitude_arcmin": 33.81090364000633
+        }
+      },
+      "source_sensitivity_at_greatest_to_plus_minus_nasa_delta_t": {
+        "max_abs_mean_pata_change_arcsec": 0.1655775387007452,
+        "max_abs_moon_minus_pata_change_arcmin": 0.6455742316813939,
+        "max_abs_latitude_change_arcmin": 0.05047421567057597
+      }
+    },
+    {
+      "id": "2025-09-07",
+      "nasa_greatest_ut": "2025-09-07T18:11:43.1Z",
+      "nasa_opposition_ut": "2025-09-07T18:08:48.3Z",
+      "nasa_delta_t_seconds": 75,
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+      "source_opposition_nominal_ut_like": "2025-09-07T18:11:19Z",
+      "source_minus_nasa_opposition_minutes": 2.5145527438652375,
+      "source_minus_reference_node_sun_j2000_deg": 4.538140156233794,
+      "source_minus_reference_moon_sun_j2000_deg": -0.01698798338151164,
+      "assumed_reference_plane_projections": {
+        "SINE_NORMALIZED": {
+          "assumed_tilt_deg": 23.975181903708638,
+          "source_minus_reference_node_sun_deg": 5.880892101671918,
+          "difference_from_j2000_node_residual_deg": 1.342751945438124,
+          "reference_sun_latitude_arcmin": -8.344893253924472,
+          "source_moon_latitude_arcmin": -35.17164535118975
+        },
+        "JYA_TABLE_INVERSE": {
+          "assumed_tilt_deg": 24.0,
+          "source_minus_reference_node_sun_deg": 5.950294931844155,
+          "difference_from_j2000_node_residual_deg": 1.412154775610361,
+          "reference_sun_latitude_arcmin": -8.729706276433266,
+          "source_moon_latitude_arcmin": -35.17164535118975
+        }
+      },
+      "source_sensitivity_at_greatest_to_plus_minus_nasa_delta_t": {
+        "max_abs_mean_pata_change_arcsec": 0.1655775387007452,
+        "max_abs_moon_minus_pata_change_arcmin": 0.7136662557070395,
+        "max_abs_latitude_change_arcmin": 0.055797989974998075
+      }
+    },
+    {
+      "id": "2026-08-28",
+      "nasa_greatest_ut": "2026-08-28T04:12:49Z",
+      "nasa_opposition_ut": "2026-08-28T04:18:26.0Z",
+      "nasa_delta_t_seconds": 75,
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf",
+      "source_opposition_nominal_ut_like": "2026-08-28T03:23:09Z",
+      "source_minus_nasa_opposition_minutes": -55.28871935550512,
+      "source_minus_reference_node_sun_j2000_deg": 4.269447903687137,
+      "source_minus_reference_moon_sun_j2000_deg": 0.45721610472378416,
+      "assumed_reference_plane_projections": {
+        "SINE_NORMALIZED": {
+          "assumed_tilt_deg": 23.975181903708638,
+          "source_minus_reference_node_sun_deg": 7.500322419593431,
+          "difference_from_j2000_node_residual_deg": 3.2308745159062937,
+          "reference_sun_latitude_arcmin": -13.89710878117273,
+          "source_moon_latitude_arcmin": 5.72036686633689
+        },
+        "JYA_TABLE_INVERSE": {
+          "assumed_tilt_deg": 24.0,
+          "source_minus_reference_node_sun_deg": 7.664711681689198,
+          "difference_from_j2000_node_residual_deg": 3.395263778002061,
+          "reference_sun_latitude_arcmin": -14.537478130679878,
+          "source_moon_latitude_arcmin": 5.72036686633689
+        }
+      },
+      "source_sensitivity_at_greatest_to_plus_minus_nasa_delta_t": {
+        "max_abs_mean_pata_change_arcsec": 0.1655775387007452,
+        "max_abs_moon_minus_pata_change_arcmin": 0.6643910568448064,
+        "max_abs_latitude_change_arcmin": 0.052177308129173205
+      }
+    }
+  ]
+}

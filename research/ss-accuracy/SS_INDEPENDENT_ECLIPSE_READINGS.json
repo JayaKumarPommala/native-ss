@@ -1,0 +1,160 @@
+{
+  "lunar_astrometry_2019": {
+    "source": "https://doi.org/10.1093/mnras/stz3531",
+    "paper": "Zuluaga et al., MNRAS 492, 1432\u20131449 (2020), appendix A",
+    "time_ut": "2019-01-21T04:41:38.09",
+    "time_provenance": "MIDAS flash timing; paper quotes approximately 04:41:37\u201338 UTC",
+    "observed_derived_moon_centre_j2000": {
+      "ra_hours": 8.16674,
+      "declination_deg": 20.43615,
+      "distance_km": 357046
+    },
+    "swiss_j2000_apparent": {
+      "ra_hours": 8.166887314593593,
+      "declination_deg": 20.435062846999198,
+      "distance_km": 357744.22692276636,
+      "returned_flags": 2146
+    },
+    "swiss_j2000_true_position": {
+      "ra_hours": 8.16690216841496,
+      "declination_deg": 20.435037014301244,
+      "distance_km": 357744.1822474022,
+      "returned_flags": 3698
+    },
+    "swiss_minus_observed_derived": {
+      "ra_coordinate_arcsec": 7.954988053977985,
+      "declination_arcsec": -3.9137508028915136,
+      "distance_km": 698.2269227663637
+    },
+    "qualification": "Astrometric fit uses multiple observer images and star catalog calibration, not a raw lunar centre reading; paper does not supply a full covariance or explicit coordinate uncertainty for this fit. Paper reports approximate 200 km distance precision generically, not a complete event-specific bound. Frame/apparent-place conventions require further reconciliation. Swiss is an external modeled reference; its residual is not a goodness-of-fit test."
+  },
+  "visual_contacts_2025": {
+    "source": "https://alpo-astronomy.org/content/Eclipse/Reports/2026-08-28/ALPO_Lunar_Eclipse_Report_Robert_H_Hays_Jr_2025-03-14.pdf",
+    "observer": "Robert H. Hays Jr., Worth, Illinois",
+    "date": "2025-03-14",
+    "method": "telescope checked; methodology blank on submitted form",
+    "time_standard": "UT as reported; realization and clock calibration unstated",
+    "uncertainty": "not given for reported U1\u2013U4, visual shadow edge, or clock",
+    "source_classification": "partial",
+    "source_events": {
+      "kind": "lunar",
+      "syzygy": "492149747924909911483/200000000000000",
+      "classification": "partial",
+      "middle_latitude_arcmin": 36.77068882661705,
+      "moon_diameter_arcmin": 29.974157089282805,
+      "shadow": {
+        "status": "COMPUTED",
+        "suci_yojana": 1498.7078544641402,
+        "taper_yojana": 368.1065757486379,
+        "diameter_yojana": 1130.6012787155023,
+        "diameter_arcmin": 75.37341858103349
+      },
+      "relative_arcmin_per_day": 680.6238967379841,
+      "magnitude": {
+        "status": "COMPUTED",
+        "classification": "partial",
+        "boundary": null,
+        "source_obscuration_arcmin": 15.903099008541105,
+        "clamped_obscuration_arcmin": 15.903099008541105,
+        "inner_containment": null,
+        "qualification": "linear source extent, not visible or area magnitude"
+      },
+      "durations": {
+        "status": "COMPUTED",
+        "external_first": {
+          "status": "COMPUTED",
+          "half_ghatika": 3.051602399073854,
+          "offset_ghatika": -3.051602399073854,
+          "latitude_arcmin": 39.701659880920985,
+          "iterations": 8,
+          "residual_ghatika": 2.394341169775771e-09
+        },
+        "external_last": {
+          "status": "COMPUTED",
+          "half_ghatika": 3.597960333782641,
+          "offset_ghatika": 3.597960333782641,
+          "latitude_arcmin": 33.29746438045755,
+          "iterations": 7,
+          "residual_ghatika": 2.044904690023941e-09
+        },
+        "internal_first": {
+          "status": "NO_SEED",
+          "reason": "negative radicand at syzygy; no global exclusion"
+        },
+        "internal_last": {
+          "status": "NO_SEED",
+          "reason": "negative radicand at syzygy; no global exclusion"
+        },
+        "internal_kind": "total",
+        "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+      },
+      "contacts": {
+        "status": "COMPUTED",
+        "middle_jd": "492149747924909911483/200000000000000",
+        "external_first": "73822460662935287185523/30000000000000000",
+        "external_last": "147644927975433307227541/60000000000000000",
+        "internal_first": null,
+        "internal_last": null,
+        "internal_kind": "total"
+      },
+      "status": "COMPUTED",
+      "classification_basis": "IV.10\u201311 at syzygy"
+    },
+    "midpoint_phase_pata_trace": {
+      "sample_jd_ut": 2460748.7908564815,
+      "sample_basis": "midpoint of two reported visual contacts, not measured opposition",
+      "source_minus_swiss_phase_deg": 0.5490144848911882,
+      "source_minus_swiss_node_minus_sun_deg": 4.04629243001574,
+      "source_minus_swiss_moon_minus_mean_node_deg": -3.4972779451245515,
+      "source_beta_arcmin": 33.80531782636551,
+      "swiss_ecliptic_latitude_arcmin": 18.932267477321115,
+      "qualification": "SS and Swiss ecliptic planes and source physical clock are not authenticated as equivalent; reference node is mean, not observed."
+    },
+    "swiss_reference_classification": "total",
+    "contacts": [
+      {
+        "contact": "U1",
+        "reported_observed_ut": "05:09:15",
+        "swiss_ut": "2025-03-14T05:09:38Z",
+        "swiss_minus_reported_seconds": 23.753240704536438,
+        "source_ut_like": "2025-03-14T04:31:49Z",
+        "source_minus_reported_minutes": -37.4291056394577
+      },
+      {
+        "contact": "U2",
+        "reported_observed_ut": "06:26:05",
+        "swiss_ut": "2025-03-14T06:26:06Z",
+        "swiss_minus_reported_seconds": 1.522381603717804,
+        "source_ut_like": null,
+        "source_minus_reported_minutes": null
+      },
+      {
+        "contact": "U3",
+        "reported_observed_ut": "07:31:35",
+        "swiss_ut": "2025-03-14T07:31:26Z",
+        "swiss_minus_reported_seconds": -8.508503437042236,
+        "source_ut_like": null,
+        "source_minus_reported_minutes": null
+      },
+      {
+        "contact": "U4",
+        "reported_observed_ut": "08:47:50",
+        "swiss_ut": "2025-03-14T08:47:53Z",
+        "swiss_minus_reported_seconds": 3.6174416542053223,
+        "source_ut_like": "2025-03-14T07:11:24Z",
+        "source_minus_reported_minutes": -96.42293438315392
+      }
+    ],
+    "qualification": "Observed contact times transcribed and visually checked from page 1. These are visual measurements without stated uncertainty; comparisons assume nominal SS JD is UT-like and compatible global geometry. No independent confidence interval implied."
+  },
+  "constants_changed": false,
+  "baseline_changed": false,
+  "limitations": [
+    "Two independent observing datasets correspond to different eclipses; neither alone measures lunar node epoch or rate.",
+    "J2000 astrometric measurement uses reference stars for plate calibration; no Vedic star identification or Vedic-to-Swiss star comparison is performed.",
+    "SS source-to-equatorial J2000 reference plane and physical nominal-JD clock remain unauthenticated.",
+    "2025 reported U1\u2013U4 uncertainties and detailed clock methodology are not stated; second precision is not uncertainty.",
+    "Computed Swiss contacts are model references, while observed-geometry reductions themselves rely on measurement models.",
+    "SS labels the eclipse partial at syzygy and returns NO_SEED for U2/U3; the solver explicitly does not exclude a global inner contact. Missing outputs are not zero timing errors."
+  ]
+}

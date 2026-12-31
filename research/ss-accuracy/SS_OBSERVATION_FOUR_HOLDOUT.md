@@ -1,5 +1,7 @@
 # Observation-initialized lunar holdout workflow
 
+**Later evidence update:** A 2019 image-based geocentric lunar position and 2025 independently reported U1–U4 times have since been located; see [independent eclipse readings](SS_INDEPENDENT_ECLIPSE_READINGS.md). They do not supply a complete uncertainty-qualified Sun–Moon/node initializer. The 2023 anchor in this historical pilot remains a calculated reference.
+
 **Update:** The V1 workflow below retains legacy behavior and does not enforce solar-plane consistency. Use the [guarded V2 workflow](SS_FRAME_GUARD_FOUR_ECLIPSES.md) for new initialization; a passing guard checks a necessary condition only and does not certify the historical frame.
 
 ## Result and qualification

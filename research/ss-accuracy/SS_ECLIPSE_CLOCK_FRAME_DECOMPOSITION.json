@@ -1,0 +1,129 @@
+{
+  "frame_decompositions": [
+    {
+      "label": "2019 measured flash",
+      "jd_ut": 2458504.6955797453,
+      "delta_t_seconds": 69.23148913367812,
+      "swiss_requested_flags": 322,
+      "swiss_returned_ecliptic_flags": 322,
+      "swiss_returned_equatorial_flags": 2370,
+      "source_trial_ayana_subtract_deg": 22.7964917825667,
+      "source_longitude_deg": 118.58275659227318,
+      "source_latitude_deg": -0.0413672489212791,
+      "swiss_ecliptic_longitude_deg": 120.50075211551805,
+      "swiss_ecliptic_latitude_deg": 0.3444897395143359,
+      "swiss_obliquity_deg": 23.43680040083796,
+      "source_obliquity_deg": 24.0,
+      "reference_ut_tt_max_difference_arcsec": 0.0,
+      "ordered_declination_steps": {
+        "source_decl_deg": 20.885818520667502,
+        "after_reference_longitude_deg": 20.47470206585002,
+        "after_reference_latitude_deg": 20.85105040873818,
+        "after_reference_obliquity_deg": 20.377845333513342,
+        "reference_equatorial_decl_deg": 20.377845333513346,
+        "longitude_step_arcmin": -24.666987289048876,
+        "latitude_step_arcmin": 22.580900573289426,
+        "obliquity_step_arcmin": -28.392304513490174,
+        "closure_arcmin": -2.1316282072803006e-13
+      },
+      "qualification": "Swiss own coordinates close in a declared frame; SS-to-Swiss longitude substitution assumes their physical planes and zero points match. Ordered contributions depend on substitution order."
+    },
+    {
+      "label": "2022-11-08 swiss opposition",
+      "jd_ut": 2459891.959826868,
+      "delta_t_seconds": 69.19921704416855,
+      "swiss_requested_flags": 322,
+      "swiss_returned_ecliptic_flags": 322,
+      "swiss_returned_equatorial_flags": 2370,
+      "source_trial_ayana_subtract_deg": 22.85346225442422,
+      "source_longitude_deg": 44.615048837150965,
+      "source_latitude_deg": -0.08226325136889492,
+      "swiss_ecliptic_longitude_deg": 46.018486533730155,
+      "swiss_ecliptic_latitude_deg": 0.24161440839941847,
+      "swiss_obliquity_deg": 23.436306259030715,
+      "source_obliquity_deg": 24.0,
+      "reference_ut_tt_max_difference_arcsec": 0.0,
+      "ordered_declination_steps": {
+        "source_decl_deg": 16.520327669260865,
+        "after_reference_longitude_deg": 16.939458620598455,
+        "after_reference_latitude_deg": 17.24887243870042,
+        "after_reference_obliquity_deg": 16.861440961089077,
+        "reference_equatorial_decl_deg": 16.861440961089077,
+        "longitude_step_arcmin": 25.14785708025535,
+        "latitude_step_arcmin": 18.564829086117953,
+        "obliquity_step_arcmin": -23.24588865668062,
+        "closure_arcmin": 0.0
+      },
+      "qualification": "Swiss own coordinates close in a declared frame; SS-to-Swiss longitude substitution assumes their physical planes and zero points match. Ordered contributions depend on substitution order."
+    },
+    {
+      "label": "2026-03-03 swiss opposition",
+      "jd_ut": 2461102.9846531707,
+      "delta_t_seconds": 68.87965410478022,
+      "swiss_requested_flags": 322,
+      "swiss_returned_ecliptic_flags": 322,
+      "swiss_returned_equatorial_flags": 2370,
+      "source_trial_ayana_subtract_deg": 22.90319514123993,
+      "source_longitude_deg": 161.63244548599644,
+      "source_latitude_deg": -0.006761899360693195,
+      "swiss_ecliptic_longitude_deg": 162.89616199695828,
+      "swiss_ecliptic_latitude_deg": -0.3613706018078505,
+      "swiss_obliquity_deg": 23.435874894267936,
+      "source_obliquity_deg": 24.0,
+      "reference_ut_tt_max_difference_arcsec": 0.0,
+      "ordered_declination_steps": {
+        "source_decl_deg": 7.357480808914536,
+        "after_reference_longitude_deg": 6.864124262762768,
+        "after_reference_latitude_deg": 6.537809408745633,
+        "after_reference_obliquity_deg": 6.383503719012346,
+        "reference_equatorial_decl_deg": 6.383503719012347,
+        "longitude_step_arcmin": -29.601392769106063,
+        "latitude_step_arcmin": -19.578891241028114,
+        "obliquity_step_arcmin": -9.258341383997237,
+        "closure_arcmin": -5.3290705182007514e-14
+      },
+      "qualification": "Swiss own coordinates close in a declared frame; SS-to-Swiss longitude substitution assumes their physical planes and zero points match. Ordered contributions depend on substitution order."
+    }
+  ],
+  "clock_hypotheses": {
+    "swiss_model_kali_epoch_tt_minus_ut_hours": 21.82254505835551,
+    "swiss_model_2019_tt_minus_ut_seconds": 69.23148913367812,
+    "ss_2019_u2_nominal_jd": 2458504.7150006737,
+    "source_u2_if_numeric_ut": "2019-01-21T05:09:36Z",
+    "source_u2_if_numeric_tt_converted_to_ut": "2019-01-21T05:08:26Z",
+    "u2_minus_measured_flash_if_numeric_ut_minutes": 27.966136783361435,
+    "u2_minus_measured_flash_if_numeric_tt_minutes": 26.812278628349304,
+    "crater_entries_within_source_totality_by_clock_hypothesis": {
+      "raw_source_ut_like": 20,
+      "source_numeric_tt_to_ut": 20
+    },
+    "qualification": "UT-like vs TT-numeric are two explicit hypotheses for the entire source axis, not a source-derived decision. Same numerical Kali origin corresponds to different physical instants. Modern delta-T is not its ancient uncertainty."
+  },
+  "observations": {
+    "seville_2019": {
+      "source": "https://arxiv.org/abs/1905.04487",
+      "flash_ut": "2019-01-21T04:41:38.09",
+      "reported_uncertainty_seconds": 0.01,
+      "qualification": "uncertainty of flash time only; authors report it shortly after totality began, not an observed U2 measurement"
+    },
+    "ipswich_2019": {
+      "source": "https://www.oasi.org.uk/archive/observations/20190121_LE/20190121_LE.php",
+      "evidence": "independent eclipse images and observing narrative, including image labelled 05:01 UT",
+      "timing_uncertainty": "not provided; minute-format label is not an uncertainty estimate",
+      "qualification": "Handbook U1\u2013U4 on the page are predicted, not direct measurements."
+    },
+    "louisville_2022": {
+      "source": "https://alpo-astronomy.org/content/Eclipse/Reports/2022-11-08/Crater_Timings_Teske.pdf",
+      "observed_crater_entries": 24,
+      "clock_uncertainty": "not reported; seconds displayed are not a precision guarantee",
+      "qualification": "crater crossings, not whole-Moon contacts; no source error bounds"
+    }
+  },
+  "limitations": [
+    "No source-derived physical SS ecliptic-to-Swiss frame equivalence has been established. Frame replacement steps are order-dependent sensitivities, not unique physical causes.",
+    "Both epoch time-scale interpretations change the physical instant assigned to the same ancient numerical JD; neither is established by a modern eclipse fit.",
+    "Swiss own UT/TT equivalence verifies functional time conversion, not the historical SS clock or ancient delta-T accuracy.",
+    "Recorded eclipse images, crater timings and flash are not independent measured node coordinates or measured U1-U4 times with quantified uncertainties.",
+    "No constants, epochs, source phases, native baseline, or eclipse predictions were fitted or changed."
+  ]
+}

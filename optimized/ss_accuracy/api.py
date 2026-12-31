@@ -8,7 +8,7 @@ import numpy as np
 from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, context_rules
 from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8, ss_v9, resolution, resolution17, resolution18, resolution20
 from . import eclipse_intersections
-from . import observational_intersections, observation_holdout
+from . import observational_intersections, observation_holdout, observation_frame_v2
 from ss_recovered.api import UNVE
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -56,7 +56,9 @@ def _dispatch(req,info=None):
     _finite_inputs(args)
     if info is not None:
         info['stage']='dispatch'
-    if profile == observation_holdout.PROFILE and op == 'infer_branch_from_signed_crossing':
+    if profile == observation_frame_v2.PROFILE and op == 'predict_lunar_holdouts':
+        ret = observation_frame_v2.predict_lunar_holdouts(**args)
+    elif profile == observation_holdout.PROFILE and op == 'infer_branch_from_signed_crossing':
         ret = observation_holdout.infer_branch_from_signed_crossing(**args)
     elif profile == observation_holdout.PROFILE and op == 'predict_lunar_holdouts':
         ret = observation_holdout.predict_lunar_holdouts(**args)
@@ -109,6 +111,9 @@ def _dispatch(req,info=None):
             info['result_status']=ret['status'][:80]
         if op not in ('engine_execute','chapter_execute','chapter_manifest'):
             info['markers']=list(diag.limit_paths(ret,ss_v9.LIMITS))
-    return {'status':'SOURCE_ACCURACY_RESULT','profile':profile,'operation':op,
-            'qualification':'Source-profile computation; not independently certified observational accuracy.',
-            'result':_plain(ret)}
+    envelope={'status':'SOURCE_ACCURACY_RESULT','profile':profile,'operation':op,
+              'qualification':'Source-profile computation; not independently certified observational accuracy.',
+              'result':_plain(ret)}
+    if (profile==observation_holdout.PROFILE and op=='predict_lunar_holdouts') or (profile==observational_intersections.PROFILE and op in ('observed_eclipse_intersections','lunar_eclipse_anchor','lunar_shadow_series')):
+        envelope['reference_frame_guard']='NOT_CHECKED_LEGACY_PROFILE_USE_SS_OBSERVATION_HOLDOUT_V2'
+    return envelope

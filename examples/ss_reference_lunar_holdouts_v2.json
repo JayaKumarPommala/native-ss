@@ -1,0 +1,53 @@
+{
+  "mode": "source_accuracy",
+  "profile": "SS_OBSERVATION_HOLDOUT_V2",
+  "operation": "predict_lunar_holdouts",
+  "arguments": {
+    "axis": "R94_NOMINAL_JD",
+    "anchor": {
+      "jd_nominal_ut": "708550946813/288000",
+      "moon_minus_sun_deg": 179.90884043363485,
+      "moon_latitude_arcmin": 55.914075118613766,
+      "latitude_direction": "ASCENDING",
+      "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2023Oct28P.pdf",
+      "input_kind": "EPHEMERIS_REFERENCE"
+    },
+    "metadata": {
+      "frame_convention": "Assumed equatorial x-axis plus predicted 2023 Sun define trial plane; mapping to SS not authenticated.",
+      "time_convention": "NASA UT labels treated as R94 nominal UT-like; no historical time mapping certified.",
+      "uncertainty_description": "NASA sheet rounded RA/declination; reference is computed, not measured. Frame and time uncertainties not bounded."
+    },
+    "windows": [
+      {
+        "id": "2024-09-18",
+        "start": "47242936589/19200",
+        "end": "47243013389/19200"
+      },
+      {
+        "id": "2025-03-14",
+        "start": "236231691913/96000",
+        "end": "236232075913/96000"
+      },
+      {
+        "id": "2025-09-07",
+        "start": "2126238559031/864000",
+        "end": "2126242015031/864000"
+      },
+      {
+        "id": "2026-08-28",
+        "start": "212654477569/86400",
+        "end": "212654823169/86400"
+      }
+    ],
+    "witness": "RANGANATHA_RECURRENCE",
+    "manda_witness": "UNVE_R94_DECLARED",
+    "reference_frame": {
+      "jd_nominal_ut": "708550946813/288000",
+      "coordinate_frame": "Assumed equatorial x-axis plus predicted 2023 Sun define trial plane; mapping to SS not authenticated.",
+      "sun_latitude_arcmin": 0.0,
+      "sun_latitude_uncertainty_arcmin": 0.05,
+      "source": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2023Oct28P.pdf",
+      "input_kind": "EPHEMERIS_REFERENCE"
+    }
+  }
+}

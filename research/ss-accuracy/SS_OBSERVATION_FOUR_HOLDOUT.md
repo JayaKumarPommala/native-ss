@@ -1,5 +1,7 @@
 # Observation-initialized lunar holdout workflow
 
+**Update:** The V1 workflow below retains legacy behavior and does not enforce solar-plane consistency. Use the [guarded V2 workflow](SS_FRAME_GUARD_FOUR_ECLIPSES.md) for new initialization; a passing guard checks a necessary condition only and does not certify the historical frame.
+
 ## Result and qualification
 
 An opt-in API workflow now initializes runtime lunar mean phase and pāta from a **caller-declared earlier geocentric relative state**, then propagates the unchanged SS revolution rates and source eclipse rules. It excludes holdout windows that precede or overlap the anchor, accepts no reference classifications as input, logs each phase and shadow decision, and leaves the original Kali-origin baseline unchanged.

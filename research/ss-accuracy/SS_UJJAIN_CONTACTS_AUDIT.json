@@ -1,0 +1,64 @@
+{
+  "2026_lunar": {
+    "comparison": "GLOBAL_GEOCENTRIC_UMBRAL_CONTACTS",
+    "contacts": [
+      {
+        "contact": "U1",
+        "source_ut_like": "2026-03-03T09:26:18Z",
+        "swiss_ut": "2026-03-03T09:50:05Z",
+        "source_minus_swiss_minutes": -23.778519853949547
+      },
+      {
+        "contact": "U2",
+        "source_ut_like": "2026-03-03T10:29:08Z",
+        "swiss_ut": "2026-03-03T11:04:32Z",
+        "source_minus_swiss_minutes": -35.40033973753452
+      },
+      {
+        "contact": "U3",
+        "source_ut_like": "2026-03-03T12:07:31Z",
+        "swiss_ut": "2026-03-03T12:02:51Z",
+        "source_minus_swiss_minutes": 4.668405577540398
+      },
+      {
+        "contact": "U4",
+        "source_ut_like": "2026-03-03T13:10:21Z",
+        "swiss_ut": "2026-03-03T13:17:17Z",
+        "source_minus_swiss_minutes": -6.93623811006546
+      }
+    ],
+    "swiss_local_moonrise_ut": "2026-03-03T13:03:08Z",
+    "source_local_visibility": "UNKNOWN",
+    "source_projection": "PARTIAL",
+    "qualification": "Moonrise is Swiss horizon model; do not substitute it as SS-computed rise. U1-U4 are global umbral contacts; source clock UT-like.",
+    "same_time_geocentric_horizon_diagnostic": {
+      "source_altitude_deg": 5.322923399825506,
+      "swiss_altitude_deg": 0.601778865661315,
+      "source_declination_deg": 21.256781835780593,
+      "swiss_declination_deg": 6.015179168329239,
+      "source_hour_angle_deg": -93.34009933277505,
+      "swiss_hour_angle_deg": -91.92682359848362,
+      "qualification": "Geocentric center altitudes, same nominal UT, no refraction; SS and Swiss planes, coordinate conventions, clock and source positions differ. Not a unique cause."
+    }
+  },
+  "2027_solar": {
+    "comparison": "UJJAIN_LOCAL_SOLAR_CONTACT_CANDIDATES",
+    "contacts": [
+      {
+        "contact": "C1",
+        "source_ut_like": "2027-08-02T11:10:54Z",
+        "swiss_ut": "2027-08-02T10:21:12Z",
+        "source_minus_swiss_minutes": 49.691463857889175
+      },
+      {
+        "contact": "C4",
+        "source_ut_like": "2027-08-02T13:04:51Z",
+        "swiss_ut": "2027-08-02T11:50:00Z",
+        "source_minus_swiss_minutes": 74.85402032732964
+      }
+    ],
+    "source_local_visibility": "UNKNOWN",
+    "source_classification": "partial",
+    "qualification": "SS V contacts are model candidates without a certified horizon or refraction test; Swiss contact values are computed predictions."
+  }
+}

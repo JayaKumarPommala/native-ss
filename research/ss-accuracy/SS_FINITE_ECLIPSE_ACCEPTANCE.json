@@ -1,0 +1,526 @@
+{
+  "gate_status": "NOT_ACCEPTED",
+  "historical_replay": {
+    "strict_status": "BLOCKED_CALENDAR_CONFLICT",
+    "conditional_status": "CONDITIONAL_REPLAY_CALENDAR_CONFLICT",
+    "counts": {
+      "PASS": 26,
+      "CONDITIONAL_PASS": 6,
+      "DISAGREES": 2
+    },
+    "calendar": {
+      "printed_elapsed_tithis": 14,
+      "printed_kali_day": 1811981,
+      "literal_calculated_kali_day": 1811982,
+      "literal_minus_printed_days": 1,
+      "source_tithis_elapsed_at_printed_washington_midnight": 13,
+      "source_day_from_local_tithi_diagnostic": 1811981,
+      "source_day_from_local_tithi_diagnostic_qualification": "Legacy numerical diagnostic: this uses a local true tithi as a calendar input without proving the date/meridian relationship. It is not evidence of Burgess\u2019s input or a valid general conversion.",
+      "source_tithi_boundary_trace": {
+        "ujjain_midnight_mean": 13.87126156483226,
+        "ujjain_midnight_true": 13.527911072800725,
+        "washington_midnight_mean": 14.301362281626902,
+        "washington_midnight_true": 13.991694314711424,
+        "mean_14_completion_days_after_ujjain_midnight": 0.1267240560586869,
+        "true_14_completion_days_after_ujjain_midnight": 0.43093446360226656,
+        "qualification": "Source-model mean and corrected elongations and distinct meridians; fractional tithi is not a calendar day or independently observed historical time."
+      },
+      "status": "CONFLICT",
+      "qualification": "Literal elapsed 14 versus printed day conflict; a local true tithi is not automatically the calendar date input at another meridian. Distinct times and origins are diagnostic, not proof of Burgess\u2019s reasoning or a general one-day correction."
+    },
+    "conditional_disagreements": [
+      {
+        "stage": "VIII",
+        "quantity": "internal_first_half_duration",
+        "value": 1.8088022090749463,
+        "printed": 1.7083333333333333,
+        "unit": "sidereal_ghati",
+        "difference": 0.100468875741613,
+        "tolerance": 0.02,
+        "status": "DISAGREES"
+      },
+      {
+        "stage": "VIII",
+        "quantity": "internal_last_half_duration",
+        "value": 1.600188277655651,
+        "printed": 1.4944444444444445,
+        "unit": "sidereal_ghati",
+        "difference": 0.10574383321120662,
+        "tolerance": 0.02,
+        "status": "DISAGREES"
+      }
+    ]
+  },
+  "kali_origin": {
+    "2019-01-21": {
+      "classification": "TOTAL",
+      "opposition_ut_like": "2019-01-21T05:59:51Z",
+      "minimum_arcmin": 1.17383918872346,
+      "outer_margin_arcmin": -61.17143182493824,
+      "inner_margin_arcmin": -26.559570354532386,
+      "qualification": "\u00b16h 5min sampled, one refined local minimum; not a certified absence or blind eclipse search."
+    },
+    "2022-11-08": {
+      "classification": "TOTAL",
+      "opposition_ut_like": "2022-11-08T10:09:02Z",
+      "minimum_arcmin": 7.163722284424484,
+      "outer_margin_arcmin": -48.39689359779223,
+      "inner_margin_arcmin": -17.02592455092081,
+      "qualification": "\u00b16h 5min sampled, one refined local minimum; not a certified absence or blind eclipse search."
+    },
+    "2025-03-14": {
+      "classification": "PARTIAL",
+      "opposition_ut_like": "2025-03-14T05:45:03Z",
+      "minimum_arcmin": 36.639591324839515,
+      "outer_margin_arcmin": -16.034196510318637,
+      "inner_margin_arcmin": 13.939960578964172,
+      "qualification": "\u00b16h 5min sampled, one refined local minimum; not a certified absence or blind eclipse search."
+    },
+    "2026-08-28": {
+      "classification": "TOTAL",
+      "opposition_ut_like": "2026-08-28T03:23:08Z",
+      "minimum_arcmin": 3.633758646212398,
+      "outer_margin_arcmin": -51.497042972510684,
+      "inner_margin_arcmin": -20.645917509892943,
+      "qualification": "\u00b16h 5min sampled, one refined local minimum; not a certified absence or blind eclipse search."
+    }
+  },
+  "swiss_reference": {
+    "2019-01-21": {
+      "classification": "TOTAL",
+      "maximum_jd_ut": 2458504.716879413,
+      "maximum_ut": "2019-01-21T05:12:18Z",
+      "flag": 4
+    },
+    "2022-11-08": {
+      "classification": "TOTAL",
+      "maximum_jd_ut": 2459891.957771588,
+      "maximum_ut": "2022-11-08T10:59:11Z",
+      "flag": 4
+    },
+    "2025-03-14": {
+      "classification": "TOTAL",
+      "maximum_jd_ut": 2460748.7908112216,
+      "maximum_ut": "2025-03-14T06:58:46Z",
+      "flag": 4
+    },
+    "2026-08-28": {
+      "classification": "PARTIAL",
+      "maximum_jd_ut": 2461280.675670935,
+      "maximum_ut": "2026-08-28T04:12:57Z",
+      "flag": 16
+    }
+  },
+  "observation_context": {
+    "2019-01-21": {
+      "type": "TOTAL",
+      "url": "https://arxiv.org/abs/1905.04487",
+      "kind": "timed flash during totality, not independently timed contact"
+    },
+    "2022-11-08": {
+      "type": "TOTAL",
+      "url": "https://alpo-astronomy.org/content/Eclipse/Reports/2022-11-08/Crater_Timings_Teske.pdf",
+      "kind": "observer report of total eclipse and crater times; uncertainty unspecified"
+    },
+    "2025-03-14": {
+      "type": "TOTAL",
+      "url": "https://alpo-astronomy.org/content/Eclipse/Reports/2026-08-28/ALPO_Lunar_Eclipse_Report_Robert_H_Hays_Jr_2025-03-14.pdf",
+      "kind": "observer reports U1\u2013U4; timing uncertainty unspecified"
+    },
+    "2026-08-28": {
+      "type": "PARTIAL",
+      "url": "https://alpo-astronomy.org/Gallery/Home/List/255?pg=1&section=Eclipse",
+      "kind": "post-event images; catalog classification; image uncertainty and edge reductions not supplied"
+    }
+  },
+  "hybrid_anchor": {
+    "jd_ut": 2458504.6955797453,
+    "source": "https://doi.org/10.1093/mnras/stz3531",
+    "observed_moon_j2000_ra_hours": 8.16674,
+    "observed_moon_j2000_declination_deg": 20.43615,
+    "sun_provenance": "Swiss model, not an independent solar observation",
+    "projection": {
+      "reference_plane_tilt_deg": 23.436777822383654,
+      "sun_latitude_arcmin": 0.0,
+      "moon_latitude_arcmin": 20.71459627900124,
+      "moon_minus_sun_deg": 179.6593343269078,
+      "qualification": "Reference-only geometric trial plane from equatorial x-axis and modeled Sun, not SS obliquity or an authenticated SS physical frame."
+    },
+    "branch": "unmeasured: both branches retained",
+    "classification": "HYBRID_MEASURED_MOON_PLUS_SWISS_SUN_NOT_COMPLETE_MEASURED_STATE",
+    "qualification": "Trial plane is constructed through reference Sun and J2000 x-axis; its zero-solar-latitude guard passes by construction, not frame validation. No Sun\u2013Moon/node uncertainty covariance or independent branch measurement available."
+  },
+  "hybrid_branch_results": [
+    {
+      "branch": "ASCENDING",
+      "result": {
+        "status": "COMPUTED",
+        "profile": "SS_OBSERVATION_HOLDOUT_V2",
+        "frame_check": {
+          "status": "ZERO_CONSISTENT_NOT_FRAME_CERTIFIED",
+          "sun_latitude_arcmin": 0.0,
+          "sun_latitude_uncertainty_arcmin": 1e-06,
+          "coordinate_frame": "J2000 equatorial Sun-aligned trial plane; not SS authenticated",
+          "solar_evidence_kind": "EPHEMERIS_REFERENCE",
+          "qualification": "Necessary zero-latitude test only. Solar and lunar frame, epoch, uncertainty, physical SS alignment and provenance remain caller-declared; uncertainty is not propagated."
+        },
+        "result": {
+          "status": "COMPUTED",
+          "profile": "SS_OBSERVATION_HOLDOUT_V1",
+          "axis": "R94_NOMINAL_JD",
+          "witness": "RANGANATHA_RECURRENCE",
+          "manda_witness": "UNVE_R94_DECLARED",
+          "anchor": {
+            "jd_nominal_ut": "2458504.6955797453",
+            "moon_minus_sun_deg": 179.6593343269078,
+            "moon_latitude_arcmin": 20.71459627900124,
+            "latitude_direction": "ASCENDING",
+            "source": "Zuluaga et al. image-derived 2019 Moon + Swiss modeled Sun; hybrid, not fully measured",
+            "input_kind": "EPHEMERIS_REFERENCE"
+          },
+          "metadata": {
+            "frame_convention": "J2000 equatorial Sun-aligned trial plane; not SS authenticated",
+            "time_convention": "Nominal SS JD treated as UT-like, not authenticated",
+            "uncertainty_description": "Image-derived Moon center has no complete state covariance; Swiss Sun is modeled; no propagated error."
+          },
+          "initialization": {
+            "status": "INITIALIZED",
+            "moon_mean_phase_offset_deg": 0.34932732312807957,
+            "lunar_node_phase_offset_deg": -4.548019139682253,
+            "source": "Zuluaga et al. image-derived 2019 Moon + Swiss modeled Sun; hybrid, not fully measured",
+            "input_kind": "EPHEMERIS_REFERENCE",
+            "anchor_jd_nominal_ut": "24585046955797453/10000000000",
+            "input_moon_minus_sun_deg": 179.6593343269078,
+            "input_moon_latitude_arcmin": 20.71459627900124,
+            "source_sun_longitude_deg": 276.5046363320101,
+            "derived_moon_longitude_deg": 96.16397065891789,
+            "derived_lunar_node_deg": 91.76498863962186,
+            "source_apogee_deg": 300.43154291339226,
+            "latitude_branch": "ASCENDING",
+            "qualification": "State initialization only; offsets are derived from input and are not SS revolution constants."
+          },
+          "events": [
+            {
+              "id": "2022-11-08",
+              "status": "COMPUTED",
+              "opposition_nominal_jd": "2459891894196893427189/1000000000000000",
+              "moon_minus_sun_phase_residual_deg": 1.241460267920047e-10,
+              "pata_deg": 18.264530235694853,
+              "mandocca_deg": 94.94176214612928,
+              "latitude_at_opposition_arcmin": 14.09698606452043,
+              "minimum_nominal_jd": "1229945946261025772506723/500000000000000000",
+              "minimum_center_separation_arcmin": 14.045712315714974,
+              "moon_diameter_arcmin": 31.37097159507618,
+              "umbra_diameter_arcmin": 79.75028172366024,
+              "outer_margin_arcmin": -41.51491434365324,
+              "inner_margin_arcmin": -10.143942748577052,
+              "classification_bounded_minimum": "TOTAL_UMBRAL_OVERLAP",
+              "minimum_search": "Planar IV construction; sampled local minimum only, not global or visible contact.",
+              "conditional_category": "TOTAL",
+              "reported_observation_type": "TOTAL",
+              "matches_reported_type": true
+            },
+            {
+              "id": "2025-03-14",
+              "status": "COMPUTED",
+              "opposition_nominal_jd": "307593588849495809779/125000000000000",
+              "moon_minus_sun_phase_residual_deg": 1.2505552149377763e-12,
+              "pata_deg": 332.8662635264668,
+              "mandocca_deg": 190.37648860022057,
+              "latitude_at_opposition_arcmin": 15.581986325671192,
+              "minimum_nominal_jd": "24607487127461876139891523/10000000000000000000",
+              "minimum_center_separation_arcmin": 15.52492899790832,
+              "moon_diameter_arcmin": 29.9741580904181,
+              "umbra_diameter_arcmin": 75.37341854031388,
+              "outer_margin_arcmin": -37.14885931745767,
+              "inner_margin_arcmin": -7.174701227039568,
+              "classification_bounded_minimum": "TOTAL_UMBRAL_OVERLAP",
+              "minimum_search": "Planar IV construction; sampled local minimum only, not global or visible contact.",
+              "conditional_category": "TOTAL",
+              "reported_observation_type": "TOTAL",
+              "matches_reported_type": true
+            },
+            {
+              "id": "2026-08-28",
+              "status": "COMPUTED",
+              "opposition_nominal_jd": "2461280612392629397423/1000000000000000",
+              "moon_minus_sun_phase_residual_deg": -2.842170943040401e-14,
+              "pata_deg": 304.68355724545944,
+              "mandocca_deg": 249.62123646450908,
+              "latitude_at_opposition_arcmin": 24.907655572377873,
+              "minimum_nominal_jd": "4922561218819537389459731/2000000000000000000",
+              "minimum_center_separation_arcmin": 24.818246505561707,
+              "moon_diameter_arcmin": 30.851114139103903,
+              "umbra_diameter_arcmin": 79.4104509700347,
+              "outer_margin_arcmin": -30.312536049007594,
+              "inner_margin_arcmin": 0.5385780900963049,
+              "classification_bounded_minimum": "PARTIAL_OR_CONTAINED_OVERLAP",
+              "minimum_search": "Planar IV construction; sampled local minimum only, not global or visible contact.",
+              "conditional_category": "PARTIAL",
+              "reported_observation_type": "PARTIAL",
+              "matches_reported_type": true
+            }
+          ],
+          "provenance_status": "CALLER_DECLARED_NOT_INDEPENDENTLY_VERIFIED",
+          "qualification": "Source inversion initializes runtime Moon and node only; SS rates/constants and Kali baseline remain unchanged. This is a source-rule-based engineering reconstruction, not a historically attested complete procedure. Compare reference outcomes only after prediction; frame/time assumptions remain external."
+        },
+        "qualification": "Guard passed only a necessary solar-latitude consistency check. Traditional frame, source-to-UT clock, observation provenance and uncertainty remain uncertified."
+      },
+      "2025_pipeline_events": [
+        {
+          "kind": "lunar",
+          "syzygy": "307593588849495809779/125000000000000",
+          "classification": "total",
+          "middle_latitude_arcmin": 15.581986325671192,
+          "moon_diameter_arcmin": 29.97417197171388,
+          "shadow": {
+            "status": "COMPUTED",
+            "suci_yojana": 1498.708598585694,
+            "taper_yojana": 368.1066300773274,
+            "diameter_yojana": 1130.6019685083666,
+            "diameter_arcmin": 75.37346456722443
+          },
+          "relative_arcmin_per_day": 680.6242577249577,
+          "magnitude": {
+            "status": "COMPUTED",
+            "classification": "total",
+            "boundary": null,
+            "source_obscuration_arcmin": 37.091831943797956,
+            "clamped_obscuration_arcmin": 29.97417197171388,
+            "inner_containment": "eclipsed_within_occulter",
+            "qualification": "linear source extent, not visible or area magnitude"
+          },
+          "durations": {
+            "status": "COMPUTED",
+            "external_first": {
+              "status": "COMPUTED",
+              "half_ghatika": 4.304037289482405,
+              "offset_ghatika": -4.304037289482405,
+              "latitude_arcmin": 19.767672431934994,
+              "iterations": 6,
+              "residual_ghatika": 2.398428122774021e-10
+            },
+            "external_last": {
+              "status": "COMPUTED",
+              "half_ghatika": 4.5379231526376635,
+              "offset_ghatika": 4.5379231526376635,
+              "latitude_arcmin": 11.164614238782095,
+              "iterations": 5,
+              "residual_ghatika": 2.2529178522745497e-10
+            },
+            "internal_first": {
+              "status": "COMPUTED",
+              "half_ghatika": 1.337522119275395,
+              "offset_ghatika": -1.337522119275395,
+              "latitude_arcmin": 16.88399190800538,
+              "iterations": 7,
+              "residual_ghatika": 9.396480038503796e-09
+            },
+            "internal_last": {
+              "status": "COMPUTED",
+              "half_ghatika": 1.5715484559015027,
+              "offset_ghatika": 1.5715484559015027,
+              "latitude_arcmin": 14.052177506600481,
+              "iterations": 7,
+              "residual_ghatika": 7.080389607949655e-10
+            },
+            "internal_kind": "total",
+            "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+          },
+          "contacts": {
+            "status": "COMPUTED",
+            "middle_jd": "307593588849495809779/125000000000000",
+            "external_first": "9842994556248046614101/4000000000000000",
+            "external_last": "295289854371362282663167/120000000000000000",
+            "internal_first": "5905796852409434776741/2400000000000000",
+            "internal_last": "492149747397688148651409/200000000000000000",
+            "internal_kind": "total"
+          },
+          "status": "COMPUTED",
+          "classification_basis": "IV.10\u201311 at syzygy"
+        }
+      ],
+      "2025_contact_comparison": [
+        {
+          "contact": "U1",
+          "observed_ut": "05:09:15",
+          "prediction_ut_like": "2025-03-14T03:20:14Z",
+          "prediction_minus_observed_minutes": -109.00070294737816,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        },
+        {
+          "contact": "U2",
+          "observed_ut": "06:26:05",
+          "prediction_ut_like": "2025-03-14T04:31:26Z",
+          "prediction_minus_observed_minutes": -114.63767230510712,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        },
+        {
+          "contact": "U3",
+          "observed_ut": "07:31:35",
+          "prediction_ut_like": "2025-03-14T05:41:15Z",
+          "prediction_minus_observed_minutes": -110.319978967309,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        },
+        {
+          "contact": "U4",
+          "observed_ut": "08:47:50",
+          "prediction_ut_like": "2025-03-14T06:52:27Z",
+          "prediction_minus_observed_minutes": -115.3769863396883,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        }
+      ]
+    },
+    {
+      "branch": "DESCENDING",
+      "result": {
+        "status": "COMPUTED",
+        "profile": "SS_OBSERVATION_HOLDOUT_V2",
+        "frame_check": {
+          "status": "ZERO_CONSISTENT_NOT_FRAME_CERTIFIED",
+          "sun_latitude_arcmin": 0.0,
+          "sun_latitude_uncertainty_arcmin": 1e-06,
+          "coordinate_frame": "J2000 equatorial Sun-aligned trial plane; not SS authenticated",
+          "solar_evidence_kind": "EPHEMERIS_REFERENCE",
+          "qualification": "Necessary zero-latitude test only. Solar and lunar frame, epoch, uncertainty, physical SS alignment and provenance remain caller-declared; uncertainty is not propagated."
+        },
+        "result": {
+          "status": "COMPUTED",
+          "profile": "SS_OBSERVATION_HOLDOUT_V1",
+          "axis": "R94_NOMINAL_JD",
+          "witness": "RANGANATHA_RECURRENCE",
+          "manda_witness": "UNVE_R94_DECLARED",
+          "anchor": {
+            "jd_nominal_ut": "2458504.6955797453",
+            "moon_minus_sun_deg": 179.6593343269078,
+            "moon_latitude_arcmin": 20.71459627900124,
+            "latitude_direction": "DESCENDING",
+            "source": "Zuluaga et al. image-derived 2019 Moon + Swiss modeled Sun; hybrid, not fully measured",
+            "input_kind": "EPHEMERIS_REFERENCE"
+          },
+          "metadata": {
+            "frame_convention": "J2000 equatorial Sun-aligned trial plane; not SS authenticated",
+            "time_convention": "Nominal SS JD treated as UT-like, not authenticated",
+            "uncertainty_description": "Image-derived Moon center has no complete state covariance; Swiss Sun is modeled; no propagated error."
+          },
+          "initialization": {
+            "status": "INITIALIZED",
+            "moon_mean_phase_offset_deg": 0.34932732312807957,
+            "lunar_node_phase_offset_deg": -175.75005510109014,
+            "source": "Zuluaga et al. image-derived 2019 Moon + Swiss modeled Sun; hybrid, not fully measured",
+            "input_kind": "EPHEMERIS_REFERENCE",
+            "anchor_jd_nominal_ut": "24585046955797453/10000000000",
+            "input_moon_minus_sun_deg": 179.6593343269078,
+            "input_moon_latitude_arcmin": 20.71459627900124,
+            "source_sun_longitude_deg": 276.5046363320101,
+            "derived_moon_longitude_deg": 96.16397065891789,
+            "derived_lunar_node_deg": 280.56295267821395,
+            "source_apogee_deg": 300.43154291339226,
+            "latitude_branch": "DESCENDING",
+            "qualification": "State initialization only; offsets are derived from input and are not SS revolution constants."
+          },
+          "events": [
+            {
+              "id": "2022-11-08",
+              "status": "COMPUTED",
+              "opposition_nominal_jd": "2459891894196893427189/1000000000000000",
+              "moon_minus_sun_phase_residual_deg": 1.241460267920047e-10,
+              "pata_deg": 207.06249427428696,
+              "mandocca_deg": 94.94176214612928,
+              "latitude_at_opposition_arcmin": 27.31632573346653,
+              "minimum_nominal_jd": "1229945948714047372650947/500000000000000000",
+              "minimum_center_separation_arcmin": 27.21784685995961,
+              "moon_diameter_arcmin": 31.370968203009074,
+              "umbra_diameter_arcmin": 79.75026872139179,
+              "outer_margin_arcmin": -28.34277160224082,
+              "inner_margin_arcmin": 3.0281966007682506,
+              "classification_bounded_minimum": "PARTIAL_OR_CONTAINED_OVERLAP",
+              "minimum_search": "Planar IV construction; sampled local minimum only, not global or visible contact.",
+              "conditional_category": "PARTIAL",
+              "reported_observation_type": "TOTAL",
+              "matches_reported_type": false
+            },
+            {
+              "id": "2025-03-14",
+              "status": "COMPUTED",
+              "opposition_nominal_jd": "307593588849495809779/125000000000000",
+              "moon_minus_sun_phase_residual_deg": 1.2505552149377763e-12,
+              "pata_deg": 161.66422756505892,
+              "mandocca_deg": 190.37648860022057,
+              "latitude_at_opposition_arcmin": -56.61681484637593,
+              "minimum_nominal_jd": "98429948707829914816977/40000000000000000",
+              "minimum_center_separation_arcmin": 56.42035098453017,
+              "moon_diameter_arcmin": 29.974122860450603,
+              "umbra_diameter_arcmin": 75.3733017295042,
+              "outer_margin_arcmin": 3.7466386895527606,
+              "inner_margin_arcmin": 33.72076155000337,
+              "classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+              "minimum_search": "Planar IV construction; sampled local minimum only, not global or visible contact.",
+              "conditional_category": "NO_UMBRAL_OVERLAP",
+              "reported_observation_type": "TOTAL",
+              "matches_reported_type": false
+            },
+            {
+              "id": "2026-08-28",
+              "status": "COMPUTED",
+              "opposition_nominal_jd": "2461280612392629397423/1000000000000000",
+              "moon_minus_sun_phase_residual_deg": -2.842170943040401e-14,
+              "pata_deg": 133.48152128405155,
+              "mandocca_deg": 249.62123646450908,
+              "latitude_at_opposition_arcmin": 16.516409217399755,
+              "minimum_nominal_jd": "984512245751713706135439/400000000000000000",
+              "minimum_center_separation_arcmin": 16.456593897052336,
+              "moon_diameter_arcmin": 30.85112556453282,
+              "umbra_diameter_arcmin": 79.41048733773432,
+              "outer_margin_arcmin": -38.67421255408124,
+              "inner_margin_arcmin": -7.823086989548415,
+              "classification_bounded_minimum": "TOTAL_UMBRAL_OVERLAP",
+              "minimum_search": "Planar IV construction; sampled local minimum only, not global or visible contact.",
+              "conditional_category": "TOTAL",
+              "reported_observation_type": "PARTIAL",
+              "matches_reported_type": false
+            }
+          ],
+          "provenance_status": "CALLER_DECLARED_NOT_INDEPENDENTLY_VERIFIED",
+          "qualification": "Source inversion initializes runtime Moon and node only; SS rates/constants and Kali baseline remain unchanged. This is a source-rule-based engineering reconstruction, not a historically attested complete procedure. Compare reference outcomes only after prediction; frame/time assumptions remain external."
+        },
+        "qualification": "Guard passed only a necessary solar-latitude consistency check. Traditional frame, source-to-UT clock, observation provenance and uncertainty remain uncertified."
+      },
+      "2025_pipeline_events": [],
+      "2025_contact_comparison": [
+        {
+          "contact": "U1",
+          "observed_ut": "05:09:15",
+          "prediction_ut_like": null,
+          "prediction_minus_observed_minutes": null,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        },
+        {
+          "contact": "U2",
+          "observed_ut": "06:26:05",
+          "prediction_ut_like": null,
+          "prediction_minus_observed_minutes": null,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        },
+        {
+          "contact": "U3",
+          "observed_ut": "07:31:35",
+          "prediction_ut_like": null,
+          "prediction_minus_observed_minutes": null,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        },
+        {
+          "contact": "U4",
+          "observed_ut": "08:47:50",
+          "prediction_ut_like": null,
+          "prediction_minus_observed_minutes": null,
+          "qualification": "Conditional nominal UT-like; visual contact uncertainty unspecified."
+        }
+      ]
+    }
+  ],
+  "constants_changed": false,
+  "baseline_changed": false,
+  "qualification": "Finite, post-hoc selected eclipse windows and approximate shadow model; not blind prediction, parameter identification or independent SS epoch verification.",
+  "missing_acceptance_evidence": "Worked-example calendar conflict unresolved; no complete contemporaneous independently measured solar/lunar state, signed-latitude branch and uncertainties."
+}

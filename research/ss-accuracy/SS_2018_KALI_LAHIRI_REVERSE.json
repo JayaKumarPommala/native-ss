@@ -1,0 +1,185 @@
+{
+  "axis": "R94_NOMINAL_JD",
+  "source_epoch_jd_exact": "6355425127/10800",
+  "elapsed_days_exact": "50486276363749991/27000000000",
+  "elapsed_days": 1869862.087546296,
+  "sample_jd_assumed_ut": 2458327.377083333,
+  "sample_time_utc_assumed": "2018-07-27T21:03:00",
+  "witness": "UNVE_R94_DECLARED",
+  "source_kali_mean_phases_deg": {
+    "Sun": 0.0,
+    "Moon": 0.0,
+    "Sun.apsis": 77.13,
+    "Moon.apsis": 90.0,
+    "Rahu": 180.0,
+    "Ayana.argument": 0.0
+  },
+  "forward_source_stages": {
+    "Sun": {
+      "initial_deg": 0.0,
+      "rate_deg_per_day": 0.9856026545889308,
+      "completed_signed_revolutions_floor": 5119,
+      "advance_mod360_deg": 101.03720082911795,
+      "final_mean_deg": 101.03720082911795,
+      "forward_closure_deg": 0.0
+    },
+    "Moon": {
+      "initial_deg": 0.0,
+      "rate_deg_per_day": 13.176352146520015,
+      "completed_signed_revolutions_floor": 68438,
+      "advance_mod360_deg": 281.330937033224,
+      "final_mean_deg": 281.330937033224,
+      "forward_closure_deg": 0.0
+    },
+    "Rahu": {
+      "initial_deg": 180.0,
+      "rate_deg_per_day": -0.052984812337135215,
+      "completed_signed_revolutions_floor": -276,
+      "advance_mod360_deg": 285.7081950356128,
+      "final_mean_deg": 105.7081950356128,
+      "forward_closure_deg": 0.0
+    },
+    "Sun.apsis": {
+      "initial_deg": 77.13,
+      "rate_deg_per_day": 8.829357114025839e-08,
+      "completed_signed_revolutions_floor": 0,
+      "advance_mod360_deg": 0.16509680124924095,
+      "final_mean_deg": 77.29509680124924,
+      "forward_closure_deg": 0.0
+    },
+    "Moon.apsis": {
+      "initial_deg": 90.0,
+      "rate_deg_per_day": 0.11138291036534255,
+      "completed_signed_revolutions_floor": 578,
+      "advance_mod360_deg": 190.68129272138376,
+      "final_mean_deg": 280.6812927213838,
+      "forward_closure_deg": 0.0
+    }
+  },
+  "event_source_true": {
+    "sun_deg": 100.14945989940418,
+    "moon_deg": 281.2731976919914,
+    "sun_manda_deg": -0.8877409297137759,
+    "moon_manda_deg": -0.05773934123261025,
+    "node_deg": 105.7081950356128
+  },
+  "reverse_inferred_diagnostic_only": {
+    "Sun": {
+      "swiss_true_deg": 100.66342423074605,
+      "source_apsis_held_deg": 77.29509680124924,
+      "required_mean_at_event_deg": 101.56966635641702,
+      "implied_kali_mean_deg": 0.5324655272990667,
+      "diagnostic_initial_offset_deg": 0.5324655272990526,
+      "forward_replay_true_deg": 100.66342423074603,
+      "replay_residual_deg": 0.0
+    },
+    "Moon": {
+      "swiss_true_deg": 280.9846542823153,
+      "source_apsis_held_deg": 280.6812927213838,
+      "required_mean_at_event_deg": 281.01424856598095,
+      "implied_kali_mean_deg": 359.68331153275693,
+      "diagnostic_initial_offset_deg": -0.3166884672430115,
+      "forward_replay_true_deg": 280.9846542823153,
+      "replay_residual_deg": 0.0
+    },
+    "Rahu": {
+      "swiss_mean_node_deg": 101.77567983566823,
+      "implied_kali_node_deg": 176.06748480005544,
+      "diagnostic_initial_offset_deg": -3.932515199944561
+    }
+  },
+  "parameter_aliases_single_endpoint": {
+    "Sun": {
+      "equivalent_rate_shift_deg_per_day": 2.847619248742425e-07,
+      "qualification": "single endpoint, one circular branch only; offset and rate are not separately identified"
+    },
+    "Moon": {
+      "equivalent_rate_shift_deg_per_day": -1.6936461215628052e-07,
+      "qualification": "single endpoint, one circular branch only; offset and rate are not separately identified"
+    },
+    "Rahu": {
+      "equivalent_rate_shift_deg_per_day": -2.103104408681261e-06,
+      "qualification": "single endpoint, one circular branch only; offset and rate are not separately identified"
+    }
+  },
+  "source_kali_true_state": {
+    "sun_true_deg": 2.120902251376123,
+    "moon_true_deg": 5.046037946428571,
+    "sun_manda_deg": 2.120902251376123,
+    "moon_manda_deg": 5.046037946428571,
+    "moon_minus_sun_deg": 2.925135695052461,
+    "node_deg": 180.0,
+    "latitude_arcmin": -23.750000000000043
+  },
+  "swiss_same_numeric_kali_jd": {
+    "sun_true_deg": 351.1605373257434,
+    "moon_true_deg": 0.4589638333729255,
+    "mean_node_deg": 193.7270617567355,
+    "moon_minus_sun_deg": 9.298426507629529,
+    "swiss_tt_minus_ut_seconds": 78561.16221007983,
+    "qualification": "Swiss reconstruction at the same numeric nominal JD; uncertain ancient UT/TT, physical-frame and historical epoch equivalence; not an observation."
+  },
+  "fixed_source_totality_threshold_arcmin": 22.538236621925112,
+  "fixed_source_overlap_threshold_arcmin": 51.71853154577657,
+  "diagnostic_scenarios_at_anchor_only": [
+    {
+      "scenario": "unmodified",
+      "sun_true_deg": 100.14945989940418,
+      "moon_true_deg": 281.2731976919914,
+      "node_deg": 105.7081950356128,
+      "phase_deg": 1.1237377925872352,
+      "latitude_arcmin": 20.88354774808773,
+      "planar_separation_arcmin": 70.58437803017361,
+      "inner_margin_arcmin": 48.0461414082485,
+      "outer_margin_arcmin": 18.86584648439704,
+      "state_at_sample": "no_umbra_in_fixed_source_geometry"
+    },
+    {
+      "scenario": "node_only",
+      "sun_true_deg": 100.14945989940418,
+      "moon_true_deg": 281.2731976919914,
+      "node_deg": 101.77567983566824,
+      "phase_deg": 1.1237377925872352,
+      "latitude_arcmin": 2.36771690737778,
+      "planar_separation_arcmin": 67.46582793320836,
+      "inner_margin_arcmin": 44.92759131128325,
+      "outer_margin_arcmin": 15.747296387431788,
+      "state_at_sample": "no_umbra_in_fixed_source_geometry"
+    },
+    {
+      "scenario": "sun_moon_only",
+      "sun_true_deg": 100.66342423074603,
+      "moon_true_deg": 280.9846542823153,
+      "node_deg": 105.7081950356128,
+      "phase_deg": 0.3212300515692732,
+      "latitude_arcmin": 22.237133586149387,
+      "planar_separation_arcmin": 29.42736134689221,
+      "inner_margin_arcmin": 6.889124724967097,
+      "outer_margin_arcmin": -22.291170198884362,
+      "state_at_sample": "partial_in_fixed_source_geometry"
+    },
+    {
+      "scenario": "all_three",
+      "sun_true_deg": 100.66342423074603,
+      "moon_true_deg": 280.9846542823153,
+      "node_deg": 101.77567983566824,
+      "phase_deg": 0.3212300515692732,
+      "latitude_arcmin": 3.727345539359403,
+      "planar_separation_arcmin": 19.63090905898387,
+      "inner_margin_arcmin": -2.9073275629412407,
+      "outer_margin_arcmin": -32.0876224867927,
+      "state_at_sample": "total_in_fixed_source_geometry"
+    }
+  ],
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "status": "UNRESOLVED_REVERSE_OFFSETS_ARE_NOT_SOURCE_CORRECTIONS",
+  "limitations": [
+    "Reverse inference uses the event being assessed as its own input; it is not independent validation or prediction.",
+    "Inversion holds source apsides fixed and applies SS mean rates; different apsis, rate or clock assumptions change inferred initial state.",
+    "SS and Swiss physical planes and historical epoch/UT correspondence are unverified; Swiss node is a model mean node.",
+    "Whole-revolution ambiguity, correlated epoch offsets and rate aliases prevent unique attribution from one event.",
+    "Fixed source shadow diameters are a local diagnostic, not recomputed contacts or a source-backed algorithm.",
+    "No SS constants or baseline were changed, and no calculated offset was applied to production."
+  ]
+}

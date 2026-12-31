@@ -56,7 +56,9 @@ def _dispatch(req,info=None):
     _finite_inputs(args)
     if info is not None:
         info['stage']='dispatch'
-    if profile == observation_holdout.PROFILE and op == 'predict_lunar_holdouts':
+    if profile == observation_holdout.PROFILE and op == 'infer_branch_from_signed_crossing':
+        ret = observation_holdout.infer_branch_from_signed_crossing(**args)
+    elif profile == observation_holdout.PROFILE and op == 'predict_lunar_holdouts':
         ret = observation_holdout.predict_lunar_holdouts(**args)
     elif profile == observational_intersections.PROFILE and op == 'observed_eclipse_intersections':
         ret = observational_intersections.observed_eclipse_intersections(**args)

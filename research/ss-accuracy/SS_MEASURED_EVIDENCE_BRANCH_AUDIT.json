@@ -1,0 +1,102 @@
+{
+  "status": "MEASURED_CRATERS_RETRIEVED_INITIALIZATION_INSUFFICIENT_TIMING_UNRESOLVED",
+  "measured_evidence": {
+    "source": "https://alpo-astronomy.org/content/Eclipse/Reports/2022-11-08/Crater_Timings_Teske.pdf",
+    "event_date": "2022-11-08",
+    "type": "DIRECT_OBSERVED_CRATER_SHADOW_TIMINGS",
+    "counts": {
+      "entries": 24,
+      "exits": 7,
+      "usable_as_initializer": false,
+      "reason": "Lunar crater shadow crossings do not supply whole-limb contacts or signed geocentric latitude, Sun\u2013Moon longitude and direction."
+    },
+    "register": "research/ss-accuracy/MEASURED_CRATER_2022_TESKE.json",
+    "uncertainty": "not reported; seconds displayed are not a precision guarantee",
+    "time_scale": "UT as printed; UT1 versus UTC not specified",
+    "used_to_initialize": false
+  },
+  "reference_branch": {
+    "branch": "ASCENDING",
+    "source": "https://eclipse.gsfc.nasa.gov/LEsaros/LEsaros146.html",
+    "event_saros_number": 146,
+    "basis": "NASA 2023 sheet and NASA Saros 146 catalog identify the reference branch without using holdout classifications; this cross-check was not preregistered and the pilot outcomes were already known.",
+    "qualification": "Reference-model branch only; physical SS-to-reference frame and observational branch are not independently certified."
+  },
+  "reference_input_kind": "EPHEMERIS_REFERENCE_NOT_A_MEASUREMENT",
+  "conditional_selected_results": [
+    {
+      "id": "2024-09-18",
+      "source_opposition_nominal_ut_like": "2024-09-18T03:10:21Z",
+      "source_opposition_minus_nasa_minutes_conditional": 35.97416768950636,
+      "source_classification_bounded_minimum": "PARTIAL_OR_CONTAINED_OVERLAP",
+      "nasa_classification": "PARTIAL",
+      "classification_agrees_conditionally": true,
+      "source_lunar_pata_deg": 341.1228784402669,
+      "source_latitude_arcmin": -48.050120876441724,
+      "baseline_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+      "outer_margin_arcmin": -15.324227200427472,
+      "inner_margin_arcmin": 19.35335519575479
+    },
+    {
+      "id": "2025-03-14",
+      "source_opposition_nominal_ut_like": "2025-03-14T05:41:26Z",
+      "source_opposition_minus_nasa_minutes_conditional": -73.12207868369397,
+      "source_classification_bounded_minimum": "TOTAL_UMBRAL_OVERLAP",
+      "nasa_classification": "TOTAL",
+      "classification_agrees_conditionally": true,
+      "source_lunar_pata_deg": 331.73900765123494,
+      "source_latitude_arcmin": 10.146514868915796,
+      "baseline_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+      "outer_margin_arcmin": -42.56441011343852,
+      "inner_margin_arcmin": -12.590260764317543
+    },
+    {
+      "id": "2025-09-07",
+      "source_opposition_nominal_ut_like": "2025-09-07T18:07:44Z",
+      "source_opposition_minus_nasa_minutes_conditional": -1.0734466399143148,
+      "source_classification_bounded_minimum": "TOTAL_UMBRAL_OVERLAP",
+      "nasa_classification": "TOTAL",
+      "classification_agrees_conditionally": true,
+      "source_lunar_pata_deg": 322.3332359256521,
+      "source_latitude_arcmin": -8.54410909113113,
+      "baseline_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+      "outer_margin_arcmin": -51.493558810031885,
+      "inner_margin_arcmin": -18.34470008206826
+    },
+    {
+      "id": "2026-08-28",
+      "source_opposition_nominal_ut_like": "2026-08-28T03:19:32Z",
+      "source_opposition_minus_nasa_minutes_conditional": -58.893144947329915,
+      "source_classification_bounded_minimum": "PARTIAL_OR_CONTAINED_OVERLAP",
+      "nasa_classification": "PARTIAL",
+      "classification_agrees_conditionally": true,
+      "source_lunar_pata_deg": 303.5563085548528,
+      "source_latitude_arcmin": 30.31408778240271,
+      "baseline_classification_bounded_minimum": "TOTAL",
+      "outer_margin_arcmin": -24.92551208479758,
+      "inner_margin_arcmin": 5.925604641527336
+    }
+  ],
+  "conditional_classification_agreements": 4,
+  "alternative_descending_agreements": 0,
+  "timing": {
+    "signed_source_minus_nasa_minutes": [
+      35.97416768950636,
+      -73.12207868369397,
+      -1.0734466399143148,
+      -58.893144947329915
+    ],
+    "spread_minutes": 109.09624637320033,
+    "minimum_possible_maximum_error_for_one_uniform_label_shift_minutes": 54.548123186600165,
+    "qualification": "Algebraic bound on a single uniform shift of existing timestamps; not a correction, a fit, or a bound on more general clock or model changes."
+  },
+  "constants_changed": false,
+  "baseline_changed": false,
+  "limitations": [
+    "The independent crater report is measured, but does not provide an admissible geocentric anchor.",
+    "NASA 2023 and NASA 2024\u20132026 eclipse sheets are modeled and not independent measurements.",
+    "Four windows were selected around NASA events; this is not a blind search.",
+    "Reference physical plane and nominal SS-to-UT mapping remain unverified.",
+    "No constants, baseline, b\u012bjas, or event-specific fitting were used."
+  ]
+}

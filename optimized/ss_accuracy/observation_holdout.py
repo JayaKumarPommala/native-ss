@@ -69,3 +69,45 @@ def predict_lunar_holdouts(axis, *, anchor, metadata, windows,
             'anchor':anchor,'metadata':metadata,'initialization':init,'events':rows,
             'provenance_status':'CALLER_DECLARED_NOT_INDEPENDENTLY_VERIFIED',
             'qualification':'Source inversion initializes runtime Moon and node only; SS rates/constants and Kali baseline remain unchanged. This is a source-rule-based engineering reconstruction, not a historically attested complete procedure. Compare reference outcomes only after prediction; frame/time assumptions remain external.'}
+
+def infer_branch_from_signed_crossing(axis, *, samples, metadata):
+    """Conditionally identify a node branch from two signed-latitude samples.
+
+    A definite sign change bounds a crossing, provided the declared frame and
+    clock are consistent and exactly one crossing occurs between samples. A
+    one-day limit is a workflow safeguard, not an SS astronomical constant.
+    This does not convert crater-shadow timings into lunar coordinates.
+    """
+    import math
+    from fractions import Fraction
+    if axis!=r.AXIS:raise ValueError('explicit R94_NOMINAL_JD axis required')
+    keys={'frame_convention','time_convention','uncertainty_description'}
+    if not isinstance(metadata,dict) or set(metadata)!=keys or any(not isinstance(metadata[k],str) or not metadata[k].strip() for k in keys):
+        raise ValueError('frame, time, and uncertainty descriptions required')
+    if not isinstance(samples,list) or len(samples)!=2:raise ValueError('exactly two signed-latitude samples required')
+    required={'jd_nominal_ut','latitude_arcmin','latitude_uncertainty_arcmin','time_uncertainty_seconds','source','input_kind'}
+    parsed=[]
+    for s in samples:
+        if not isinstance(s,dict) or set(s)!=required:raise ValueError('complete measured latitude sample required')
+        if s['input_kind'] not in ('MEASURED','EPHEMERIS_REFERENCE','SYNTHETIC') or not isinstance(s['source'],str) or not s['source'].strip():
+            raise ValueError('provenance and evidence kind required')
+        try:
+            if any(isinstance(s[k],bool) for k in ('latitude_arcmin','latitude_uncertainty_arcmin','time_uncertainty_seconds')):raise ValueError('boolean is not a measurement')
+            beta=float(s['latitude_arcmin']);error=float(s['latitude_uncertainty_arcmin']);terr=float(s['time_uncertainty_seconds'])
+        except (ValueError,TypeError,OverflowError) as exc:raise ValueError('finite measurement and uncertainty values required') from exc
+        if not all(math.isfinite(x) for x in (beta,error,terr)) or error<0 or terr<0 or abs(beta)+error>5400:
+            raise ValueError('valid finite latitude and nonnegative uncertainty required')
+        t=r.rational(s['jd_nominal_ut'])
+        if abs(t)>10000000:raise ValueError('time outside supported window')
+        parsed.append((t,beta,error,Fraction(str(terr)),s['input_kind']))
+    a,b=parsed
+    if not 0<b[0]-a[0]<=1:raise ValueError('samples must be chronologically ordered within one day')
+    if (b[0]-a[0])*86400<=a[3]+b[3]:return {'status':'INDETERMINATE','reason':'time intervals overlap','branch':None}
+    if a[1]+a[2]<0 and b[1]-b[2]>0:branch='ASCENDING'
+    elif a[1]-a[2]>0 and b[1]+b[2]<0:branch='DESCENDING'
+    else:branch=None
+    result={'status':'CONDITIONAL_BRANCH' if branch else 'INDETERMINATE','branch':branch,
+            'sample_input_kinds':[a[4],b[4]],'metadata':metadata,
+            'qualification':'Conditional on a common correct frame/clock, accurate uncertainty bounds and exactly one crossing between samples. Provenance is caller-declared, not verified; no holdout eclipse is used.'}
+    diag.event('eclipse.branch.crossing',logging.DEBUG,status=result['status'],branch=branch,input_kinds=result['sample_input_kinds'])
+    return result

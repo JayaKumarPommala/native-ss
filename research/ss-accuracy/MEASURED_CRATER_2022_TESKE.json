@@ -1,0 +1,148 @@
+{
+  "evidence_type": "DIRECT_OBSERVED_CRATER_SHADOW_TIMINGS",
+  "observer": "David Teske",
+  "event_date": "2022-11-08",
+  "time_scale": "UT as printed; UT1 versus UTC not specified",
+  "source": "https://alpo-astronomy.org/content/Eclipse/Reports/2022-11-08/Crater_Timings_Teske.pdf",
+  "source_locator": "page 1 table observed columns, visually checked",
+  "instrument": "60 mm f/16.7 refractor, 77x",
+  "conditions": "clear skies; excellent seeing; very heavy dew",
+  "uncertainty": "not reported; seconds displayed are not a precision guarantee",
+  "measured_entries": [
+    {
+      "feature": "Grimaldi",
+      "time_ut": "09:09:38"
+    },
+    {
+      "feature": "Billy",
+      "time_ut": "09:13:53"
+    },
+    {
+      "feature": "Kepler",
+      "time_ut": "09:19:33"
+    },
+    {
+      "feature": "Aristarchus",
+      "time_ut": "09:21:22"
+    },
+    {
+      "feature": "Campanus",
+      "time_ut": "09:23:58"
+    },
+    {
+      "feature": "Copernicus",
+      "time_ut": "09:29:04"
+    },
+    {
+      "feature": "Pytheas",
+      "time_ut": "09:31:01"
+    },
+    {
+      "feature": "Birt",
+      "time_ut": "09:32:19"
+    },
+    {
+      "feature": "Tycho",
+      "time_ut": "09:33:08"
+    },
+    {
+      "feature": "Harpalus",
+      "time_ut": "09:37:11"
+    },
+    {
+      "feature": "Timocharis",
+      "time_ut": "09:36:40"
+    },
+    {
+      "feature": "Pico",
+      "time_ut": "09:44:59"
+    },
+    {
+      "feature": "Manilius",
+      "time_ut": "09:45:57"
+    },
+    {
+      "feature": "Plato",
+      "time_ut": "09:46:50"
+    },
+    {
+      "feature": "Dionysius",
+      "time_ut": "09:48:39"
+    },
+    {
+      "feature": "Menelaeus",
+      "time_ut": "09:49:42"
+    },
+    {
+      "feature": "Plinius",
+      "time_ut": "09:53:30"
+    },
+    {
+      "feature": "Eudoxus",
+      "time_ut": "09:55:00"
+    },
+    {
+      "feature": "Censorinus",
+      "time_ut": "09:56:25"
+    },
+    {
+      "feature": "Aristoteles",
+      "time_ut": "09:56:56"
+    },
+    {
+      "feature": "Goclenius",
+      "time_ut": "10:00:14"
+    },
+    {
+      "feature": "Taruntius",
+      "time_ut": "10:03:12"
+    },
+    {
+      "feature": "Proclus",
+      "time_ut": "10:05:02"
+    },
+    {
+      "feature": "Langrenus",
+      "time_ut": "10:06:55"
+    }
+  ],
+  "measured_exits": [
+    {
+      "feature": "Harpalus",
+      "time_ut": "11:46:49"
+    },
+    {
+      "feature": "Aristarchus",
+      "time_ut": "11:48:17"
+    },
+    {
+      "feature": "Grimaldi",
+      "time_ut": "11:50:20"
+    },
+    {
+      "feature": "Kepler",
+      "time_ut": "11:54:50"
+    },
+    {
+      "feature": "Plato",
+      "time_ut": "11:55:54"
+    },
+    {
+      "feature": "Billy",
+      "time_ut": "11:56:40"
+    },
+    {
+      "feature": "Pico",
+      "time_ut": "11:57:29"
+    }
+  ],
+  "not_provided": [
+    "geocentric Moon-minus-Sun longitude",
+    "signed Moon latitude",
+    "node branch",
+    "Moon-limb contact times",
+    "ecliptic coordinate frame",
+    "measured timing uncertainties"
+  ],
+  "qualification": "Measured times are shadow crossings of lunar craters, not whole-Moon limb contact; no SS anchor can be uniquely derived without further geometric and timing inputs. No observer position is used in the SS prediction."
+}

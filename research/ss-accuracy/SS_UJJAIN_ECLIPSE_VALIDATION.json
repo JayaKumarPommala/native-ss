@@ -1,0 +1,1161 @@
+{
+  "site": {
+    "longitude_east_deg": 75.7655,
+    "latitude_north_deg": 23.1764,
+    "elevation_m_assumed": 0
+  },
+  "epoch_nominal_jd": "6355425127/10800",
+  "julian_epoch_ut": [
+    -3101,
+    2,
+    17,
+    18.948888888582587
+  ],
+  "julian_epoch_mean_local": [
+    -3101,
+    2,
+    17,
+    23.999922221526504
+  ],
+  "difference_from_75_46_mean_solar_seconds": -0.2799999999990632,
+  "ist_ahead_of_local_mean_seconds": 1616.2799999999993,
+  "anchor": {
+    "jd_nominal_ut": "6355425127/10800",
+    "swiss_sun": [
+      304.51795563916596,
+      0.001375575174555623,
+      1.0054732855608843,
+      0.9752234216382676,
+      -5.351317959507027e-05,
+      0.0003012003304086481
+    ],
+    "swiss_moon": [
+      313.8163821467955,
+      1.1020998433458329,
+      0.002533779446658745,
+      13.537984209990837,
+      -1.214750212168235,
+      2.917122955245737e-05
+    ],
+    "swiss_mean_node": [
+      147.08448007015807,
+      0.0,
+      0.0025695552897999903,
+      -0.05295887103208769,
+      0.0,
+      0.0
+    ],
+    "swiss_mean_lunar_apogee": [
+      44.93502496597912,
+      -5.030747626807733,
+      0.002710625131722547,
+      0.11203522429716803,
+      -0.003102840194154639,
+      0.0
+    ],
+    "swiss_mean_sun_apogee_deg": 16.37605673209655,
+    "source_frame_origin_rotation_deg": 55.48204436083404,
+    "state_offsets_deg": {
+      "Sun.apsis": -5.2718989070694136,
+      "Moon.apsis": 10.417069326813163,
+      "Rahu": 22.566524430992104,
+      "Sun": -2.091737205258255,
+      "Moon": 4.282970148147285
+    },
+    "longitude_initial_residual_deg": {
+      "Sun": 5.684341886080802e-14,
+      "Moon": 1.4210854715202004e-13
+    }
+  },
+  "events": [
+    {
+      "year": 2026,
+      "kind": "SOLAR",
+      "swiss_global_max_ut": "2026-02-17T12:11:53",
+      "swiss_global_flags": {
+        "jd_ut": 2461089.008255421,
+        "flags": 9,
+        "partial": false,
+        "total": false,
+        "penumbral": false,
+        "annular": true
+      },
+      "swiss_local_match": null,
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_conjunction": [
+          "12305442289055178953437/5000000000000000"
+        ],
+        "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "COMPUTED",
+        "event_count": 0,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [],
+          "unresolved": [],
+          "no_overlap_at_conjunction": [
+            "12305445000999458236311/5000000000000000"
+          ],
+          "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+        },
+        "unresolved": [],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2026,
+      "kind": "SOLAR",
+      "swiss_global_max_ut": "2026-08-12T17:45:59",
+      "swiss_global_flags": {
+        "jd_ut": 2461265.2402687296,
+        "flags": 5,
+        "partial": false,
+        "total": true,
+        "penumbral": false,
+        "annular": false
+      },
+      "swiss_local_match": null,
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_conjunction": [
+          "12306323925853489867737/5000000000000000"
+        ],
+        "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "COMPUTED",
+        "event_count": 0,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [],
+          "unresolved": [],
+          "no_overlap_at_conjunction": [
+            "24612652454658736499963/10000000000000000"
+          ],
+          "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+        },
+        "unresolved": [],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2026,
+      "kind": "LUNAR",
+      "swiss_global_max_ut": "2026-03-03T11:33:41",
+      "swiss_global_flags": {
+        "jd_ut": 2461102.9817270087,
+        "flags": 4,
+        "partial": false,
+        "total": true,
+        "penumbral": false,
+        "annular": false
+      },
+      "swiss_local_match": {
+        "jd_ut": 2461103.0438449397,
+        "ut": "2026-03-03T13:03:08",
+        "ist": "2026-03-03T18:33:08",
+        "flags": 20624,
+        "partial": true,
+        "total": false,
+        "annular": false,
+        "penumbral": false,
+        "magnitude": 0.21386391051858,
+        "apparent_altitude_deg": 0.18529728510685095,
+        "solar_obscuration_fraction": null,
+        "reported_time_slots_ist": [
+          "2026-03-03T18:33:08",
+          null,
+          null,
+          "2026-03-03T18:47:17",
+          null,
+          null,
+          null,
+          "2026-03-03T19:53:07",
+          "2026-03-03T18:33:08",
+          null
+        ],
+        "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+      },
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_syzygy": [
+          {
+            "syzygy": "4922204943491608274809/2000000000000000",
+            "latitude_arcmin": 114.96745228571424,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "none",
+              "boundary": null,
+              "source_obscuration_arcmin": -55.8637591101118,
+              "clamped_obscuration_arcmin": 0.0,
+              "inner_containment": null,
+              "qualification": "linear source extent, not visible or area magnitude"
+            }
+          }
+        ],
+        "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "PARTIAL",
+        "event_count": 1,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [
+            {
+              "kind": "lunar",
+              "syzygy": "24611029710121836868499/10000000000000000",
+              "classification": "total",
+              "middle_latitude_arcmin": 0.4518064269013194,
+              "moon_diameter_arcmin": 32.27126950308637,
+              "shadow": {
+                "status": "COMPUTED",
+                "suci_yojana": 1613.5634751543184,
+                "taper_yojana": 371.3142378373737,
+                "diameter_yojana": 1242.2492373169448,
+                "diameter_arcmin": 82.81661582112966
+              },
+              "relative_arcmin_per_day": 736.9803906125583,
+              "magnitude": {
+                "status": "COMPUTED",
+                "classification": "total",
+                "boundary": null,
+                "source_obscuration_arcmin": 57.092136235206695,
+                "clamped_obscuration_arcmin": 32.27126950308637,
+                "inner_containment": "eclipsed_within_occulter",
+                "qualification": "linear source extent, not visible or area magnitude"
+              },
+              "durations": {
+                "status": "COMPUTED",
+                "external_first": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 4.66463336615887,
+                  "offset_ghatika": -4.66463336615887,
+                  "latitude_arcmin": 5.339061455288797,
+                  "iterations": 4,
+                  "residual_ghatika": 8.08819677899919e-11
+                },
+                "external_last": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 4.670863146654788,
+                  "offset_ghatika": 4.670863146654788,
+                  "latitude_arcmin": -4.44197418917334,
+                  "iterations": 4,
+                  "residual_ghatika": 2.653344211012154e-11
+                },
+                "internal_first": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 2.046646806627757,
+                  "offset_ghatika": -2.046646806627757,
+                  "latitude_arcmin": 2.596130159405984,
+                  "iterations": 4,
+                  "residual_ghatika": 6.425793230846466e-11
+                },
+                "internal_last": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 2.052876578711316,
+                  "offset_ghatika": 2.052876578711316,
+                  "latitude_arcmin": -1.6990441039309947,
+                  "iterations": 4,
+                  "residual_ghatika": 4.75397499144492e-12
+                },
+                "internal_kind": "total",
+                "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+              },
+              "contacts": {
+                "status": "COMPUTED",
+                "middle_jd": "24611029710121836868499/10000000000000000",
+                "external_first": "36916543399024413763031/15000000000000000",
+                "external_last": "73833091465797083932891/30000000000000000",
+                "internal_first": "147666176214084214583237/60000000000000000",
+                "internal_last": "4922206010453586664077/2000000000000000",
+                "internal_kind": "total"
+              },
+              "status": "COMPUTED",
+              "classification_basis": "IV.10\u201311 at syzygy"
+            }
+          ],
+          "unresolved": [],
+          "no_overlap_at_syzygy": [],
+          "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+        },
+        "unresolved": [
+          {
+            "kind": "lunar",
+            "stage": "source_projection",
+            "syzygy": "24611029710121836868499/10000000000000000",
+            "status": "UNKNOWN",
+            "detail": "IV.26 common middle drawing scale unavailable"
+          }
+        ],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2026,
+      "kind": "LUNAR",
+      "swiss_global_max_ut": "2026-08-28T04:12:57",
+      "swiss_global_flags": {
+        "jd_ut": 2461280.675670935,
+        "flags": 16,
+        "partial": true,
+        "total": false,
+        "penumbral": false,
+        "annular": false
+      },
+      "swiss_local_match": null,
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_syzygy": [
+          {
+            "syzygy": "24612800616487523434267/10000000000000000",
+            "latitude_arcmin": -112.03526602892043,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "none",
+              "boundary": null,
+              "source_obscuration_arcmin": -58.2853106770219,
+              "clamped_obscuration_arcmin": 0.0,
+              "inner_containment": null,
+              "qualification": "linear source extent, not visible or area magnitude"
+            }
+          }
+        ],
+        "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "PARTIAL",
+        "event_count": 1,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [
+            {
+              "kind": "lunar",
+              "syzygy": "1230640320536324297857/500000000000000",
+              "classification": "total",
+              "middle_latitude_arcmin": 3.6469663881724603,
+              "moon_diameter_arcmin": 30.851125462617738,
+              "shadow": {
+                "status": "COMPUTED",
+                "suci_yojana": 1542.556273130887,
+                "taper_yojana": 351.39910650846053,
+                "diameter_yojana": 1191.1571666224263,
+                "diameter_arcmin": 79.41047777482842
+              },
+              "relative_arcmin_per_day": 704.3483451955979,
+              "magnitude": {
+                "status": "COMPUTED",
+                "classification": "total",
+                "boundary": null,
+                "source_obscuration_arcmin": 51.483835230550625,
+                "clamped_obscuration_arcmin": 30.851125462617738,
+                "inner_containment": "eclipsed_within_occulter",
+                "qualification": "linear source extent, not visible or area magnitude"
+              },
+              "durations": {
+                "status": "COMPUTED",
+                "external_first": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 4.695460945228361,
+                  "offset_ghatika": -4.695460945228361,
+                  "latitude_arcmin": -1.0569407998954583,
+                  "iterations": 3,
+                  "residual_ghatika": 4.1174175180458406e-11
+                },
+                "external_last": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 4.642820294156697,
+                  "offset_ghatika": 4.642820294156697,
+                  "latitude_arcmin": 8.298165096067608,
+                  "iterations": 4,
+                  "residual_ghatika": 1.2509850932929112e-09
+                },
+                "internal_first": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 2.063886769611946,
+                  "offset_ghatika": -2.063886769611946,
+                  "latitude_arcmin": 1.5793637131011078,
+                  "iterations": 4,
+                  "residual_ghatika": 1.828714957241573e-11
+                },
+                "internal_last": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 2.011246275075364,
+                  "offset_ghatika": 2.011246275075364,
+                  "latitude_arcmin": 5.661838870564149,
+                  "iterations": 5,
+                  "residual_ghatika": 1.2328493781410543e-10
+                },
+                "internal_kind": "total",
+                "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+              },
+              "contacts": {
+                "status": "COMPUTED",
+                "middle_jd": "1230640320536324297857/500000000000000",
+                "external_first": "147676833768897970514479/60000000000000000",
+                "external_last": "49225614369059736633179/20000000000000000",
+                "internal_first": "73838418200236073065447/30000000000000000",
+                "internal_last": "36919210118901297704551/15000000000000000",
+                "internal_kind": "total"
+              },
+              "status": "COMPUTED",
+              "classification_basis": "IV.10\u201311 at syzygy"
+            }
+          ],
+          "unresolved": [],
+          "no_overlap_at_syzygy": [],
+          "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+        },
+        "unresolved": [
+          {
+            "kind": "lunar",
+            "stage": "source_projection",
+            "syzygy": "1230640320536324297857/500000000000000",
+            "status": "UNKNOWN",
+            "detail": "IV.26 common middle drawing scale unavailable"
+          }
+        ],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2027,
+      "kind": "SOLAR",
+      "swiss_global_max_ut": "2027-02-06T15:59:38",
+      "swiss_global_flags": {
+        "jd_ut": 2461443.166422363,
+        "flags": 9,
+        "partial": false,
+        "total": false,
+        "penumbral": false,
+        "annular": true
+      },
+      "swiss_local_match": null,
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_conjunction": [
+          "24614425146707843370747/10000000000000000"
+        ],
+        "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "COMPUTED",
+        "event_count": 0,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [],
+          "unresolved": [],
+          "no_overlap_at_conjunction": [
+            "24614431263333333514281/10000000000000000"
+          ],
+          "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+        },
+        "unresolved": [],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2027,
+      "kind": "SOLAR",
+      "swiss_global_max_ut": "2027-08-02T10:06:41",
+      "swiss_global_flags": {
+        "jd_ut": 2461619.9213118767,
+        "flags": 5,
+        "partial": false,
+        "total": true,
+        "penumbral": false,
+        "annular": false
+      },
+      "swiss_local_match": {
+        "jd_ut": 2461619.9633734487,
+        "ut": "2027-08-02T11:07:15",
+        "ist": "2027-08-02T16:37:15",
+        "flags": 5008,
+        "partial": true,
+        "total": false,
+        "annular": false,
+        "penumbral": false,
+        "magnitude": 0.29651205959287785,
+        "apparent_altitude_deg": 33.0080219497132,
+        "solar_obscuration_fraction": 0.18837823962998052,
+        "reported_time_slots_ist": [
+          "2027-08-02T16:37:15",
+          "2027-08-02T15:51:12",
+          null,
+          null,
+          "2027-08-02T17:20:00",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+      },
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_conjunction": [
+          "24616194970565733624467/10000000000000000"
+        ],
+        "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "COMPUTED",
+        "event_count": 1,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [
+            {
+              "kind": "solar",
+              "status": "COMPUTED",
+              "variant": "MERIDIAN_TEXT",
+              "latitude_rule": "MEAN_MOTION",
+              "syzygy": "24616199415469973607143/10000000000000000",
+              "apparent_conjunction_jd": "30770250058005678427337/12500000000000000",
+              "conjunction": {
+                "status": "COMPUTED",
+                "true_conjunction_jd": "24616199415469973607143/10000000000000000",
+                "apparent_conjunction_jd": "30770250058005678427337/12500000000000000",
+                "iterations": 8,
+                "residual_seconds": 5.143675485541621e-06,
+                "parallax": {
+                  "status": "COMPUTED",
+                  "variant": "MERIDIAN_TEXT",
+                  "latitude_rule": "MEAN_MOTION",
+                  "lagna_tropical_deg": 243.2948115778476,
+                  "meridian_tropical_deg": 159.10276137683846,
+                  "nonagesimal_tropical_deg": 153.2948115778476,
+                  "reference_tropical_deg": 159.10276137683846,
+                  "meridian_declination_deg": 8.341917813042127,
+                  "orient_sine": -0.39524780473718596,
+                  "meridian_sine_signed": -0.2560275727319936,
+                  "drkksepa_signed": -0.2351804080817007,
+                  "drggati": 0.9719517352495054,
+                  "longitude_interval_deg": -76.83364071376083,
+                  "lambana_ghatika_signed": -3.7856074183803567,
+                  "time_shift_days": 0.06309345697300595,
+                  "longitude_parallax_mean_deg": -0.769156528537848,
+                  "avanati_deg": -0.1911350293556092,
+                  "qualification": "SS V.3\u201312 source-qualified scalar reconstruction; nominal rotation, continuous spherical trigonometry; separate from vector parallax",
+                  "jd": "30770250058005678427337/12500000000000000",
+                  "mean_relative_rate_deg_day": 12.190749491931085,
+                  "true_latitude_deg": 0.4087246398359573,
+                  "apparent_latitude_deg": 0.2175896104803481,
+                  "observer_model": "SS_NATIVE_PARALLAX"
+                },
+                "qualification": "V.9 original-tithyanta anchored approximation; numerical residual only"
+              },
+              "middle_conditions": {
+                "status": "COMPUTED",
+                "candidate": "PARTIAL_CANDIDATE",
+                "apparent_latitude_deg": 0.2175896104803481,
+                "sun_radius_deg": 0.261037802573253,
+                "moon_radius_deg": 0.29015912215640216,
+                "relative_rate_deg_day": 13.384661269299158,
+                "obscuration_chord_deg": 0.333607314249307,
+                "covered_diameter_deg": 0.333607314249307,
+                "external_initial_half_days": 0.0378367025906176,
+                "total_initial_half_days": null,
+                "annular_geometry_not_source_classification": false
+              },
+              "visibility_status": "UNKNOWN",
+              "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification",
+              "contacts": {
+                "external": [
+                  "61540499147667379451217/25000000000000000",
+                  "246162004504009277469657/100000000000000000"
+                ]
+              },
+              "details": {
+                "external": [
+                  {
+                    "status": "COMPUTED",
+                    "stage": "longitude",
+                    "jd": "61540499147667379451217/25000000000000000",
+                    "geocentric_anchor_jd": "123080995383687753829381/50000000000000000",
+                    "contact_shift_days": 0.05823294010146106,
+                    "middle_shift_days": 0.06309345691347266,
+                    "checked_time_shift_days": 0.058232940626828454,
+                    "side": -1,
+                    "iterations": 11,
+                    "residual_seconds": 4.5391742964362436e-05,
+                    "latitude_stage": {
+                      "status": "COMPUTED",
+                      "stage": "latitude",
+                      "half_days": 0.03387324228412668,
+                      "iterations": 8,
+                      "residual_seconds": 6.540565649082453e-05,
+                      "candidate_jd": "61540499269180299751507/25000000000000000",
+                      "apparent_latitude_deg": 0.3134691935222814
+                    },
+                    "adjustment": {
+                      "status": "COMPUTED",
+                      "rule": "SS_V15_16_SIGNED_DIFFERENCE",
+                      "corrected_half_days": 0.038733759096138284,
+                      "signed_correction_days": 0.004860516812011606
+                    }
+                  },
+                  {
+                    "status": "COMPUTED",
+                    "stage": "longitude",
+                    "jd": "246162004504009277469657/100000000000000000",
+                    "geocentric_anchor_jd": "246161998206469701725909/100000000000000000",
+                    "contact_shift_days": 0.06297539575743748,
+                    "middle_shift_days": 0.06309345691347266,
+                    "checked_time_shift_days": 0.06297539604789085,
+                    "side": 1,
+                    "iterations": 7,
+                    "residual_seconds": 2.50951711411318e-05,
+                    "latitude_stage": {
+                      "status": "COMPUTED",
+                      "stage": "latitude",
+                      "half_days": 0.04051769965654479,
+                      "iterations": 5,
+                      "residual_seconds": 2.4100786766290128e-05,
+                      "candidate_jd": "9846480180632615722927/4000000000000000",
+                      "apparent_latitude_deg": 0.09854817727501614
+                    },
+                    "adjustment": {
+                      "status": "COMPUTED",
+                      "rule": "SS_V15_16_SIGNED_DIFFERENCE",
+                      "corrected_half_days": 0.0403996385005096,
+                      "signed_correction_days": -0.00011806115603518741
+                    }
+                  }
+                ]
+              },
+              "classification": "partial",
+              "unresolved": []
+            }
+          ],
+          "unresolved": [],
+          "no_overlap_at_conjunction": [],
+          "qualification": "SS V.13\u201317 two-stage half-duration iteration; nominal native geometry; no visibility, grazing-completeness or observational certification"
+        },
+        "unresolved": [],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2027,
+      "kind": "LUNAR",
+      "swiss_global_max_ut": "2027-02-20T23:12:52",
+      "swiss_global_flags": {
+        "jd_ut": 2461457.4672782407,
+        "flags": 64,
+        "partial": false,
+        "total": false,
+        "penumbral": true,
+        "annular": false
+      },
+      "swiss_local_match": {
+        "jd_ut": 2461457.4672782407,
+        "ut": "2027-02-20T23:12:52",
+        "ist": "2027-02-21T04:42:52",
+        "flags": 25024,
+        "partial": false,
+        "total": false,
+        "annular": false,
+        "penumbral": true,
+        "magnitude": 0.0,
+        "apparent_altitude_deg": 29.513754938875717,
+        "solar_obscuration_fraction": null,
+        "reported_time_slots_ist": [
+          "2027-02-21T04:42:52",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "2027-02-21T02:42:22",
+          "2027-02-21T06:43:26",
+          null,
+          null
+        ],
+        "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+      },
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_syzygy": [
+          {
+            "syzygy": "24614570467032614091487/10000000000000000",
+            "latitude_arcmin": 79.71946294602432,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "none",
+              "boundary": null,
+              "source_obscuration_arcmin": -17.307014796895544,
+              "clamped_obscuration_arcmin": 0.0,
+              "inner_containment": null,
+              "qualification": "linear source extent, not visible or area magnitude"
+            }
+          }
+        ],
+        "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "COMPUTED",
+        "event_count": 1,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [
+            {
+              "kind": "lunar",
+              "syzygy": "6153643723754901793223/2500000000000000",
+              "classification": "partial",
+              "middle_latitude_arcmin": -36.98631470786269,
+              "moon_diameter_arcmin": 34.26620682008228,
+              "shadow": {
+                "status": "COMPUTED",
+                "suci_yojana": 1713.310341004114,
+                "taper_yojana": 373.28484075359046,
+                "diameter_yojana": 1340.0255002505235,
+                "diameter_arcmin": 89.33503335003489
+              },
+              "relative_arcmin_per_day": 786.0238553024601,
+              "magnitude": {
+                "status": "COMPUTED",
+                "classification": "partial",
+                "boundary": null,
+                "source_obscuration_arcmin": 24.814305377195893,
+                "clamped_obscuration_arcmin": 24.814305377195893,
+                "inner_containment": null,
+                "qualification": "linear source extent, not visible or area magnitude"
+              },
+              "durations": {
+                "status": "COMPUTED",
+                "external_first": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 4.009530297044422,
+                  "offset_ghatika": -4.009530297044422,
+                  "latitude_arcmin": -32.56208882979664,
+                  "iterations": 6,
+                  "residual_ghatika": 4.540559039867276e-09
+                },
+                "external_last": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 3.5386134046012967,
+                  "offset_ghatika": 3.5386134046012967,
+                  "latitude_arcmin": -40.869581669196265,
+                  "iterations": 7,
+                  "residual_ghatika": 3.113969082590984e-09
+                },
+                "internal_first": {
+                  "status": "NO_SEED",
+                  "reason": "negative radicand at syzygy; no global exclusion"
+                },
+                "internal_last": {
+                  "status": "NO_SEED",
+                  "reason": "negative radicand at syzygy; no global exclusion"
+                },
+                "internal_kind": "total",
+                "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+              },
+              "contacts": {
+                "status": "COMPUTED",
+                "middle_jd": "6153643723754901793223/2500000000000000",
+                "external_first": "14768744536058734599293/6000000000000000",
+                "external_last": "1476874529087310476386487/600000000000000000",
+                "internal_first": null,
+                "internal_last": null,
+                "internal_kind": "total"
+              },
+              "status": "COMPUTED",
+              "classification_basis": "IV.10\u201311 at syzygy"
+            }
+          ],
+          "unresolved": [],
+          "no_overlap_at_syzygy": [],
+          "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+        },
+        "unresolved": [],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2027,
+      "kind": "LUNAR",
+      "swiss_global_max_ut": "2027-07-18T16:03:00",
+      "swiss_global_flags": {
+        "jd_ut": 2461605.168755212,
+        "flags": 64,
+        "partial": false,
+        "total": false,
+        "penumbral": true,
+        "annular": false
+      },
+      "swiss_local_match": {
+        "jd_ut": 2461605.168755212,
+        "ut": "2027-07-18T16:03:00",
+        "ist": "2027-07-18T21:33:00",
+        "flags": 25024,
+        "partial": false,
+        "total": false,
+        "annular": false,
+        "penumbral": true,
+        "magnitude": 0.0,
+        "apparent_altitude_deg": 25.750621171681267,
+        "solar_obscuration_fraction": null,
+        "reported_time_slots_ist": [
+          "2027-07-18T21:33:00",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "2027-07-18T21:26:27",
+          "2027-07-18T21:39:32",
+          null,
+          null
+        ],
+        "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+      },
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_syzygy": [
+          {
+            "syzygy": "24616044621302777897867/10000000000000000",
+            "latitude_arcmin": -195.5283376067499,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "none",
+              "boundary": null,
+              "source_obscuration_arcmin": -142.80282544807602,
+              "clamped_obscuration_arcmin": 0.0,
+              "inner_containment": null,
+              "qualification": "linear source extent, not visible or area magnitude"
+            }
+          }
+        ],
+        "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "COMPUTED",
+        "event_count": 0,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [],
+          "unresolved": [],
+          "no_overlap_at_syzygy": [
+            {
+              "syzygy": "4923210175115902906593/2000000000000000",
+              "latitude_arcmin": -96.79708823151203,
+              "magnitude": {
+                "status": "COMPUTED",
+                "classification": "none",
+                "boundary": null,
+                "source_obscuration_arcmin": -44.73218666352281,
+                "clamped_obscuration_arcmin": 0.0,
+                "inner_containment": null,
+                "qualification": "linear source extent, not visible or area magnitude"
+              }
+            }
+          ],
+          "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+        },
+        "unresolved": [],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    },
+    {
+      "year": 2027,
+      "kind": "LUNAR",
+      "swiss_global_max_ut": "2027-08-17T07:13:51",
+      "swiss_global_flags": {
+        "jd_ut": 2461634.801287526,
+        "flags": 64,
+        "partial": false,
+        "total": false,
+        "penumbral": true,
+        "annular": false
+      },
+      "swiss_local_match": null,
+      "source_status": "COMPUTED",
+      "source_event_count": 0,
+      "source_stream": {
+        "status": "COMPUTED",
+        "events": [],
+        "unresolved": [],
+        "no_overlap_at_syzygy": [
+          {
+            "syzygy": "24616341032766097737131/10000000000000000",
+            "latitude_arcmin": -77.01275602322309,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "none",
+              "boundary": null,
+              "source_obscuration_arcmin": -25.43341374416226,
+              "clamped_obscuration_arcmin": 0.0,
+              "inner_containment": null,
+              "qualification": "linear source extent, not visible or area magnitude"
+            }
+          }
+        ],
+        "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+      },
+      "unresolved": [],
+      "source_visibility": "UNKNOWN",
+      "native_baseline_control": {
+        "status": "PARTIAL",
+        "event_count": 1,
+        "stream": {
+          "status": "COMPUTED",
+          "events": [
+            {
+              "kind": "lunar",
+              "syzygy": "24616347361504630235089/10000000000000000",
+              "classification": "partial",
+              "middle_latitude_arcmin": 41.32023611431526,
+              "moon_diameter_arcmin": 29.228464921438874,
+              "shadow": {
+                "status": "COMPUTED",
+                "suci_yojana": 1461.4232460719436,
+                "taper_yojana": 348.68586126374015,
+                "diameter_yojana": 1112.7373848082034,
+                "diameter_arcmin": 74.1824923205469
+              },
+              "relative_arcmin_per_day": 664.5937178384997,
+              "magnitude": {
+                "status": "COMPUTED",
+                "classification": "partial",
+                "boundary": null,
+                "source_obscuration_arcmin": 10.385242506677628,
+                "clamped_obscuration_arcmin": 10.385242506677628,
+                "inner_containment": null,
+                "qualification": "linear source extent, not visible or area magnitude"
+              },
+              "durations": {
+                "status": "COMPUTED",
+                "external_first": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 3.126833063098254,
+                  "offset_ghatika": -3.126833063098254,
+                  "latitude_arcmin": 38.3914542523337,
+                  "iterations": 8,
+                  "residual_ghatika": 1.7488739345594695e-09
+                },
+                "external_last": {
+                  "status": "COMPUTED",
+                  "half_ghatika": 2.500063031411338,
+                  "offset_ghatika": 2.500063031411338,
+                  "latitude_arcmin": 43.664676152058526,
+                  "iterations": 9,
+                  "residual_ghatika": 4.7240926726033194e-09
+                },
+                "internal_first": {
+                  "status": "NO_SEED",
+                  "reason": "negative radicand at syzygy; no global exclusion"
+                },
+                "internal_last": {
+                  "status": "NO_SEED",
+                  "reason": "negative radicand at syzygy; no global exclusion"
+                },
+                "internal_kind": "total",
+                "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+              },
+              "contacts": {
+                "status": "COMPUTED",
+                "middle_jd": "24616347361504630235089/10000000000000000",
+                "external_first": "1230817342018289319269/500000000000000",
+                "external_last": "9231130416818175801367/3750000000000000",
+                "internal_first": null,
+                "internal_last": null,
+                "internal_kind": "total"
+              },
+              "status": "COMPUTED",
+              "classification_basis": "IV.10\u201311 at syzygy"
+            }
+          ],
+          "unresolved": [],
+          "no_overlap_at_syzygy": [],
+          "qualification": "SS IV.1\u201317 umbral planar contact rules; inherited nominal lunar latitude and true motions; no penumbra, site visibility, grazing completeness or historical accuracy certification"
+        },
+        "unresolved": [
+          {
+            "kind": "lunar",
+            "stage": "source_projection",
+            "syzygy": "24616347361504630235089/10000000000000000",
+            "status": "UNKNOWN",
+            "detail": "IV.26 common middle drawing scale unavailable"
+          }
+        ],
+        "actual_visibility": "UNKNOWN"
+      },
+      "source_qualification": "SS IV/V/VI source-qualified contact, latitude, deflection and common-scale drawing pipeline; unchanged native nominal rotation, geometric horizon, continuous source reconstructions; physical visibility/colour, grazing completeness and observed timing remain UNKNOWN"
+    }
+  ],
+  "local_reference": {
+    "2026": {
+      "SOLAR": [],
+      "LUNAR": [
+        {
+          "jd_ut": 2461103.0438449397,
+          "ut": "2026-03-03T13:03:08",
+          "ist": "2026-03-03T18:33:08",
+          "flags": 20624,
+          "partial": true,
+          "total": false,
+          "annular": false,
+          "penumbral": false,
+          "magnitude": 0.21386391051858,
+          "apparent_altitude_deg": 0.18529728510685095,
+          "solar_obscuration_fraction": null,
+          "reported_time_slots_ist": [
+            "2026-03-03T18:33:08",
+            null,
+            null,
+            "2026-03-03T18:47:17",
+            null,
+            null,
+            null,
+            "2026-03-03T19:53:07",
+            "2026-03-03T18:33:08",
+            null
+          ],
+          "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+        }
+      ]
+    },
+    "2027": {
+      "SOLAR": [
+        {
+          "jd_ut": 2461619.9633734487,
+          "ut": "2027-08-02T11:07:15",
+          "ist": "2027-08-02T16:37:15",
+          "flags": 5008,
+          "partial": true,
+          "total": false,
+          "annular": false,
+          "penumbral": false,
+          "magnitude": 0.29651205959287785,
+          "apparent_altitude_deg": 33.0080219497132,
+          "solar_obscuration_fraction": 0.18837823962998052,
+          "reported_time_slots_ist": [
+            "2027-08-02T16:37:15",
+            "2027-08-02T15:51:12",
+            null,
+            null,
+            "2027-08-02T17:20:00",
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+        }
+      ],
+      "LUNAR": [
+        {
+          "jd_ut": 2461457.4672782407,
+          "ut": "2027-02-20T23:12:52",
+          "ist": "2027-02-21T04:42:52",
+          "flags": 25024,
+          "partial": false,
+          "total": false,
+          "annular": false,
+          "penumbral": true,
+          "magnitude": 0.0,
+          "apparent_altitude_deg": 29.513754938875717,
+          "solar_obscuration_fraction": null,
+          "reported_time_slots_ist": [
+            "2027-02-21T04:42:52",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "2027-02-21T02:42:22",
+            "2027-02-21T06:43:26",
+            null,
+            null
+          ],
+          "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+        },
+        {
+          "jd_ut": 2461605.168755212,
+          "ut": "2027-07-18T16:03:00",
+          "ist": "2027-07-18T21:33:00",
+          "flags": 25024,
+          "partial": false,
+          "total": false,
+          "annular": false,
+          "penumbral": true,
+          "magnitude": 0.0,
+          "apparent_altitude_deg": 25.750621171681267,
+          "solar_obscuration_fraction": null,
+          "reported_time_slots_ist": [
+            "2027-07-18T21:33:00",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "2027-07-18T21:26:27",
+            "2027-07-18T21:39:32",
+            null,
+            null
+          ],
+          "slot_convention": "Swiss when_loc: solar 1/4 first/last contact; lunar 2/3 partial begin/end, 8/9 moonrise/moonset; absent means Swiss did not report it"
+        }
+      ]
+    }
+  }
+}

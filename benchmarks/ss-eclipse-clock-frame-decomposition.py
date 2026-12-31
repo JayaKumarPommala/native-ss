@@ -6,6 +6,7 @@ from pathlib import Path
 import swisseph as s
 from ss_accuracy import ayana_frame,diagnostics as diag,r94_workflows as r
 from ss_recovered import ss_eclipse_pipeline_r93 as pipeline,ss_source_eclipse_rules as iv
+from ss_recovered.ss_geometry_disks import disks
 ROOT=Path(__file__).resolve().parents[1];W='UNVE_R94_DECLARED';FLAGS=s.FLG_SWIEPH|s.FLG_NONUT|s.FLG_SPEED
 
 def get(j,body,flags=FLAGS):
@@ -26,6 +27,29 @@ def tt_numeric_as_ut(jdtt):
  for _ in range(8):j=jdtt-s.deltat(j)
  if abs(j+s.deltat(j)-jdtt)>1e-8:raise ArithmeticError('TT/UT inversion failed')
  return j
+
+def observed_shadow_2021(core):
+ # The published range is an observer-derived range, not a confidence bound.
+ flags,t=s.lun_eclipse_when(s.julday(2021,5,24,0),s.FLG_SWIEPH)
+ if not flags&s.ECL_TOTAL:raise ValueError('2021 Swiss reference event unavailable')
+ out=[]
+ for name,index in (('swiss_u1',2),('swiss_greatest',0),('swiss_u4',3)):
+  jd=t[index];tt=Q(str(jd));moon=get(jd,s.MOON);distance_km=moon[2]*s.AUNIT_TO_KM
+  disk=disks(core.speed(tt,'Sun')/float(r.RATES['Sun']),core.speed(tt,'Moon')/float(r.RATES['Moon']))
+  angle=disk['umbra_deg'];source_km=2*distance_km*math.tan(math.radians(angle/2))
+  observed=lambda diameter:120*math.degrees(math.atan(diameter/(2*distance_km)))
+  out.append({'sample':name,'jd_ut':jd,'source_shadow_diameter_arcmin':angle*60,
+    'swiss_moon_distance_km':distance_km,'source_shadow_equivalent_km_using_swiss_distance':source_km,
+    'observer_method2_reported_range_arcmin_at_swiss_distance':[observed(8030),observed(9651)],
+    'observer_method2_central_arcmin_at_swiss_distance':observed(8800),
+    'observer_method1_arcmin_at_swiss_distance':observed(10034)})
+ return {'source':'https://britastro.org/journal_contents_ite/using-a-lunar-eclipse-to-measure-the-diameter-of-the-earths-shadow',
+   'observers':'Lonsdale, Hudson, Lu and McNamara; Canberra, Australia','eclipse_date':'2021-05-26',
+   'method1_derived_diameter_km':10034,'method2_derived_diameter_km':8800,
+   'method2_reported_range_km':[8030,9651],
+   'range_qualification':'Observer-reported estimate range from subjective tangent geometry; no confidence level or complete timing/calibration uncertainty is stated.',
+   'samples':out,
+   'qualification':'Physical-to-angular conversion uses Swiss geocentric Moon distance as a reference and treats the quoted diameter as representative at each sample; actual photographic timestamps and distance uncertainty are not supplied. This is not a fully independent same-instant measurement or a calibrated uncertainty interval.'}
 
 def frame_point(core,j,label):
  t=Q(str(j));p=core.reduced(t);moon=core.corrected(t,'Moon');src_lon=(moon['longitude_deg']+core.ayana(t))%360
@@ -75,14 +99,15 @@ def run(log):
       'crater_entries_within_source_totality_by_clock_hypothesis':counts,
       'qualification':'UT-like vs TT-numeric are two explicit hypotheses for the entire source axis, not a source-derived decision. Same numerical Kali origin corresponds to different physical instants. Modern delta-T is not its ancient uncertainty.'}
    diag.event('clock_frame.clock',logging.INFO,**clock)
-   return {'frame_decompositions':frames,'clock_hypotheses':clock,
+   shadow=observed_shadow_2021(core);diag.event('clock_frame.observed_shadow',logging.INFO,**shadow)
+   return {'frame_decompositions':frames,'clock_hypotheses':clock,'observed_shadow_2021':shadow,
     'observations':{'seville_2019':{'source':'https://arxiv.org/abs/1905.04487','flash_ut':'2019-01-21T04:41:38.09','reported_uncertainty_seconds':0.01,'qualification':'uncertainty of flash time only; authors report it shortly after totality began, not an observed U2 measurement'},
       'ipswich_2019':{'source':'https://www.oasi.org.uk/archive/observations/20190121_LE/20190121_LE.php','evidence':'independent eclipse images and observing narrative, including image labelled 05:01 UT','timing_uncertainty':'not provided; minute-format label is not an uncertainty estimate','qualification':'Handbook U1–U4 on the page are predicted, not direct measurements.'},
       'louisville_2022':{'source':obs['source'],'observed_crater_entries':len(entries),'clock_uncertainty':obs['uncertainty'],'qualification':'crater crossings, not whole-Moon contacts; no source error bounds'}},
     'limitations':['No source-derived physical SS ecliptic-to-Swiss frame equivalence has been established. Frame replacement steps are order-dependent sensitivities, not unique physical causes.',
       'Both epoch time-scale interpretations change the physical instant assigned to the same ancient numerical JD; neither is established by a modern eclipse fit.',
       'Swiss own UT/TT equivalence verifies functional time conversion, not the historical SS clock or ancient delta-T accuracy.',
-      'Recorded eclipse images, crater timings and flash are not independent measured node coordinates or measured U1-U4 times with quantified uncertainties.',
+      'Recorded eclipse images, crater timings and flash are not independent measured node coordinates or measured U1-U4 times with quantified uncertainties. The 2021 observer-derived shadow range lacks a stated confidence level and its angular comparison uses Swiss distance.',
       'No constants, epochs, source phases, native baseline, or eclipse predictions were fitted or changed.']}
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--log',required=True);p.add_argument('--output',required=True);a=p.parse_args();d=run(a.log);Path(a.output).write_text(json.dumps(d,indent=2)+'\n');print(json.dumps(d,indent=2))

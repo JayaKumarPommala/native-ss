@@ -99,6 +99,60 @@
     },
     "qualification": "UT-like vs TT-numeric are two explicit hypotheses for the entire source axis, not a source-derived decision. Same numerical Kali origin corresponds to different physical instants. Modern delta-T is not its ancient uncertainty."
   },
+  "observed_shadow_2021": {
+    "source": "https://britastro.org/journal_contents_ite/using-a-lunar-eclipse-to-measure-the-diameter-of-the-earths-shadow",
+    "observers": "Lonsdale, Hudson, Lu and McNamara; Canberra, Australia",
+    "eclipse_date": "2021-05-26",
+    "method1_derived_diameter_km": 10034,
+    "method2_derived_diameter_km": 8800,
+    "method2_reported_range_km": [
+      8030,
+      9651
+    ],
+    "range_qualification": "Observer-reported estimate range from subjective tangent geometry; no confidence level or complete timing/calibration uncertainty is stated.",
+    "samples": [
+      {
+        "sample": "swiss_u1",
+        "jd_ut": 2459360.9062121077,
+        "source_shadow_diameter_arcmin": 92.86676111293819,
+        "swiss_moon_distance_km": 357417.54050405894,
+        "source_shadow_equivalent_km_using_swiss_distance": 9655.809519273716,
+        "observer_method2_reported_range_arcmin_at_swiss_distance": [
+          77.23164753039173,
+          92.82051018015535
+        ],
+        "observer_method2_central_arcmin_at_swiss_distance": 84.63670654903683,
+        "observer_method1_arcmin_at_swiss_distance": 96.50361820996548
+      },
+      {
+        "sample": "swiss_greatest",
+        "jd_ut": 2459360.971330023,
+        "source_shadow_diameter_arcmin": 92.82218957107523,
+        "swiss_moon_distance_km": 357463.11497477617,
+        "source_shadow_equivalent_km_using_swiss_distance": 9652.405261264194,
+        "observer_method2_reported_range_arcmin_at_swiss_distance": [
+          77.22180177205796,
+          92.80867754184047
+        ],
+        "observer_method2_central_arcmin_at_swiss_distance": 84.6259169504538,
+        "observer_method1_arcmin_at_swiss_distance": 96.49131617477272
+      },
+      {
+        "sample": "swiss_u4",
+        "jd_ut": 2459361.036449587,
+        "source_shadow_diameter_arcmin": 92.86768293698354,
+        "swiss_moon_distance_km": 357516.9527454559,
+        "source_shadow_equivalent_km_using_swiss_distance": 9658.591074412583,
+        "observer_method2_reported_range_arcmin_at_swiss_distance": [
+          77.21017407138021,
+          92.79470336392203
+        ],
+        "observer_method2_central_arcmin_at_swiss_distance": 84.61317458776442,
+        "observer_method1_arcmin_at_swiss_distance": 96.47678764574367
+      }
+    ],
+    "qualification": "Physical-to-angular conversion uses Swiss geocentric Moon distance as a reference and treats the quoted diameter as representative at each sample; actual photographic timestamps and distance uncertainty are not supplied. This is not a fully independent same-instant measurement or a calibrated uncertainty interval."
+  },
   "observations": {
     "seville_2019": {
       "source": "https://arxiv.org/abs/1905.04487",
@@ -123,7 +177,7 @@
     "No source-derived physical SS ecliptic-to-Swiss frame equivalence has been established. Frame replacement steps are order-dependent sensitivities, not unique physical causes.",
     "Both epoch time-scale interpretations change the physical instant assigned to the same ancient numerical JD; neither is established by a modern eclipse fit.",
     "Swiss own UT/TT equivalence verifies functional time conversion, not the historical SS clock or ancient delta-T accuracy.",
-    "Recorded eclipse images, crater timings and flash are not independent measured node coordinates or measured U1-U4 times with quantified uncertainties.",
+    "Recorded eclipse images, crater timings and flash are not independent measured node coordinates or measured U1-U4 times with quantified uncertainties. The 2021 observer-derived shadow range lacks a stated confidence level and its angular comparison uses Swiss distance.",
     "No constants, epochs, source phases, native baseline, or eclipse predictions were fitted or changed."
   ]
 }

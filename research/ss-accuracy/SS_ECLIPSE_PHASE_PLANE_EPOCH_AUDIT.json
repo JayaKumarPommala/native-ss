@@ -1,0 +1,198 @@
+{
+  "source_epoch_jd_nominal": "6355425127/10800",
+  "source_initial_state": {
+    "Sun": 0.0,
+    "Moon": 0.0,
+    "Sun.apsis": 77.13,
+    "Moon.apsis": 90.0,
+    "Rahu": 180.0,
+    "Ayana.argument": 0.0
+  },
+  "source_mean_sun_moon_rate_deg_day": "4809000240/394479457",
+  "source_constants_changed": false,
+  "cases": [
+    {
+      "label": "2019 Seville measured flash",
+      "jd_ut": 2458504.6955797453,
+      "source_elapsed_days_from_declared_epoch": "504910639631531231/270000000000",
+      "source_mean_phase_deg": -178.06089374766395,
+      "source_solar_manda_deg": 0.7018547312114264,
+      "source_lunar_manda_deg": -1.9556230434282258,
+      "source_manda_phase_deg": -2.657477774639652,
+      "mean_vs_reference_true_phase_proxy_deg": 2.2775156385465607,
+      "source_true_minus_reference_true_phase_deg": -0.37996213609307006,
+      "source_phase_identity_closure_deg": 2.842170943040401e-14,
+      "source_epoch_mean_phase_closure_deg": 0.0,
+      "swiss_date": {
+        "phase_deg": 179.66159061378949,
+        "moon_lat_arcmin": 20.669384370860154,
+        "sun_longitude_deg": 300.83916150172854,
+        "moon_longitude_deg": 120.50075211551805
+      },
+      "swiss_j2000": {
+        "phase_deg": 179.66158194579765,
+        "moon_lat_arcmin": 20.54774693288673,
+        "sun_longitude_deg": 300.5729788532877,
+        "moon_longitude_deg": 120.23456079908533
+      },
+      "swiss_geometric_of_date": {
+        "phase_deg": 179.65601864661744,
+        "moon_lat_arcmin": 20.67054758253461,
+        "sun_longitude_deg": 300.84494295529487,
+        "moon_longitude_deg": 120.50096160191228
+      },
+      "swiss_j2000_minus_date_phase_deg": -8.667991835409339e-06,
+      "swiss_j2000_minus_date_lunar_lat_arcmin": -0.12163743797342264,
+      "swiss_geometric_minus_apparent_phase_deg": -0.005571967172045333,
+      "qualification": "Mean-minus-reference-true is a proxy, not a measured or modeled Swiss mean phase; frame controls compare two Swiss conventions, not an authenticated SS-to-Swiss plane transform."
+    },
+    {
+      "label": "2021 Canberra shadow estimate",
+      "jd_ut": 2459360.971330023,
+      "source_elapsed_days_from_declared_epoch": "50514183408410621/27000000000",
+      "source_mean_phase_deg": -179.41772609688468,
+      "source_solar_manda_deg": 1.3382176162731994,
+      "source_lunar_manda_deg": 0.40173410553473793,
+      "source_manda_phase_deg": -0.9364835107384615,
+      "mean_vs_reference_true_phase_proxy_deg": 0.5345227725024415,
+      "source_true_minus_reference_true_phase_deg": -0.4019607382360846,
+      "source_phase_identity_closure_deg": -5.684341886080802e-14,
+      "source_epoch_mean_phase_closure_deg": 0.0,
+      "swiss_date": {
+        "phase_deg": -179.95224886938706,
+        "moon_lat_arcmin": 29.134823610500426,
+        "sun_longitude_deg": 65.43741515126857,
+        "moon_longitude_deg": 245.48516628188153
+      },
+      "swiss_j2000": {
+        "phase_deg": -179.95225682657042,
+        "moon_lat_arcmin": 29.292672329058846,
+        "sun_longitude_deg": 65.13848152949217,
+        "moon_longitude_deg": 245.18622470292172
+      },
+      "swiss_geometric_of_date": {
+        "phase_deg": -179.95765464885233,
+        "moon_lat_arcmin": 29.13366377631407,
+        "sun_longitude_deg": 65.44303058429325,
+        "moon_longitude_deg": 245.48537593544094
+      },
+      "swiss_j2000_minus_date_phase_deg": -7.957183356666064e-06,
+      "swiss_j2000_minus_date_lunar_lat_arcmin": 0.15784871855841942,
+      "swiss_geometric_minus_apparent_phase_deg": -0.005405779465263549,
+      "qualification": "Mean-minus-reference-true is a proxy, not a measured or modeled Swiss mean phase; frame controls compare two Swiss conventions, not an authenticated SS-to-Swiss plane transform."
+    },
+    {
+      "label": "2022 Louisville crater entry",
+      "jd_ut": 2459891.9214699073,
+      "source_elapsed_days_from_declared_epoch": "505285190621874971/270000000000",
+      "source_mean_phase_deg": 173.26242193838368,
+      "source_solar_manda_deg": -1.7726120478961596,
+      "source_lunar_manda_deg": 4.947393409641052,
+      "source_manda_phase_deg": 6.720005457537211,
+      "mean_vs_reference_true_phase_proxy_deg": -6.286620012045603,
+      "source_true_minus_reference_true_phase_deg": 0.43338544549158087,
+      "source_phase_identity_closure_deg": -2.842170943040401e-14,
+      "source_epoch_mean_phase_closure_deg": 0.0,
+      "swiss_date": {
+        "phase_deg": 179.54904195042928,
+        "moon_lat_arcmin": 11.784324868733055,
+        "sun_longitude_deg": 225.97999698555216,
+        "moon_longitude_deg": 45.52903893598144
+      },
+      "swiss_j2000": {
+        "phase_deg": 179.5490484700474,
+        "moon_lat_arcmin": 11.646437962701668,
+        "sun_longitude_deg": 225.66075533898734,
+        "moon_longitude_deg": 45.20980380903476
+      },
+      "swiss_geometric_of_date": {
+        "phase_deg": 179.54349244834827,
+        "moon_lat_arcmin": 11.785391632523087,
+        "sun_longitude_deg": 225.98573889082698,
+        "moon_longitude_deg": 45.529231339175226
+      },
+      "swiss_j2000_minus_date_phase_deg": 6.519618125366833e-06,
+      "swiss_j2000_minus_date_lunar_lat_arcmin": -0.13788690603138676,
+      "swiss_geometric_minus_apparent_phase_deg": -0.005549502081009905,
+      "qualification": "Mean-minus-reference-true is a proxy, not a measured or modeled Swiss mean phase; frame controls compare two Swiss conventions, not an authenticated SS-to-Swiss plane transform."
+    },
+    {
+      "label": "2026 March Swiss opposition",
+      "jd_ut": 2461102.9846531707,
+      "source_elapsed_days_from_declared_epoch": "505612177681356089/270000000000",
+      "source_mean_phase_deg": 177.03030800311876,
+      "source_solar_manda_deg": 1.8783082582939403,
+      "source_lunar_manda_deg": 5.015552583351353,
+      "source_manda_phase_deg": 3.137244325057412,
+      "mean_vs_reference_true_phase_proxy_deg": -2.9696919985945556,
+      "source_true_minus_reference_true_phase_deg": 0.167552326462868,
+      "source_phase_identity_closure_deg": 0.0,
+      "source_epoch_mean_phase_closure_deg": -5.684341886080802e-14,
+      "swiss_date": {
+        "phase_deg": -179.99999999828665,
+        "moon_lat_arcmin": -21.68223610847103,
+        "sun_longitude_deg": 342.89616199524494,
+        "moon_longitude_deg": 162.89616199695828
+      },
+      "swiss_j2000": {
+        "phase_deg": -179.99997894674266,
+        "moon_lat_arcmin": -21.725826375897164,
+        "sun_longitude_deg": 342.530598663948,
+        "moon_longitude_deg": 162.53061971720535
+      },
+      "swiss_geometric_of_date": {
+        "phase_deg": 179.99445755964177,
+        "moon_lat_arcmin": -21.68332221863338,
+        "sun_longitude_deg": 342.90190087893353,
+        "moon_longitude_deg": 162.89635843857533
+      },
+      "swiss_j2000_minus_date_phase_deg": 2.105154399600906e-05,
+      "swiss_j2000_minus_date_lunar_lat_arcmin": -0.04359026742613281,
+      "swiss_geometric_minus_apparent_phase_deg": -0.005542442071600817,
+      "qualification": "Mean-minus-reference-true is a proxy, not a measured or modeled Swiss mean phase; frame controls compare two Swiss conventions, not an authenticated SS-to-Swiss plane transform."
+    },
+    {
+      "label": "2026 August Swiss greatest",
+      "jd_ut": 2461280.675670935,
+      "source_elapsed_days_from_declared_epoch": "10113203085123049/5400000000",
+      "source_mean_phase_deg": -176.78300746602372,
+      "source_solar_manda_deg": -1.7787464823214791,
+      "source_lunar_manda_deg": -4.589584359801682,
+      "source_manda_phase_deg": -2.810837877480203,
+      "mean_vs_reference_true_phase_proxy_deg": 3.2626828608520384,
+      "source_true_minus_reference_true_phase_deg": 0.4518449833718421,
+      "source_phase_identity_closure_deg": 0.0,
+      "source_epoch_mean_phase_closure_deg": 0.0,
+      "swiss_date": {
+        "phase_deg": 179.95430967312427,
+        "moon_lat_arcmin": 27.741180982840994,
+        "sun_longitude_deg": 154.8955750097716,
+        "moon_longitude_deg": 334.8498846828959
+      },
+      "swiss_j2000": {
+        "phase_deg": 179.95433600334127,
+        "moon_lat_arcmin": 27.81371447043901,
+        "sun_longitude_deg": 154.52321516002715,
+        "moon_longitude_deg": 334.47755116336845
+      },
+      "swiss_geometric_of_date": {
+        "phase_deg": 179.9488702407118,
+        "moon_lat_arcmin": 27.74224366680943,
+        "sun_longitude_deg": 154.90120687307166,
+        "moon_longitude_deg": 334.85007711378347
+      },
+      "swiss_j2000_minus_date_phase_deg": 2.633021699693927e-05,
+      "swiss_j2000_minus_date_lunar_lat_arcmin": 0.07253348759801526,
+      "swiss_geometric_minus_apparent_phase_deg": -0.0054394324124587,
+      "qualification": "Mean-minus-reference-true is a proxy, not a measured or modeled Swiss mean phase; frame controls compare two Swiss conventions, not an authenticated SS-to-Swiss plane transform."
+    }
+  ],
+  "limitations": [
+    "The R94 Julian epoch is an input, not a proven physical Kali instant.",
+    "SS and Swiss physical reference planes and clocks are not authenticated as equivalent.",
+    "Swiss J2000 vs date and apparent vs geometric are reference-model controls, not an SS historical frame transformation.",
+    "The mean-versus-Swiss-true remainder contains all reference equation-of-center, perturbation, frame, clock and mean-state effects; it is not a unique mean-motion error.",
+    "Eclipse flashes and crater entries locate event windows; they do not measure mean phases, p\u0101tas, or opposition times.",
+    "No model constant, epoch, prediction or baseline was adjusted or calibrated."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "id": "ESA_2018_MADRID",
+      "source": "https://www.esa.int/ESA_Multimedia/Images/2018/07/Lunar_eclipse_27_July_2018",
+      "evidence": "ESA photograph during total eclipse; 23:03 CEST = 21:03 UTC, page does not state clock uncertainty",
+      "observed_image_utc": "2018-07-27T21:03:00",
+      "source_opposition_nominal_ut_like": "2018-07-27T18:36:44",
+      "source_bounded_classification": "NO_TOTAL_FOUND_IN_BOUNDED_WINDOW",
+      "source_minimum_arcmin": 26.537318322683113,
+      "source_inner_threshold_arcmin": 22.538236621925112,
+      "source_inner_margin_arcmin": 3.9990817007580013,
+      "source_total_interval_ut_like": [],
+      "source_total_at_image_under_clock_assumption": false,
+      "swiss_total_interval_ut": [
+        "2018-07-27T19:30:18",
+        "2018-07-27T21:13:13"
+      ],
+      "swiss_total_at_image": true,
+      "limitations": "Image label is observation context; exact contact times and clock uncertainty are not published. Source nominal clock and physical frame unverified. Search is bounded/sampled and not a global-exclusion proof."
+    },
+    {
+      "id": "NASA_USGS_2022_LANDSAT",
+      "source": "https://ntrs.nasa.gov/api/citations/20230010150/downloads/montanaro_TIRS_eclipse_SPIE_12686.pdf",
+      "evidence": "NASA research paper identifies a thermal image as full eclipse at 04:22:38 UTC; independent contact time not measured",
+      "observed_image_utc": "2022-05-16T04:22:38",
+      "source_opposition_nominal_ut_like": "2022-05-16T04:42:24",
+      "source_bounded_classification": "TOTAL",
+      "source_minimum_arcmin": 5.427307573400781,
+      "source_inner_threshold_arcmin": 28.192468487930633,
+      "source_inner_margin_arcmin": -22.76516091452985,
+      "source_total_interval_ut_like": [
+        "2022-05-16T03:52:44",
+        "2022-05-16T05:33:44"
+      ],
+      "source_total_at_image_under_clock_assumption": true,
+      "swiss_total_interval_ut": [
+        "2022-05-16T03:29:05",
+        "2022-05-16T04:54:01"
+      ],
+      "swiss_total_at_image": true,
+      "limitations": "Image label is observation context; exact contact times and clock uncertainty are not published. Source nominal clock and physical frame unverified. Search is bounded/sampled and not a global-exclusion proof."
+    }
+  ],
+  "constants_changed": false,
+  "baseline_changed": false,
+  "limitations": [
+    "2018 photograph and 2022 thermal image are observed image states, not contact timings.",
+    "2018 CEST-to-UTC conversion assumes UTC+02:00; source page reports only a minute.",
+    "Do not confuse satellite-acquisition timestamps or planned eclipse contacts with independently measured U1\u2013U4.",
+    "A lunar-surface or satellite observer has a different viewpoint; direct contact matching requires spacecraft/site geometry.",
+    "SS numerical epoch/time is only UT-like; observational and model frames are not fully authenticated."
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "status": "TIMING_AND_HISTORICAL_FRAME_UNRESOLVED",
+  "source_constants_changed": false,
+  "baseline_changed": false,
+  "source_anchor": "NASA 2023 modeled Sun/Moon coordinates; source frame, branch and nominal clock conditional",
+  "controls": "Two source-table witnesses and both node branches, independently initialized from the same reference anchor; NASA used only for comparison.",
+  "reference_frame_rule": "A common additive ayana zero cancels in source Moon-minus-Sun angle; this does not verify physical plane alignment.",
+  "sensitivity": "NASA sheet Delta T is used as a plus/minus source-time sensitivity interval, not as an SS-to-UT conversion.",
+  "cases": {
+    "asc_ranganatha": {
+      "moon_mean_offset_deg": 0.030487842178757774,
+      "node_offset_deg": -5.673880849724355,
+      "events": [
+        {
+          "id": "2024-09-18",
+          "nasa_opposition_ut": "2024-09-18T02:34:22.9Z",
+          "source_opposition_nominal_ut_like": "2024-09-18T03:10:21Z",
+          "source_minus_nasa_minutes_conditional": 35.97416768950636,
+          "source_mean_phase_minus_180_deg": -0.8285057198041272,
+          "source_lunar_manda_deg": -1.6123454411240226,
+          "source_solar_manda_deg": -2.108552961978767,
+          "source_true_phase_minus_180_deg": -0.3322981989493883,
+          "source_ayana_deg": -22.881373182111606,
+          "source_pata_deg": 341.12420211007526,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.6835447769788061,
+          "sheet_delta_t_seconds": 74,
+          "source_classification": "PARTIAL_OR_CONTAINED_OVERLAP"
+        },
+        {
+          "id": "2025-03-14",
+          "nasa_opposition_ut": "2025-03-14T06:54:33.5Z",
+          "source_opposition_nominal_ut_like": "2025-03-14T05:41:26Z",
+          "source_minus_nasa_minutes_conditional": -73.12207868369397,
+          "source_mean_phase_minus_180_deg": -0.8632424764890061,
+          "source_lunar_manda_deg": 3.489539696799635,
+          "source_solar_manda_deg": 2.0502751092728064,
+          "source_true_phase_minus_180_deg": 0.576022111037787,
+          "source_ayana_deg": -22.888649421562274,
+          "source_pata_deg": 331.73631712372327,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.5908117072317509,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "TOTAL_UMBRAL_OVERLAP"
+        },
+        {
+          "id": "2025-09-07",
+          "nasa_opposition_ut": "2025-09-07T18:08:48.3Z",
+          "source_opposition_nominal_ut_like": "2025-09-07T18:07:44Z",
+          "source_minus_nasa_minutes_conditional": -1.0734466399143148,
+          "source_mean_phase_minus_180_deg": 2.6074538516343466,
+          "source_lunar_manda_deg": -4.576565791739115,
+          "source_solar_manda_deg": -1.9785634604806195,
+          "source_true_phase_minus_180_deg": 0.0094515203758192,
+          "source_ayana_deg": -22.895937469707707,
+          "source_pata_deg": 322.3331964281738,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.660362653025004,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "TOTAL_UMBRAL_OVERLAP"
+        },
+        {
+          "id": "2026-08-28",
+          "nasa_opposition_ut": "2026-08-28T04:18:26.0Z",
+          "source_opposition_nominal_ut_like": "2026-08-28T03:19:32Z",
+          "source_minus_nasa_minutes_conditional": -58.893144947329915,
+          "source_mean_phase_minus_180_deg": 3.293764477772953,
+          "source_lunar_manda_deg": -4.592484110872094,
+          "source_solar_manda_deg": -1.77882792419532,
+          "source_true_phase_minus_180_deg": 0.4801082910962009,
+          "source_ayana_deg": -22.910492494606626,
+          "source_pata_deg": 303.55414158107993,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.6114155021464285,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "PARTIAL_OR_CONTAINED_OVERLAP"
+        }
+      ]
+    },
+    "desc_ranganatha": {
+      "moon_mean_offset_deg": 0.030487842178757774,
+      "node_offset_deg": -161.77071110621932,
+      "events": [
+        {
+          "id": "2024-09-18",
+          "nasa_opposition_ut": "2024-09-18T02:34:22.9Z",
+          "source_opposition_nominal_ut_like": "2024-09-18T03:10:21Z",
+          "source_minus_nasa_minutes_conditional": 35.97416768950636,
+          "source_mean_phase_minus_180_deg": -0.8285057198041272,
+          "source_lunar_manda_deg": -1.6123454411240226,
+          "source_solar_manda_deg": -2.108552961978767,
+          "source_true_phase_minus_180_deg": -0.3322981989493883,
+          "source_ayana_deg": -22.881373182111606,
+          "source_pata_deg": 185.0273718535803,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.6835447769788061,
+          "sheet_delta_t_seconds": 74,
+          "source_classification": "NO_UMBRAL_OVERLAP"
+        },
+        {
+          "id": "2025-03-14",
+          "nasa_opposition_ut": "2025-03-14T06:54:33.5Z",
+          "source_opposition_nominal_ut_like": "2025-03-14T05:41:26Z",
+          "source_minus_nasa_minutes_conditional": -73.12207868369397,
+          "source_mean_phase_minus_180_deg": -0.8632424764890061,
+          "source_lunar_manda_deg": 3.489539696799635,
+          "source_solar_manda_deg": 2.0502751092728064,
+          "source_true_phase_minus_180_deg": 0.576022111037787,
+          "source_ayana_deg": -22.888649421562274,
+          "source_pata_deg": 175.6394868672283,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.5908117072317509,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "NO_UMBRAL_OVERLAP"
+        },
+        {
+          "id": "2025-09-07",
+          "nasa_opposition_ut": "2025-09-07T18:08:48.3Z",
+          "source_opposition_nominal_ut_like": "2025-09-07T18:07:44Z",
+          "source_minus_nasa_minutes_conditional": -1.0734466399143148,
+          "source_mean_phase_minus_180_deg": 2.6074538516343466,
+          "source_lunar_manda_deg": -4.576565791739115,
+          "source_solar_manda_deg": -1.9785634604806195,
+          "source_true_phase_minus_180_deg": 0.0094515203758192,
+          "source_ayana_deg": -22.895937469707707,
+          "source_pata_deg": 166.2363661716788,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.660362653025004,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "NO_UMBRAL_OVERLAP"
+        },
+        {
+          "id": "2026-08-28",
+          "nasa_opposition_ut": "2026-08-28T04:18:26.0Z",
+          "source_opposition_nominal_ut_like": "2026-08-28T03:19:32Z",
+          "source_minus_nasa_minutes_conditional": -58.893144947329915,
+          "source_mean_phase_minus_180_deg": 3.293764477772953,
+          "source_lunar_manda_deg": -4.592484110872094,
+          "source_solar_manda_deg": -1.77882792419532,
+          "source_true_phase_minus_180_deg": 0.4801082910962009,
+          "source_ayana_deg": -22.910492494606626,
+          "source_pata_deg": 147.45731132458496,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.6114155021464285,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "NO_UMBRAL_OVERLAP"
+        }
+      ]
+    },
+    "asc_gretil": {
+      "moon_mean_offset_deg": 0.0301212769400081,
+      "node_offset_deg": -5.674267875050646,
+      "events": [
+        {
+          "id": "2024-09-18",
+          "nasa_opposition_ut": "2024-09-18T02:34:22.9Z",
+          "source_opposition_nominal_ut_like": "2024-09-18T03:10:24Z",
+          "source_minus_nasa_minutes_conditional": 36.01720011689125,
+          "source_mean_phase_minus_180_deg": -0.8288722850428485,
+          "source_lunar_manda_deg": -1.6123763705201823,
+          "source_solar_manda_deg": -2.108552961978767,
+          "source_true_phase_minus_180_deg": -0.3326956935842418,
+          "source_ayana_deg": -22.881373182111606,
+          "source_pata_deg": 341.12381508474897,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.6835447697108066,
+          "sheet_delta_t_seconds": 74,
+          "source_classification": "PARTIAL_OR_CONTAINED_OVERLAP"
+        },
+        {
+          "id": "2025-03-14",
+          "nasa_opposition_ut": "2025-03-14T06:54:33.5Z",
+          "source_opposition_nominal_ut_like": "2025-03-14T05:41:31Z",
+          "source_minus_nasa_minutes_conditional": -73.03621703409621,
+          "source_mean_phase_minus_180_deg": -0.8636090417277273,
+          "source_lunar_manda_deg": 3.4895631051627074,
+          "source_solar_manda_deg": 2.050591820481041,
+          "source_true_phase_minus_180_deg": 0.5753622429539291,
+          "source_ayana_deg": -22.888649421562274,
+          "source_pata_deg": 331.735930098397,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.5908286659678197,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "TOTAL_UMBRAL_OVERLAP"
+        },
+        {
+          "id": "2025-09-07",
+          "nasa_opposition_ut": "2025-09-07T18:08:48.3Z",
+          "source_opposition_nominal_ut_like": "2025-09-07T18:07:50Z",
+          "source_minus_nasa_minutes_conditional": -0.9695380827489867,
+          "source_mean_phase_minus_180_deg": 2.6070872863956254,
+          "source_lunar_manda_deg": -4.577587932892176,
+          "source_solar_manda_deg": -1.9790443366891866,
+          "source_true_phase_minus_180_deg": 0.008543690192624354,
+          "source_ayana_deg": -22.895937469707707,
+          "source_pata_deg": 322.3328094028475,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.6609093696664559,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "TOTAL_UMBRAL_OVERLAP"
+        },
+        {
+          "id": "2026-08-28",
+          "nasa_opposition_ut": "2026-08-28T04:18:26.0Z",
+          "source_opposition_nominal_ut_like": "2026-08-28T03:19:42Z",
+          "source_minus_nasa_minutes_conditional": -58.735028068787464,
+          "source_mean_phase_minus_180_deg": 3.293397912534232,
+          "source_lunar_manda_deg": -4.593821385386493,
+          "source_solar_manda_deg": -1.77882792419532,
+          "source_true_phase_minus_180_deg": 0.4784044513430672,
+          "source_ayana_deg": -22.910492494606626,
+          "source_pata_deg": 303.55375455575364,
+          "max_source_phase_change_arcmin_under_plus_minus_sheet_delta_t": 0.6108858255959149,
+          "sheet_delta_t_seconds": 75,
+          "source_classification": "PARTIAL_OR_CONTAINED_OVERLAP"
+        }
+      ]
+    }
+  },
+  "control_differences": [
+    {
+      "id": "2024-09-18",
+      "branch_timing_difference_seconds": 0.0,
+      "witness_timing_difference_seconds": 2.5819456430936327
+    },
+    {
+      "id": "2025-03-14",
+      "branch_timing_difference_seconds": 0.0,
+      "witness_timing_difference_seconds": 5.1516989758655996
+    },
+    {
+      "id": "2025-09-07",
+      "branch_timing_difference_seconds": 0.0,
+      "witness_timing_difference_seconds": 6.234513429919685
+    },
+    {
+      "id": "2026-08-28",
+      "branch_timing_difference_seconds": 0.0,
+      "witness_timing_difference_seconds": 9.487012712547056
+    }
+  ],
+  "limitations": [
+    "Reference input and NASA eclipse values are related model products, not independently measured observations.",
+    "The 2023 trial plane is solar-aligned by construction and has not been authenticated as the SS plane.",
+    "Different node branches need not describe the same physical sky, and exact state offsets do not certify an epoch.",
+    "One caller-declared uncertainty and fixed source jy\u0101 witnesses do not account for observational or text uncertainties.",
+    "Source comparison at NASA predicted opposition assumes frame and nominal clock compatibility; shared-source internal checks do not establish physical accuracy."
+  ]
+}

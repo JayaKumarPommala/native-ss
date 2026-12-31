@@ -1,0 +1,144 @@
+{
+  "lunar_cases": [
+    {
+      "id": "ESA_2018_MADRID",
+      "observed_image_utc": "2018-07-27T21:03:00",
+      "observed_evidence": "ESA photograph during total eclipse; 23:03 CEST = 21:03 UTC, page does not state clock uncertainty",
+      "agency_source": "https://www.esa.int/ESA_Multimedia/Images/2018/07/Lunar_eclipse_27_July_2018",
+      "source_total_at_image_under_ut_like_assumption": false,
+      "swiss_total_at_image": true,
+      "phase_node_trace": {
+        "label": "ESA_2018_MADRID",
+        "sample_jd_ut": 2458327.377083333,
+        "provenance": "ESA photograph during total eclipse; 23:03 CEST = 21:03 UTC, page does not state clock uncertainty",
+        "source_minus_swiss_relative_phase_deg": 0.802507741017962,
+        "source_minus_swiss_node_minus_sun_deg": 4.446479531286457,
+        "source_minus_swiss_moon_minus_mean_node_deg": -3.6439717902684663,
+        "source_minus_swiss_mean_node_deg_assumed_frame": 2.605232110935418,
+        "source_minus_swiss_moon_deg_assumed_frame": -1.0387396793330481,
+        "swiss_true_minus_mean_node_deg": -0.0006456032492963004,
+        "source_beta_arcmin": 20.88354774808773,
+        "swiss_beta_arcmin": 4.395602812366841,
+        "hybrid_ss_rule_swiss_mean_node_angle_arcmin": 3.727345539359403,
+        "hybrid_ss_rule_swiss_true_node_angle_arcmin": 3.7243034298075397,
+        "source_opposition_jd_ut_like": 2458327.2755145743,
+        "swiss_opposition_jd_ut": 2458327.347467131,
+        "source_minus_swiss_opposition_minutes": -103.61168168485165,
+        "swiss_delta_t_seconds": 69.12572728341502,
+        "phase_change_if_source_axis_tt_deg": 0.008851893412270329,
+        "qualification": "SS UT-like clock and common physical ecliptic plane unverified. Node is Swiss analytical mean node, not measured. Hybrid latitude values are sensitivities, not predictions."
+      },
+      "source_motion_modes": [
+        {
+          "mode": "DERIVATIVE",
+          "minimum_arcmin": 26.537318322683113,
+          "inner_threshold_arcmin": 22.538236621925112,
+          "minimum_minus_inner_threshold_arcmin": 3.9990817007580013,
+          "source_totality_offsets_ghatika": []
+        },
+        {
+          "mode": "SS_II_47_49",
+          "minimum_arcmin": 26.537323885837456,
+          "inner_threshold_arcmin": 22.543239424871743,
+          "minimum_minus_inner_threshold_arcmin": 3.9940844609657127,
+          "source_totality_offsets_ghatika": []
+        }
+      ],
+      "corrected_lunar_latitude_scan": {
+        "minimum_arcmin": 26.53731847144739,
+        "inner_threshold_arcmin": 22.538236621925112,
+        "margin_arcmin": 3.999081849522277,
+        "inner_totality_offsets_ghatika": []
+      },
+      "qualification": "Observed image is not a measured U1\u2013U4; source clock/plane unverified; sampled fixed-geometry window does not prove a global exclusion."
+    },
+    {
+      "id": "NASA_USGS_2022_LANDSAT",
+      "observed_image_utc": "2022-05-16T04:22:38",
+      "observed_evidence": "NASA research paper identifies a thermal image as full eclipse at 04:22:38 UTC; independent contact time not measured",
+      "agency_source": "https://ntrs.nasa.gov/api/citations/20230010150/downloads/montanaro_TIRS_eclipse_SPIE_12686.pdf",
+      "source_total_at_image_under_ut_like_assumption": true,
+      "swiss_total_at_image": true,
+      "phase_node_trace": {
+        "label": "NASA_USGS_2022_LANDSAT",
+        "sample_jd_ut": 2459715.682384259,
+        "provenance": "NASA research paper identifies a thermal image as full eclipse at 04:22:38 UTC; independent contact time not measured",
+        "source_minus_swiss_relative_phase_deg": -0.26129899010618374,
+        "source_minus_swiss_node_minus_sun_deg": 4.103342167210172,
+        "source_minus_swiss_moon_minus_mean_node_deg": -4.364641157316356,
+        "source_minus_swiss_mean_node_deg_assumed_frame": 2.6191118504193014,
+        "source_minus_swiss_moon_deg_assumed_frame": -1.7455293068970548,
+        "swiss_true_minus_mean_node_deg": 0.15247025600564257,
+        "source_beta_arcmin": 6.359496490350801,
+        "swiss_beta_arcmin": -15.890385664256112,
+        "hybrid_ss_rule_swiss_mean_node_angle_arcmin": -14.206875455118817,
+        "hybrid_ss_rule_swiss_true_node_angle_arcmin": -13.488429222631742,
+        "source_opposition_jd_ut_like": 2459715.6961082527,
+        "swiss_opposition_jd_ut": 2459715.6764972773,
+        "source_minus_swiss_opposition_minutes": 28.239804580807686,
+        "swiss_delta_t_seconds": 69.25397928300669,
+        "phase_change_if_source_axis_tt_deg": 0.010501784260924296,
+        "qualification": "SS UT-like clock and common physical ecliptic plane unverified. Node is Swiss analytical mean node, not measured. Hybrid latitude values are sensitivities, not predictions."
+      },
+      "source_motion_modes": [
+        {
+          "mode": "DERIVATIVE",
+          "minimum_arcmin": 5.427307573400781,
+          "inner_threshold_arcmin": 28.192468487930633,
+          "minimum_minus_inner_threshold_arcmin": -22.76516091452985,
+          "source_totality_offsets_ghatika": [
+            -2.0690993661506623,
+            2.138945459854009
+          ]
+        },
+        {
+          "mode": "SS_II_47_49",
+          "minimum_arcmin": 5.427310233924489,
+          "inner_threshold_arcmin": 28.217383595858323,
+          "minimum_minus_inner_threshold_arcmin": -22.790073361933835,
+          "source_totality_offsets_ghatika": [
+            -2.0699907376382605,
+            2.1397969108286627
+          ]
+        }
+      ],
+      "corrected_lunar_latitude_scan": {
+        "minimum_arcmin": 5.427307570776836,
+        "inner_threshold_arcmin": 28.192468487930633,
+        "margin_arcmin": -22.765160917153796,
+        "inner_totality_offsets_ghatika": [
+          -2.0691798474915393,
+          2.138945543375222
+        ]
+      },
+      "qualification": "Observed image is not a measured U1\u2013U4; source clock/plane unverified; sampled fixed-geometry window does not prove a global exclusion."
+    }
+  ],
+  "isro_2009_solar": {
+    "observed_source": "https://medium.com/teamindus/how-chandrayaan-1-viewed-a-solar-eclipse-from-the-moon-79b36c90dbf4",
+    "timestamp_source": "https://m.rediff.com/news/slide-show/slide-show-1-chandrayaan-captures-eclipse/20090729.htm",
+    "time_approx_utc": "2009-07-22T02:15:00",
+    "time_basis": "Report says images from 07:45 IST; no individual frame timestamp/uncertainty",
+    "source_true_conjunction_ut_like": "2009-07-22T03:04:20",
+    "source_conjunction_minus_reported_start_minutes": 49.329979790986656,
+    "source_conjunction_latitude_arcmin": 24.36358990383356,
+    "source_necessary_envelope_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+    "source_envelope_margin_arcmin": -57.42275479857328,
+    "source_phase_at_reported_start_deg": -0.45862611714952095,
+    "swiss_phase_at_reported_start_deg": -0.19360822433796443,
+    "source_minus_swiss_phase_at_reported_start_deg": -0.2650178928115565,
+    "swiss_global_greatest_ut": "2009-07-22T02:35:19",
+    "swiss_global_type": "TOTAL",
+    "qualification": "Sunlit Earth shadow images are solar not lunar; the SS bound is necessary at conjunction only, not a global intersection, site eclipse, exact image-time test or validated event type. Observation timestamp, spacecraft geometry and source UT mapping lack required uncertainty."
+  },
+  "constants_changed": false,
+  "baseline_changed": false,
+  "disposition": "OBSERVED_LUNAR_MISMATCH_UNRESOLVED_SOLAR_BOUND_INCONCLUSIVE",
+  "limits": [
+    "No independent U1\u2013U4 measured in the agency image records; recorded states do not provide contact errors.",
+    "2018 source and Swiss coordinate planes and source nominal time remain conditional; reference mean node is analytical, not measured.",
+    "Solar spacecraft images require actual per-frame timing, observer trajectory and camera calibration; the necessary conjunction bound cannot certify the eclipse.",
+    "Two lunar images and one solar observation are selected cases, not an all-engine accuracy benchmark.",
+    "No verified implementation defect was identified and no fitting, constant change or baseline mutation was performed."
+  ]
+}

@@ -59,9 +59,12 @@ def references(year,body):
 
 def run(log):
     swe.set_ephe_path(os.environ.get('SS_SWISS_EPHE_PATH','/tmp/ss-swiss-eph'))
-    c,anchor=initialize(); output={'anchor':anchor,'years':{},'limitations':['Swiss mean apsides are mapped onto SS mandoccas by an unverified common ecliptic and longitude-origin convention.', 'Swiss apparent ecliptic-of-date positions, SS model plane and nominal UT are not certified equivalent; 3102 BCE delta-T uncertainty applies.', 'Solar envelopes are necessary bounds, not global eclipse predictions; lunar records test umbra at opposition only, not penumbra, contacts or visibility.', 'Swiss eclipse products are model references, not measured observations; no SS constants or baseline changed.']}
     with diag.json_log(log,detail=True):
       with diag.trace('swiss_kali_eclipses',stage='forward_holdout_2000_2027'):
+        c,anchor=initialize()
+        diag.event('swiss_kali_eclipses.initialization',logging.INFO,anchor=anchor,
+                   qualification='Swiss lunar mean points have their own analytic model; returned SWIEPH flag is not proof they derive from the checked ephemeris files.')
+        output={'anchor':anchor,'years':{},'limitations':['Swiss mean apsides are mapped onto SS mandoccas by an unverified common ecliptic and longitude-origin convention.', 'Swiss apparent ecliptic-of-date positions, SS model plane and nominal UT are not certified equivalent; 3102 BCE delta-T uncertainty applies.', 'Solar envelopes are necessary bounds, not global eclipse predictions; lunar records test umbra at opposition only, not penumbra, contacts or visibility.', 'Swiss eclipse products are model references, not measured observations; no SS constants or baseline changed.', 'SWIEPH flags do not establish file-backed derivation for Swiss mean lunar node or apogee.']}
         for year in range(2000,2028):
           lo=Q(str(swe.julday(year,1,1,0)));hi=Q(str(swe.julday(year+1,1,1,0))); session=r.Session(lo,hi,W,manda_witness=W);session.core=c
           row={}

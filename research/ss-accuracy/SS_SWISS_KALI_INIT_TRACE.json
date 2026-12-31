@@ -1,0 +1,257 @@
+[
+  {
+    "mode": "baseline",
+    "admissibility": "SENSITIVITY_ONLY_NOT_CERTIFIED",
+    "swiss_tt_minus_ut_hours": 21.82254505835551,
+    "swiss_sun_deg": 304.51795563916596,
+    "swiss_moon_deg": 313.8163821467955,
+    "swiss_sun_lat_arcmin": 0.08253451047333737,
+    "swiss_moon_lat_arcmin": 66.12599060074997,
+    "swiss_node_deg": 147.08448007015807,
+    "swiss_solar_apogee_deg": 16.376056171594755,
+    "swiss_lunar_apogee_deg": 44.93502496597912,
+    "ss_latitude_at_anchor_arcmin": 61.952114035944966,
+    "ss_minus_swiss_latitude_arcmin": -4.173876564805006,
+    "offsets_deg": {
+      "Sun.apsis": -5.271899467571188,
+      "Moon.apsis": 10.417069326813163,
+      "Rahu": 22.566524430992104,
+      "Sun": -2.0917371991843083,
+      "Moon": 4.282970148147285
+    },
+    "events": [
+      {
+        "id": "2026-02-17-solar",
+        "phase_minus_nasa_greatest_min": -792.7521058894555,
+        "phase_minus_swiss_greatest_min": -792.6399121774555,
+        "latitude_arcmin": -173.7468443220986,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-03-03-lunar",
+        "phase_minus_nasa_greatest_min": -734.6860404319059,
+        "phase_minus_swiss_greatest_min": -734.3729327359059,
+        "latitude_arcmin": 114.96745221117317,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      },
+      {
+        "id": "2026-08-12-solar",
+        "phase_minus_nasa_greatest_min": -655.3541962721861,
+        "phase_minus_swiss_greatest_min": -655.341166576186,
+        "latitude_arcmin": 173.63463985728828,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-08-28-lunar",
+        "phase_minus_nasa_greatest_min": -884.225796626836,
+        "phase_minus_swiss_greatest_min": -884.1919436668361,
+        "latitude_arcmin": -112.03526605282266,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      }
+    ]
+  },
+  {
+    "mode": "same_numeric_jd_tt",
+    "admissibility": "SENSITIVITY_ONLY_NOT_CERTIFIED",
+    "swiss_tt_minus_ut_hours": 21.82254505835551,
+    "swiss_sun_deg": 303.6309654045716,
+    "swiss_moon_deg": 301.37441783017664,
+    "swiss_sun_lat_arcmin": 0.08538361078946471,
+    "swiss_moon_lat_arcmin": 130.95885936251145,
+    "swiss_node_deg": 147.13263413036677,
+    "swiss_solar_apogee_deg": 16.375316953837235,
+    "swiss_lunar_apogee_deg": 44.83315503158035,
+    "ss_latitude_at_anchor_arcmin": 117.26040505840716,
+    "ss_minus_swiss_latitude_arcmin": -13.698454304104288,
+    "offsets_deg": {
+      "Sun.apsis": -4.385648450734379,
+      "Moon.apsis": 11.20218962700875,
+      "Rahu": 23.501668725795156,
+      "Sun": -2.1013402340672656,
+      "Moon": -7.049836013014101
+    },
+    "events": [
+      {
+        "id": "2026-02-17-solar",
+        "phase_minus_nasa_greatest_min": 544.8979393906089,
+        "phase_minus_swiss_greatest_min": 545.010133102609,
+        "latitude_arcmin": -173.67204531439148,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-03-03-lunar",
+        "phase_minus_nasa_greatest_min": 602.8159292223861,
+        "phase_minus_swiss_greatest_min": 603.1290369183862,
+        "latitude_arcmin": 114.88047979071399,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      },
+      {
+        "id": "2026-08-12-solar",
+        "phase_minus_nasa_greatest_min": 681.9696630966084,
+        "phase_minus_swiss_greatest_min": 681.9826927926084,
+        "latitude_arcmin": 173.5644877596698,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-08-28-lunar",
+        "phase_minus_nasa_greatest_min": 453.37003630339535,
+        "phase_minus_swiss_greatest_min": 453.4038892633954,
+        "latitude_arcmin": -111.95114583775444,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      }
+    ]
+  },
+  {
+    "mode": "geometric",
+    "admissibility": "SENSITIVITY_ONLY_NOT_CERTIFIED",
+    "swiss_tt_minus_ut_hours": 21.82254505835551,
+    "swiss_sun_deg": 304.5236186652544,
+    "swiss_moon_deg": 313.8165803035485,
+    "swiss_sun_lat_arcmin": 0.08251586458376307,
+    "swiss_moon_lat_arcmin": 66.12492401832257,
+    "swiss_node_deg": 147.08448007015807,
+    "swiss_solar_apogee_deg": 16.376056171594755,
+    "swiss_lunar_apogee_deg": 44.93502496597912,
+    "ss_latitude_at_anchor_arcmin": 61.95120521230289,
+    "ss_minus_swiss_latitude_arcmin": -4.173718806019686,
+    "offsets_deg": {
+      "Sun.apsis": -5.277562493659616,
+      "Moon.apsis": 10.411406300724735,
+      "Rahu": 22.560861404903676,
+      "Sun": -2.0916758300334095,
+      "Moon": 4.27750359905329
+    },
+    "events": [
+      {
+        "id": "2026-02-17-solar",
+        "phase_minus_nasa_greatest_min": -792.0567072498146,
+        "phase_minus_swiss_greatest_min": -791.9445135378147,
+        "latitude_arcmin": -173.72357707955,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-03-03-lunar",
+        "phase_minus_nasa_greatest_min": -734.0422069891673,
+        "phase_minus_swiss_greatest_min": -733.7290992931673,
+        "latitude_arcmin": 114.94041816654111,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      },
+      {
+        "id": "2026-08-12-solar",
+        "phase_minus_nasa_greatest_min": -654.769571113693,
+        "phase_minus_swiss_greatest_min": -654.756541417693,
+        "latitude_arcmin": 173.61285621878295,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-08-28-lunar",
+        "phase_minus_nasa_greatest_min": -883.545253144337,
+        "phase_minus_swiss_greatest_min": -883.5114001843372,
+        "latitude_arcmin": -112.00910761773068,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      }
+    ]
+  },
+  {
+    "mode": "j2000_plane",
+    "admissibility": "INVALID_MIXED_OR_UNVERIFIED_PLANE",
+    "swiss_tt_minus_ut_hours": 21.82254505835551,
+    "swiss_sun_deg": 15.018716902002827,
+    "swiss_moon_deg": 24.303924289102344,
+    "swiss_sun_lat_arcmin": 5.53692496088628,
+    "swiss_moon_lat_arcmin": 78.09836630620416,
+    "swiss_node_deg": 217.58401139090049,
+    "swiss_solar_apogee_deg": 16.376056171594755,
+    "swiss_lunar_apogee_deg": 115.41887134552745,
+    "ss_latitude_at_anchor_arcmin": 62.0071010532725,
+    "ss_minus_swiss_latitude_arcmin": -16.091265252931656,
+    "offsets_deg": {
+      "Sun.apsis": -75.77266073040808,
+      "Moon.apsis": 10.400154443524627,
+      "Rahu": 22.56529448889765,
+      "Sun": -0.0548877103092309,
+      "Moon": 4.269719698940804
+    },
+    "events": [
+      {
+        "id": "2026-02-17-solar",
+        "phase_minus_nasa_greatest_min": -513.2054030274792,
+        "phase_minus_swiss_greatest_min": -513.0932093154792,
+        "latitude_arcmin": -164.71666073293034,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-03-03-lunar",
+        "phase_minus_nasa_greatest_min": -541.673096019709,
+        "phase_minus_swiss_greatest_min": -541.359988323709,
+        "latitude_arcmin": 107.21094807818555,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      },
+      {
+        "id": "2026-08-12-solar",
+        "phase_minus_nasa_greatest_min": -487.17663179881606,
+        "phase_minus_swiss_greatest_min": -487.16360210281607,
+        "latitude_arcmin": 167.63243211209283,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-08-28-lunar",
+        "phase_minus_nasa_greatest_min": -608.0754037771388,
+        "phase_minus_swiss_greatest_min": -608.0415508171388,
+        "latitude_arcmin": -101.73429977671996,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      }
+    ]
+  },
+  {
+    "mode": "osculating_node",
+    "admissibility": "SENSITIVITY_ONLY_NOT_CERTIFIED",
+    "swiss_tt_minus_ut_hours": 21.82254505835551,
+    "swiss_sun_deg": 304.51795563916596,
+    "swiss_moon_deg": 313.8163821467955,
+    "swiss_sun_lat_arcmin": 0.08253451047333737,
+    "swiss_moon_lat_arcmin": 66.12599060074997,
+    "swiss_node_deg": 145.91291661086944,
+    "swiss_solar_apogee_deg": 16.376056171594755,
+    "swiss_lunar_apogee_deg": 44.93502496597912,
+    "ss_latitude_at_anchor_arcmin": 56.57887010747984,
+    "ss_minus_swiss_latitude_arcmin": -9.547120493270135,
+    "offsets_deg": {
+      "Sun.apsis": -5.271899467571188,
+      "Moon.apsis": 10.417069326813163,
+      "Rahu": 21.394960971703483,
+      "Sun": -2.0917371991843083,
+      "Moon": 4.282970148147285
+    },
+    "events": [
+      {
+        "id": "2026-02-17-solar",
+        "phase_minus_nasa_greatest_min": -792.7521058894555,
+        "phase_minus_swiss_greatest_min": -792.6399121774555,
+        "latitude_arcmin": -169.47769161181128,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-03-03-lunar",
+        "phase_minus_nasa_greatest_min": -734.6860404319059,
+        "phase_minus_swiss_greatest_min": -734.3729327359059,
+        "latitude_arcmin": 109.93770332836337,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      },
+      {
+        "id": "2026-08-12-solar",
+        "phase_minus_nasa_greatest_min": -655.3541962721861,
+        "phase_minus_swiss_greatest_min": -655.341166576186,
+        "latitude_arcmin": 169.36548714700095,
+        "status": "EXCLUDED_AT_CONJUNCTION_BOUND"
+      },
+      {
+        "id": "2026-08-28-lunar",
+        "phase_minus_nasa_greatest_min": -884.225796626836,
+        "phase_minus_swiss_greatest_min": -884.1919436668361,
+        "latitude_arcmin": -107.00551717001287,
+        "status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION"
+      }
+    ]
+  }
+]

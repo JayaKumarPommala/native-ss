@@ -1,0 +1,196 @@
+{
+  "source_scope": "SS II mean-phase probes; only local mathematical sensitivities, no parameter adjusted or fitted",
+  "events": [
+    {
+      "label": "2019-01-21 observed flash",
+      "jd_ut_like": 2458504.6955797453,
+      "residuals_deg": [
+        -0.3799621360930985,
+        4.145038648216598
+      ],
+      "rows": [
+        "moon_minus_sun",
+        "node_minus_sun"
+      ],
+      "columns": [
+        "frame_rotation_deg",
+        "solar_mean_deg",
+        "lunar_mean_deg",
+        "node_mean_deg",
+        "clock_hours"
+      ],
+      "jacobian": [
+        [
+          2.842170943040401e-10,
+          -1.0365988984517571,
+          1.0803372131817923,
+          0.0,
+          0.5501783641591373
+        ],
+        [
+          2.842170943040401e-10,
+          -1.0365988984517571,
+          0.0,
+          1.0000000000331966,
+          -0.04477747646944863
+        ]
+      ],
+      "clock_column_units": "degrees per hour; others degrees per degree"
+    },
+    {
+      "label": "2022-11-08 Swiss opposition",
+      "jd_ut_like": 2459891.959826868,
+      "residuals_deg": [
+        0.4392695294381497,
+        4.463580958084236
+      ],
+      "rows": [
+        "moon_minus_sun",
+        "node_minus_sun"
+      ],
+      "columns": [
+        "frame_rotation_deg",
+        "solar_mean_deg",
+        "lunar_mean_deg",
+        "node_mean_deg",
+        "clock_hours"
+      ],
+      "jacobian": [
+        [
+          0.0,
+          -1.0217678121193785,
+          0.980174395266431,
+          0.0,
+          0.4962614234713669
+        ],
+        [
+          0.0,
+          -1.0217678121193785,
+          0.0,
+          1.0000000000331966,
+          -0.04416841160121976
+        ]
+      ],
+      "clock_column_units": "degrees per hour; others degrees per degree"
+    },
+    {
+      "label": "2026-03-03 Swiss opposition",
+      "jd_ut_like": 2461102.9846531707,
+      "residuals_deg": [
+        0.16755232646289642,
+        4.064244108776677
+      ],
+      "rows": [
+        "moon_minus_sun",
+        "node_minus_sun"
+      ],
+      "columns": [
+        "frame_rotation_deg",
+        "solar_mean_deg",
+        "lunar_mean_deg",
+        "node_mean_deg",
+        "clock_hours"
+      ],
+      "jacobian": [
+        [
+          2.842170943040401e-10,
+          -1.0197250549026649,
+          1.008549387080393,
+          0.0,
+          0.5117919128053927
+        ],
+        [
+          0.0,
+          -1.0197250549026649,
+          0.0,
+          0.9999999997489795,
+          -0.04408452216750902
+        ]
+      ],
+      "clock_column_units": "degrees per hour; others degrees per degree"
+    }
+  ],
+  "combined_matrix_rank_at_tol_1e-8": 4,
+  "singular_values_scaled_columns": [
+    3.1246020058105235,
+    1.8745869892815938,
+    0.037441798437526395,
+    6.457201979502352e-05,
+    2.341339284373056e-10
+  ],
+  "finite_difference_step_check": [
+    {
+      "angular_step_deg": 0.001,
+      "clock_step_hours": 0.01,
+      "singular_values": [
+        3.124602006106986,
+        1.8745869892955018,
+        0.037441798384091715,
+        6.457198540132033e-05,
+        2.3413372197192098e-11
+      ]
+    },
+    {
+      "angular_step_deg": 0.0001,
+      "clock_step_hours": 0.01,
+      "singular_values": [
+        3.1246020058105235,
+        1.8745869892815938,
+        0.037441798437526395,
+        6.457201979502352e-05,
+        2.341339284373056e-10
+      ]
+    },
+    {
+      "angular_step_deg": 1e-05,
+      "clock_step_hours": 0.01,
+      "singular_values": [
+        3.1246020006419495,
+        1.874586989554605,
+        0.03744180092014419,
+        6.457217998007704e-05,
+        2.3413247035567598e-09
+      ]
+    }
+  ],
+  "parameter_scales": "derivative columns per 1 degree, except clock per 1 hour; singular values depend on chosen units",
+  "relative_angle_frame_rotation_column_max_abs": 2.842170943040401e-10,
+  "observation_checks": {
+    "seville_2019": {
+      "flash_ut": "2019-01-21T04:41:38.09",
+      "flash_uncertainty_s": 0.01,
+      "paper_reports_totality_at_flash": true,
+      "source_totality_at_flash": false,
+      "swiss_totality_at_flash": true,
+      "qualification": "Flash is measured; reported approximate totality context is not a precisely observed contact."
+    },
+    "teske_2022": {
+      "source": "https://alpo-astronomy.org/content/Eclipse/Reports/2022-11-08/Crater_Timings_Teske.pdf",
+      "time_scale": "UT as printed; UT1 versus UTC not specified",
+      "timing_uncertainty": "not reported; seconds displayed are not a precision guarantee",
+      "source_totality_u2_ut_like": "2022-11-08T09:23:53Z",
+      "source_totality_u3_ut_like": "2022-11-08T10:56:39Z",
+      "swiss_totality_u2_ut": "2022-11-08T10:16:43Z",
+      "swiss_totality_u3_ut": "2022-11-08T11:41:40Z",
+      "observed_entries_count": 24,
+      "entries_during_source_totality": 20,
+      "entries_more_than_five_minutes_inside_source_totality": 19,
+      "entries_during_swiss_totality": 0,
+      "last_in_source": {
+        "feature": "Langrenus",
+        "time_ut": "10:06:55",
+        "jd_ut": 2459891.9214699073
+      },
+      "qualification": "Crater crossings are not limb contacts; recorded times have no specified uncertainty, clock realization, visual-edge or atmospheric error. The five-minute filter is sensitivity only, not an uncertainty bound."
+    }
+  },
+  "limitations": [
+    "This is a local model Jacobian on three selected instants, not a statistical parameter estimate; rank depends on units, tolerance and assumed model.",
+    "Uniform frame rotation is exactly unobservable in relative angles; ecliptic plane tilts and systematic time-varying frame errors are not included as parameters.",
+    "Probes are small virtual changes of source mean phases or numerical source time; they are not user-approved changes to original constants or production states.",
+    "A node-only perturbation leaves current source phase root unchanged by construction, but can alter latitude and contacts; this is an implementation dependency, not proof of physical causation.",
+    "The Seville event-time precision does not establish U2 precision; Teske crater-edge crossings do not equal lunar-limb contacts and have unspecified uncertainty.",
+    "SS JD is assumed UT-like, SS and Swiss planes and node definitions are not certified equivalent; Swiss is a model reference, not measured node data.",
+    "Rates, mandocca, inclination and shadow-size errors are not independently estimated here. No unique physical parameter has been identified."
+  ]
+}

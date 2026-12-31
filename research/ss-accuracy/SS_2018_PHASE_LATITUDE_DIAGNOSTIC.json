@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "date": "2018-07-27",
+      "source_opposition_ut_like": "2018-07-27T18:36:44",
+      "source_moon_diameter_arcmin": 29.180294923885967,
+      "source_shadow_diameter_arcmin": 74.25676816781673,
+      "counterfactual_minima": [
+        {
+          "phase_component": "source",
+          "latitude_component": "source",
+          "time_ut_like": "2018-07-27T18:41:38",
+          "min_arcmin": 26.53731830964971,
+          "fixed_source_inner_threshold_arcmin": 22.538236621965382,
+          "margin_arcmin": 3.9990816876843276,
+          "source_fixed_diameters": true,
+          "classification": "NO_TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        },
+        {
+          "phase_component": "swiss",
+          "latitude_component": "source",
+          "time_ut_like": "2018-07-27T20:24:40",
+          "min_arcmin": 22.475327715258917,
+          "fixed_source_inner_threshold_arcmin": 22.538236621965382,
+          "margin_arcmin": -0.06290890670646476,
+          "source_fixed_diameters": true,
+          "classification": "TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        },
+        {
+          "phase_component": "source",
+          "latitude_component": "swiss",
+          "time_ut_like": "2018-07-27T18:39:05",
+          "min_arcmin": 11.005975273765097,
+          "fixed_source_inner_threshold_arcmin": 22.538236621965382,
+          "margin_arcmin": -11.532261348200285,
+          "source_fixed_diameters": true,
+          "classification": "TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        },
+        {
+          "phase_component": "swiss",
+          "latitude_component": "swiss",
+          "time_ut_like": "2018-07-27T20:21:45",
+          "min_arcmin": 6.307217024408151,
+          "fixed_source_inner_threshold_arcmin": 22.538236621965382,
+          "margin_arcmin": -16.231019597557232,
+          "source_fixed_diameters": true,
+          "classification": "TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        }
+      ],
+      "observed_samples": [
+        {
+          "nominal_utc": "2018-07-27T20:22:00",
+          "source_description": "ASSA visual estimates at stated time; image schedule and catalog phase times must not be treated as measured U1\u2013U4",
+          "source_phase_deg": 0.8087248872449209,
+          "source_latitude_arcmin": 22.49544952741914,
+          "swiss_phase_deg": 0.012407721787980108,
+          "swiss_latitude_arcmin": 6.264132742323819,
+          "source_moon_minus_node_deg": 175.22139412975775,
+          "source_separation_arcmin": 53.48434018605986,
+          "fixed_source_inner_threshold_arcmin": 22.538236621965382,
+          "fixed_source_outer_threshold_arcmin": 51.71853154585135,
+          "source_outer_margin_arcmin": 1.7658086402085118,
+          "source_total_under_clock_and_plane_assumptions": false,
+          "source_umbra_overlap_under_clock_and_plane_assumptions": false
+        },
+        {
+          "nominal_utc": "2018-07-27T21:03:00",
+          "source_description": "ESA image 23:03 CEST, image timestamp minute precision, clock uncertainty unstated",
+          "source_phase_deg": 1.1237377925872352,
+          "source_latitude_arcmin": 20.88354774808773,
+          "swiss_phase_deg": 0.3212300515692732,
+          "swiss_latitude_arcmin": 4.395602812366703,
+          "source_moon_minus_node_deg": 175.56500265637862,
+          "source_separation_arcmin": 70.58437803017361,
+          "fixed_source_inner_threshold_arcmin": 22.538236621965382,
+          "fixed_source_outer_threshold_arcmin": 51.71853154585135,
+          "source_outer_margin_arcmin": 18.86584648432226,
+          "source_total_under_clock_and_plane_assumptions": false,
+          "source_umbra_overlap_under_clock_and_plane_assumptions": false
+        }
+      ],
+      "qualification": "Fixed source diameters, \u00b16 hour sampled window and single local minimum; source numeric axis treated as UT-like; physical SS and Swiss planes not authenticated."
+    },
+    {
+      "date": "2022-05-16",
+      "source_opposition_ut_like": "2022-05-16T04:42:24",
+      "source_moon_diameter_arcmin": 34.15129656135416,
+      "source_shadow_diameter_arcmin": 90.53623353721542,
+      "counterfactual_minima": [
+        {
+          "phase_component": "source",
+          "latitude_component": "source",
+          "time_ut_like": "2022-05-16T04:43:14",
+          "min_arcmin": 5.427307573616393,
+          "fixed_source_inner_threshold_arcmin": 28.192468487930633,
+          "margin_arcmin": -22.76516091431424,
+          "source_fixed_diameters": true,
+          "classification": "TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        },
+        {
+          "phase_component": "swiss",
+          "latitude_component": "source",
+          "time_ut_like": "2022-05-16T04:15:05",
+          "min_arcmin": 6.729448435909681,
+          "fixed_source_inner_threshold_arcmin": 28.192468487930633,
+          "margin_arcmin": -21.46302005202095,
+          "source_fixed_diameters": true,
+          "classification": "TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        },
+        {
+          "phase_component": "source",
+          "latitude_component": "swiss",
+          "time_ut_like": "2022-05-16T04:39:10",
+          "min_arcmin": 16.92535109213802,
+          "fixed_source_inner_threshold_arcmin": 28.192468487930633,
+          "margin_arcmin": -11.267117395792614,
+          "source_fixed_diameters": true,
+          "classification": "TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        },
+        {
+          "phase_component": "swiss",
+          "latitude_component": "swiss",
+          "time_ut_like": "2022-05-16T04:11:32",
+          "min_arcmin": 15.332142258978514,
+          "fixed_source_inner_threshold_arcmin": 28.192468487930633,
+          "margin_arcmin": -12.860326228952118,
+          "source_fixed_diameters": true,
+          "classification": "TOTAL_IN_DIAGNOSTIC_WINDOW",
+          "qualification": "Swapping one or both Swiss quantities is an analytical mixed-model counterfactual, not an SS prediction, source interpretation, observation or fit; allocation depends on substitution design."
+        }
+      ],
+      "observed_samples": [],
+      "qualification": "Fixed source diameters, \u00b16 hour sampled window and single local minimum; source numeric axis treated as UT-like; physical SS and Swiss planes not authenticated."
+    }
+  ],
+  "constants_changed": false,
+  "baseline_changed": false,
+  "sources": [
+    "https://www.esa.int/About_Us/ESAC/Lunar_eclipse_27_July_2018",
+    "https://www.mnassa.org.za/html/Dec2018/2018MNASSA..77..Dec.pdf",
+    "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.2.57",
+    "https://indike.org/pramana/in.astro.siddhanta.early.suryasiddhanta!ranganatha.4.15"
+  ],
+  "limitations": [
+    "Counterfactual combinations use reference quantities and source diameters; they are not SS outputs or permission to adjust constants.",
+    "ASSA report table 1 attributes contacts to Espenak predictions; images, visual estimates and spectra are observations, not independent measured U1\u2013U4.",
+    "Source-to-UT time mapping and physical reference plane remain conditional; Swiss is not an independent observation.",
+    "This analysis does not identify a uniquely responsible SS parameter or prove a global absence of an eclipse.",
+    "One source-geometry minimum per sampled window; no formal calibrated error or observer-specific projection."
+  ]
+}

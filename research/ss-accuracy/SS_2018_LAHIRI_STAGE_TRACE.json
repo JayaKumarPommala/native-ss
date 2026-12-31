@@ -1,0 +1,145 @@
+{
+  "samples": [
+    {
+      "label": "source_opposition",
+      "jd_ut_like": 2458327.2755145747,
+      "time_ut_like": "2018-07-27T18:36:44",
+      "source": {
+        "sun_mean_deg": 100.9370943911803,
+        "moon_mean_deg": 279.9926313049887,
+        "sun_apsis_deg": 77.29509679228137,
+        "moon_apsis_deg": 280.669979697467,
+        "sun_manda_deg": -0.8842617543209403,
+        "moon_manda_deg": 0.06020133211330618,
+        "sun_deg": 100.05283263685935,
+        "moon_deg": 280.05283263710203,
+        "mean_node_deg": 105.71357663721784,
+        "phase_deg": 2.426645551167894e-10,
+        "moon_node_deg": 174.3392559998842,
+        "latitude_arcmin": 26.633647246616526,
+        "planar_separation_arcmin": 26.633647246616526,
+        "outer_margin_arcmin": -25.084884299160045,
+        "inner_margin_arcmin": 4.095410624691414
+      },
+      "swiss_lahiri": {
+        "sun_deg": 100.56639961893148,
+        "moon_deg": 279.78605170834777,
+        "mean_node_deg": 101.78106216666357,
+        "true_node_deg": 101.77504615809382,
+        "phase_deg": -0.7803479105837141,
+        "moon_node_mean_deg": 178.0049895416842,
+        "moon_node_true_deg": 178.01100555025397,
+        "latitude_arcmin": 11.05955862543843
+      },
+      "source_minus_swiss": {
+        "phase_deg": 0.7803479108263787,
+        "moon_node_mean_deg": -3.665733541800023,
+        "node_minus_sun_deg": 4.446081452626402,
+        "latitude_arcmin": 15.574088621178095
+      },
+      "swiss_tt_minus_ut_seconds": 69.12565939587051
+    },
+    {
+      "label": "swiss_opposition",
+      "jd_ut_like": 2458327.347467131,
+      "time_ut_like": "2018-07-27T20:20:21",
+      "source": {
+        "sun_mean_deg": 101.00801102180792,
+        "moon_mean_deg": 280.94070352642956,
+        "sun_apsis_deg": 77.29509679863432,
+        "moon_apsis_deg": 280.67799398261104,
+        "sun_manda_deg": -0.8867264726852574,
+        "moon_manda_deg": -0.02335084419773257,
+        "sun_deg": 100.12128454912266,
+        "moon_deg": 280.9173526822318,
+        "mean_node_deg": 105.70976424451791,
+        "phase_deg": 0.796068133109145,
+        "moon_node_deg": 175.20758843771387,
+        "latitude_arcmin": 22.560213402137936,
+        "planar_separation_arcmin": 52.82396548856182,
+        "outer_margin_arcmin": 1.1054339427852469,
+        "inner_margin_arcmin": 30.285728866636706
+      },
+      "swiss_lahiri": {
+        "sun_deg": 100.63513283568068,
+        "moon_deg": 280.6351328354334,
+        "mean_node_deg": 101.77724925724866,
+        "true_node_deg": 101.77503659123066,
+        "phase_deg": -2.4726887204451486e-10,
+        "moon_node_mean_deg": 178.85788357818478,
+        "moon_node_true_deg": 178.86009624420274,
+        "latitude_arcmin": 6.339201661513602
+      },
+      "source_minus_swiss": {
+        "phase_deg": 0.7960681333564139,
+        "moon_node_mean_deg": -3.6502951404709165,
+        "node_minus_sun_deg": 4.446363273827274,
+        "latitude_arcmin": 16.221011740624334
+      },
+      "swiss_tt_minus_ut_seconds": 69.12570748914901
+    },
+    {
+      "label": "esa_21_03_utc",
+      "jd_ut_like": 2458327.377083333,
+      "time_ut_like": "2018-07-27T21:03:00",
+      "source": {
+        "sun_mean_deg": 101.03720082911795,
+        "moon_mean_deg": 281.330937033224,
+        "sun_apsis_deg": 77.29509680124924,
+        "moon_apsis_deg": 280.6812927213838,
+        "sun_manda_deg": -0.8877409297137759,
+        "moon_manda_deg": -0.05773934123261025,
+        "sun_deg": 100.14945989940418,
+        "moon_deg": 281.2731976919914,
+        "mean_node_deg": 105.7081950356128,
+        "phase_deg": 1.1237377925872352,
+        "moon_node_deg": 175.56500265637862,
+        "latitude_arcmin": 20.88354774808773,
+        "planar_separation_arcmin": 70.58437803017361,
+        "outer_margin_arcmin": 18.86584648439704,
+        "inner_margin_arcmin": 48.0461414082485
+      },
+      "swiss_lahiri": {
+        "sun_deg": 100.66342423074605,
+        "moon_deg": 280.9846542823153,
+        "mean_node_deg": 101.77567983566823,
+        "true_node_deg": 101.77503423241893,
+        "phase_deg": 0.3212300515692732,
+        "moon_node_mean_deg": 179.20897444664706,
+        "moon_node_true_deg": 179.2096200498964,
+        "latitude_arcmin": 4.395602812366841
+      },
+      "source_minus_swiss": {
+        "phase_deg": 0.802507741017962,
+        "moon_node_mean_deg": -3.643971790268438,
+        "node_minus_sun_deg": 4.446479531286457,
+        "latitude_arcmin": 16.48794493572089
+      },
+      "swiss_tt_minus_ut_seconds": 69.12572728341502
+    }
+  ],
+  "ss_verses": [
+    "I.29\u201358",
+    "II.29\u201358",
+    "IV.1\u201317"
+  ],
+  "source_opposition_minus_swiss_minutes": -103.61168126758945,
+  "source_shadow_diameter_arcmin": 74.25676816770168,
+  "source_moon_diameter_arcmin": 29.180294923851456,
+  "source_totality_threshold_arcmin": 22.538236621925112,
+  "source_overlap_threshold_arcmin": 51.71853154577657,
+  "source_window_minimum": {
+    "status": "SAMPLED_LOCAL_MINIMUM",
+    "offset_ghatika": 0.20381281976119928,
+    "separation_arcmin": 26.537318322683113
+  },
+  "clock_hypothesis": {
+    "description": "Evaluate source numerical axis at UT and UT + Swiss TT\u2212UT; does not establish source time scale",
+    "tt_minus_ut_seconds": 69.12572728341502,
+    "phase_change_deg": 0.008851893412270329
+  },
+  "scope": "SS nominal JD assumed UT-like; physical source plane and Lahiri plane equivalence not established; mean node model is not observation.",
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "status": "UNRESOLVED_NO_VERIFIED_SOURCE_IMPLEMENTATION_DEFECT"
+}

@@ -1,0 +1,274 @@
+{
+  "status": "CONDITIONAL_FRAME_ESTABLISHED_PHYSICAL_MAPPING_AND_CLOCK_UNVERIFIED",
+  "source_constants_changed": false,
+  "baseline_changed": false,
+  "observer_location_used": false,
+  "clock": {
+    "axis": "R94_NOMINAL_JD",
+    "epoch_exact": "6355425127/10800",
+    "nominal_zero_before_jd_588465_5_seconds": 18184.0,
+    "alternate_birth_calendar_longitude_deg": "75.78",
+    "r94_longitude_deg": "2273/30",
+    "r94_epoch_minus_birth_calendar_seconds": 3.2,
+    "qualification": "Longitude convention difference is arithmetic, not proof of either historical clock. Nominal JD to UT is unverified."
+  },
+  "scope": "Reference vectors and NASA eclipse sheet phases are external model comparisons only; source constants, node and phase not fitted.",
+  "events": [
+    {
+      "id": "2024-09-18",
+      "nasa_greatest_ut": "2024-09-18T02:44:10.5Z",
+      "frame": {
+        "plane": "JPL_ECLIPTIC_J2000_ASSUMED_SHARED",
+        "origin": "EACH_MODEL_TRUE_SUN_PROJECTED_TO_PLANE",
+        "source_mean_pata_from_sun_deg": -164.05674175275112,
+        "reference_osculating_node_from_sun_deg": -169.06826636871511,
+        "source_minus_reference_deg": 5.011524615963992,
+        "limitation": "Assumed shared plane; reference instantaneous node is not a mean node; solar state error is shared."
+      },
+      "ss_opposition_nominal_ut_like": "2024-09-18T03:13:56Z",
+      "nasa_opposition_ut": "2024-09-18T02:34:22.9Z",
+      "ss_minus_nasa_opposition_minutes": 39.55324642878373,
+      "independent_root_minus_existing_seconds": -5.339041013233972e-11,
+      "direct_phase_residual_at_existing_root_arcsec": 0.0,
+      "max_independent_state_difference_arcsec": 0.0,
+      "at_nasa_greatest": {
+        "mean": {
+          "Sun": 152.96307368928467,
+          "Moon": 332.1869885115779,
+          "Sun.apsis": 77.29529495294202,
+          "Moon.apsis": 170.65093320933562,
+          "Rahu": 346.7977226140157
+        },
+        "sun_manda": {
+          "anomaly_deg": 75.66777873634264,
+          "jya": 3330.08179081426,
+          "epicycle_deg": 13.67712994077814,
+          "correction_deg": -2.1086093225178613
+        },
+        "moon_manda": {
+          "anomaly_deg": 161.53605530224232,
+          "jya": 1088.5994960047738,
+          "epicycle_deg": 31.894454188869034,
+          "correction_deg": -1.6074206831180637
+        },
+        "sun_true_deg": 150.85446436676682,
+        "moon_true_deg": 330.57956782845986
+      },
+      "at_ss_opposition": {
+        "mean": {
+          "Sun": 152.98344275133132,
+          "Moon": 332.4592989940748,
+          "Sun.apsis": 77.29529495476675,
+          "Moon.apsis": 170.6532351160945,
+          "Rahu": 346.7966275977584
+        },
+        "sun_manda": {
+          "anomaly_deg": 75.68814779656459,
+          "jya": 3330.3588100332786,
+          "epicycle_deg": 13.677103082215117,
+          "correction_deg": -2.108780590073538
+        },
+        "moon_manda": {
+          "anomaly_deg": 161.8060638779803,
+          "jya": 1073.1190043291294,
+          "epicycle_deg": 31.89595510914009,
+          "correction_deg": -1.5846368328169915
+        },
+        "sun_true_deg": 150.8746621612578,
+        "moon_true_deg": 330.8746621612578
+      }
+    },
+    {
+      "id": "2025-03-14",
+      "nasa_greatest_ut": "2025-03-14T06:58:41.7Z",
+      "frame": {
+        "plane": "JPL_ECLIPTIC_J2000_ASSUMED_SHARED",
+        "origin": "EACH_MODEL_TRUE_SUN_PROJECTED_TO_PLANE",
+        "source_mean_pata_from_sun_deg": 7.770784907617497,
+        "reference_osculating_node_from_sun_deg": 3.437792959989371,
+        "source_minus_reference_deg": 4.3329919476281304,
+        "limitation": "Assumed shared plane; reference instantaneous node is not a mean node; solar state error is shared."
+      },
+      "ss_opposition_nominal_ut_like": "2025-03-14T05:45:04Z",
+      "nasa_opposition_ut": "2025-03-14T06:54:33.5Z",
+      "ss_minus_nasa_opposition_minutes": -69.49898197066845,
+      "independent_root_minus_existing_seconds": -1.7754520041962272e-08,
+      "direct_phase_residual_at_existing_root_arcsec": 8.185452315956354e-09,
+      "max_independent_state_difference_arcsec": 0.0,
+      "at_nasa_greatest": {
+        "mean": {
+          "Sun": 327.588948820724,
+          "Moon": 146.730238687518,
+          "Sun.apsis": 77.29531059650999,
+          "Moon.apsis": 190.3853952734083,
+          "Rahu": 337.4100457647622
+        },
+        "sun_manda": {
+          "anomaly_deg": 250.29363822421402,
+          "jya": -3235.8526452567753,
+          "epicycle_deg": 13.686265983589609,
+          "correction_deg": 2.05031203642066
+        },
+        "moon_manda": {
+          "anomaly_deg": 316.3448434141097,
+          "jya": -2372.1855146896023,
+          "epicycle_deg": 31.770003343543767,
+          "correction_deg": 3.489089895055313
+        },
+        "sun_true_deg": 329.6392608571447,
+        "moon_true_deg": 150.21932858257333
+      },
+      "at_ss_opposition": {
+        "mean": {
+          "Sun": 327.53854917435643,
+          "Moon": 146.05645449516874,
+          "Sun.apsis": 77.29531059199503,
+          "Moon.apsis": 190.37969961170563,
+          "Rahu": 337.4127551890847
+        },
+        "sun_manda": {
+          "anomaly_deg": 250.24323858236139,
+          "jya": -3234.790892801747,
+          "epicycle_deg": 13.686368926429926,
+          "correction_deg": 2.0496547017935343
+        },
+        "moon_manda": {
+          "anomaly_deg": 315.6767548834631,
+          "jya": -2401.4032530965465,
+          "epicycle_deg": 31.767170520351314,
+          "correction_deg": 3.5317493809835345
+        },
+        "sun_true_deg": 329.58820387615,
+        "moon_true_deg": 149.58820387615228
+      }
+    },
+    {
+      "id": "2025-09-07",
+      "nasa_greatest_ut": "2025-09-07T18:11:43.1Z",
+      "frame": {
+        "plane": "JPL_ECLIPTIC_J2000_ASSUMED_SHARED",
+        "origin": "EACH_MODEL_TRUE_SUN_PROJECTED_TO_PLANE",
+        "source_mean_pata_from_sun_deg": -172.51570279601054,
+        "reference_osculating_node_from_sun_deg": -177.05384295224437,
+        "source_minus_reference_deg": 4.538140156233823,
+        "limitation": "Assumed shared plane; reference instantaneous node is not a mean node; solar state error is shared."
+      },
+      "ss_opposition_nominal_ut_like": "2025-09-07T18:11:19Z",
+      "nasa_opposition_ut": "2025-09-07T18:08:48.3Z",
+      "ss_minus_nasa_opposition_minutes": 2.5145527438652375,
+      "independent_root_minus_existing_seconds": 2.9065135232069785e-10,
+      "direct_phase_residual_at_existing_root_arcsec": -2.0463630789890885e-10,
+      "max_independent_state_difference_arcsec": 0.0,
+      "at_nasa_greatest": {
+        "mean": {
+          "Sun": 142.5012670051409,
+          "Moon": 325.10289670685563,
+          "Sun.apsis": 77.29532626573851,
+          "Moon.apsis": 210.15222825363676,
+          "Rahu": 328.00697008177315
+        },
+        "sun_manda": {
+          "anomaly_deg": 65.20594073940241,
+          "jya": 3120.1073303371795,
+          "epicycle_deg": 13.697488139389453,
+          "correction_deg": -1.978594127357204
+        },
+        "moon_manda": {
+          "anomaly_deg": 114.95066845321888,
+          "jya": 3116.2234223601718,
+          "epicycle_deg": 31.697864705995716,
+          "correction_deg": -4.576712631865126
+        },
+        "sun_true_deg": 140.5226728777837,
+        "moon_true_deg": 320.5261840749905
+      },
+      "at_ss_opposition": {
+        "mean": {
+          "Sun": 142.50099406124676,
+          "Moon": 325.09924776694174,
+          "Sun.apsis": 77.29532626571405,
+          "Moon.apsis": 210.15219740825992,
+          "Rahu": 328.0069847549084
+        },
+        "sun_manda": {
+          "anomaly_deg": 65.2056677955327,
+          "jya": 3120.100561329211,
+          "epicycle_deg": 13.697488795682643,
+          "correction_deg": -1.9785899296393517
+        },
+        "moon_manda": {
+          "anomaly_deg": 114.9470503586818,
+          "jya": 3116.3131511046913,
+          "epicycle_deg": 31.697856006291964,
+          "correction_deg": -4.576843635334378
+        },
+        "sun_true_deg": 140.5224041316074,
+        "moon_true_deg": 320.52240413160735
+      }
+    },
+    {
+      "id": "2026-08-28",
+      "nasa_greatest_ut": "2026-08-28T04:12:49Z",
+      "frame": {
+        "plane": "JPL_ECLIPTIC_J2000_ASSUMED_SHARED",
+        "origin": "EACH_MODEL_TRUE_SUN_PROJECTED_TO_PLANE",
+        "source_mean_pata_from_sun_deg": 179.19094709915828,
+        "reference_osculating_node_from_sun_deg": 174.9214991954712,
+        "source_minus_reference_deg": 4.26944790368708,
+        "limitation": "Assumed shared plane; reference instantaneous node is not a mean node; solar state error is shared."
+      },
+      "ss_opposition_nominal_ut_like": "2026-08-28T03:23:09Z",
+      "nasa_opposition_ut": "2026-08-28T04:18:26.0Z",
+      "ss_minus_nasa_opposition_minutes": -55.28871935550512,
+      "independent_root_minus_existing_seconds": 1.0462254536834897e-10,
+      "direct_phase_residual_at_existing_root_arcsec": -1.0231815394945443e-10,
+      "max_independent_state_difference_arcsec": 0.0,
+      "at_nasa_greatest": {
+        "mean": {
+          "Sun": 131.8160262525407,
+          "Moon": 315.0317533212509,
+          "Sun.apsis": 77.29535755851902,
+          "Moon.apsis": 249.6282730242058,
+          "Rahu": 309.22822909610244
+        },
+        "sun_manda": {
+          "anomaly_deg": 54.52066869402168,
+          "jya": 2798.588693044491,
+          "epicycle_deg": 13.728661169958844,
+          "correction_deg": -1.7787442555965634
+        },
+        "moon_manda": {
+          "anomaly_deg": 65.40348029704508,
+          "jya": 3125.006311366718,
+          "epicycle_deg": 31.697013155772083,
+          "correction_deg": -4.589535256848105
+        },
+        "sun_true_deg": 130.03728199694413,
+        "moon_true_deg": 310.4422180644028
+      },
+      "at_ss_opposition": {
+        "mean": {
+          "Sun": 131.782028400465,
+          "Moon": 314.57724189203657,
+          "Sun.apsis": 77.29535755547337,
+          "Moon.apsis": 249.62443092851672,
+          "Rahu": 309.2300567797067
+        },
+        "sun_manda": {
+          "anomaly_deg": 54.48667084499163,
+          "jya": 2797.4010348517077,
+          "epicycle_deg": 13.728776320064794,
+          "correction_deg": -1.778004309490596
+        },
+        "moon_manda": {
+          "anomaly_deg": 64.95281096351985,
+          "jya": 3113.8297118952923,
+          "epicycle_deg": 31.698096789616514,
+          "correction_deg": -4.573217801062159
+        },
+        "sun_true_deg": 130.0040240909744,
+        "moon_true_deg": 310.0040240909744
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "cases": [
+    {
+      "case": "2019 Seville measured flash",
+      "search_center_jd": 2458504.6955797453,
+      "center_provenance": "measured flash time; not measured node crossing",
+      "source": {
+        "jd": 2458504.732428982,
+        "direction": "ASCENDING",
+        "slope_arcmin_day": 67.40441508777586,
+        "latitude_at_root_arcmin": 1.555175674103334e-08
+      },
+      "swiss": {
+        "jd": 2458504.4502702076,
+        "direction": "ASCENDING",
+        "slope_arcmin_day": 84.22711913801096,
+        "latitude_at_root_arcmin": 1.1707695003662503e-08
+      },
+      "source_crossing_ut_like": "2019-01-21T05:34:41Z",
+      "swiss_crossing_ut": "2019-01-20T22:48:23Z",
+      "source_minus_swiss_crossing_hours": 6.771810583770275,
+      "source_beta_at_swiss_crossing_arcmin": -18.980687927474147,
+      "swiss_beta_at_source_crossing_arcmin": 23.772193791320102,
+      "qualification": "Both values are computed geocentric latitude-zero crossings; the observation identifies an eclipse but does not measure this crossing. SS and Swiss planes and source UT-like clock not certified equivalent."
+    },
+    {
+      "case": "2021 Canberra shadow estimate",
+      "search_center_jd": 2459360.971330023,
+      "center_provenance": "Swiss maximum chosen as search center; photographic sample times unavailable",
+      "source": {
+        "jd": 2459361.681743851,
+        "direction": "DESCENDING",
+        "slope_arcmin_day": -67.63701838585382,
+        "latitude_at_root_arcmin": 3.431120418848168e-09
+      },
+      "swiss": {
+        "jd": 2459361.3173550167,
+        "direction": "DESCENDING",
+        "slope_arcmin_day": -84.218518435957,
+        "latitude_at_root_arcmin": 1.7931805869462087e-08
+      },
+      "source_crossing_ut_like": "2021-05-27T04:21:42Z",
+      "swiss_crossing_ut": "2021-05-26T19:36:59Z",
+      "source_minus_swiss_crossing_hours": 8.745332021266222,
+      "source_beta_at_swiss_crossing_arcmin": 24.629004412182557,
+      "swiss_beta_at_source_crossing_arcmin": -30.588357770923118,
+      "qualification": "Both values are computed geocentric latitude-zero crossings; the observation identifies an eclipse but does not measure this crossing. SS and Swiss planes and source UT-like clock not certified equivalent."
+    },
+    {
+      "case": "2022 Louisville crater entry",
+      "search_center_jd": 2459891.9214699073,
+      "center_provenance": "observed crater entry; uncertainty unspecified; not measured node crossing",
+      "source": {
+        "jd": 2459892.040587146,
+        "direction": "ASCENDING",
+        "slope_arcmin_day": 61.116560197384246,
+        "latitude_at_root_arcmin": 4.494331608444049e-10
+      },
+      "swiss": {
+        "jd": 2459891.7552544926,
+        "direction": "ASCENDING",
+        "slope_arcmin_day": 71.0236619467835,
+        "latitude_at_root_arcmin": 4.857543748829412e-08
+      },
+      "source_crossing_ut_like": "2022-11-08T12:58:26Z",
+      "swiss_crossing_ut": "2022-11-08T06:07:33Z",
+      "source_minus_swiss_crossing_hours": 6.847983676940203,
+      "source_beta_at_swiss_crossing_arcmin": -17.491106972438136,
+      "swiss_beta_at_source_crossing_arcmin": 20.19803956640472,
+      "qualification": "Both values are computed geocentric latitude-zero crossings; the observation identifies an eclipse but does not measure this crossing. SS and Swiss planes and source UT-like clock not certified equivalent."
+    },
+    {
+      "case": "2026 March Swiss opposition",
+      "search_center_jd": 2461102.9846531707,
+      "center_provenance": "Swiss model opposition; not independent observation",
+      "source": {
+        "jd": 2461102.978199285,
+        "direction": "DESCENDING",
+        "slope_arcmin_day": -62.86351065271917,
+        "latitude_at_root_arcmin": -2.8421952879581154e-08
+      },
+      "swiss": {
+        "jd": 2461102.691101847,
+        "direction": "DESCENDING",
+        "slope_arcmin_day": -74.1374324795144,
+        "latitude_at_root_arcmin": -3.231525814032241e-08
+      },
+      "source_crossing_ut_like": "2026-03-03T11:28:36Z",
+      "swiss_crossing_ut": "2026-03-03T04:35:11Z",
+      "source_minus_swiss_crossing_hours": 6.890338506549597,
+      "source_beta_at_swiss_crossing_arcmin": 18.1135128528378,
+      "swiss_beta_at_source_crossing_arcmin": -21.20764908264078,
+      "qualification": "Both values are computed geocentric latitude-zero crossings; the observation identifies an eclipse but does not measure this crossing. SS and Swiss planes and source UT-like clock not certified equivalent."
+    }
+  ],
+  "same_branch_offset_changes": [
+    {
+      "from_case": "2019 Seville measured flash",
+      "to_case": "2022 Louisville crater entry",
+      "years": 3.7983120373040666,
+      "change_in_crossing_offset_hours": 0.0761730931699276,
+      "qualification": "Difference between two time offsets, not a fitted SS revolution-rate or physical epoch correction."
+    },
+    {
+      "from_case": "2021 Canberra shadow estimate",
+      "to_case": "2026 March Swiss opposition",
+      "years": 4.76771938323307,
+      "change_in_crossing_offset_hours": -1.8549935147166252,
+      "qualification": "Difference between two time offsets, not a fitted SS revolution-rate or physical epoch correction."
+    }
+  ],
+  "source_epoch_jd": "6355425127/10800",
+  "source_node_count": -232238,
+  "source_constants_changed": false,
+  "limitations": [
+    "Source and Swiss ecliptic planes and time scales are not authenticated as equivalent.",
+    "Neither observed flash, crater shadow entry, nor observer-derived shadow diameter is a measurement of a node-crossing time.",
+    "Swiss positions are numerical-model outputs, not independent eclipse contact observations.",
+    "A crossing-time lag combines phase, node, clock, plane and periodic motion; differences between cases do not identify a unique parameter.",
+    "This is a targeted \u00b15-day search, not a survey of all eclipses or a certified full draconic-period fit."
+  ]
+}

@@ -1,0 +1,2887 @@
+{
+  "anchor": {
+    "jd_nominal_ut": "6355425127/10800",
+    "swiss_sun": [
+      304.51795563916596,
+      0.001375575174555623,
+      1.0054732855608843,
+      0.9752234216382676,
+      -5.351317959507027e-05,
+      0.0003012003304086481
+    ],
+    "swiss_moon": [
+      313.8163821467955,
+      1.1020998433458329,
+      0.002533779446658745,
+      13.537984209990837,
+      -1.214750212168235,
+      2.917122955245737e-05
+    ],
+    "swiss_mean_node": [
+      147.08448007015807,
+      0.0,
+      0.0025695552897999903,
+      -0.05295887103208769,
+      0.0,
+      0.0
+    ],
+    "swiss_mean_lunar_apogee": [
+      44.93502496597912,
+      -5.030747626807733,
+      0.002710625131722547,
+      0.11203522429716803,
+      -0.003102840194154639,
+      0.0
+    ],
+    "swiss_mean_sun_apogee_deg": 16.37605673209655,
+    "source_frame_origin_rotation_deg": 55.48204436083404,
+    "state_offsets_deg": {
+      "Sun.apsis": -5.2718989070694136,
+      "Moon.apsis": 10.417069326813163,
+      "Rahu": 22.566524430992104,
+      "Sun": -2.091737205258255,
+      "Moon": 4.282970148147285
+    },
+    "longitude_initial_residual_deg": {
+      "Sun": 5.684341886080802e-14,
+      "Moon": 1.4210854715202004e-13
+    }
+  },
+  "years": {
+    "2000": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 4,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2451580.03423815,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -882.8767105937004,
+            "source_latitude_arcmin": 76.09649005805426,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2451727.314230183,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -616.6443257778883,
+            "source_latitude_arcmin": -189.4509118601695,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2451756.592427862,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -609.2583033442497,
+            "source_latitude_arcmin": -70.86146492025732,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2451904.2325865817,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -930.8892805874348,
+            "source_latitude_arcmin": 177.73798316001023,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2451579.421129323,
+            "lunar_latitude_arcmin": 76.09649005805426,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2451609.1462615705,
+            "lunar_latitude_arcmin": -70.71588343570157,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2451756.169331818,
+            "lunar_latitude_arcmin": -70.86146492025732,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2451785.476805783,
+            "lunar_latitude_arcmin": 67.42019002497615,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2451564.6968729342,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -594.980353564024,
+            "source_latitude_arcmin": -145.38033608323747,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2451742.080267142,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -1011.9915731996298,
+            "source_latitude_arcmin": 135.26594507221307,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2451593.7293643923,
+            "lunar_latitude_arcmin": -5.328633959706679,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2451771.0274056112,
+            "lunar_latitude_arcmin": 1.0370379637720837,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2001": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2452082.002562906,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -692.5489009916782,
+            "source_latitude_arcmin": -158.0437182707759,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452258.3694136743,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -755.7817552238703,
+            "source_latitude_arcmin": 149.60478706627006,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2451933.3718785294,
+            "lunar_latitude_arcmin": 42.851067391347286,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2452110.8675619033,
+            "lunar_latitude_arcmin": -30.43209513157112,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 3,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2451919.3476387067,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -582.2536432743073,
+            "source_latitude_arcmin": -112.4350523450636,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452096.1217141743,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -915.7773073017597,
+            "source_latitude_arcmin": 100.53600027760034,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452273.937071439,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -676.656593978405,
+            "source_latitude_arcmin": -78.16877928812372,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2451948.3875147477,
+            "lunar_latitude_arcmin": 32.61312289085879,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2452125.0463836994,
+            "lunar_latitude_arcmin": -36.57257732359316,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2002": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2452436.489095739,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -838.5984192788601,
+            "source_latitude_arcmin": -124.12658637802097,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452612.813325234,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -616.0301991552114,
+            "source_latitude_arcmin": 117.468339389315,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2452287.4659475703,
+            "lunar_latitude_arcmin": 8.342558814717707,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2452465.3922813386,
+            "lunar_latitude_arcmin": 10.02140608519893,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 3,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2452421.0022796514,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -667.4778158962727,
+            "source_latitude_arcmin": 183.5022881784335,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452450.393759987,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -731.3489031046629,
+            "source_latitude_arcmin": 62.50015424508113,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452598.5740745007,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -944.9631330370903,
+            "source_latitude_arcmin": -178.15702079715982,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2452627.7030531513,
+            "lunar_latitude_arcmin": -43.86703110689238,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2003": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2452790.6724085873,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -966.2442641705275,
+            "source_latitude_arcmin": -88.99590810778379,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452967.450893053,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -576.6333518922329,
+            "source_latitude_arcmin": 82.48092842480925,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2452641.8691262025,
+            "lunar_latitude_arcmin": -27.758229013339403,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2452819.6235968694,
+            "lunar_latitude_arcmin": 48.9611944818053,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2452967.050453225,
+            "lunar_latitude_arcmin": 82.48092842480925,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2452996.487979007,
+            "lunar_latitude_arcmin": -64.37767322154787,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2452775.652873001,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -599.4908414036036,
+            "source_latitude_arcmin": 151.5577129094688,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2452952.5545470966,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -974.0297734737396,
+            "source_latitude_arcmin": -150.7990962148592,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2452804.5281617586,
+            "lunar_latitude_arcmin": 21.966472048575827,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2452981.6762247146,
+            "lunar_latitude_arcmin": -10.023822327554294,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2004": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2453115.06533171,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -877.1616996824741,
+            "source_latitude_arcmin": -178.3620432718228,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2453292.624472995,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -747.4660623818636,
+            "source_latitude_arcmin": 177.16026529194033,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2453144.035117508,
+            "lunar_latitude_arcmin": -52.566494675792185,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2453321.6407628465,
+            "lunar_latitude_arcmin": 46.03970233783336,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2453130.3543221224,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -635.583755671978,
+            "source_latitude_arcmin": 116.34807929596373,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2453306.627838549,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -820.0482811778784,
+            "source_latitude_arcmin": -119.72696334386998,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2453159.246976213,
+            "lunar_latitude_arcmin": -19.35387811240511,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2453335.6984506766,
+            "lunar_latitude_arcmin": 24.38766950841555,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2005": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2453469.3581705657,
+              "flags": 33,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -699.3856304883957,
+            "source_latitude_arcmin": -147.63661149306336,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2453646.93868578,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -919.7407847642899,
+            "source_latitude_arcmin": 147.8352552813426,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2453498.3107105014,
+            "lunar_latitude_arcmin": -14.134969720305191,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2453675.9843905256,
+            "lunar_latitude_arcmin": 9.652647146096074,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2453484.91314086,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -758.996818587184,
+            "source_latitude_arcmin": 79.81442491131865,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2453661.002283485,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -656.4213178306818,
+            "source_latitude_arcmin": -84.84220574095373,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": []
+      }
+    },
+    "2006": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2453823.924512254,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -597.4469693005085,
+            "source_latitude_arcmin": -113.21829645822035,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2454000.9862420773,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -1005.1775573194027,
+            "source_latitude_arcmin": 116.34360426638011,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2453852.866520244,
+            "lunar_latitude_arcmin": 25.626826330834014,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2454030.0346924593,
+            "lunar_latitude_arcmin": -25.772805106788446,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2453809.4913420095,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -968.1725256890059,
+            "source_latitude_arcmin": 174.0683380377121,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2453986.2856594212,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -615.0691328197718,
+            "source_latitude_arcmin": -174.92189591731608,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2453838.550705219,
+            "lunar_latitude_arcmin": 43.379027174677546,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2454015.21444452,
+            "lunar_latitude_arcmin": -47.10369378200537,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2007": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2454178.6054498786,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -595.8856661617756,
+            "source_latitude_arcmin": -76.63776605252444,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2454355.021795427,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -891.6198825091124,
+            "source_latitude_arcmin": 81.92720234174159,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2454178.191640388,
+            "lunar_latitude_arcmin": -76.63776605252444,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2454207.562044888,
+            "lunar_latitude_arcmin": 65.17236353165045,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2454384.0266224416,
+            "lunar_latitude_arcmin": -60.79749642405752,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2454163.472830255,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -917.194409519434,
+            "source_latitude_arcmin": 145.55235383777222,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2454340.9426208036,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -710.9423927217722,
+            "source_latitude_arcmin": -142.76750827312708,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2454192.537123722,
+            "lunar_latitude_arcmin": 7.297996115094408,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2454369.8714186894,
+            "lunar_latitude_arcmin": -8.086629816022867,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2008": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2454503.6632118216,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -782.3032750189304,
+            "source_latitude_arcmin": -172.79412866741603,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2454679.9313503862,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -662.1629563719034,
+            "source_latitude_arcmin": 170.37945565740142,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2454532.724427084,
+            "lunar_latitude_arcmin": -39.46123906763829,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2454708.8251212356,
+            "lunar_latitude_arcmin": 44.14444006562754,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2454517.6430690265,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -742.624848112464,
+            "source_latitude_arcmin": 113.55526608805079,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2454695.3820517287,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -873.7192728370428,
+            "source_latitude_arcmin": -108.40143065513904,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2454546.683200586,
+            "lunar_latitude_arcmin": -29.330472748605718,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2454724.333848423,
+            "lunar_latitude_arcmin": 30.504379474598696,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2009": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2454857.832392542,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -930.8675526827574,
+            "source_latitude_arcmin": -144.74615985820586,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455034.6078542634,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -611.0805579274893,
+            "source_latitude_arcmin": 136.5799480763796,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2454886.961350858,
+            "lunar_latitude_arcmin": -3.2518956557811913,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2455063.477610753,
+            "lunar_latitude_arcmin": 4.004932071562068,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 4,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2454872.109855443,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -609.0912989526987,
+            "source_latitude_arcmin": 78.57286143091876,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455019.9018204515,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -1015.1081015914679,
+            "source_latitude_arcmin": -192.23988160775662,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455049.527234961,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -999.4153710454702,
+            "source_latitude_arcmin": -72.87503068830469,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455197.307436582,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -605.4535704106092,
+            "source_latitude_arcmin": 175.51727079474387,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": []
+      }
+    },
+    "2010": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2455211.7962179943,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -944.1765028238297,
+            "source_latitude_arcmin": -114.94947830854773,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455389.314938725,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -667.9044581204653,
+            "source_latitude_arcmin": 99.56747727664448,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2455240.9403712708,
+            "lunar_latitude_arcmin": 31.430328747546344,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2455418.184635512,
+            "lunar_latitude_arcmin": -36.755604502078654,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2455373.985008617,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -872.6989015191793,
+            "source_latitude_arcmin": -162.98577064667003,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455551.8451335873,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -729.5113807171583,
+            "source_latitude_arcmin": 146.3641442607418,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2455226.3540927647,
+            "lunar_latitude_arcmin": 41.74451513188703,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2455402.89250026,
+            "lunar_latitude_arcmin": -35.62371566464681,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2011": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 4,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2455565.8685215674,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -788.0180156975985,
+            "source_latitude_arcmin": -82.44010479675495,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455714.3861847054,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -890.595964640379,
+            "source_latitude_arcmin": 183.0920793699689,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455743.8598866374,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -805.4080990701914,
+            "source_latitude_arcmin": 61.27594428951198,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455890.7641239297,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -600.9837958216667,
+            "source_latitude_arcmin": -179.44173149768702,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2455594.978307669,
+            "lunar_latitude_arcmin": 65.58724370922273,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2455743.3005754575,
+            "lunar_latitude_arcmin": 61.27594428951198,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2455772.7557601924,
+            "lunar_latitude_arcmin": -76.21255884941803,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2455919.803480976,
+            "lunar_latitude_arcmin": -47.05658133429537,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2455728.342089033,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -694.5875836908817,
+            "source_latitude_arcmin": -129.06502627352228,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2455906.1054578843,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -896.3579638302326,
+            "source_latitude_arcmin": 115.8820338491168,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2455580.9306737147,
+            "lunar_latitude_arcmin": 4.702942300868199,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2455757.2248218297,
+            "lunar_latitude_arcmin": 3.842166695592898,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2012": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2456068.4949856997,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -990.1612409949303,
+            "source_latitude_arcmin": 153.5519844454073,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2456245.424864127,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -593.5902719199657,
+            "source_latitude_arcmin": -149.43139244336032,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2456097.451475367,
+            "lunar_latitude_arcmin": 22.9829944762965,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2456274.452815871,
+            "lunar_latitude_arcmin": -9.881043474950735,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2456082.960551346,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -603.7617556750774,
+            "source_latitude_arcmin": -91.55425669548856,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2456260.106252386,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -970.8703351020813,
+            "source_latitude_arcmin": 84.35868941332924,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2455935.2452201033,
+            "lunar_latitude_arcmin": -30.986513056156014,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2456111.827755258,
+            "lunar_latitude_arcmin": 44.569232201074634,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2013": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2456422.517514097,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -909.8848213255405,
+            "source_latitude_arcmin": 121.02419470861304,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2456600.032277728,
+              "flags": 33,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -695.916882455349,
+            "source_latitude_arcmin": -116.75896306624486,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2456451.472545094,
+            "lunar_latitude_arcmin": -15.104962151874002,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2456629.073614364,
+            "lunar_latitude_arcmin": 27.45739311276687,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 3,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2456408.3385870103,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -667.1589656174183,
+            "source_latitude_arcmin": -176.85311919299195,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2456437.6736416495,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -617.2623811662197,
+            "source_latitude_arcmin": -52.027048594432046,
+            "source_status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2456584.49318761,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -777.4603260308504,
+            "source_latitude_arcmin": 180.9277300664645,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2456437.244987218,
+            "lunar_latitude_arcmin": -52.027048594432046,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2456613.5322035556,
+            "lunar_latitude_arcmin": 50.514616219857885,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2014": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2456776.7524217456,
+              "flags": 10,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -730.0799305737019,
+            "source_latitude_arcmin": 85.16737007341868,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2456954.4058713294,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -864.5883433520794,
+            "source_latitude_arcmin": -82.98780929601595,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2456805.6895516883,
+            "lunar_latitude_arcmin": -53.65039276022467,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2456983.4808158795,
+            "lunar_latitude_arcmin": 63.36589137516464,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2456762.82340019,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -809.7346302866936,
+            "source_latitude_arcmin": -145.9222878352822,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2456938.954570478,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -634.5228407531977,
+            "source_latitude_arcmin": 150.72475837359963,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2456791.783341554,
+            "lunar_latitude_arcmin": -12.196503941085572,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2456967.946477599,
+            "lunar_latitude_arcmin": 13.952765971209676,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2015": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2457101.9067121814,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -589.7583004832268,
+            "source_latitude_arcmin": 174.8618451559418,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2457278.787642612,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -1005.8948121964931,
+            "source_latitude_arcmin": -177.8011723443445,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2457130.855666291,
+            "lunar_latitude_arcmin": 46.636463596453915,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2457307.8054755856,
+            "lunar_latitude_arcmin": -48.612059970144756,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2457117.0001982213,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -945.5041815340519,
+            "source_latitude_arcmin": -113.67040425717569,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2457293.6160741593,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -595.3975074738264,
+            "source_latitude_arcmin": 116.50586729615615,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2457146.0251527824,
+            "lunar_latitude_arcmin": 26.221704043123466,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2457322.5801489544,
+            "lunar_latitude_arcmin": -24.242575517508637,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2016": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2457456.5813801703,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -618.5999304056168,
+            "source_latitude_arcmin": 143.597579135008,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2457632.879787709,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -848.8135056942701,
+            "source_latitude_arcmin": -147.64151969755062,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2457485.55364323,
+            "lunar_latitude_arcmin": 6.965052974745455,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2457661.852813236,
+            "lunar_latitude_arcmin": -12.762897327908405,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2457470.9911057753,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -939.2544561624527,
+            "source_latitude_arcmin": -80.173602944492,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2457648.287764296,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -667.340008020401,
+            "source_latitude_arcmin": 79.91506719978749,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": []
+      }
+    },
+    "2017": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2457811.1204131036,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -739.7306352853775,
+            "source_latitude_arcmin": 110.56046200285293,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2457987.2677284693,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -679.181068316102,
+            "source_latitude_arcmin": -112.9632912776938,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2457840.1454080814,
+            "lunar_latitude_arcmin": -32.02264253110287,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2458016.196704305,
+            "lunar_latitude_arcmin": 25.125306834802615,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2457795.530423094,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -701.7613635957241,
+            "source_latitude_arcmin": -176.14495591649745,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2457973.264270223,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -930.083544999361,
+            "source_latitude_arcmin": 170.22790251712567,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2457824.566945552,
+            "lunar_latitude_arcmin": -44.45649943344914,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2458002.2085939385,
+            "lunar_latitude_arcmin": 42.43399058321993,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2018": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 3,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2458165.3689773236,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -893.0775082111359,
+            "source_latitude_arcmin": 77.28770249101382,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2458312.6257664007,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -620.2031484246254,
+            "source_latitude_arcmin": -192.71122502839458,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2458341.9071801137,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -606.3200050592422,
+            "source_latitude_arcmin": -74.89218614144619,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2458164.7487846096,
+            "lunar_latitude_arcmin": 77.28770249101382,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2458194.4670189787,
+            "lunar_latitude_arcmin": -68.71564878857042,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2458341.4861245546,
+            "lunar_latitude_arcmin": -74.89218614144619,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2458370.8034045734,
+            "lunar_latitude_arcmin": 64.07013341043935,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2458150.062387495,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -592.3067651689053,
+            "source_latitude_arcmin": -146.02338871859865,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2458327.3484403025,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -1017.6173765212297,
+            "source_latitude_arcmin": 139.26378537982933,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2458179.083140403,
+            "lunar_latitude_arcmin": -6.793361260748034,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2458356.3028416275,
+            "lunar_latitude_arcmin": 5.116761985727497,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2019": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 3,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2458489.5705018584,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -923.3611721545458,
+            "source_latitude_arcmin": 178.2258396583027,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2458667.3076058417,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -705.1715616881847,
+            "source_latitude_arcmin": -161.87158189812848,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2458843.720648177,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -745.2617975324392,
+            "source_latitude_arcmin": 150.11587101887,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2458518.7024354646,
+            "lunar_latitude_arcmin": 43.84383517841582,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2458696.1748671285,
+            "lunar_latitude_arcmin": -34.86126951302026,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2458504.716879413,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -584.8115017265081,
+            "source_latitude_arcmin": -113.00097629400514,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2458681.396331513,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -910.2242488414049,
+            "source_latitude_arcmin": 104.93466113973868,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2458533.7492049276,
+            "lunar_latitude_arcmin": 31.458169484699013,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2458710.322941868,
+            "lunar_latitude_arcmin": -32.26919527203485,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2020": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2459021.7778482866,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -855.8056008070707,
+            "source_latitude_arcmin": -128.30434011337923,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459198.1760418103,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -609.4497855752707,
+            "source_latitude_arcmin": 118.08284917507216,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2458872.814191809,
+            "lunar_latitude_arcmin": 9.098072785754011,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2459050.6798895905,
+            "lunar_latitude_arcmin": 5.349733679647815,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 4,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2458859.298688074,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -682.7719762176275,
+            "source_latitude_arcmin": -78.72906028555298,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459006.3090225128,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -662.9242028295994,
+            "source_latitude_arcmin": 186.68304145184092,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459035.6874468545,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -724.7756268829107,
+            "source_latitude_arcmin": 67.07816518556119,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459183.904814334,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -949.02518235147,
+            "source_latitude_arcmin": -178.9637401051796,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2459213.0440210938,
+            "lunar_latitude_arcmin": -44.52756704837125,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2021": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2459375.9457863867,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -978.5707573592663,
+            "source_latitude_arcmin": -93.33085249119311,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459552.814911991,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -574.3618527799845,
+            "source_latitude_arcmin": 83.28627899373451,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2459227.2338823043,
+            "lunar_latitude_arcmin": -27.193213979005378,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2459404.8894663304,
+            "lunar_latitude_arcmin": 44.17583366101713,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2459360.971330023,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -599.9666049331427,
+            "source_latitude_arcmin": 154.90861375351614,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459537.8770338646,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -967.4520213156939,
+            "source_latitude_arcmin": -151.9019452190635,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2459389.838418259,
+            "lunar_latitude_arcmin": 26.542019889450998,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2459567.0085911476,
+            "lunar_latitude_arcmin": -10.828436323712975,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2022": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2459700.362175082,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -870.597892999649,
+            "source_latitude_arcmin": -180.93428834085236,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459877.9584080265,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -751.7171638458967,
+            "source_latitude_arcmin": 178.68124221456304,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2459581.8594784182,
+            "lunar_latitude_arcmin": -63.88838203471044,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2459729.3128845827,
+            "lunar_latitude_arcmin": -56.83638453806117,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2459906.9936965858,
+            "lunar_latitude_arcmin": 47.14663235936633,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2459715.674689611,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -644.2390564084053,
+            "source_latitude_arcmin": 119.87565413107167,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2459891.957771588,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -807.2581138461828,
+            "source_latitude_arcmin": -121.12351778268274,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2459744.557459121,
+            "lunar_latitude_arcmin": -14.87849094270377,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2459921.0396615057,
+            "lunar_latitude_arcmin": 23.48321534126946,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2023": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2460054.678321918,
+              "flags": 33,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -692.2107421606779,
+            "source_latitude_arcmin": -150.24533006662605,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2460232.249667963,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -925.2067532390356,
+            "source_latitude_arcmin": 149.9335207434816,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2460083.6135260537,
+            "lunar_latitude_arcmin": -18.156875317159834,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2460261.31582143,
+            "lunar_latitude_arcmin": 11.143085713002,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2460070.2243126943,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -773.0803672224283,
+            "source_latitude_arcmin": 83.31232589544217,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2460246.343097476,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -646.5703888982534,
+            "source_latitude_arcmin": -86.60104901474755,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2460099.150575296,
+            "lunar_latitude_arcmin": -55.24756933882025,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2460275.3748999815,
+            "lunar_latitude_arcmin": 59.04999889647838,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2024": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2460409.262041385,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -595.2720679342747,
+            "source_latitude_arcmin": -115.6677121650466,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2460586.2812989624,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -1001.6994503885508,
+            "source_latitude_arcmin": 118.96119557358045,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2460438.188405352,
+            "lunar_latitude_arcmin": 21.99105846839091,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2460615.348053706,
+            "lunar_latitude_arcmin": -23.894577515098213,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2460394.8006088324,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -975.7204999029636,
+            "source_latitude_arcmin": 175.9243583671615,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2460571.614092369,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -612.6341376453638,
+            "source_latitude_arcmin": -177.36797910626854,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2460423.8400546666,
+            "lunar_latitude_arcmin": 46.726789748533456,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2460600.5614604335,
+            "lunar_latitude_arcmin": -49.23706216597189,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2025": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2460763.9496014235,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -600.2974580973387,
+            "source_latitude_arcmin": -78.88052459116098,
+            "source_status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2460940.32082106,
+              "flags": 18,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -879.6916745603085,
+            "source_latitude_arcmin": 84.95774263821072,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2460763.5327281887,
+            "lunar_latitude_arcmin": -78.88052459116098,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2460792.891705436,
+            "lunar_latitude_arcmin": 61.94903776555985,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2460969.3412329643,
+            "lunar_latitude_arcmin": -58.641165191753146,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2460748.7908112216,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -912.1065480262041,
+            "source_latitude_arcmin": 147.22885920809188,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2460926.258220927,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -716.7236769944429,
+            "source_latitude_arcmin": -145.79933556882565,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2460777.833440633,
+            "lunar_latitude_arcmin": 10.31280652580829,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2460955.206142716,
+            "lunar_latitude_arcmin": -10.641737724861661,
+            "status": "TOTAL_UMBRAL_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2026": {
+      "SOLAR": {
+        "phase_count": 12,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2461089.008255421,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -792.6399151235819,
+            "source_latitude_arcmin": -173.74684440402905,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2461265.2402687296,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -655.3411654382944,
+            "source_latitude_arcmin": 173.63463982011686,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2461118.0572590353,
+            "lunar_latitude_arcmin": -41.49372356403866,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2461294.1448629433,
+            "lunar_latitude_arcmin": 47.538663765534096,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2461102.9817270087,
+              "flags": 4,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -734.3729348480701,
+            "source_latitude_arcmin": 114.96745228571424,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2461280.675670935,
+              "flags": 16,
+              "partial": true,
+              "total": false,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -884.191942512989,
+            "source_latitude_arcmin": -112.03526602892727,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2461132.0033582095,
+            "lunar_latitude_arcmin": -26.791405533866822,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          },
+          {
+            "jd_nominal_ut": 2461309.645805586,
+            "lunar_latitude_arcmin": 27.50598978693555,
+            "status": "PARTIAL_OR_CONTAINED_OVERLAP_AT_OPPOSITION"
+          }
+        ]
+      }
+    },
+    "2027": {
+      "SOLAR": {
+        "phase_count": 13,
+        "reference_count": 2,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2461443.166422363,
+              "flags": 9,
+              "partial": false,
+              "total": false,
+              "penumbral": false,
+              "annular": true
+            },
+            "source_phase_minus_reference_max_min": -938.5222734510899,
+            "source_latitude_arcmin": -145.63360293111373,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2461619.9213118767,
+              "flags": 5,
+              "partial": false,
+              "total": true,
+              "penumbral": false,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -610.9276371449232,
+            "source_latitude_arcmin": 140.3142742792937,
+            "source_status": "EXCLUDED_AT_CONJUNCTION_BOUND",
+            "within_two_days": true
+          }
+        ],
+        "candidates": [
+          {
+            "jd_nominal_ut": 2461472.2824036144,
+            "lunar_latitude_arcmin": -5.045468811890065,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          },
+          {
+            "jd_nominal_ut": 2461648.8014181494,
+            "lunar_latitude_arcmin": 7.723959476362304,
+            "status": "NOT_EXCLUDED_AT_CONJUNCTION_BOUND"
+          }
+        ]
+      },
+      "LUNAR": {
+        "phase_count": 12,
+        "reference_count": 3,
+        "matches": [
+          {
+            "reference": {
+              "jd_ut": 2461457.4672782407,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -605.6279703229666,
+            "source_latitude_arcmin": 79.71946294402386,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2461605.168755212,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -1017.5399049371481,
+            "source_latitude_arcmin": -195.52833760675023,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          },
+          {
+            "reference": {
+              "jd_ut": 2461634.801287526,
+              "flags": 64,
+              "partial": false,
+              "total": false,
+              "penumbral": true,
+              "annular": false
+            },
+            "source_phase_minus_reference_max_min": -1005.1357188820839,
+            "source_latitude_arcmin": -77.01275602322539,
+            "source_status": "NO_UMBRAL_OVERLAP_AT_OPPOSITION",
+            "within_two_days": true
+          }
+        ],
+        "candidates": []
+      }
+    }
+  },
+  "limitations": [
+    "Swiss mean apsides are mapped onto SS mandoccas by an unverified common ecliptic and longitude-origin convention.",
+    "Swiss apparent ecliptic-of-date positions, SS model plane and nominal UT are not certified equivalent; 3102 BCE delta-T uncertainty applies.",
+    "Solar envelopes are necessary bounds, not global eclipse predictions; lunar records test umbra at opposition only, not penumbra, contacts or visibility.",
+    "Swiss eclipse products are model references, not measured observations; no SS constants or baseline changed."
+  ]
+}

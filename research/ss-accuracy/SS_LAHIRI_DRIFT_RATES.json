@@ -1,0 +1,310 @@
+{
+  "method": {
+    "source": "unchanged R94 SS baseline; no Swiss-seeded positions",
+    "reference": "Swiss Lahiri geocentric apparent no-nutation; source numeric JD UT-like",
+    "sampling": "every 10 nominal days grouped into proleptic Gregorian astronomical calendar years; full years only in slopes",
+    "sample_count": 187295,
+    "year_rows": 5128,
+    "fit": "linear descriptive fit to annual means; raw angles must not wrap within a year; no fitted values applied"
+  },
+  "source_mean_rates_deg_per_day": {
+    "Sun": 0.9856026545889308,
+    "Moon": 13.176352146520015,
+    "Rahu": -0.052984812337135215
+  },
+  "source_mean_moon_minus_sun_deg_per_day": 12.190749491931085,
+  "annual_mean_fit": {
+    "-3100_2026": {
+      "node_residual_deg": {
+        "calendar_years_inclusive": [
+          -3100,
+          2026
+        ],
+        "years": 5127,
+        "slope_deg_per_century": 0.34559753650258523,
+        "slope_arcseconds_per_year": 12.441511314093068,
+        "annual_mean_detrended_rms_deg": 0.3021208423771776,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "phase_deg": {
+        "calendar_years_inclusive": [
+          -3100,
+          2026
+        ],
+        "years": 5127,
+        "slope_deg_per_century": 0.12627226213852075,
+        "slope_arcseconds_per_year": 4.545801436986746,
+        "annual_mean_detrended_rms_deg": 0.49175499852707977,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "sun_deg": {
+        "calendar_years_inclusive": [
+          -3100,
+          2026
+        ],
+        "years": 5127,
+        "slope_deg_per_century": -0.21876211552285713,
+        "slope_arcseconds_per_year": -7.875436158822856,
+        "annual_mean_detrended_rms_deg": 0.07244639489507494,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "moon_deg": {
+        "calendar_years_inclusive": [
+          -3100,
+          2026
+        ],
+        "years": 5127,
+        "slope_deg_per_century": -0.09248985338433632,
+        "slope_arcseconds_per_year": -3.3296347218361078,
+        "annual_mean_detrended_rms_deg": 0.5639265977916883,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      }
+    },
+    "1800_1900": {
+      "node_residual_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          1900
+        ],
+        "years": 101,
+        "slope_deg_per_century": 0.2681795549572031,
+        "slope_arcseconds_per_year": 9.654463978459312,
+        "annual_mean_detrended_rms_deg": 0.0001340573846669741,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "phase_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          1900
+        ],
+        "years": 101,
+        "slope_deg_per_century": 0.011108292157003529,
+        "slope_arcseconds_per_year": 0.39989851765212703,
+        "annual_mean_detrended_rms_deg": 0.03702415840879515,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "sun_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          1900
+        ],
+        "years": 101,
+        "slope_deg_per_century": -0.23632213606843594,
+        "slope_arcseconds_per_year": -8.507596898463694,
+        "annual_mean_detrended_rms_deg": 0.0011791060552282051,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "moon_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          1900
+        ],
+        "years": 101,
+        "slope_deg_per_century": -0.22521384391143226,
+        "slope_arcseconds_per_year": -8.107698380811561,
+        "annual_mean_detrended_rms_deg": 0.03702816494795208,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      }
+    },
+    "1900_1999": {
+      "node_residual_deg": {
+        "calendar_years_inclusive": [
+          1900,
+          1999
+        ],
+        "years": 100,
+        "slope_deg_per_century": 0.26472934528537745,
+        "slope_arcseconds_per_year": 9.530256430273589,
+        "annual_mean_detrended_rms_deg": 0.00013042765640177356,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "phase_deg": {
+        "calendar_years_inclusive": [
+          1900,
+          1999
+        ],
+        "years": 100,
+        "slope_deg_per_century": -0.0003250482204450667,
+        "slope_arcseconds_per_year": -0.0117017359360224,
+        "annual_mean_detrended_rms_deg": 0.03911724925549827,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "sun_deg": {
+        "calendar_years_inclusive": [
+          1900,
+          1999
+        ],
+        "years": 100,
+        "slope_deg_per_century": -0.2355688921528737,
+        "slope_arcseconds_per_year": -8.480480117503452,
+        "annual_mean_detrended_rms_deg": 0.001015924385411811,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "moon_deg": {
+        "calendar_years_inclusive": [
+          1900,
+          1999
+        ],
+        "years": 100,
+        "slope_deg_per_century": -0.2358939403733188,
+        "slope_arcseconds_per_year": -8.492181853439476,
+        "annual_mean_detrended_rms_deg": 0.039105730813688386,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      }
+    },
+    "2000_2026": {
+      "node_residual_deg": {
+        "calendar_years_inclusive": [
+          2000,
+          2026
+        ],
+        "years": 27,
+        "slope_deg_per_century": 0.26246957796568454,
+        "slope_arcseconds_per_year": 9.448904806764643,
+        "annual_mean_detrended_rms_deg": 9.722002135382641e-06,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "phase_deg": {
+        "calendar_years_inclusive": [
+          2000,
+          2026
+        ],
+        "years": 27,
+        "slope_deg_per_century": -0.01201526496485376,
+        "slope_arcseconds_per_year": -0.43254953873473534,
+        "annual_mean_detrended_rms_deg": 0.03351775941369853,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "sun_deg": {
+        "calendar_years_inclusive": [
+          2000,
+          2026
+        ],
+        "years": 27,
+        "slope_deg_per_century": -0.23642537858887896,
+        "slope_arcseconds_per_year": -8.511313629199643,
+        "annual_mean_detrended_rms_deg": 0.0011121413008942068,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "moon_deg": {
+        "calendar_years_inclusive": [
+          2000,
+          2026
+        ],
+        "years": 27,
+        "slope_deg_per_century": -0.24844064355373138,
+        "slope_arcseconds_per_year": -8.94386316793433,
+        "annual_mean_detrended_rms_deg": 0.03374749564353486,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      }
+    },
+    "1800_2026": {
+      "node_residual_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          2026
+        ],
+        "years": 227,
+        "slope_deg_per_century": 0.26599230849567884,
+        "slope_arcseconds_per_year": 9.575723105844439,
+        "annual_mean_detrended_rms_deg": 0.0006680981665221345,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "phase_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          2026
+        ],
+        "years": 227,
+        "slope_deg_per_century": 0.0013290709874661595,
+        "slope_arcseconds_per_year": 0.04784655554878175,
+        "annual_mean_detrended_rms_deg": 0.03766710110039206,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "sun_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          2026
+        ],
+        "years": 227,
+        "slope_deg_per_century": -0.2360218070517775,
+        "slope_arcseconds_per_year": -8.49678505386399,
+        "annual_mean_detrended_rms_deg": 0.001128956667763021,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      },
+      "moon_deg": {
+        "calendar_years_inclusive": [
+          1800,
+          2026
+        ],
+        "years": 227,
+        "slope_deg_per_century": -0.2346927360643115,
+        "slope_arcseconds_per_year": -8.448938498315215,
+        "annual_mean_detrended_rms_deg": 0.03768681915304299,
+        "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+      }
+    }
+  },
+  "modern_5day_phase_cadence_check": {
+    "sample_count": 1973,
+    "fit": {
+      "calendar_years_inclusive": [
+        2000,
+        2026
+      ],
+      "years": 27,
+      "slope_deg_per_century": -0.017236947894976633,
+      "slope_arcseconds_per_year": -0.6205301242191588,
+      "annual_mean_detrended_rms_deg": 0.034421624390456276,
+      "qualification": "Descriptive least-squares slope of sampled model residual annual means; no coefficient is applied to SS and no observational confidence interval is claimed."
+    },
+    "qualification": "Independent five-day calendar-start sample schedule versus the ten-day epoch-start schedule; this checks sampling sensitivity, not observational uncertainty."
+  },
+  "phase_endpoint_diagnostic": {
+    "start_phase_residual_ut_deg": -6.37329081303028,
+    "end_2022_opposition_phase_residual_deg": -0.25689286641147646,
+    "elapsed_nominal_days": 1871250.3869560186,
+    "start_to_end_phase_change_wrapped_deg": 6.116397946618804,
+    "endpoint_ratio_deg_per_century": 0.11938617972106935,
+    "kali_same_numeric_tt_phase_residual_deg": 5.18168326899422,
+    "qualification": "Two-instant ratio includes short-period phase and clock assumptions; it is not a measured secular rate.",
+    "end_2022_opposition_same_numeric_tt_phase_residual_deg": -0.24579815762626822,
+    "tt_endpoint_ratio_deg_per_century": -0.10593919471663558
+  },
+  "node_exact_annual_unwrap_prior": {
+    "2018": {
+      "initial_residual_deg": -13.727061756733548,
+      "accumulated_relative_motion_deg": 17.659576743988737,
+      "final_residual_deg": 3.932514987255189,
+      "elapsed_days": 1869862.057930094,
+      "average_relative_motion_deg_per_day": 9.444320595251606e-06,
+      "closure_error_deg": 0.0
+    },
+    "2022": {
+      "initial_residual_deg": -13.727061756733548,
+      "accumulated_relative_motion_deg": 17.66954353815808,
+      "final_residual_deg": 3.942481781424533,
+      "elapsed_days": 1871250.3869602403,
+      "average_relative_motion_deg_per_day": 9.442639884693057e-06,
+      "closure_error_deg": 0.0
+    }
+  },
+  "eclipse_opposition_errors_minutes": {
+    "2018-01-31": 36.68715298175812,
+    "2018-07-27": -103.61168101429939,
+    "2022-05-16": 28.23980323970318,
+    "2022-11-08": -53.10942694544792
+  },
+  "ss_values_seeded_from_swiss": false,
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "limitations": [
+    "Ten-day sampled yearly means and least-squares rates are descriptive model-to-model summaries, not observational estimates, independent data or exact mean elements.",
+    "Sun and Moon absolute longitude residual slopes depend on assuming a common SS/Swiss physical plane and Lahiri zero. Relative phase removes common zero but not plane or time mismatch.",
+    "Calendar-year sampling can alias motions; no formal error bars are claimed. Correlated modeled data do not justify independent-sample uncertainty.",
+    "Ancient SS axis UT mapping is unverified; same numeric JD interpreted as TT changes the ancient reference phase and can alter long-term rate estimates.",
+    "Mean-node reference is an analytical Swiss model, not a measured node. SS and Swiss node definitions may differ.",
+    "Eclipse-opposition residuals are distinct from eclipse maxima or contact errors; a secular phase rate cannot explain a single eclipse timing without periodic terms.",
+    "No regression coefficient, observation or Swiss state changes the source model or baseline."
+  ]
+}

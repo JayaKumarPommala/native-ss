@@ -1,0 +1,10 @@
+{
+  "source_kind": "NASA published 2009 eclipse-sheet model predictions; coordinates visually transcribed from each PDF image. Not measured node positions or contact observations.",
+  "coordinate_convention": "geocentric apparent equatorial right ascension and declination at predicted greatest eclipse, as printed; TT/UT according to NASA sheet",
+  "events": [
+    {"id":"2024-09-18","greatest_ut":"2024-09-18T02:44:10.5","sun_ra_hms":[11,44,9.8],"sun_dec_dms":[1,42,52.9],"moon_ra_hms":[23,46,6.0],"moon_dec_dms":[-2,35,26.8],"nasa_axis_deg":1.0010,"source":"https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2024Sep18P.pdf"},
+    {"id":"2025-03-14","greatest_ut":"2025-03-14T06:58:41.7","sun_ra_hms":[23,37,46.0],"sun_dec_dms":[-2,24,16.8],"moon_ra_hms":[11,38,23.0],"moon_dec_dms":[2,40,54.6],"nasa_axis_deg":0.3171,"source":"https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf"},
+    {"id":"2025-09-07","greatest_ut":"2025-09-07T18:11:43.1","sun_ra_hms":[11,6,9.1],"sun_dec_dms":[5,45,47.5],"moon_ra_hms":[23,6,40.4],"moon_dec_dms":[-6,0,8.9],"nasa_axis_deg":0.2720,"source":"https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf"},
+    {"id":"2026-08-28","greatest_ut":"2026-08-28T04:12:49.0","sun_ra_hms":[10,26,57.9],"sun_dec_dms":[9,42,52.6],"moon_ra_hms":[22,26,6.3],"moon_dec_dms":[-9,18,3.5],"nasa_axis_deg":0.4647,"source":"https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf"}
+  ]
+}

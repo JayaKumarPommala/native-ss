@@ -1,0 +1,154 @@
+{
+  "status": "NODE_AND_LONGITUDE_NOT_SEPARATELY_IDENTIFIED",
+  "witness": "UNVE_R94_DECLARED",
+  "reference_fixture": "research/ss-accuracy/NASA_FOUR_LUNAR_GEOCENTRIC_INPUT.json",
+  "events": [
+    {
+      "id": "2024-09-18",
+      "reference_at_ut": "2024-09-18T02:44:10.5Z",
+      "nasa_axis_arcmin": 60.059999999999995,
+      "axis_recomputed_from_printed_ra_dec_arcmin": 60.0481012970873,
+      "axis_recomputed_minus_printed_arcmin": -0.011898702912693793,
+      "reference_sun_longitude_deg_in_assumed_plane": 175.6861989930242,
+      "reference_moon_longitude_deg_in_assumed_plane": 355.7732055262268,
+      "reference_solar_latitude_deg_in_assumed_plane": -0.04025214417516999,
+      "reference_lunar_latitude_deg_in_assumed_plane": -0.9567606730651603,
+      "reference_relative_phase_arcmin": 5.220391992154987,
+      "reference_shadow_latitude_proxy_arcmin": -59.82076903441982,
+      "source_phase_arcmin": -16.493792298417702,
+      "source_moon_latitude_arcmin": -75.38017337998964,
+      "source_minus_reference_phase_arcmin": -21.71418429057269,
+      "source_minus_reference_latitude_proxy_arcmin": -15.559404345569824,
+      "source_sun_deg": 150.85446436676682,
+      "source_moon_deg": 330.57956782845986,
+      "source_lunar_node_deg": 346.7977226140157,
+      "source_lunar_mandocca_deg": 170.65093320933562,
+      "source_moon_minus_node_deg": -16.21815478555584,
+      "source_lunar_manda_deg": -1.6074206831180653,
+      "reference_proxy_inverse_jya_branches_deg": [
+        -12.803386855678294,
+        -167.1966131443217
+      ],
+      "inverse_branch_residuals_from_source_deg": [
+        3.4147679298775415,
+        -150.97845835876586
+      ],
+      "nearest_source_branch_index_zero_based": 0,
+      "nearest_conditional_argument_residual_deg": 3.4147679298775415,
+      "reference_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2024Sep18P.pdf",
+      "qualification": "Same nominal clock label only. NASA reference is predicted; fixed-SS-plane rotation assumes compatible equatorial frames; solar latitude shows plane mismatch. Proxy inversion is not a measurement of the physical node or a correction."
+    },
+    {
+      "id": "2025-03-14",
+      "reference_at_ut": "2025-03-14T06:58:41.7Z",
+      "nasa_axis_arcmin": 19.026,
+      "axis_recomputed_from_printed_ra_dec_arcmin": 19.025003524257798,
+      "axis_recomputed_minus_printed_arcmin": -0.000996475742200964,
+      "reference_sun_longitude_deg_in_assumed_plane": 353.94556712189166,
+      "reference_moon_longitude_deg_in_assumed_plane": 173.97431109790216,
+      "reference_solar_latitude_deg_in_assumed_plane": 0.05650064159776006,
+      "reference_lunar_latitude_deg_in_assumed_plane": 0.25927723294124505,
+      "reference_relative_phase_arcmin": 1.7246385606301828,
+      "reference_shadow_latitude_proxy_arcmin": 18.946672472340307,
+      "source_phase_arcmin": 34.8040635257189,
+      "source_moon_latitude_arcmin": 33.81090364000633,
+      "source_minus_reference_phase_arcmin": 33.07942496508872,
+      "source_minus_reference_latitude_proxy_arcmin": 14.864231167666023,
+      "source_sun_deg": 329.6392608571447,
+      "source_moon_deg": 150.21932858257333,
+      "source_lunar_node_deg": 337.4100457647622,
+      "source_lunar_mandocca_deg": 190.3853952734083,
+      "source_moon_minus_node_deg": 172.80928281781115,
+      "source_lunar_manda_deg": 3.489089895055311,
+      "reference_proxy_inverse_jya_branches_deg": [
+        4.022114332831472,
+        175.9778856671685
+      ],
+      "inverse_branch_residuals_from_source_deg": [
+        -168.78716848497967,
+        3.1686028493573417
+      ],
+      "nearest_source_branch_index_zero_based": 1,
+      "nearest_conditional_argument_residual_deg": 3.1686028493573417,
+      "reference_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+      "qualification": "Same nominal clock label only. NASA reference is predicted; fixed-SS-plane rotation assumes compatible equatorial frames; solar latitude shows plane mismatch. Proxy inversion is not a measurement of the physical node or a correction."
+    },
+    {
+      "id": "2025-09-07",
+      "reference_at_ut": "2025-09-07T18:11:43.1Z",
+      "nasa_axis_arcmin": 16.32,
+      "axis_recomputed_from_printed_ra_dec_arcmin": 16.330988223913597,
+      "axis_recomputed_minus_printed_arcmin": 0.010988223913596107,
+      "reference_sun_longitude_deg_in_assumed_plane": 165.37774780514107,
+      "reference_moon_longitude_deg_in_assumed_plane": 345.4023295559101,
+      "reference_solar_latitude_deg_in_assumed_plane": -0.13552798931749624,
+      "reference_lunar_latitude_deg_in_assumed_plane": -0.1355428478422558,
+      "reference_relative_phase_arcmin": 1.4749050461426805,
+      "reference_shadow_latitude_proxy_arcmin": -16.26425022958512,
+      "source_phase_arcmin": 0.21067183240916165,
+      "source_moon_latitude_arcmin": -35.17164535118975,
+      "source_minus_reference_phase_arcmin": -1.2642332137335188,
+      "source_minus_reference_latitude_proxy_arcmin": -18.907395121604633,
+      "source_sun_deg": 140.5226728777837,
+      "source_moon_deg": 320.5261840749905,
+      "source_lunar_node_deg": 328.00697008177315,
+      "source_lunar_mandocca_deg": 210.15222825363676,
+      "source_moon_minus_node_deg": -7.480786006782637,
+      "source_lunar_manda_deg": -4.576712631865127,
+      "reference_proxy_inverse_jya_branches_deg": [
+        -3.451635326500842,
+        -176.54836467349912
+      ],
+      "inverse_branch_residuals_from_source_deg": [
+        4.029150680281788,
+        -169.06757866671649
+      ],
+      "nearest_source_branch_index_zero_based": 0,
+      "nearest_conditional_argument_residual_deg": 4.029150680281788,
+      "reference_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+      "qualification": "Same nominal clock label only. NASA reference is predicted; fixed-SS-plane rotation assumes compatible equatorial frames; solar latitude shows plane mismatch. Proxy inversion is not a measurement of the physical node or a correction."
+    },
+    {
+      "id": "2026-08-28",
+      "reference_at_ut": "2026-08-28T04:12:49.0Z",
+      "nasa_axis_arcmin": 27.882,
+      "axis_recomputed_from_printed_ra_dec_arcmin": 27.889395916323767,
+      "axis_recomputed_minus_printed_arcmin": 0.007395916323768015,
+      "reference_sun_longitude_deg_in_assumed_plane": 154.89933821260894,
+      "reference_moon_longitude_deg_in_assumed_plane": 334.85689547190117,
+      "reference_solar_latitude_deg_in_assumed_plane": -0.22773116959282122,
+      "reference_lunar_latitude_deg_in_assumed_plane": 0.6906128036965682,
+      "reference_relative_phase_arcmin": -2.546564442466206,
+      "reference_shadow_latitude_proxy_arcmin": 27.772898046224817,
+      "source_phase_arcmin": 24.29616404752153,
+      "source_moon_latitude_arcmin": 5.72036686633689,
+      "source_minus_reference_phase_arcmin": 26.842728489987735,
+      "source_minus_reference_latitude_proxy_arcmin": -22.05253117988793,
+      "source_sun_deg": 130.03728199694413,
+      "source_moon_deg": 310.4422180644028,
+      "source_lunar_node_deg": 309.22822909610244,
+      "source_lunar_mandocca_deg": 249.6282730242058,
+      "source_moon_minus_node_deg": 1.2139889683003844,
+      "source_lunar_manda_deg": -4.589535256848106,
+      "reference_proxy_inverse_jya_branches_deg": [
+        5.903597686193013,
+        174.09640231380695
+      ],
+      "inverse_branch_residuals_from_source_deg": [
+        4.689608717892639,
+        172.88241334550656
+      ],
+      "nearest_source_branch_index_zero_based": 0,
+      "nearest_conditional_argument_residual_deg": 4.689608717892639,
+      "reference_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf",
+      "qualification": "Same nominal clock label only. NASA reference is predicted; fixed-SS-plane rotation assumes compatible equatorial frames; solar latitude shows plane mismatch. Proxy inversion is not a measurement of the physical node or a correction."
+    }
+  ],
+  "limitations": [
+    "NASA sky coordinates are rounded model predictions, not independent observations of a lunar node or measured contact times.",
+    "SS nominal clock is assumed comparable to NASA UT; the source plane and NASA equator have not been independently aligned.",
+    "A pair of projected positions at one instant determines a relative shadow direction, not an instantaneous orbital-plane node.",
+    "Inverse latitude has two branches and assumes the fixed SS latitude law; solar latitude in the assumed plane makes relative beta a proxy.",
+    "No fitted constants, source epoch, baseline, observer site, Swiss data, or reference-initialized source state are used."
+  ]
+}

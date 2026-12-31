@@ -8,7 +8,7 @@ import numpy as np
 from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, context_rules
 from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8, ss_v9, resolution, resolution17, resolution18, resolution20
 from . import eclipse_intersections
-from . import observational_intersections, observation_holdout, observation_frame_v2
+from . import observational_intersections, observation_holdout, observation_frame_v2, measured_epoch
 from ss_recovered.api import UNVE
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -56,7 +56,9 @@ def _dispatch(req,info=None):
     _finite_inputs(args)
     if info is not None:
         info['stage']='dispatch'
-    if profile == observation_frame_v2.PROFILE and op == 'predict_lunar_holdouts':
+    if profile == measured_epoch.PROFILE and op == 'predict_from_measured_epoch':
+        ret = measured_epoch.predict_from_measured_epoch(**args)
+    elif profile == observation_frame_v2.PROFILE and op == 'predict_lunar_holdouts':
         ret = observation_frame_v2.predict_lunar_holdouts(**args)
     elif profile == observation_holdout.PROFILE and op == 'infer_branch_from_signed_crossing':
         ret = observation_holdout.infer_branch_from_signed_crossing(**args)

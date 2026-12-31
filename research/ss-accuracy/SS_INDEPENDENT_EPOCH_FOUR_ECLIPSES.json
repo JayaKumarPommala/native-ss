@@ -1,0 +1,122 @@
+{
+  "status": "INDEPENDENT_OBSERVATION_VALIDATION_BLOCKED",
+  "measured_epoch": {
+    "status": "BLOCKED_INCOMPLETE_MEASURED_STATE",
+    "evidence_type": "DIRECT_OBSERVED_CRATER_SHADOW_TIMINGS",
+    "missing": [
+      "geocentric Moon-minus-Sun longitude",
+      "signed geocentric lunar latitude",
+      "independent node branch",
+      "reference solar latitude in the same plane",
+      "time and angular uncertainties and source-to-UT mapping"
+    ],
+    "events": [],
+    "source": "https://alpo-astronomy.org/content/Eclipse/Reports/2022-11-08/Crater_Timings_Teske.pdf",
+    "qualification": "Crater shadow crossings are not whole-lunar-limb contacts or a complete geocentric state. No NASA/model fallback or inferred point estimate was used."
+  },
+  "measured_evidence_source": "https://alpo-astronomy.org/content/Eclipse/Reports/2022-11-08/Crater_Timings_Teske.pdf",
+  "nasa_reference_only_control": {
+    "status": "INCONSISTENT_FRAME_REJECTED_COMPATIBLE_TRIAL_CONDITIONAL",
+    "guard_profile": "SS_OBSERVATION_HOLDOUT_V2",
+    "reference_input_kind": "NASA_MODEL_NOT_MEASUREMENT",
+    "reference_epoch": "2023-10-28T20:14:03.9Z",
+    "branch": "ASCENDING_NASA_SAROS_REFERENCE",
+    "assumed_uncertainty_arcmin": 0.05,
+    "source_constants_changed": false,
+    "baseline_changed": false,
+    "guarded_reference_projection": {
+      "reference_plane_tilt_deg": 23.438266059355975,
+      "sun_latitude_arcmin": 0.0,
+      "moon_latitude_arcmin": 55.914075118613766,
+      "moon_minus_sun_deg": 179.90884043363485,
+      "qualification": "Reference-only geometric trial plane from equatorial x-axis and modeled Sun, not SS obliquity or an authenticated SS physical frame."
+    },
+    "guarded_solar_check": {
+      "status": "ZERO_CONSISTENT_NOT_FRAME_CERTIFIED",
+      "sun_latitude_arcmin": 0.0,
+      "sun_latitude_uncertainty_arcmin": 0.05,
+      "coordinate_frame": "REFERENCE_SUN_ALIGNED_ASSUMED_SS_PLANE",
+      "solar_evidence_kind": "EPHEMERIS_REFERENCE",
+      "qualification": "Necessary zero-latitude test only. Solar and lunar frame, epoch, uncertainty, physical SS alignment and provenance remain caller-declared; uncertainty is not propagated."
+    },
+    "ss_table_tilt_reference_projection": {
+      "tilt_deg": 24.0,
+      "sun_latitude_arcmin": 19.40120648036843,
+      "moon_latitude_arcmin": 36.55494105999983,
+      "moon_minus_sun_deg": 179.91632127621153,
+      "sun_plus_moon_latitude_arcmin": 55.956147540368256
+    },
+    "ss_table_tilt_result": {
+      "status": "FRAME_INCONSISTENT",
+      "profile": "SS_OBSERVATION_HOLDOUT_V2",
+      "frame_check": {
+        "status": "FRAME_INCONSISTENT",
+        "sun_latitude_arcmin": 19.40120648036843,
+        "sun_latitude_uncertainty_arcmin": 0.05,
+        "coordinate_frame": "REFERENCE_24_DEGREE_UNMATCHED_PLANE",
+        "solar_evidence_kind": "EPHEMERIS_REFERENCE",
+        "qualification": "Necessary zero-latitude test only. Solar and lunar frame, epoch, uncertainty, physical SS alignment and provenance remain caller-declared; uncertainty is not propagated."
+      },
+      "initialization": null,
+      "events": [],
+      "qualification": "Initializer did not run. Supply compatible independently justified source-plane inputs; no numerical clipping or zeroing was performed."
+    },
+    "physical_reference_moon_antisun_separation_arcmin": 56.180934469206974,
+    "four_eclipses": [
+      {
+        "id": "2024-09-18",
+        "nasa_type": "PARTIAL",
+        "source_classification": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "conditional_category_match": true,
+        "source_opposition_nominal_ut_like": "2024-09-18T03:10:21Z",
+        "source_minus_nasa_opposition_minutes": 35.97416768950636,
+        "source_pata_deg": 341.1228784402669,
+        "source_latitude_arcmin": -48.050120876441724
+      },
+      {
+        "id": "2025-03-14",
+        "nasa_type": "TOTAL",
+        "source_classification": "TOTAL_UMBRAL_OVERLAP",
+        "conditional_category_match": true,
+        "source_opposition_nominal_ut_like": "2025-03-14T05:41:26Z",
+        "source_minus_nasa_opposition_minutes": -73.12207868369397,
+        "source_pata_deg": 331.73900765123494,
+        "source_latitude_arcmin": 10.146514868915796
+      },
+      {
+        "id": "2025-09-07",
+        "nasa_type": "TOTAL",
+        "source_classification": "TOTAL_UMBRAL_OVERLAP",
+        "conditional_category_match": true,
+        "source_opposition_nominal_ut_like": "2025-09-07T18:07:44Z",
+        "source_minus_nasa_opposition_minutes": -1.0734466399143148,
+        "source_pata_deg": 322.3332359256521,
+        "source_latitude_arcmin": -8.54410909113113
+      },
+      {
+        "id": "2026-08-28",
+        "nasa_type": "PARTIAL",
+        "source_classification": "PARTIAL_OR_CONTAINED_OVERLAP",
+        "conditional_category_match": true,
+        "source_opposition_nominal_ut_like": "2026-08-28T03:19:32Z",
+        "source_minus_nasa_opposition_minutes": -58.893144947329915,
+        "source_pata_deg": 303.5563085548528,
+        "source_latitude_arcmin": 30.31408778240271
+      }
+    ],
+    "classification_matches": 4,
+    "limitations": [
+      "Solar beta is zero by construction in the chosen trial plane; it does not prove that this plane is the SS ecliptic.",
+      "0.05 arcminute is an assumed engineering bound, not a measured or propagated uncertainty.",
+      "NASA 2023 reference coordinates and four NASA test outcomes are computed related products, not independent observations.",
+      "The four event windows were selected around NASA events; this is not an unbiased search.",
+      "Nominal source clock assumed UT-like; NASA reference epoch and branch do not certify source physical frame.",
+      "V1 legacy API remains callable but explicitly reports its frame check was not performed."
+    ]
+  },
+  "independent_measured_holdout_count": 0,
+  "nasa_reference_holdout_count": 4,
+  "constants_changed": false,
+  "baseline_changed": false,
+  "qualification": "No measured anchor was fabricated; the separately executed NASA reference control is not independent observed validation."
+}

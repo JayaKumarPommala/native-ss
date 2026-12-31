@@ -1,0 +1,319 @@
+{
+  "reference": "Swiss Lahiri apparent geocentric no nutation, model opposition; original SS source initialized from its own Kali 0",
+  "scope": "all Swiss model full-moon roots 2000-01-01 through 2026-12-31, including non-eclipses",
+  "sample_count": 334,
+  "reference_eclipse_count": 61,
+  "overall": {
+    "count": 334,
+    "mean_phase_deg": 0.1420344673661211,
+    "rms_phase_deg": 0.41780422586327054,
+    "mean_timing_minutes": -19.644541232484187,
+    "rms_timing_minutes": 51.76171312516863,
+    "early_count": 189,
+    "late_count": 145
+  },
+  "groups": {
+    "2000\u20132012": {
+      "000\u2013090": {
+        "count": 37,
+        "mean_phase_deg": 0.4239662596059605,
+        "rms_phase_deg": 0.481950501401404,
+        "mean_timing_minutes": -54.18875198509242,
+        "rms_timing_minutes": 61.94556980744171,
+        "early_count": 36,
+        "late_count": 1
+      },
+      "090\u2013180": {
+        "count": 41,
+        "mean_phase_deg": -0.23538040102338287,
+        "rms_phase_deg": 0.29903863968971817,
+        "mean_timing_minutes": 25.84816664457321,
+        "rms_timing_minutes": 32.85393369585905,
+        "early_count": 4,
+        "late_count": 37
+      },
+      "180\u2013270": {
+        "count": 47,
+        "mean_phase_deg": -0.08408708233159307,
+        "rms_phase_deg": 0.24903568969974424,
+        "mean_timing_minutes": 8.718426725331772,
+        "rms_timing_minutes": 27.64124522877674,
+        "early_count": 16,
+        "late_count": 31
+      },
+      "270\u2013360": {
+        "count": 36,
+        "mean_phase_deg": 0.6205181581031209,
+        "rms_phase_deg": 0.6429940620125785,
+        "mean_timing_minutes": -78.59188055619597,
+        "rms_timing_minutes": 81.76115039572915,
+        "early_count": 36,
+        "late_count": 0
+      }
+    },
+    "2013\u20132026": {
+      "000\u2013090": {
+        "count": 44,
+        "mean_phase_deg": 0.38852766448893566,
+        "rms_phase_deg": 0.45166568111320987,
+        "mean_timing_minutes": -49.60401980545033,
+        "rms_timing_minutes": 57.994884321751734,
+        "early_count": 41,
+        "late_count": 3
+      },
+      "090\u2013180": {
+        "count": 48,
+        "mean_phase_deg": -0.20539743322684245,
+        "rms_phase_deg": 0.2812766431531168,
+        "mean_timing_minutes": 22.432496552355587,
+        "rms_timing_minutes": 30.87351374856582,
+        "early_count": 8,
+        "late_count": 40
+      },
+      "180\u2013270": {
+        "count": 44,
+        "mean_phase_deg": -0.11963337058466744,
+        "rms_phase_deg": 0.237364192642757,
+        "mean_timing_minutes": 12.789654130624099,
+        "rms_timing_minutes": 26.086286582318586,
+        "early_count": 11,
+        "late_count": 33
+      },
+      "270\u2013360": {
+        "count": 37,
+        "mean_phase_deg": 0.5687709183188044,
+        "rms_phase_deg": 0.5925452785555944,
+        "mean_timing_minutes": -71.71496977073116,
+        "rms_timing_minutes": 75.04865979275472,
+        "early_count": 37,
+        "late_count": 0
+      }
+    },
+    "all": {
+      "000\u2013090": {
+        "count": 81,
+        "mean_phase_deg": 0.40471566472757664,
+        "rms_phase_deg": 0.4657438710151144,
+        "mean_timing_minutes": -51.69828018380536,
+        "rms_timing_minutes": 59.831891515089396,
+        "early_count": 77,
+        "late_count": 4
+      },
+      "090\u2013180": {
+        "count": 89,
+        "mean_phase_deg": -0.2192098116499678,
+        "rms_phase_deg": 0.28959450201835163,
+        "mean_timing_minutes": 24.006007493714268,
+        "rms_timing_minutes": 31.801166713765404,
+        "early_count": 12,
+        "late_count": 77
+      },
+      "180\u2013270": {
+        "count": 91,
+        "mean_phase_deg": -0.10127429862978286,
+        "rms_phase_deg": 0.2434622034598856,
+        "mean_timing_minutes": 10.686932283934656,
+        "rms_timing_minutes": 26.900622541366555,
+        "early_count": 27,
+        "late_count": 64
+      },
+      "270\u2013360": {
+        "count": 73,
+        "mean_phase_deg": 0.594290105061755,
+        "rms_phase_deg": 0.6179390808775103,
+        "mean_timing_minutes": -75.10632303479599,
+        "rms_timing_minutes": 78.43075954830626,
+        "early_count": 73,
+        "late_count": 0
+      }
+    }
+  },
+  "apsis_probe_correlations": {
+    "2000\u20132012": {
+      "count": 161,
+      "correlation_phase_residual_with_source_apsis_probe": 0.9296411909353732,
+      "qualification": "Correlation of a fixed \u00b10.5\u00b0 source apsis sensitivity shape with model residual; descriptive and not a fitted correction or causal attribution."
+    },
+    "2013\u20132026": {
+      "count": 173,
+      "correlation_phase_residual_with_source_apsis_probe": 0.9268131961941847,
+      "qualification": "Correlation of a fixed \u00b10.5\u00b0 source apsis sensitivity shape with model residual; descriptive and not a fitted correction or causal attribution."
+    },
+    "all": {
+      "count": 334,
+      "correlation_phase_residual_with_source_apsis_probe": 0.9278649725577521,
+      "qualification": "Correlation of a fixed \u00b10.5\u00b0 source apsis sensitivity shape with model residual; descriptive and not a fitted correction or causal attribution."
+    }
+  },
+  "selected_eclipses": [
+    {
+      "jd_ut": 2458150.0602306183,
+      "date": "2018-01-31",
+      "year": 2018,
+      "split": "2013\u20132026",
+      "ss_lunar_anomaly_deg": 204.01041854251565,
+      "ss_solar_anomaly_deg": 208.9781589448441,
+      "ss_lunar_manda_deg": 2.061706100690906,
+      "ss_solar_manda_deg": 1.0665801092988048,
+      "ss_lunar_apsis_phase_sensitivity_deg_per_deg": -0.08030177905823033,
+      "ss_node_latitude_sensitivity_arcmin_per_deg": -4.64921465968586,
+      "phase_residual_deg": -0.33646994704974986,
+      "source_relative_speed_deg_day": 13.206771582247256,
+      "source_minus_reference_opposition_minutes": 36.68715365231037,
+      "linear_timing_estimate_minutes": 36.68699202785748,
+      "linear_timing_error_minutes": 0.00016162445289324978,
+      "ss_minus_swiss_mean_node_deg": 3.9312418064133112,
+      "ss_moon_minus_node_deg": -8.099944948508409,
+      "ss_latitude_arcmin": -38.05105295432182,
+      "swiss_latitude_arcmin": -18.438710242389096,
+      "swiss_eclipse_type": "total"
+    },
+    {
+      "jd_ut": 2458327.347467131,
+      "date": "2018-07-27",
+      "year": 2018,
+      "split": "2013\u20132026",
+      "ss_lunar_anomaly_deg": 0.2627095438185165,
+      "ss_solar_anomaly_deg": 23.7129142231736,
+      "ss_lunar_manda_deg": -0.02335084419773257,
+      "ss_solar_manda_deg": -0.8867264726852574,
+      "ss_lunar_apsis_phase_sensitivity_deg_per_deg": 0.08887857875042442,
+      "ss_node_latitude_sensitivity_arcmin_per_deg": 4.691099476439788,
+      "phase_residual_deg": 0.796068133109145,
+      "source_relative_speed_deg_day": 11.063783653490589,
+      "source_minus_reference_opposition_minutes": -103.61168101429939,
+      "linear_timing_estimate_minutes": -103.6117613629857,
+      "linear_timing_error_minutes": 8.034868631057179e-05,
+      "ss_minus_swiss_mean_node_deg": 3.9325149872692577,
+      "ss_moon_minus_node_deg": 175.20758843771387,
+      "ss_latitude_arcmin": 22.560213402137936,
+      "swiss_latitude_arcmin": 6.339201661513602,
+      "swiss_eclipse_type": "total"
+    },
+    {
+      "jd_ut": 2459715.676497278,
+      "date": "2022-05-16",
+      "year": 2022,
+      "split": "2013\u20132026",
+      "ss_lunar_anomaly_deg": 138.73877807482648,
+      "ss_solar_anomaly_deg": 312.0535691984046,
+      "ss_lunar_manda_deg": -3.336166950258115,
+      "ss_solar_manda_deg": 1.6248406550837495,
+      "ss_lunar_apsis_phase_sensitivity_deg_per_deg": -0.06580458949642409,
+      "ss_node_latitude_sensitivity_arcmin_per_deg": 4.712041884816753,
+      "phase_residual_deg": -0.2568962030049988,
+      "source_relative_speed_deg_day": 13.06542801661692,
+      "source_minus_reference_opposition_minutes": 28.23980323970318,
+      "linear_timing_estimate_minutes": 28.31369411371077,
+      "linear_timing_error_minutes": -0.07389087400759209,
+      "ss_minus_swiss_mean_node_deg": 3.9424817814346795,
+      "ss_moon_minus_node_deg": 178.56732190966352,
+      "ss_latitude_arcmin": 6.750839169124869,
+      "swiss_latitude_arcmin": -15.406922602756934,
+      "swiss_eclipse_type": "total"
+    },
+    {
+      "jd_ut": 2459891.959826868,
+      "date": "2022-11-08",
+      "year": 2022,
+      "split": "2013\u20132026",
+      "ss_lunar_anomaly_deg": 281.87505601509116,
+      "ss_solar_anomaly_deg": 125.79887123739933,
+      "ss_lunar_manda_deg": 4.9374583639311895,
+      "ss_solar_manda_deg": -1.77178912970607,
+      "ss_lunar_apsis_phase_sensitivity_deg_per_deg": 0.01982560482508955,
+      "ss_node_latitude_sensitivity_arcmin_per_deg": -4.712041884816754,
+      "phase_residual_deg": 0.4392695311864827,
+      "source_relative_speed_deg_day": 11.910274163298595,
+      "source_minus_reference_opposition_minutes": -53.10942694544792,
+      "linear_timing_estimate_minutes": -53.109451238135776,
+      "linear_timing_error_minutes": 2.4292687854199357e-05,
+      "ss_minus_swiss_mean_node_deg": 3.9437469083381416,
+      "ss_moon_minus_node_deg": -1.047485400763918,
+      "ss_latitude_arcmin": -4.935795082133695,
+      "swiss_latitude_arcmin": 14.496864503965108,
+      "swiss_eclipse_type": "total"
+    }
+  ],
+  "jy\u0101_witness_sensitivities": {
+    "UNVE_R94_DECLARED": {
+      "2018-01-31": {
+        "source_minus_reference_opposition_minutes": 36.68715365231037,
+        "window_classification": "partial_candidate",
+        "minimum_minus_inner_arcmin": 8.526432815747885
+      },
+      "2018-07-27": {
+        "source_minus_reference_opposition_minutes": -103.61168101429939,
+        "window_classification": "partial_candidate",
+        "minimum_minus_inner_arcmin": 3.9990818418203844
+      },
+      "2022-05-16": {
+        "source_minus_reference_opposition_minutes": 28.23980323970318,
+        "window_classification": "total_candidate",
+        "minimum_minus_inner_arcmin": -22.76516091811793
+      },
+      "2022-11-08": {
+        "source_minus_reference_opposition_minutes": -53.10942694544792,
+        "window_classification": "total_candidate",
+        "minimum_minus_inner_arcmin": -17.025924549812338
+      }
+    },
+    "V4_DECLARED": {
+      "2018-01-31": {
+        "source_minus_reference_opposition_minutes": 36.68715365231037,
+        "window_classification": "partial_candidate",
+        "minimum_minus_inner_arcmin": 8.526432815747885
+      },
+      "2018-07-27": {
+        "source_minus_reference_opposition_minutes": -103.61168101429939,
+        "window_classification": "partial_candidate",
+        "minimum_minus_inner_arcmin": 3.9990818418203844
+      },
+      "2022-05-16": {
+        "source_minus_reference_opposition_minutes": 28.23980323970318,
+        "window_classification": "total_candidate",
+        "minimum_minus_inner_arcmin": -22.76516091811793
+      },
+      "2022-11-08": {
+        "source_minus_reference_opposition_minutes": -53.10942694544792,
+        "window_classification": "total_candidate",
+        "minimum_minus_inner_arcmin": -17.025924549812338
+      }
+    },
+    "CONTINUOUS_DIAGNOSTIC": {
+      "2018-01-31": {
+        "source_minus_reference_opposition_minutes": 36.4874330163002,
+        "window_classification": "partial_candidate",
+        "minimum_minus_inner_arcmin": 8.501218190747654
+      },
+      "2018-07-27": {
+        "source_minus_reference_opposition_minutes": -103.71348425745964,
+        "window_classification": "partial_candidate",
+        "minimum_minus_inner_arcmin": 3.998437039370657
+      },
+      "2022-05-16": {
+        "source_minus_reference_opposition_minutes": 28.50328601896763,
+        "window_classification": "total_candidate",
+        "minimum_minus_inner_arcmin": -22.70391222699869
+      },
+      "2022-11-08": {
+        "source_minus_reference_opposition_minutes": -53.298075422644615,
+        "window_classification": "total_candidate",
+        "minimum_minus_inner_arcmin": -17.11513560403253
+      }
+    }
+  },
+  "ss_values_seeded_from_swiss": false,
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "limitations": [
+    "Grouping by source lunar anomaly is descriptive; apparent association is not causal and does not identify a missing SS rule.",
+    "Fixed \u00b10.5-degree hypothetical apsis/node probes evaluate only existing source formulas, do not change source state or constants, and are not Swiss-derived corrections.",
+    "V4_DECLARED is an alternate declared table, not an authenticated historical reading; continuous sine is a numerical control, not an SS source witness.",
+    "Swiss opposition and eclipse flags are computed reference values, not independently observed contact measurements.",
+    "Source nominal JD treated as UT-like; source/Swiss physical planes and node definitions remain unverified.",
+    "Splits are descriptive time groups, not independent physical experiments or a fitted/predictive model.",
+    "Linear timing estimate is local sensitivity only; actual source root is separately solved, and no diagnostic slope is applied to SS.",
+    "No eclipse shadow/visibility or contact timing is independently certified by the opposition statistics."
+  ]
+}

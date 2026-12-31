@@ -1,0 +1,178 @@
+{
+  "calendar": {
+    "strict_status": "BLOCKED_CALENDAR_CONFLICT",
+    "strict_calendar": {
+      "printed_elapsed_tithis": 14,
+      "printed_kali_day": 1811981,
+      "literal_calculated_kali_day": 1811982,
+      "literal_minus_printed_days": 1,
+      "source_tithis_elapsed_at_printed_washington_midnight": 13,
+      "source_day_from_local_tithi_diagnostic": 1811981,
+      "source_day_from_local_tithi_diagnostic_qualification": "Legacy numerical diagnostic: this uses a local true tithi as a calendar input without proving the date/meridian relationship. It is not evidence of Burgess\u2019s input or a valid general conversion.",
+      "source_tithi_boundary_trace": {
+        "ujjain_midnight_mean": 13.87126156483226,
+        "ujjain_midnight_true": 13.527911072800725,
+        "washington_midnight_mean": 14.301362281626902,
+        "washington_midnight_true": 13.991694314711424,
+        "mean_14_completion_days_after_ujjain_midnight": 0.1267240560586869,
+        "true_14_completion_days_after_ujjain_midnight": 0.43093446360226656,
+        "qualification": "Source-model mean and corrected elongations and distinct meridians; fractional tithi is not a calendar day or independently observed historical time."
+      },
+      "status": "CONFLICT",
+      "qualification": "Literal elapsed 14 versus printed day conflict; a local true tithi is not automatically the calendar date input at another meridian. Distinct times and origins are diagnostic, not proof of Burgess\u2019s reasoning or a general one-day correction."
+    },
+    "candidate_midnights": [
+      {
+        "interpretation": "printed_day",
+        "kali_day": 1811981,
+        "washington_midnight_ut_like": "1860-02-06T05:06:35",
+        "source_opposition_ut_like": "1860-02-07T03:04:20",
+        "opposition_minus_midnight_hours": 21.962376361596345,
+        "is_preceding_midnight_for_this_source_opposition": true
+      },
+      {
+        "interpretation": "literal_14_tithis",
+        "kali_day": 1811982,
+        "washington_midnight_ut_like": "1860-02-07T05:06:35",
+        "source_opposition_ut_like": "1860-02-07T03:04:20",
+        "opposition_minus_midnight_hours": -2.037623638403664,
+        "is_preceding_midnight_for_this_source_opposition": false
+      }
+    ],
+    "scope": "Printed day identifies the immediately preceding model midnight; historical reason for 14-tithi arithmetic discrepancy remains unproven."
+  },
+  "inner_arithmetic": {
+    "source": "1935 Calcutta reprint, Appendix pp. 339\u2013340, 347\u2013350; PDF pages 392\u2013393, 400\u2013403",
+    "source_sha256": "f765db0ab38947af21e394d2ceac308712d05d571e01b7827128c13656d2d231",
+    "printed_calendar": {
+      "elapsed_kali_years": 4960,
+      "elapsed_months": 10,
+      "elapsed_tithis": 14,
+      "ahargana": 1811981
+    },
+    "half_difference_arcmin": 27.916666666666668,
+    "printed_square_arcmin2": 724,
+    "correct_square_arcmin2": 779.3402777777778,
+    "one_pass_contacts": [
+      {
+        "side": "immersion",
+        "printed_latitude_arcmin": 14.6,
+        "printed_half_ghati": 1.7083333333333333,
+        "reconstructed_from_printed_724_ghati": 1.7083726260169945,
+        "corrected_square_same_latitude_ghati": 1.7985293291907298
+      },
+      {
+        "side": "emergence",
+        "printed_latitude_arcmin": 18.216666666666665,
+        "printed_half_ghati": 1.4944444444444445,
+        "reconstructed_from_printed_724_ghati": 1.4968144166648691,
+        "corrected_square_same_latitude_ghati": 1.5989446884025877
+      }
+    ],
+    "status": "PRINTED_SQUARE_ARITHMETIC_ERROR",
+    "qualification": "Visual collation of this reprint only. Same-latitude correction isolates the arithmetic; a complete corrected contact calculation must recompute latitude and iterate. Original 1860 journal image not collated."
+  },
+  "conditional_1860_source": {
+    "opposition_ut_like": "1860-02-07T03:04:20",
+    "contacts": {
+      "U1": {
+        "source_jd_ut_like": 2400447.550629238,
+        "source_ut_like": "1860-02-07T01:12:54",
+        "computed_half_sidereal_ghati": 4.655373531326054,
+        "printed_half_sidereal_ghati": 4.655555555555556
+      },
+      "U2": {
+        "source_jd_ut_like": 2400447.59794256,
+        "source_ut_like": "1860-02-07T02:21:02",
+        "computed_half_sidereal_ghati": 1.8088022090749463,
+        "printed_half_sidereal_ghati": 1.7083333333333333
+      },
+      "U3": {
+        "source_jd_ut_like": 2400447.6546039414,
+        "source_ut_like": "1860-02-07T03:42:38",
+        "computed_half_sidereal_ghati": 1.600188277655651,
+        "printed_half_sidereal_ghati": 1.4944444444444445
+      },
+      "U4": {
+        "source_jd_ut_like": 2400447.701922262,
+        "source_ut_like": "1860-02-07T04:50:46",
+        "computed_half_sidereal_ghati": 4.447060360784811,
+        "printed_half_sidereal_ghati": 4.441666666666667
+      }
+    },
+    "reported_classification": "total",
+    "qualification": "Printed day and source numeric JD compared as UT-like; copied rounding and physical time mapping remain conditional."
+  },
+  "swiss_reference": {
+    "classification": "partial",
+    "greatest_ut": "1860-02-07T02:29:36",
+    "opposition_ut": "1860-02-07T02:35:30",
+    "u1_ut": "1860-02-07T01:02:43",
+    "u4_ut": "1860-02-07T03:56:29",
+    "backend": "Swiss ephemeris",
+    "source_opposition_minus_swiss_minutes": 28.83709229528904,
+    "qualification": "Ephemeris calculation is a modern reference model, not an independently observed contact."
+  },
+  "observed_1860": {
+    "source": "https://academic.oup.com/mnras/article-pdf/20/5/218/2967393/mnras20-0218.pdf",
+    "observer": "Norman Pogson, Hartwell Observatory; 1860 report",
+    "raw_convention": "Feb 6 G.M.T. h 13\u201315, interpreted as noon-based astronomical GMT",
+    "observation_notes": "Observer reports the shadow edge was indefinite and neither whole-Moon first nor last contact could be observed.",
+    "crater_events": [
+      {
+        "feature_event": "Aristarchus ingress bisected",
+        "printed_astronomical_gmt_hms": "13:09:55",
+        "converted_mean_gmt_civil_label": "1860-02-07T01:09:55",
+        "jd_mean_gmt": 2400447.548553241,
+        "inside_source_computed_totality_under_nominal_clock": false,
+        "qualification": "Lunar crater-edge observation, not whole-Moon contact; mean GMT noon-based date conversion and source UT-like clock are assumptions. No quantified visual-edge uncertainty."
+      },
+      {
+        "feature_event": "Grimaldi cleared",
+        "printed_astronomical_gmt_hms": "14:55:17",
+        "converted_mean_gmt_civil_label": "1860-02-07T02:55:17",
+        "jd_mean_gmt": 2400447.621724537,
+        "inside_source_computed_totality_under_nominal_clock": true,
+        "qualification": "Lunar crater-edge observation, not whole-Moon contact; mean GMT noon-based date conversion and source UT-like clock are assumptions. No quantified visual-edge uncertainty."
+      },
+      {
+        "feature_event": "Aristarchus egress bisected",
+        "printed_astronomical_gmt_hms": "15:14:14",
+        "converted_mean_gmt_civil_label": "1860-02-07T03:14:14",
+        "jd_mean_gmt": 2400447.634884259,
+        "inside_source_computed_totality_under_nominal_clock": true,
+        "qualification": "Lunar crater-edge observation, not whole-Moon contact; mean GMT noon-based date conversion and source UT-like clock are assumptions. No quantified visual-edge uncertainty."
+      },
+      {
+        "feature_event": "Picard egress bisected",
+        "printed_astronomical_gmt_hms": "15:47:44",
+        "converted_mean_gmt_civil_label": "1860-02-07T03:47:44",
+        "jd_mean_gmt": 2400447.658148148,
+        "inside_source_computed_totality_under_nominal_clock": false,
+        "qualification": "Lunar crater-edge observation, not whole-Moon contact; mean GMT noon-based date conversion and source UT-like clock are assumptions. No quantified visual-edge uncertainty."
+      }
+    ],
+    "printed_precision": "1 second; not an uncertainty bound",
+    "qualification": "Contemporary direct feature-shadow observations, not measured U1/U2/U3/U4 or calibrated error intervals."
+  },
+  "reprint_evidence": {
+    "reprint_sha256": "f765db0ab38947af21e394d2ceac308712d05d571e01b7827128c13656d2d231",
+    "checked_pdf_pages_one_based": [
+      392,
+      393,
+      401,
+      402,
+      403
+    ],
+    "qualification": "Re-inspection of cached 1935 reprint images, not independent 1860 printing or manuscript.",
+    "source_description": "1935 Calcutta reprint of Burgess translation"
+  },
+  "constants_changed": false,
+  "baseline_changed": false,
+  "limits": [
+    "Calendar midpoint selection is model-internal, not proof of a historical observed tithi convention or typo.",
+    "The local true-tithi boundary cannot be substituted for mean omitted-tithi arithmetic without source support.",
+    "The 1860 case and 2025 contact record constrain model output, not a unique parameter.",
+    "Chronology, photographic/visual edge, noon-based date interpretation and source-to-GMT mapping have unresolved uncertainties."
+  ]
+}

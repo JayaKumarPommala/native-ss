@@ -1,0 +1,472 @@
+{
+  "checkpoint": {
+    "kali_year_4533_native_deg": -13.994999999999992,
+    "kali_year_4533_subtract_deg": 13.995,
+    "qualification": "Paramesvara +14-degree calculated example, assuming stated year and zero phase; not a measured observation."
+  },
+  "site": {
+    "latitude_north_deg": 23.1764,
+    "longitude_east_deg": 75.7655,
+    "elevation_m_assumed": 0
+  },
+  "cases": [
+    {
+      "date": "2022-11-08",
+      "comparison_jd_ut": 2459892.0104575823,
+      "comparison_ut": "2022-11-08T12:15:03Z",
+      "swiss": {
+        "declination_deg": 17.104110443826233,
+        "geocentric_center_altitude_deg": 0.5769277242751272,
+        "ecliptic_longitude_of_date_deg": 46.6640240747726,
+        "ecliptic_latitude_of_date_deg": 0.30121254410163034,
+        "hour_angle_deg": -96.90817539500688,
+        "local_eclipse_flags": 20624,
+        "local_max_ist": "2022-11-08T17:45:03+05:30"
+      },
+      "native": {
+        "ayana_deg": -22.853464333664487,
+        "lunar_longitude_sidereal_deg": 22.41559992481849,
+        "lunar_ecliptic_latitude_deg": -0.030690266998154567,
+        "lunar_longitude_for_declination_deg": 359.562135591154,
+        "sun_longitude_for_declination_deg": 178.51984075011336,
+        "declination_deg": -0.20613113802037195,
+        "hour_angle_deg": -99.7916990602107,
+        "geocentric_center_altitude_deg": -9.076718017808666,
+        "actual_visibility": "UNKNOWN",
+        "lunar_source_status": "PARTIAL",
+        "umbral_event_count": 1,
+        "visibility": "UNKNOWN",
+        "source_events": [
+          {
+            "kind": "lunar",
+            "syzygy": "12299459614726607557791/5000000000000000",
+            "classification": "total",
+            "middle_latitude_arcmin": -7.1898733906208925,
+            "moon_diameter_arcmin": 31.370969046854167,
+            "shadow": {
+              "status": "COMPUTED",
+              "suci_yojana": 1568.5484523427083,
+              "taper_yojana": 372.294511580141,
+              "diameter_yojana": 1196.2539407625673,
+              "diameter_arcmin": 79.75026271750448
+            },
+            "relative_arcmin_per_day": 714.6171033453186,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "total",
+              "boundary": null,
+              "source_obscuration_arcmin": 48.37074249155843,
+              "clamped_obscuration_arcmin": 31.370969046854167,
+              "inner_containment": "eclipsed_within_occulter",
+              "qualification": "linear source extent, not visible or area magnitude"
+            },
+            "durations": {
+              "status": "COMPUTED",
+              "external_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.55751886206934,
+                "offset_ghatika": -4.55751886206934,
+                "latitude_arcmin": -11.85399553214433,
+                "iterations": 5,
+                "residual_ghatika": 1.6272583280851904e-10
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.660416822651094,
+                "offset_ghatika": 4.660416822651094,
+                "latitude_arcmin": -2.4427207873419863,
+                "iterations": 4,
+                "residual_ghatika": 6.990852341459686e-12
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 1.8813476148691546,
+                "offset_ghatika": -1.8813476148691546,
+                "latitude_arcmin": -9.113070166783887,
+                "iterations": 5,
+                "residual_ghatika": 3.1441982351054776e-09
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 1.9840793497698899,
+                "offset_ghatika": 1.9840793497698899,
+                "latitude_arcmin": -5.168867025819257,
+                "iterations": 5,
+                "residual_ghatika": 1.0136647077274574e-10
+              },
+              "internal_kind": "total",
+              "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+            },
+            "contacts": {
+              "status": "COMPUTED",
+              "middle_jd": "12299459614726607557791/5000000000000000",
+              "external_first": "18449188852400053578019/7500000000000000",
+              "external_last": "73796760018568056672293/30000000000000000",
+              "internal_first": "737967567476858379121687/300000000000000000",
+              "internal_last": "1475935173607986404633819/600000000000000000",
+              "internal_kind": "total"
+            },
+            "status": "COMPUTED",
+            "classification_basis": "IV.10\u201311 at syzygy"
+          }
+        ],
+        "projection_unresolved": [
+          {
+            "kind": "lunar",
+            "stage": "source_projection",
+            "syzygy": "12299459614726607557791/5000000000000000",
+            "status": "UNKNOWN",
+            "detail": "IV.26 common middle drawing scale unavailable"
+          }
+        ],
+        "global_umbral_contact_minus_swiss_minutes": {
+          "U1": -49.59596246480942,
+          "U2": -52.834666818380356,
+          "U3": -45.01106679439545,
+          "U4": -48.2303050160408
+        }
+      },
+      "commentary_subtract": {
+        "ayana_deg": 22.853464333664487,
+        "lunar_longitude_sidereal_deg": 22.41559992481849,
+        "lunar_ecliptic_latitude_deg": -0.030690266998154567,
+        "lunar_longitude_for_declination_deg": 45.26906425848298,
+        "sun_longitude_for_declination_deg": 224.2267694174423,
+        "declination_deg": 16.766038161581946,
+        "hour_angle_deg": -97.16308285213262,
+        "geocentric_center_altitude_deg": 0.2160622766147273,
+        "actual_visibility": "UNKNOWN",
+        "lunar_source_status": "PARTIAL",
+        "umbral_event_count": 1,
+        "visibility": "UNKNOWN",
+        "source_events": [
+          {
+            "kind": "lunar",
+            "syzygy": "12299459614726607557791/5000000000000000",
+            "classification": "total",
+            "middle_latitude_arcmin": -7.1898733906208925,
+            "moon_diameter_arcmin": 31.370969046854167,
+            "shadow": {
+              "status": "COMPUTED",
+              "suci_yojana": 1568.5484523427083,
+              "taper_yojana": 372.294511580141,
+              "diameter_yojana": 1196.2539407625673,
+              "diameter_arcmin": 79.75026271750448
+            },
+            "relative_arcmin_per_day": 714.6171033453186,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "total",
+              "boundary": null,
+              "source_obscuration_arcmin": 48.37074249155843,
+              "clamped_obscuration_arcmin": 31.370969046854167,
+              "inner_containment": "eclipsed_within_occulter",
+              "qualification": "linear source extent, not visible or area magnitude"
+            },
+            "durations": {
+              "status": "COMPUTED",
+              "external_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.55751886206934,
+                "offset_ghatika": -4.55751886206934,
+                "latitude_arcmin": -11.85399553214433,
+                "iterations": 5,
+                "residual_ghatika": 1.6272583280851904e-10
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.660416822651094,
+                "offset_ghatika": 4.660416822651094,
+                "latitude_arcmin": -2.4427207873419863,
+                "iterations": 4,
+                "residual_ghatika": 6.990852341459686e-12
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 1.8813476148691546,
+                "offset_ghatika": -1.8813476148691546,
+                "latitude_arcmin": -9.113070166783887,
+                "iterations": 5,
+                "residual_ghatika": 3.1441982351054776e-09
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 1.9840793497698899,
+                "offset_ghatika": 1.9840793497698899,
+                "latitude_arcmin": -5.168867025819257,
+                "iterations": 5,
+                "residual_ghatika": 1.0136647077274574e-10
+              },
+              "internal_kind": "total",
+              "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+            },
+            "contacts": {
+              "status": "COMPUTED",
+              "middle_jd": "12299459614726607557791/5000000000000000",
+              "external_first": "18449188852400053578019/7500000000000000",
+              "external_last": "73796760018568056672293/30000000000000000",
+              "internal_first": "737967567476858379121687/300000000000000000",
+              "internal_last": "1475935173607986404633819/600000000000000000",
+              "internal_kind": "total"
+            },
+            "status": "COMPUTED",
+            "classification_basis": "IV.10\u201311 at syzygy"
+          }
+        ],
+        "projection_unresolved": [
+          {
+            "kind": "lunar",
+            "stage": "source_projection",
+            "syzygy": "12299459614726607557791/5000000000000000",
+            "status": "UNKNOWN",
+            "detail": "IV.26 common middle drawing scale unavailable"
+          }
+        ],
+        "global_umbral_contact_minus_swiss_minutes": {
+          "U1": -49.59596246480942,
+          "U2": -52.834666818380356,
+          "U3": -45.01106679439545,
+          "U4": -48.2303050160408
+        }
+      }
+    },
+    {
+      "date": "2026-03-03",
+      "comparison_jd_ut": 2461103.0438449397,
+      "comparison_ut": "2026-03-03T13:03:08Z",
+      "swiss": {
+        "declination_deg": 6.015179168329245,
+        "geocentric_center_altitude_deg": 0.6017788656613422,
+        "ecliptic_longitude_of_date_deg": 163.68252865516658,
+        "ecliptic_latitude_of_date_deg": -0.43382579023484086,
+        "hour_angle_deg": -91.92682359848357,
+        "local_eclipse_flags": 20624,
+        "local_max_ist": "2026-03-03T18:33:08+05:30"
+      },
+      "native": {
+        "ayana_deg": -22.903197572055124,
+        "lunar_longitude_sidereal_deg": 139.51579341593094,
+        "lunar_ecliptic_latitude_deg": -0.06877860113661989,
+        "lunar_longitude_for_declination_deg": 116.61259584387582,
+        "sun_longitude_for_declination_deg": 295.71799074482874,
+        "declination_deg": 21.256781835780593,
+        "hour_angle_deg": -93.34009933277505,
+        "geocentric_center_altitude_deg": 5.322923399825506,
+        "actual_visibility": "UNKNOWN",
+        "lunar_source_status": "PARTIAL",
+        "umbral_event_count": 1,
+        "visibility": "UNKNOWN",
+        "source_events": [
+          {
+            "kind": "lunar",
+            "syzygy": "3076378713765229608987/1250000000000000",
+            "classification": "total",
+            "middle_latitude_arcmin": 0.4518064268802094,
+            "moon_diameter_arcmin": 32.27126950308637,
+            "shadow": {
+              "status": "COMPUTED",
+              "suci_yojana": 1613.5634751543184,
+              "taper_yojana": 371.3142378512154,
+              "diameter_yojana": 1242.249237303103,
+              "diameter_arcmin": 82.81661582020686
+            },
+            "relative_arcmin_per_day": 736.980390610853,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "total",
+              "boundary": null,
+              "source_obscuration_arcmin": 57.09213623476641,
+              "clamped_obscuration_arcmin": 32.27126950308637,
+              "inner_containment": "eclipsed_within_occulter",
+              "qualification": "linear source extent, not visible or area magnitude"
+            },
+            "durations": {
+              "status": "COMPUTED",
+              "external_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.66463336613231,
+                "offset_ghatika": -4.66463336613231,
+                "latitude_arcmin": 5.339061455239508,
+                "iterations": 4,
+                "residual_ghatika": 8.08810796115722e-11
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.670863146627963,
+                "offset_ghatika": 4.670863146627963,
+                "latitude_arcmin": -4.441974189166649,
+                "iterations": 4,
+                "residual_ghatika": 2.653521846696094e-11
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 2.0466468065951937,
+                "offset_ghatika": -2.0466468065951937,
+                "latitude_arcmin": 2.5961301593503823,
+                "iterations": 4,
+                "residual_ghatika": 6.425526777320556e-11
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 2.0528765786784886,
+                "offset_ghatika": 2.0528765786784886,
+                "latitude_arcmin": -1.699044103917801,
+                "iterations": 4,
+                "residual_ghatika": 4.75264272381537e-12
+              },
+              "internal_kind": "total",
+              "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+            },
+            "contacts": {
+              "status": "COMPUTED",
+              "middle_jd": "3076378713765229608987/1250000000000000",
+              "external_first": "24611028932682942516511/10000000000000000",
+              "external_last": "49222060977198055953113/20000000000000000",
+              "internal_first": "492220587380280715453941/200000000000000000",
+              "internal_last": "738330901568037999549323/300000000000000000",
+              "internal_kind": "total"
+            },
+            "status": "COMPUTED",
+            "classification_basis": "IV.10\u201311 at syzygy"
+          }
+        ],
+        "projection_unresolved": [
+          {
+            "kind": "lunar",
+            "stage": "source_projection",
+            "syzygy": "3076378713765229608987/1250000000000000",
+            "status": "UNKNOWN",
+            "detail": "IV.26 common middle drawing scale unavailable"
+          }
+        ],
+        "global_umbral_contact_minus_swiss_minutes": {
+          "U1": -23.778519853949547,
+          "U2": -35.40033973753452,
+          "U3": 4.668405577540398,
+          "U4": -6.93623811006546
+        }
+      },
+      "commentary_subtract": {
+        "ayana_deg": 22.903197572055124,
+        "lunar_longitude_sidereal_deg": 139.51579341593094,
+        "lunar_ecliptic_latitude_deg": -0.06877860113661989,
+        "lunar_longitude_for_declination_deg": 162.41899098798606,
+        "sun_longitude_for_declination_deg": 341.52438588893904,
+        "declination_deg": 6.9936697817976645,
+        "hour_angle_deg": -92.63468232138715,
+        "geocentric_center_altitude_deg": 0.34243512266431914,
+        "actual_visibility": "UNKNOWN",
+        "lunar_source_status": "PARTIAL",
+        "umbral_event_count": 1,
+        "visibility": "UNKNOWN",
+        "source_events": [
+          {
+            "kind": "lunar",
+            "syzygy": "3076378713765229608987/1250000000000000",
+            "classification": "total",
+            "middle_latitude_arcmin": 0.4518064268802094,
+            "moon_diameter_arcmin": 32.27126950308637,
+            "shadow": {
+              "status": "COMPUTED",
+              "suci_yojana": 1613.5634751543184,
+              "taper_yojana": 371.3142378512154,
+              "diameter_yojana": 1242.249237303103,
+              "diameter_arcmin": 82.81661582020686
+            },
+            "relative_arcmin_per_day": 736.980390610853,
+            "magnitude": {
+              "status": "COMPUTED",
+              "classification": "total",
+              "boundary": null,
+              "source_obscuration_arcmin": 57.09213623476641,
+              "clamped_obscuration_arcmin": 32.27126950308637,
+              "inner_containment": "eclipsed_within_occulter",
+              "qualification": "linear source extent, not visible or area magnitude"
+            },
+            "durations": {
+              "status": "COMPUTED",
+              "external_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.66463336613231,
+                "offset_ghatika": -4.66463336613231,
+                "latitude_arcmin": 5.339061455239508,
+                "iterations": 4,
+                "residual_ghatika": 8.08810796115722e-11
+              },
+              "external_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 4.670863146627963,
+                "offset_ghatika": 4.670863146627963,
+                "latitude_arcmin": -4.441974189166649,
+                "iterations": 4,
+                "residual_ghatika": 2.653521846696094e-11
+              },
+              "internal_first": {
+                "status": "COMPUTED",
+                "half_ghatika": 2.0466468065951937,
+                "offset_ghatika": -2.0466468065951937,
+                "latitude_arcmin": 2.5961301593503823,
+                "iterations": 4,
+                "residual_ghatika": 6.425526777320556e-11
+              },
+              "internal_last": {
+                "status": "COMPUTED",
+                "half_ghatika": 2.0528765786784886,
+                "offset_ghatika": 2.0528765786784886,
+                "latitude_arcmin": -1.699044103917801,
+                "iterations": 4,
+                "residual_ghatika": 4.75264272381537e-12
+              },
+              "internal_kind": "total",
+              "qualification": "IV latitude-refined durations; no global eclipse exclusion or solar visibility"
+            },
+            "contacts": {
+              "status": "COMPUTED",
+              "middle_jd": "3076378713765229608987/1250000000000000",
+              "external_first": "24611028932682942516511/10000000000000000",
+              "external_last": "49222060977198055953113/20000000000000000",
+              "internal_first": "492220587380280715453941/200000000000000000",
+              "internal_last": "738330901568037999549323/300000000000000000",
+              "internal_kind": "total"
+            },
+            "status": "COMPUTED",
+            "classification_basis": "IV.10\u201311 at syzygy"
+          }
+        ],
+        "projection_unresolved": [
+          {
+            "kind": "lunar",
+            "stage": "source_projection",
+            "syzygy": "3076378713765229608987/1250000000000000",
+            "status": "UNKNOWN",
+            "detail": "IV.26 common middle drawing scale unavailable"
+          }
+        ],
+        "global_umbral_contact_minus_swiss_minutes": {
+          "U1": -23.778519853949547,
+          "U2": -35.40033973753452,
+          "U3": 4.668405577540398,
+          "U4": -6.93623811006546
+        }
+      }
+    }
+  ],
+  "recorded_evidence_2022": {
+    "url": "https://hindi.oneindia.com/news/ujjain/chandra-grahan-2022-kshipra-river-ujjain-madhya-pradesh-725534.html",
+    "kind": "local news describing post-eclipse ritual activity, not a timed astronomical observation",
+    "independent_contact_time_available": false
+  },
+  "indian_government_2022_prediction": {
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1874072&lang=2&reg=48",
+    "ujjain_moonrise_ist": "17:43",
+    "umbral_end_ist": "18:19",
+    "kind": "pre-event predicted almanac values; not a measured observation"
+  },
+  "limitations": [
+    "Two local eclipse cases only; Swiss predictions are not measured positions or independent SS textual evidence.",
+    "Assumed nominal source clock as UT, physical SS ecliptic is unverified, Swiss equator of date vs source fixed 24 degrees.",
+    "SUBTRACT is an explicit conditional source interpretation, not proof or a silent change of baseline.",
+    "Actual visibility, refracted/topocentric horizon, and observed contact times remain unverified.",
+    "The sign branch does not change geocentric conjunction/opposition roots or IV umbral contacts."
+  ]
+}

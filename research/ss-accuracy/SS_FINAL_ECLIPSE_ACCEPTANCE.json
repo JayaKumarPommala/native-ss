@@ -1,0 +1,684 @@
+{
+  "gate_status": "NOT_ACCEPTED_FOR_FOUR_ECLIPSE_ACCURACY",
+  "scope": "Four specified mismatched lunar eclipses; NASA records are external reference, not initialization.",
+  "source_witness": "UNVE_R94_DECLARED",
+  "constants_changed": false,
+  "baseline_changed": false,
+  "historical_example": {
+    "strict": {
+      "status": "BLOCKED_CALENDAR_CONFLICT",
+      "boundary": "STRICT_PRINTED",
+      "calendar": {
+        "printed_elapsed_tithis": 14,
+        "printed_kali_day": 1811981,
+        "literal_calculated_kali_day": 1811982,
+        "literal_minus_printed_days": 1,
+        "source_tithis_elapsed_at_printed_washington_midnight": 13,
+        "source_day_from_local_tithi_diagnostic": 1811981,
+        "source_day_from_local_tithi_diagnostic_qualification": "Legacy numerical diagnostic: this uses a local true tithi as a calendar input without proving the date/meridian relationship. It is not evidence of Burgess\u2019s input or a valid general conversion.",
+        "source_tithi_boundary_trace": {
+          "ujjain_midnight_mean": 13.87126156483226,
+          "ujjain_midnight_true": 13.527911072800725,
+          "washington_midnight_mean": 14.301362281626902,
+          "washington_midnight_true": 13.991694314711424,
+          "mean_14_completion_days_after_ujjain_midnight": 0.1267240560586869,
+          "true_14_completion_days_after_ujjain_midnight": 0.43093446360226656,
+          "qualification": "Source-model mean and corrected elongations and distinct meridians; fractional tithi is not a calendar day or independently observed historical time."
+        },
+        "status": "CONFLICT",
+        "qualification": "Literal elapsed 14 versus printed day conflict; a local true tithi is not automatically the calendar date input at another meridian. Distinct times and origins are diagnostic, not proof of Burgess\u2019s reasoning or a general one-day correction."
+      },
+      "stages": []
+    },
+    "conditional": {
+      "status": "CONDITIONAL_REPLAY_CALENDAR_CONFLICT",
+      "boundary": "PRINTED_DAY",
+      "calendar": {
+        "printed_elapsed_tithis": 14,
+        "printed_kali_day": 1811981,
+        "literal_calculated_kali_day": 1811982,
+        "literal_minus_printed_days": 1,
+        "source_tithis_elapsed_at_printed_washington_midnight": 13,
+        "source_day_from_local_tithi_diagnostic": 1811981,
+        "source_day_from_local_tithi_diagnostic_qualification": "Legacy numerical diagnostic: this uses a local true tithi as a calendar input without proving the date/meridian relationship. It is not evidence of Burgess\u2019s input or a valid general conversion.",
+        "source_tithi_boundary_trace": {
+          "ujjain_midnight_mean": 13.87126156483226,
+          "ujjain_midnight_true": 13.527911072800725,
+          "washington_midnight_mean": 14.301362281626902,
+          "washington_midnight_true": 13.991694314711424,
+          "mean_14_completion_days_after_ujjain_midnight": 0.1267240560586869,
+          "true_14_completion_days_after_ujjain_midnight": 0.43093446360226656,
+          "qualification": "Source-model mean and corrected elongations and distinct meridians; fractional tithi is not a calendar day or independently observed historical time."
+        },
+        "status": "CONFLICT",
+        "qualification": "Literal elapsed 14 versus printed day conflict; a local true tithi is not automatically the calendar date input at another meridian. Distinct times and origins are diagnostic, not proof of Burgess\u2019s reasoning or a general one-day correction."
+      },
+      "stages": [
+        {
+          "stage": "II",
+          "quantity": "ujjain_mean_Sun",
+          "value": 293.2836647055109,
+          "printed": 293.28361111111116,
+          "unit": "degrees",
+          "difference": 5.359439973062763e-05,
+          "tolerance": 0.0005555555555555556,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "ujjain_mean_Moon",
+          "value": 99.738803483498,
+          "printed": 99.73861111111111,
+          "unit": "degrees",
+          "difference": 0.000192372386891293,
+          "tolerance": 0.0005555555555555556,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "ujjain_mean_Moon.apsis",
+          "value": 313.7173067037557,
+          "printed": 313.71694444444444,
+          "unit": "degrees",
+          "difference": 0.0003622593112595496,
+          "tolerance": 0.0005555555555555556,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "ujjain_mean_Rahu",
+          "value": 292.5267565453985,
+          "printed": 292.52638888888885,
+          "unit": "degrees",
+          "difference": 0.00036765650963843655,
+          "tolerance": 0.0005555555555555556,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "washington_mean_Sun",
+          "value": 293.7009401898384,
+          "printed": 293.7008333333333,
+          "unit": "degrees",
+          "difference": 0.00010685650505593003,
+          "tolerance": 0.0008333333333333334,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "washington_mean_Moon",
+          "value": 105.31728756936123,
+          "printed": 105.31722222222221,
+          "unit": "degrees",
+          "difference": 6.534713901373834e-05,
+          "tolerance": 0.0008333333333333334,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "washington_mean_Moon.apsis",
+          "value": 313.7644629869212,
+          "printed": 313.76416666666665,
+          "unit": "degrees",
+          "difference": 0.00029632025456294286,
+          "tolerance": 0.0008333333333333334,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "washington_mean_Sun.apsis",
+          "value": 77.28998631070922,
+          "printed": 77.28999999999999,
+          "unit": "degrees",
+          "difference": -1.3689290767615603e-05,
+          "tolerance": 0.0008333333333333334,
+          "status": "PASS"
+        },
+        {
+          "stage": "II",
+          "quantity": "washington_mean_Rahu",
+          "value": 292.5043243176371,
+          "printed": 292.50388888888887,
+          "unit": "degrees",
+          "difference": 0.00043542874823288,
+          "tolerance": 0.0008333333333333334,
+          "status": "PASS"
+        },
+        {
+          "stage": "III",
+          "quantity": "Sun_true_midnight",
+          "value": 295.00439069094904,
+          "printed": 295.0,
+          "unit": "degrees",
+          "difference": 0.004390690949037435,
+          "tolerance": 0.01,
+          "status": "PASS"
+        },
+        {
+          "stage": "III",
+          "quantity": "Sun_sidereal_daily_midnight",
+          "value": 60.81369570201361,
+          "printed": 60.8,
+          "unit": "arcmin/sidereal_day",
+          "difference": 0.013695702013613698,
+          "tolerance": 0.05,
+          "status": "PASS"
+        },
+        {
+          "stage": "III",
+          "quantity": "Moon_true_midnight",
+          "value": 102.90472246748611,
+          "printed": 102.9,
+          "unit": "degrees",
+          "difference": 0.004722467486089954,
+          "tolerance": 0.01,
+          "status": "PASS"
+        },
+        {
+          "stage": "III",
+          "quantity": "Moon_sidereal_daily_midnight",
+          "value": 849.5775196485367,
+          "printed": 849.55,
+          "unit": "arcmin/sidereal_day",
+          "difference": 0.02751964853678146,
+          "tolerance": 0.05,
+          "status": "PASS"
+        },
+        {
+          "stage": "IV",
+          "quantity": "opposition_since_mean_midnight",
+          "value": 55.056261573734346,
+          "printed": 55.05,
+          "unit": "sidereal_ghati",
+          "difference": 0.006261573734349213,
+          "tolerance": 0.02,
+          "status": "PASS"
+        },
+        {
+          "stage": "IV/VII",
+          "quantity": "Sun_true_opposition",
+          "value": 295.9340275283409,
+          "printed": 295.93333333333334,
+          "unit": "degrees",
+          "difference": 0.0006941950075542991,
+          "tolerance": 0.016666666666666666,
+          "status": "PASS"
+        },
+        {
+          "stage": "IV/VII",
+          "quantity": "Moon_true_opposition",
+          "value": 115.93402752843029,
+          "printed": 115.93333333333334,
+          "unit": "degrees",
+          "difference": 0.000694195096968997,
+          "tolerance": 0.016666666666666666,
+          "status": "PASS"
+        },
+        {
+          "stage": "IV/VII",
+          "quantity": "Moon_node_opposition",
+          "value": 292.4558379680539,
+          "printed": 292.4552777777778,
+          "unit": "degrees",
+          "difference": 0.0005601902761327437,
+          "tolerance": 0.016666666666666666,
+          "status": "PASS"
+        },
+        {
+          "stage": "V",
+          "quantity": "opposition_after_sunrise_from_printed_components",
+          "value": 37.516666666666666,
+          "printed": 37.516666666666666,
+          "unit": "sidereal_ghati",
+          "difference": 0.0,
+          "tolerance": 1e-09,
+          "status": "CONDITIONAL_PASS"
+        },
+        {
+          "stage": "V",
+          "quantity": "ascensional_difference",
+          "value": 817.9071115974549,
+          "printed": 819.0,
+          "unit": "prana",
+          "difference": -1.0928884025450998,
+          "tolerance": 2.0,
+          "status": "CONDITIONAL_PASS"
+        },
+        {
+          "stage": "VI",
+          "quantity": "sun_diameter_yojana",
+          "value": 6702.6255580855495,
+          "printed": 6702.81,
+          "unit": "yojana",
+          "difference": -0.184441914450872,
+          "tolerance": 0.4,
+          "status": "PASS"
+        },
+        {
+          "stage": "VI",
+          "quantity": "moon_angular_diameter",
+          "value": 34.68708292612971,
+          "printed": 34.68333333333333,
+          "unit": "arcmin",
+          "difference": 0.003749592796381762,
+          "tolerance": 0.03,
+          "status": "PASS"
+        },
+        {
+          "stage": "VI",
+          "quantity": "shadow_angular_diameter",
+          "value": 90.50299162165224,
+          "printed": 90.5,
+          "unit": "arcmin",
+          "difference": 0.0029916216522423156,
+          "tolerance": 0.03,
+          "status": "PASS"
+        },
+        {
+          "stage": "VII",
+          "quantity": "moon_node_bhuja",
+          "value": 3.478189560376393,
+          "printed": 3.4833333333333334,
+          "unit": "degrees",
+          "difference": -0.005143772956940573,
+          "tolerance": 0.016666666666666666,
+          "status": "PASS"
+        },
+        {
+          "stage": "VII",
+          "quantity": "moon_node_bhuja_jya",
+          "value": 208.69137362258357,
+          "printed": 209.0,
+          "unit": "radius_units",
+          "difference": -0.30862637741643084,
+          "tolerance": 1.0,
+          "status": "PASS"
+        },
+        {
+          "stage": "VII",
+          "quantity": "moon_latitude",
+          "value": -16.389374891825966,
+          "printed": -16.416666666666668,
+          "unit": "arcmin",
+          "difference": 0.027291774840701777,
+          "tolerance": 0.08,
+          "status": "PASS"
+        },
+        {
+          "stage": "VII",
+          "quantity": "raw_obscuration",
+          "value": 46.205662382065015,
+          "printed": 46.2,
+          "unit": "arcmin",
+          "difference": 0.005662382065011684,
+          "tolerance": 0.08,
+          "status": "PASS"
+        },
+        {
+          "stage": "VIII",
+          "quantity": "external_first_half_duration",
+          "value": 4.655373531326054,
+          "printed": 4.655555555555556,
+          "unit": "sidereal_ghati",
+          "difference": -0.00018202422950164276,
+          "tolerance": 0.02,
+          "status": "PASS"
+        },
+        {
+          "stage": "VIII",
+          "quantity": "external_last_half_duration",
+          "value": 4.447060360784811,
+          "printed": 4.441666666666667,
+          "unit": "sidereal_ghati",
+          "difference": 0.0053936941181440545,
+          "tolerance": 0.02,
+          "status": "PASS"
+        },
+        {
+          "stage": "VIII",
+          "quantity": "internal_first_half_duration",
+          "value": 1.8088022090749463,
+          "printed": 1.7083333333333333,
+          "unit": "sidereal_ghati",
+          "difference": 0.100468875741613,
+          "tolerance": 0.02,
+          "status": "DISAGREES"
+        },
+        {
+          "stage": "VIII",
+          "quantity": "internal_last_half_duration",
+          "value": 1.600188277655651,
+          "printed": 1.4944444444444445,
+          "unit": "sidereal_ghati",
+          "difference": 0.10574383321120662,
+          "tolerance": 0.02,
+          "status": "DISAGREES"
+        },
+        {
+          "stage": "IX",
+          "quantity": "middle_valana_at_printed_inputs",
+          "value": -0.4977836034630026,
+          "printed": -0.5,
+          "unit": "angula",
+          "difference": 0.0022163965369974004,
+          "tolerance": 0.05,
+          "status": "CONDITIONAL_PASS"
+        },
+        {
+          "stage": "IX",
+          "quantity": "first_valana_at_printed_inputs",
+          "value": 10.026436071160319,
+          "printed": 10.03,
+          "unit": "angula",
+          "difference": -0.003563928839680486,
+          "tolerance": 0.05,
+          "status": "CONDITIONAL_PASS"
+        },
+        {
+          "stage": "IX",
+          "quantity": "last_valana_at_printed_inputs",
+          "value": -11.944378659329438,
+          "printed": -11.93,
+          "unit": "angula",
+          "difference": -0.014378659329437937,
+          "tolerance": 0.05,
+          "status": "CONDITIONAL_PASS"
+        },
+        {
+          "stage": "X",
+          "quantity": "projection_scale_at_printed_inputs",
+          "value": 3.700592269326683,
+          "printed": 3.7,
+          "unit": "arcmin/angula",
+          "difference": 0.0005922693266828816,
+          "tolerance": 0.005,
+          "status": "CONDITIONAL_PASS"
+        }
+      ],
+      "source_opposition_nominal_jd": "128185167639334751943406017275213/53400526695000000000000000",
+      "source_classification": "total",
+      "printed_example_classification": "total",
+      "burgess_reported_actual_classification": "partial",
+      "contact_arithmetic": {
+        "half_difference_arcmin": 27.916666666666668,
+        "computed_square_arcmin2": 779.3402777777778,
+        "searchable_transcription_square_arcmin2": 724,
+        "visually_confirmed_printed_square_arcmin2": 724,
+        "status": "PRINTED_SQUARE_ARITHMETIC_ERROR",
+        "one_pass_contacts": [
+          {
+            "side": "immersion",
+            "printed_latitude_arcmin": 14.6,
+            "printed_half_ghati": 1.7083333333333333,
+            "reconstructed_from_printed_724_ghati": 1.7083726260169945,
+            "corrected_square_same_latitude_ghati": 1.7985293291907298
+          },
+          {
+            "side": "emergence",
+            "printed_latitude_arcmin": 18.216666666666665,
+            "printed_half_ghati": 1.4944444444444445,
+            "reconstructed_from_printed_724_ghati": 1.4968144166648691,
+            "corrected_square_same_latitude_ghati": 1.5989446884025877
+          }
+        ],
+        "qualification": "Visual collation of this reprint only. Same-latitude correction isolates the arithmetic; a complete corrected contact calculation must recompute latitude and iterate. Original 1860 journal image not collated."
+      },
+      "qualification": "Published rounded worked calculation; conditional replay of printed day, not historical observation or calibration."
+    },
+    "stage_counts": {
+      "PASS": 26,
+      "CONDITIONAL_PASS": 6,
+      "DISAGREES": 2
+    },
+    "evidence": "Existing transcription and prior visual examination of 1935 reprint, not fresh manuscript collation or independent observed sky."
+  },
+  "events": [
+    {
+      "id": "2024-09-18",
+      "nasa_classification": "PARTIAL",
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2024Sep18P.pdf",
+      "nasa_opposition_ut": "2024-09-18T02:34:22.9Z",
+      "source_opposition_nominal_ut_like": "2024-09-18T03:13:56Z",
+      "source_opposition_minus_nasa_minutes_conditional": 39.553246428783844,
+      "source_pata_at_source_opposition_deg": 346.7966275977584,
+      "source_mandocca_at_source_opposition_deg": 170.6532351160945,
+      "source_moon_minus_pata_at_source_opposition_deg": 344.0780345634994,
+      "source_latitude_at_source_opposition_arcmin": -74.04654594445303,
+      "source_minimum_nominal_ut_like": "2024-09-18T03:24:40Z",
+      "source_minimum_center_separation_arcmin": 73.80567780808737,
+      "source_minimum_outer_margin_arcmin": 10.597854104817486,
+      "source_minimum_inner_margin_arcmin": 45.27546846323101,
+      "source_classification_bounded_minimum": "NO_UMBRAL_OVERLAP",
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "NO_UMBRAL_OVERLAP",
+          "opposition_latitude_arcmin": -74.04654594445303,
+          "qualification": "No overlap at opposition is not by itself a global exclusion."
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "NO_UMBRAL_OVERLAP",
+          "opposition_latitude_arcmin": -74.04654594445303,
+          "qualification": "No overlap at opposition is not by itself a global exclusion."
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "source_contact_search": {
+        "outer_umbral": [],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2024-09-18T03:24:40Z"
+      },
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2025-03-14",
+      "nasa_classification": "TOTAL",
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf",
+      "nasa_opposition_ut": "2025-03-14T06:54:33.5Z",
+      "source_opposition_nominal_ut_like": "2025-03-14T05:45:04Z",
+      "source_opposition_minus_nasa_minutes_conditional": -69.49898197070746,
+      "source_pata_at_source_opposition_deg": 337.4127551890847,
+      "source_mandocca_at_source_opposition_deg": 190.37969961170563,
+      "source_moon_minus_pata_at_source_opposition_deg": 172.17544868706761,
+      "source_latitude_at_source_opposition_arcmin": 36.7706888266176,
+      "source_minimum_nominal_ut_like": "2025-03-14T05:51:36Z",
+      "source_minimum_center_separation_arcmin": 36.639591313217274,
+      "source_minimum_outer_margin_arcmin": -16.034126759442678,
+      "source_minimum_inner_margin_arcmin": 13.939997999948424,
+      "source_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": 36.7706888266176,
+          "moon_diameter_arcmin": 29.974157089282805,
+          "umbra_diameter_arcmin": 75.37341858103349,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-03-14T04:31:49Z",
+            "external_last": "2025-03-14T07:11:25Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": 36.7706888266176,
+          "moon_diameter_arcmin": 29.95919955615288,
+          "umbra_diameter_arcmin": 75.31377171291396,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-03-14T04:31:53Z",
+            "external_last": "2025-03-14T07:11:21Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "source_contact_search": {
+        "outer_umbral": [
+          "2025-03-14T04:31:35Z",
+          "2025-03-14T07:11:25Z"
+        ],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2025-03-14T05:51:36Z"
+      },
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2025-09-07",
+      "nasa_classification": "TOTAL",
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Sep07T.pdf",
+      "nasa_opposition_ut": "2025-09-07T18:08:48.3Z",
+      "source_opposition_nominal_ut_like": "2025-09-07T18:11:19Z",
+      "source_opposition_minus_nasa_minutes_conditional": 2.5145527438707838,
+      "source_pata_at_source_opposition_deg": 328.0069847549084,
+      "source_mandocca_at_source_opposition_deg": 210.15219740825992,
+      "source_moon_minus_pata_at_source_opposition_deg": 352.51541937669884,
+      "source_latitude_at_source_opposition_arcmin": -35.18944627475307,
+      "source_minimum_nominal_ut_like": "2025-09-07T18:16:54Z",
+      "source_minimum_center_separation_arcmin": 35.06449642308842,
+      "source_minimum_outer_margin_arcmin": -24.942578076730605,
+      "source_minimum_inner_margin_arcmin": 8.20628774849812,
+      "source_classification_bounded_minimum": "PARTIAL_OR_CONTAINED",
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": -35.18944627475307,
+          "moon_diameter_arcmin": 33.14885691554568,
+          "umbra_diameter_arcmin": 86.8652541502489,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-09-07T16:45:00Z",
+            "external_last": "2025-09-07T19:48:45Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "PARTIAL",
+          "opposition_latitude_arcmin": -35.18944627475307,
+          "moon_diameter_arcmin": 33.15475803952471,
+          "umbra_diameter_arcmin": 86.89603909331348,
+          "contacts_nominal_ut_like": {
+            "external_first": "2025-09-07T16:44:59Z",
+            "external_last": "2025-09-07T19:48:47Z",
+            "internal_first": null,
+            "internal_last": null
+          }
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "source_contact_search": {
+        "outer_umbral": [
+          "2025-09-07T16:45:00Z",
+          "2025-09-07T19:48:45Z"
+        ],
+        "inner_totality": [],
+        "minimum_source_center_separation_utc_nominal": "2025-09-07T18:16:54Z"
+      },
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    },
+    {
+      "id": "2026-08-28",
+      "nasa_classification": "PARTIAL",
+      "nasa_eclipse_sheet": "https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2026Aug28P.pdf",
+      "nasa_opposition_ut": "2026-08-28T04:18:26.0Z",
+      "source_opposition_nominal_ut_like": "2026-08-28T03:23:09Z",
+      "source_opposition_minus_nasa_minutes_conditional": -55.28871935550533,
+      "source_pata_at_source_opposition_deg": 309.2300567797067,
+      "source_mandocca_at_source_opposition_deg": 249.62443092851672,
+      "source_moon_minus_pata_at_source_opposition_deg": 0.773967311267711,
+      "source_latitude_at_source_opposition_arcmin": 3.6469663881724603,
+      "source_minimum_nominal_ut_like": "2026-08-28T03:22:31Z",
+      "source_minimum_center_separation_arcmin": 3.6337591095662525,
+      "source_minimum_outer_margin_arcmin": -51.4970404121369,
+      "source_minimum_inner_margin_arcmin": -20.645915952138484,
+      "source_classification_bounded_minimum": "TOTAL",
+      "source_classical_modes": {
+        "derivative_recomputed": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "TOTAL",
+          "opposition_latitude_arcmin": 3.6469663881724603,
+          "moon_diameter_arcmin": 30.851125462617738,
+          "umbra_diameter_arcmin": 79.41047777482842,
+          "contacts_nominal_ut_like": {
+            "external_first": "2026-08-28T01:30:27Z",
+            "external_last": "2026-08-28T05:14:34Z",
+            "internal_first": "2026-08-28T02:33:37Z",
+            "internal_last": "2026-08-28T04:11:25Z"
+          }
+        },
+        "ss_ii_47_49_iv_14_15": {
+          "status": "COMPUTED",
+          "classification_at_opposition": "TOTAL",
+          "opposition_latitude_arcmin": 3.6469663881724603,
+          "moon_diameter_arcmin": 30.84523318869969,
+          "umbra_diameter_arcmin": 79.40487358658514,
+          "contacts_nominal_ut_like": {
+            "external_first": "2026-08-28T01:30:27Z",
+            "external_last": "2026-08-28T05:14:35Z",
+            "internal_first": "2026-08-28T02:33:36Z",
+            "internal_last": "2026-08-28T04:11:25Z"
+          }
+        }
+      },
+      "comparison": "CLASSIFICATION_DISAGREEMENT",
+      "source_contact_search": {
+        "outer_umbral": [
+          "2026-08-28T01:30:27Z",
+          "2026-08-28T05:14:34Z"
+        ],
+        "inner_totality": [
+          "2026-08-28T02:33:37Z",
+          "2026-08-28T04:11:25Z"
+        ],
+        "minimum_source_center_separation_utc_nominal": "2026-08-28T03:22:31Z"
+      },
+      "qualification": "Source \u00b14h contacts and \u00b13h minimum search are bounded and can miss tangencies. Source nominal labels are compared with NASA UT by convention; NASA greatest times are predictions. Photo evidence does not independently time contacts."
+    }
+  ],
+  "classification_match_count": 0,
+  "classification_disagreement_count": 4,
+  "issue_dispositions": [
+    {
+      "issue": "Computed source pipeline consistency",
+      "status": "VERIFIED_WITH_LIMITS",
+      "result": "Worked-example stage replay and phase/node arithmetic checks are internal; they do not certify sky accuracy."
+    },
+    {
+      "issue": "Burgess calendar mismatch",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "result": "Literal 14-tithi input yields 1811982 and printed day is 1811981; reason unproven."
+    },
+    {
+      "issue": "Burgess printed inner duration",
+      "status": "SOURCE_ARITHMETIC_DISCREPANCY",
+      "result": "Prior visual reading reports 724 for square of 27m55s; correct square is 779.3403. Source code already squares it; no implementation repair established."
+    },
+    {
+      "issue": "Four eclipse classifications",
+      "status": "MODEL_REFERENCE_DIFFERENCE",
+      "result": "Four bounded source classifications disagree with NASA categories; physical cause is not uniquely identified."
+    },
+    {
+      "issue": "Historical frame and nominal UT",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "result": "Common-frame assumption and absolute source clock not independently authenticated."
+    },
+    {
+      "issue": "Source implementation fixes",
+      "status": "NO_NEW_VERIFIED_FIX",
+      "result": "No code correction established by this acceptance run; do not fit reference data."
+    }
+  ],
+  "limitations": [
+    "Source clock UT comparison conditional; independent physical reference frame and node definitions not reconciled.",
+    "NASA eclipse sheets are model predictions; photographs support type where recorded, not contact timing.",
+    "The four source minima use bounded plus/minus three-hour searches and may miss off-window minima or tangencies.",
+    "Worked-example conditional stages share selected jy\u0101 and source functions; checks are not independent physical certification.",
+    "All four outcomes are comparisons of model results, not proof of individual root causes."
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "epoch_nominal_jd_exact": "6355425127/10800",
+  "julian_calendar": [
+    -3101,
+    2,
+    17,
+    18.948888888582587
+  ],
+  "swiss_model_delta_t_seconds": 78561.16221007983,
+  "anchor_ut_hypothesis": {
+    "clock_input": "UT",
+    "sun_true_deg": 351.1605373257434,
+    "moon_true_deg": 0.4589638333729255,
+    "moon_latitude_arcmin": 66.12599060074997,
+    "mean_lunar_node_deg": 193.7270617567355,
+    "mean_lunar_apogee_deg": 91.57760665255655,
+    "mean_solar_apogee_deg": 63.01863785817221,
+    "solar_apogee_tropical_deg": 16.376056171594755,
+    "lahiri_ayanamsa_deg": 313.35741831342256,
+    "solar_apogee_conversion": "Explicit tropical solar apogee minus matching Lahiri ayanamsha, modulo 360; installed binding returned identical values with and without SIDEREAL.",
+    "source_mean_inferred_deg": {
+      "Sun": 349.06880012655915,
+      "Moon": 355.4435074738906
+    },
+    "inferred_epoch_offsets_deg": {
+      "Sun.apsis": -14.111362141827783,
+      "Moon.apsis": 1.5776066525565398,
+      "Rahu": 13.727061756735509,
+      "Sun": -10.931199873440846,
+      "Moon": -4.556492526109423
+    },
+    "source_epoch_longitude_closure_deg": {
+      "Sun": 0.0,
+      "Moon": 5.684341886080802e-14
+    },
+    "source_epoch_latitude_arcmin": 61.952114035945606,
+    "qualification": "Swiss mean node and mean apsides are modeled; maps mean apsides to SS mandoccas and assumes common physical plane and Lahiri origin; Kali JD and time scale not authenticated."
+  },
+  "anchor_tt_hypothesis": {
+    "clock_input": "TT",
+    "sun_true_deg": 350.2735811755686,
+    "moon_true_deg": 348.0170336011737,
+    "moon_latitude_arcmin": 130.95885936251145,
+    "mean_lunar_node_deg": 193.77524990136376,
+    "mean_lunar_apogee_deg": 91.47577080257739,
+    "mean_solar_apogee_deg": 63.01793272483428,
+    "solar_apogee_tropical_deg": 16.375316953837235,
+    "lahiri_ayanamsa_deg": 313.35738422900295,
+    "solar_apogee_conversion": "Explicit tropical solar apogee minus matching Lahiri ayanamsha, modulo 360; installed binding returned identical values with and without SIDEREAL.",
+    "source_mean_inferred_deg": {
+      "Sun": 348.1722409415013,
+      "Moon": 343.2237451625544
+    },
+    "inferred_epoch_offsets_deg": {
+      "Sun.apsis": -14.112067275165714,
+      "Moon.apsis": 1.4757708025773866,
+      "Rahu": 13.775249901363765,
+      "Sun": -11.827759058498714,
+      "Moon": -16.77625483744555
+    },
+    "source_epoch_longitude_closure_deg": {
+      "Sun": 0.0,
+      "Moon": 5.684341886080802e-14
+    },
+    "source_epoch_latitude_arcmin": 117.26040505840764,
+    "qualification": "Swiss mean node and mean apsides are modeled; maps mean apsides to SS mandoccas and assumes common physical plane and Lahiri origin; Kali JD and time scale not authenticated."
+  },
+  "cases": {
+    "ss_baseline": {
+      "2018_ESA": {
+        "label": "2018_ESA",
+        "source_opposition_ut_like": "2018-07-27T18:36:44",
+        "swiss_opposition_utc": "2018-07-27T20:20:21",
+        "source_minus_swiss_opposition_minutes": -103.61168101429939,
+        "at_source_opposition": {
+          "latitude_arcmin": 26.633647238926876,
+          "moon_diameter_arcmin": 29.180294923885967,
+          "shadow_diameter_arcmin": 74.25676816781673,
+          "inner_threshold_arcmin": 22.538236621965382,
+          "outer_threshold_arcmin": 51.71853154585135,
+          "window_minimum_arcmin": 26.537318463785766,
+          "minimum_minus_inner_arcmin": 3.9990818418203844,
+          "minimum_minus_outer_arcmin": -25.181213082065582,
+          "classification": "partial_candidate"
+        },
+        "at_evidence_time": {
+          "source_phase_deg": 1.1237377925872352,
+          "source_latitude_arcmin": 20.88354774808773,
+          "fixed_diameter_separation_arcmin": 70.58437803017361,
+          "minus_inner_arcmin": 48.04614140820823,
+          "minus_outer_arcmin": 18.86584648432226,
+          "classification": "no_umbra"
+        },
+        "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+      },
+      "2022_NASA_USGS": {
+        "label": "2022_NASA_USGS",
+        "source_opposition_ut_like": "2022-05-16T04:42:24",
+        "swiss_opposition_utc": "2022-05-16T04:14:09",
+        "source_minus_swiss_opposition_minutes": 28.23980323970318,
+        "at_source_opposition": {
+          "latitude_arcmin": 5.446698540797121,
+          "moon_diameter_arcmin": 34.15129656137142,
+          "shadow_diameter_arcmin": 90.53623353727295,
+          "inner_threshold_arcmin": 28.192468487950766,
+          "outer_threshold_arcmin": 62.34376504932219,
+          "window_minimum_arcmin": 5.427307569832833,
+          "minimum_minus_inner_arcmin": -22.76516091811793,
+          "minimum_minus_outer_arcmin": -56.91645747948935,
+          "classification": "total_candidate"
+        },
+        "at_evidence_time": {
+          "source_phase_deg": -0.1798097540701349,
+          "source_latitude_arcmin": 6.359496490350801,
+          "fixed_diameter_separation_arcmin": 12.523448693643806,
+          "minus_inner_arcmin": -15.66901979430696,
+          "minus_outer_arcmin": -49.82031635567838,
+          "classification": "total"
+        },
+        "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+      }
+    },
+    "lahiri_kali_ut_hypothesis": {
+      "2018_ESA": {
+        "label": "2018_ESA",
+        "source_opposition_ut_like": "2018-07-27T03:24:08",
+        "swiss_opposition_utc": "2018-07-27T20:20:21",
+        "source_minus_swiss_opposition_minutes": -1016.2160108238459,
+        "at_source_opposition": {
+          "latitude_arcmin": 139.26378540998712,
+          "moon_diameter_arcmin": 29.31957183762813,
+          "shadow_diameter_arcmin": 74.71883060152544,
+          "inner_threshold_arcmin": 22.699629381948654,
+          "outer_threshold_arcmin": 52.019201219576786,
+          "window_minimum_arcmin": 138.8980022596516,
+          "minimum_minus_inner_arcmin": 116.19837287770295,
+          "minimum_minus_outer_arcmin": 86.87880104007482,
+          "classification": "no_umbral_candidate"
+        },
+        "at_evidence_time": {
+          "source_phase_deg": 8.15222539048088,
+          "source_latitude_arcmin": 101.84062345802313,
+          "fixed_diameter_separation_arcmin": 499.6229741797738,
+          "minus_inner_arcmin": 476.92334479782517,
+          "minus_outer_arcmin": 447.60377296019703,
+          "classification": "no_umbra"
+        },
+        "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+      },
+      "2022_NASA_USGS": {
+        "label": "2022_NASA_USGS",
+        "source_opposition_ut_like": "2022-05-15T17:27:19",
+        "swiss_opposition_utc": "2022-05-16T04:14:09",
+        "source_minus_swiss_opposition_minutes": -646.8420980125666,
+        "at_source_opposition": {
+          "latitude_arcmin": 119.87565417800796,
+          "moon_diameter_arcmin": 33.62189677002295,
+          "shadow_diameter_arcmin": 88.77288444002302,
+          "inner_threshold_arcmin": 27.575493835000035,
+          "outer_threshold_arcmin": 61.19739060502299,
+          "window_minimum_arcmin": 119.53535070132696,
+          "minimum_minus_inner_arcmin": 91.95985686632693,
+          "minimum_minus_outer_arcmin": 58.33796009630397,
+          "classification": "no_umbral_candidate"
+        },
+        "at_evidence_time": {
+          "source_phase_deg": 5.894139303787426,
+          "source_latitude_arcmin": 92.3481667506555,
+          "fixed_diameter_separation_arcmin": 365.50697008269634,
+          "minus_inner_arcmin": 337.9314762476963,
+          "minus_outer_arcmin": 304.30957947767337,
+          "classification": "no_umbra"
+        },
+        "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+      }
+    },
+    "lahiri_kali_tt_hypothesis": {
+      "2018_ESA": {
+        "label": "2018_ESA",
+        "source_opposition_ut_like": "2018-07-28T01:41:46",
+        "swiss_opposition_utc": "2018-07-27T20:20:21",
+        "source_minus_swiss_opposition_minutes": 321.4083505421877,
+        "at_source_opposition": {
+          "latitude_arcmin": 139.18650532204302,
+          "moon_diameter_arcmin": 29.31955479713756,
+          "shadow_diameter_arcmin": 74.71875690632078,
+          "inner_threshold_arcmin": 22.69960105459161,
+          "outer_threshold_arcmin": 52.01915585172917,
+          "window_minimum_arcmin": 138.82103888739698,
+          "minimum_minus_inner_arcmin": 116.12143783280537,
+          "minimum_minus_outer_arcmin": 86.80188303566781,
+          "classification": "no_umbral_candidate"
+        },
+        "at_evidence_time": {
+          "source_phase_deg": -2.152988348442193,
+          "source_latitude_arcmin": 148.57619990295373,
+          "fixed_diameter_separation_arcmin": 196.8811290101281,
+          "minus_inner_arcmin": 174.18152795553647,
+          "minus_outer_arcmin": 144.86197315839894,
+          "classification": "no_umbra"
+        },
+        "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+      },
+      "2022_NASA_USGS": {
+        "label": "2022_NASA_USGS",
+        "source_opposition_ut_like": "2022-05-16T15:44:41",
+        "swiss_opposition_utc": "2022-05-16T04:14:09",
+        "source_minus_swiss_opposition_minutes": 690.5261801183224,
+        "at_source_opposition": {
+          "latitude_arcmin": 119.79515259601826,
+          "moon_diameter_arcmin": 33.621902313281595,
+          "shadow_diameter_arcmin": 88.77291236612989,
+          "inner_threshold_arcmin": 27.575505026424146,
+          "outer_threshold_arcmin": 61.19740733970574,
+          "window_minimum_arcmin": 119.45266785969599,
+          "minimum_minus_inner_arcmin": 91.87716283327185,
+          "minimum_minus_outer_arcmin": 58.25526051999025,
+          "classification": "no_umbral_candidate"
+        },
+        "at_evidence_time": {
+          "source_phase_deg": -6.087299096659223,
+          "source_latitude_arcmin": 146.6752695044447,
+          "fixed_diameter_separation_arcmin": 393.58911536789094,
+          "minus_inner_arcmin": 366.0136103414668,
+          "minus_outer_arcmin": 332.3917080281852,
+          "classification": "no_umbra"
+        },
+        "qualification": "Nominal clock treated as UT; sampled source window with fixed opposition diameters and source longitude rate, dynamic node and latitude; no certified observed contacts."
+      }
+    }
+  },
+  "baseline_changed": false,
+  "ss_constants_changed": false,
+  "limitations": [
+    "Kali nominal JD treated first as UT, then as TT; TT experiment is sensitivity only and neither historical instant is certified.",
+    "Swiss ancient celestial state is reconstructed; mean lunar node and apsides are analytical points, not directly observed.",
+    "The Swiss mean apsides are assumed equivalent to SS mandoccas and both models to have a common Lahiri physical ecliptic plane; unverified.",
+    "Unmodified SS rates propagated; experimental epoch inputs alter the initial state but do not alter constants or the source baseline.",
+    "Phase roots and fixed-opposition-diameter sampled windows are model calculations, not observed contact times or precise visibility tests.",
+    "UT versus TT at an ancient epoch illustrates sensitivity, not an uncertainty interval or confidence bound."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "interval": "1500–2026, proleptic Gregorian",
+  "event_count": 1255,
+  "ss_seeded_by_swiss": false,
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "reference": "Swiss Ephemeris 2.10.03 global solar eclipses",
+  "century_groups": [
+    {
+      "years": "1500–1599",
+      "n": 228,
+      "mean_conjunction_min": -14.634581184700915,
+      "mean_abs_conjunction_min": 18.811725670177687,
+      "mean_abs_lat_arcmin": 8.110876332810006,
+      "mean_node_deg": 2.6642800451187267,
+      "mean_apsis_deg": 3.060681527016549
+    },
+    {
+      "years": "1600–1699",
+      "n": 247,
+      "mean_conjunction_min": -16.536007677977867,
+      "mean_abs_conjunction_min": 23.027797037893944,
+      "mean_abs_lat_arcmin": 10.679210868285438,
+      "mean_node_deg": 2.943433452683236,
+      "mean_apsis_deg": 3.625577677515369
+    },
+    {
+      "years": "1700–1799",
+      "n": 252,
+      "mean_conjunction_min": -16.865544563957624,
+      "mean_abs_conjunction_min": 28.35679274584566,
+      "mean_abs_lat_arcmin": 12.845236646897167,
+      "mean_node_deg": 3.214920489746284,
+      "mean_apsis_deg": 4.200325457364761
+    },
+    {
+      "years": "1800–1899",
+      "n": 242,
+      "mean_conjunction_min": -17.365027118074007,
+      "mean_abs_conjunction_min": 32.87641081374046,
+      "mean_abs_lat_arcmin": 15.266660323422261,
+      "mean_node_deg": 3.4830213968347024,
+      "mean_apsis_deg": 4.798461793546188
+    },
+    {
+      "years": "1900–1999",
+      "n": 226,
+      "mean_conjunction_min": -18.868269746612132,
+      "mean_abs_conjunction_min": 39.45026431892034,
+      "mean_abs_lat_arcmin": 17.77818069536499,
+      "mean_node_deg": 3.749043237097564,
+      "mean_apsis_deg": 5.419751704507591
+    },
+    {
+      "years": "2000–2026",
+      "n": 60,
+      "mean_conjunction_min": -17.7937630712986,
+      "mean_abs_conjunction_min": 40.21225764602423,
+      "mean_abs_lat_arcmin": 19.110126618115785,
+      "mean_node_deg": 3.918396470812163,
+      "mean_apsis_deg": 5.827445191821667
+    }
+  ],
+  "limitations": "Reference solar eclipses only; no completeness or false-positive scan, observer, local visibility, or SS solar eclipse type. Phase roots are geocentric conjunction, not eclipse maximum/contact. Swiss model is not an observation. SS nominal JD assumed UT; frame and time-scale uncertainties remain."
+}

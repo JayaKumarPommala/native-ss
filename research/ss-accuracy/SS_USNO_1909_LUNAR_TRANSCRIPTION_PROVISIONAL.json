@@ -1,0 +1,26 @@
+{
+  "status": "PROVISIONAL_TRANSCRIPTION_NOT_INITIALIZATION_READY",
+  "source": "https://articles.adsabs.harvard.edu/pdf/1920PUSNO...9A...1.#page=37",
+  "record": "Results of Observations of the Sun, Moon, and Planets, page A37, year 1909",
+  "qualification": "Search-extracted text; scanned images not visually collated. Tabulated decimal dates, equatorial frame, time scale, topocentric/geocentric reduction and uncertainty need primary-source authentication. Not an SS initializer input.",
+  "rows": [
+    {
+      "printed_date": "1909 May 28.3",
+      "observer": "P.",
+      "apparent_center_ra": "12 03 03.27",
+      "apparent_center_declination": "+05 17 31.3"
+    },
+    {
+      "printed_date": "1909 May 29.3",
+      "observer": "L.",
+      "apparent_center_ra": "12 47 22.26",
+      "apparent_center_declination": "+00 08 14.4"
+    },
+    {
+      "printed_date": "1909 May 30.4",
+      "observer": "P.",
+      "apparent_center_ra": "13 32 06.83",
+      "apparent_center_declination": "-05 04 24.7"
+    }
+  ]
+}

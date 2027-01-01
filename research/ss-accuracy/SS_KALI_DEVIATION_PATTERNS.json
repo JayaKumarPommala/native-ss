@@ -1,0 +1,98 @@
+{
+  "endpoint_kali0": {
+    "phase_deg": -6.37329081303028,
+    "node_deg": -13.727061756733548
+  },
+  "annual_snapshots": [
+    {
+      "astronomical_year": -2000,
+      "phase_annual_mean_deg": -3.8831694011534017,
+      "node_july1_deg": -9.266252725544177,
+      "sample_count": 37
+    },
+    {
+      "astronomical_year": -1000,
+      "phase_annual_mean_deg": -2.0322813438928162,
+      "node_july1_deg": -5.51007290459637,
+      "sample_count": 36
+    },
+    {
+      "astronomical_year": 0,
+      "phase_annual_mean_deg": -0.8286008995471985,
+      "node_july1_deg": -2.054897454963907,
+      "sample_count": 37
+    },
+    {
+      "astronomical_year": 500,
+      "phase_annual_mean_deg": -0.3352755313433013,
+      "node_july1_deg": -0.44501524146949123,
+      "sample_count": 37
+    },
+    {
+      "astronomical_year": 1000,
+      "phase_annual_mean_deg": -0.04034648517872975,
+      "node_july1_deg": 1.0824329337815755,
+      "sample_count": 37
+    },
+    {
+      "astronomical_year": 1500,
+      "phase_annual_mean_deg": 0.17667821123850935,
+      "node_july1_deg": 2.526782389957873,
+      "sample_count": 37
+    },
+    {
+      "astronomical_year": 1900,
+      "phase_annual_mean_deg": 0.13697872386375506,
+      "node_july1_deg": 3.6203407282879994,
+      "sample_count": 37
+    },
+    {
+      "astronomical_year": 2026,
+      "phase_annual_mean_deg": 0.10963787079830846,
+      "node_july1_deg": 3.953296720957553,
+      "sample_count": 37
+    }
+  ],
+  "root_period": {
+    "start": "2000-01-21",
+    "end": "2026-12-24",
+    "samples": 334,
+    "lags": [
+      {
+        "full_moon_lag": 6,
+        "pairs": 328,
+        "pearson_correlation": -0.7791367159803518,
+        "mean_elapsed_days": 177.18987653407456,
+        "mean_absolute_difference_minutes": 80.22103134997008
+      },
+      {
+        "full_moon_lag": 14,
+        "pairs": 320,
+        "pearson_correlation": 0.899377280639846,
+        "mean_elapsed_days": 413.42767480088366,
+        "mean_absolute_difference_minutes": 18.688498086528853
+      },
+      {
+        "full_moon_lag": 28,
+        "pairs": 306,
+        "pearson_correlation": 0.9174178472769904,
+        "mean_elapsed_days": 826.8548545369717,
+        "mean_absolute_difference_minutes": 16.048578052398035
+      }
+    ]
+  },
+  "ss_fixed_mean_motion_periods_days": {
+    "synodic": 29.530587946071716,
+    "anomalistic": 27.554599899383803,
+    "fourteen_synodic": 413.42823124500404,
+    "fifteen_anomalistic": 413.31899849075705,
+    "cycle_difference_minutes": 157.29516611566396
+  },
+  "qualifications": [
+    "All residuals compare SS with Swiss, not measurements.",
+    "Annual phase values and July 1 mean-node values are sampled at different times.",
+    "Source time and physical plane equivalence are unverified, especially at Kali.",
+    "Lag analysis covers only 2000\u20132026; overlapping pairs and post-exploration lags do not establish a statistically independent cycle.",
+    "An approximate source anomaly recurrence does not imply exactly recurring physical eclipse errors."
+  ]
+}

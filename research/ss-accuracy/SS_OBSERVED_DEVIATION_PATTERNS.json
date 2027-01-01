@@ -1,0 +1,245 @@
+{
+  "event_2025": {
+    "contacts": [
+      {
+        "contact": "U1",
+        "observed_ut": "05:09:15",
+        "source_nominal_jd": "73822460662935287185523/30000000000000000",
+        "source_minus_observed_minutes": -37.4291062150949,
+        "stored_swiss_minus_observed_seconds": 23.753240704536438
+      },
+      {
+        "contact": "U2",
+        "observed_ut": "06:26:05",
+        "source_nominal_jd": null,
+        "source_minus_observed_minutes": null,
+        "stored_swiss_minus_observed_seconds": 1.522381603717804
+      },
+      {
+        "contact": "U3",
+        "observed_ut": "07:31:35",
+        "source_nominal_jd": null,
+        "source_minus_observed_minutes": null,
+        "stored_swiss_minus_observed_seconds": -8.508503437042236
+      },
+      {
+        "contact": "U4",
+        "observed_ut": "08:47:50",
+        "source_nominal_jd": "147644927975433307227541/60000000000000000",
+        "source_minus_observed_minutes": -96.42293395987235,
+        "stored_swiss_minus_observed_seconds": 3.6174416542053223
+      }
+    ],
+    "source_minus_observed_umbral_duration_minutes": -58.993827744777455,
+    "source_minus_observed_contact_midpoint_minutes": -66.92602008748362,
+    "half_duration_difference_minutes": -29.496913872388728,
+    "qualification": "Observed UT uncertainty unspecified. Source nominal JD treated as UT-like. U2/U3 are NO_SEED, not zero residual or global exclusion. Midpoint is not opposition."
+  },
+  "event_2022_craters": {
+    "entries": [
+      {
+        "feature": "Grimaldi",
+        "observed_ut": "09:09:38",
+        "st_predicted_ut": "09:10",
+        "prediction_minus_observation_seconds": 22.0
+      },
+      {
+        "feature": "Billy",
+        "observed_ut": "09:13:53",
+        "st_predicted_ut": "09:14",
+        "prediction_minus_observation_seconds": 7.0
+      },
+      {
+        "feature": "Kepler",
+        "observed_ut": "09:19:33",
+        "st_predicted_ut": "09:20",
+        "prediction_minus_observation_seconds": 27.0
+      },
+      {
+        "feature": "Aristarchus",
+        "observed_ut": "09:21:22",
+        "st_predicted_ut": "09:21",
+        "prediction_minus_observation_seconds": -22.0
+      },
+      {
+        "feature": "Campanus",
+        "observed_ut": "09:23:58",
+        "st_predicted_ut": "09:24",
+        "prediction_minus_observation_seconds": 2.0
+      },
+      {
+        "feature": "Copernicus",
+        "observed_ut": "09:29:04",
+        "st_predicted_ut": "09:29",
+        "prediction_minus_observation_seconds": -4.0
+      },
+      {
+        "feature": "Pytheas",
+        "observed_ut": "09:31:01",
+        "st_predicted_ut": "09:31",
+        "prediction_minus_observation_seconds": -1.0
+      },
+      {
+        "feature": "Birt",
+        "observed_ut": "09:32:19",
+        "st_predicted_ut": "09:32",
+        "prediction_minus_observation_seconds": -19.0
+      },
+      {
+        "feature": "Tycho",
+        "observed_ut": "09:33:08",
+        "st_predicted_ut": "09:33",
+        "prediction_minus_observation_seconds": -8.0
+      },
+      {
+        "feature": "Harpalus",
+        "observed_ut": "09:37:11",
+        "st_predicted_ut": "09:37",
+        "prediction_minus_observation_seconds": -11.0
+      },
+      {
+        "feature": "Timocharis",
+        "observed_ut": "09:36:40",
+        "st_predicted_ut": "09:37",
+        "prediction_minus_observation_seconds": 20.0
+      },
+      {
+        "feature": "Pico",
+        "observed_ut": "09:44:59",
+        "st_predicted_ut": "09:45",
+        "prediction_minus_observation_seconds": 1.0
+      },
+      {
+        "feature": "Manilius",
+        "observed_ut": "09:45:57",
+        "st_predicted_ut": "09:46",
+        "prediction_minus_observation_seconds": 3.0
+      },
+      {
+        "feature": "Plato",
+        "observed_ut": "09:46:50",
+        "st_predicted_ut": "09:47",
+        "prediction_minus_observation_seconds": 10.0
+      },
+      {
+        "feature": "Dionysius",
+        "observed_ut": "09:48:39",
+        "st_predicted_ut": "09:48",
+        "prediction_minus_observation_seconds": -39.0
+      },
+      {
+        "feature": "Menelaeus",
+        "observed_ut": "09:49:42",
+        "st_predicted_ut": "09:50",
+        "prediction_minus_observation_seconds": 18.0
+      },
+      {
+        "feature": "Plinius",
+        "observed_ut": "09:53:30",
+        "st_predicted_ut": "09:54",
+        "prediction_minus_observation_seconds": 30.0
+      },
+      {
+        "feature": "Eudoxus",
+        "observed_ut": "09:55:00",
+        "st_predicted_ut": "09:55",
+        "prediction_minus_observation_seconds": 0.0
+      },
+      {
+        "feature": "Censorinus",
+        "observed_ut": "09:56:25",
+        "st_predicted_ut": "09:56",
+        "prediction_minus_observation_seconds": -25.0
+      },
+      {
+        "feature": "Aristoteles",
+        "observed_ut": "09:56:56",
+        "st_predicted_ut": "09:57",
+        "prediction_minus_observation_seconds": 4.0
+      },
+      {
+        "feature": "Goclenius",
+        "observed_ut": "10:00:14",
+        "st_predicted_ut": "10:00",
+        "prediction_minus_observation_seconds": -14.0
+      },
+      {
+        "feature": "Taruntius",
+        "observed_ut": "10:03:12",
+        "st_predicted_ut": "10:03",
+        "prediction_minus_observation_seconds": -12.0
+      },
+      {
+        "feature": "Proclus",
+        "observed_ut": "10:05:02",
+        "st_predicted_ut": "10:05",
+        "prediction_minus_observation_seconds": -2.0
+      },
+      {
+        "feature": "Langrenus",
+        "observed_ut": "10:06:55",
+        "st_predicted_ut": "10:07",
+        "prediction_minus_observation_seconds": 5.0
+      }
+    ],
+    "exits": [
+      {
+        "feature": "Harpalus",
+        "observed_ut": "11:46:49",
+        "st_predicted_ut": "11:47",
+        "prediction_minus_observation_seconds": 11.0
+      },
+      {
+        "feature": "Aristarchus",
+        "observed_ut": "11:48:17",
+        "st_predicted_ut": "11:49",
+        "prediction_minus_observation_seconds": 43.0
+      },
+      {
+        "feature": "Grimaldi",
+        "observed_ut": "11:50:20",
+        "st_predicted_ut": "11:50",
+        "prediction_minus_observation_seconds": -20.0
+      },
+      {
+        "feature": "Kepler",
+        "observed_ut": "11:54:50",
+        "st_predicted_ut": "11:55",
+        "prediction_minus_observation_seconds": 10.0
+      },
+      {
+        "feature": "Plato",
+        "observed_ut": "11:55:54",
+        "st_predicted_ut": "11:55",
+        "prediction_minus_observation_seconds": -54.0
+      },
+      {
+        "feature": "Billy",
+        "observed_ut": "11:56:40",
+        "st_predicted_ut": "11:57",
+        "prediction_minus_observation_seconds": 20.0
+      },
+      {
+        "feature": "Pico",
+        "observed_ut": "11:57:29",
+        "st_predicted_ut": "11:57",
+        "prediction_minus_observation_seconds": -29.0
+      }
+    ],
+    "entry_summary": {
+      "n": 24,
+      "mean_seconds": -0.3333333333333333,
+      "median_seconds": 0.5,
+      "min_seconds": -39.0,
+      "max_seconds": 30.0
+    },
+    "exit_summary": {
+      "n": 7,
+      "mean_seconds": -2.7142857142857144,
+      "median_seconds": 10.0,
+      "min_seconds": -54.0,
+      "max_seconds": 43.0
+    },
+    "qualification": "These predictions are Sky & Telescope, not SS. Predicted times print to minutes; observer timing and visual shadow-edge uncertainty are unstated. Craters are not lunar-limb contacts."
+  }
+}

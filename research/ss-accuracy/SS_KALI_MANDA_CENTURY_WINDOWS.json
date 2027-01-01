@@ -1,0 +1,2918 @@
+{
+  "status": "COMPUTED_MODEL_COMPARISON",
+  "swiss_version": "2.10.03",
+  "source_version": "R94_NOMINAL_JD / UNVE_R94_DECLARED",
+  "source_epoch_jd": "6355425127/10800",
+  "reference_flags": 65602,
+  "reference": "Swiss Lahiri geocentric apparent NONUT; file-backed Sun/Moon",
+  "ss_seeded_with_swiss": false,
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "ephemeris_data_source": "aloistr/swisseph commit 7311318f62f59e7b91d2021415d80cbcd86579e0",
+  "file_sha256": {
+    "semo_00.se1": "4b4cc4d2894130f006ab872f1e2c365883bc7354d63c9ca6491271ad3b8effe4",
+    "semo_06.se1": "3ab86918312d125cbadc10e087237a7f30254a206925f769123027c367fd15ac",
+    "semo_12.se1": "1c65fdbb854f350d3de36afc3e4ac126a53f360ae4f6dcb57beed7c690e7eb61",
+    "semo_18.se1": "1ca07bd67c24374d77226180c20a4f9996cba013697894810518e7eb582ca4f7",
+    "semom06.se1": "d21bb9968c97c0647088aaa4af402dee22706f327b2bedd67685623738ebd54b",
+    "semom12.se1": "4f88cf96ed6a0069e24a6525c404f6ce1a749acf281451819915e123e1af7408",
+    "semom18.se1": "e3920cb18cbf756737c8429af100f6ca90a498761c65e3b87262e879c22f0566",
+    "semom24.se1": "90c9803cce19d2e4cdbf60b8161ef6699f1c6b25fc01c33f2bad84cf00bc87b7",
+    "semom30.se1": "9798e8b1fe32e76798681cf2a6e9e1d93a37674588ee2d25d8c944df52351bcd",
+    "semom36.se1": "950dbc6bd68137376872b2c684a5bf01c4556e323c2fa6a8c693610e4c777638",
+    "sepl_00.se1": "4e587f5e12e2efc8aa223523077f0b73ea8003ba84a3128ac7e775dec3ac47b1",
+    "sepl_06.se1": "1858248a77517bcb430b701a493df52b34aeaf47473ae1945e8e85a0681a3bc1",
+    "sepl_12.se1": "4f7e31c95c0ad33161072a9d33b2ad20fc3db3069ef28f6455d877862bff3a6e",
+    "sepl_18.se1": "9f057b316b1890a7f9340d0bf92db96edbab4939dbcc54762b62f6a70a059eb0",
+    "seplm06.se1": "81b6ec1388fc889d8bbeb814fb6de87843c5ec0470dead13d5cb885e2bace3d8",
+    "seplm12.se1": "245a9e3857da322c52f353d4249b96c762027b4c8b066522d2c014fe8f6c21ad",
+    "seplm18.se1": "492152385205e26ffbb3ff2a6f9f466ec817f162a4c9a1fa373a5d7b417a5e40",
+    "seplm24.se1": "43541a5446be76a086282da86514df8fbc0588ef99dbc37fb38f9fc6137d762d",
+    "seplm30.se1": "9432da91a0e0f4486b45c04030d1a89453f5fb1598c8b4f02d41d089a218fb01",
+    "seplm36.se1": "c1cd46b32bc43322a4e7723bd9399edbd3f982fc929c9356f1035b0a1d09f05d"
+  },
+  "mean_synodic_days": 29.530587946071716,
+  "mean_anomalistic_days": 27.554599899383803,
+  "fourteen_minus_fifteen_cycle_minutes": 157.29516611566396,
+  "windows": [
+    {
+      "window": "KALI_0",
+      "start_jd": 588465.289537037,
+      "end_jd": 590656.744537037,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8937609289783237,
+          "mean_elapsed_days": 29.525841903746805,
+          "mean_abs_difference_minutes": 39.003944828442926,
+          "mean_abs_anomaly_difference_deg": 25.754216144015516
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8666530761000157,
+          "mean_elapsed_days": 177.20080114923493,
+          "mean_abs_difference_minutes": 167.5499952253064,
+          "mean_abs_anomaly_difference_deg": 155.12301563672068
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9052039950512162,
+          "mean_elapsed_days": 383.9032116496981,
+          "mean_abs_difference_minutes": 37.290382627397776,
+          "mean_abs_anomaly_difference_deg": 24.31635013571481
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9738511815277792,
+          "mean_elapsed_days": 413.42611238462655,
+          "mean_abs_difference_minutes": 19.350495563820004,
+          "mean_abs_anomaly_difference_deg": 1.6359690356537817
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8534253172907964,
+          "mean_elapsed_days": 442.95159705793606,
+          "mean_abs_difference_minutes": 44.91489541732659,
+          "mean_abs_anomaly_difference_deg": 27.148988667509098
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9732938545069688,
+          "mean_elapsed_days": 826.8525836584614,
+          "mean_abs_difference_minutes": 24.323158735490363,
+          "mean_abs_anomaly_difference_deg": 3.078121555254558
+        }
+      },
+      "mean_residual_minutes": 733.3436091634369,
+      "mean_node_residual_deg": -13.714519380482212,
+      "mean_apogee_residual_deg": -1.6343943184135439
+    },
+    {
+      "window": "-3000",
+      "start_jd": 625332.5,
+      "end_jd": 627523.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.8926367251149526,
+          "mean_elapsed_days": 29.53835458579989,
+          "mean_abs_difference_minutes": 40.58058712706977,
+          "mean_abs_anomaly_difference_deg": 25.917693950105296
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.8749821320254655,
+          "mean_elapsed_days": 177.174013372018,
+          "mean_abs_difference_minutes": 172.38995314049333,
+          "mean_abs_anomaly_difference_deg": 154.77303415150166
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.9182423631657796,
+          "mean_elapsed_days": 383.88973383425974,
+          "mean_abs_difference_minutes": 36.62957347899435,
+          "mean_abs_anomaly_difference_deg": 24.492437379728567
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.9765216957641525,
+          "mean_elapsed_days": 413.43093469550024,
+          "mean_abs_difference_minutes": 18.754626157403482,
+          "mean_abs_anomaly_difference_deg": 1.6863356242650183
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.8410553968172866,
+          "mean_elapsed_days": 442.9698499791906,
+          "mean_abs_difference_minutes": 48.571740503422916,
+          "mean_abs_anomaly_difference_deg": 27.38746252225497
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.969769932552284,
+          "mean_elapsed_days": 826.8604042567263,
+          "mean_abs_difference_minutes": 24.039196133058756,
+          "mean_abs_anomaly_difference_deg": 3.172277723516546
+        }
+      },
+      "mean_residual_minutes": 713.5048138260842,
+      "mean_node_residual_deg": -13.292518685012192,
+      "mean_apogee_residual_deg": -1.9344816092269645
+    },
+    {
+      "window": "-2900",
+      "start_jd": 661856.5,
+      "end_jd": 664047.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.894401947720983,
+          "mean_elapsed_days": 29.52347720012209,
+          "mean_abs_difference_minutes": 36.7371561689532,
+          "mean_abs_anomaly_difference_deg": 25.723321363906745
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8489728980098996,
+          "mean_elapsed_days": 177.19430171226165,
+          "mean_abs_difference_minutes": 157.8964815332609,
+          "mean_abs_anomaly_difference_deg": 155.0381006926092
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8722791871260361,
+          "mean_elapsed_days": 383.90983301512404,
+          "mean_abs_difference_minutes": 39.70189482004183,
+          "mean_abs_anomaly_difference_deg": 24.22984220011979
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9658488345763163,
+          "mean_elapsed_days": 413.42862618959043,
+          "mean_abs_difference_minutes": 20.35401252284646,
+          "mean_abs_anomaly_difference_deg": 1.6073421377650632
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8819911331102931,
+          "mean_elapsed_days": 442.9498799499144,
+          "mean_abs_difference_minutes": 36.91617880269127,
+          "mean_abs_anomaly_difference_deg": 27.12655470407035
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9649028626596002,
+          "mean_elapsed_days": 826.8554240719379,
+          "mean_abs_difference_minutes": 19.733192112053867,
+          "mean_abs_anomaly_difference_deg": 3.063592507530472
+        }
+      },
+      "mean_residual_minutes": 673.5133974901023,
+      "mean_node_residual_deg": -12.876855121745388,
+      "mean_apogee_residual_deg": -2.2181266993865973
+    },
+    {
+      "window": "-2800",
+      "start_jd": 698380.5,
+      "end_jd": 700572.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8879766689652617,
+          "mean_elapsed_days": 29.527991626296856,
+          "mean_abs_difference_minutes": 40.119158827431804,
+          "mean_abs_anomaly_difference_deg": 25.78230220298859
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8626738905506592,
+          "mean_elapsed_days": 177.1797352302768,
+          "mean_abs_difference_minutes": 167.211339978556,
+          "mean_abs_anomaly_difference_deg": 154.84779005359232
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8981999566752619,
+          "mean_elapsed_days": 383.89682528660364,
+          "mean_abs_difference_minutes": 38.65550702010266,
+          "mean_abs_anomaly_difference_deg": 24.399787773061558
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9664852800032037,
+          "mean_elapsed_days": 413.4235095912164,
+          "mean_abs_difference_minutes": 21.96785442251712,
+          "mean_abs_anomaly_difference_deg": 1.5048900470424935
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8343399696767243,
+          "mean_elapsed_days": 442.95035424008887,
+          "mean_abs_difference_minutes": 47.19156431981315,
+          "mean_abs_anomaly_difference_deg": 27.13275129058806
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9635963598498314,
+          "mean_elapsed_days": 826.8439567119425,
+          "mean_abs_difference_minutes": 24.073122081387304,
+          "mean_abs_anomaly_difference_deg": 2.8665955355392345
+        }
+      },
+      "mean_residual_minutes": 650.6051425879972,
+      "mean_node_residual_deg": -12.463550695426699,
+      "mean_apogee_residual_deg": -2.485144318701519
+    },
+    {
+      "window": "-2700",
+      "start_jd": 734905.5,
+      "end_jd": 737096.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8966262395373181,
+          "mean_elapsed_days": 29.538301013898078,
+          "mean_abs_difference_minutes": 41.22740952706296,
+          "mean_abs_anomaly_difference_deg": 25.916994034844077
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8840089334668458,
+          "mean_elapsed_days": 177.15807591358657,
+          "mean_abs_difference_minutes": 181.04729051975642,
+          "mean_abs_anomaly_difference_deg": 154.56481174736516
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9240758706853335,
+          "mean_elapsed_days": 383.88541445887046,
+          "mean_abs_difference_minutes": 36.31296034902334,
+          "mean_abs_anomaly_difference_deg": 24.548869886413733
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9741687830923047,
+          "mean_elapsed_days": 413.427767121689,
+          "mean_abs_difference_minutes": 20.1102830870077,
+          "mean_abs_anomaly_difference_deg": 1.623482066206193
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8337510652785178,
+          "mean_elapsed_days": 442.9662748994523,
+          "mean_abs_difference_minutes": 52.6946627418116,
+          "mean_abs_anomaly_difference_deg": 27.3407542153369
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9603982224582798,
+          "mean_elapsed_days": 826.8526832309941,
+          "mean_abs_difference_minutes": 25.942675299618553,
+          "mean_abs_anomaly_difference_deg": 3.0500810944716696
+        }
+      },
+      "mean_residual_minutes": 631.4839080972848,
+      "mean_node_residual_deg": -12.053768408661918,
+      "mean_apogee_residual_deg": -2.7350105602466543
+    },
+    {
+      "window": "-2600",
+      "start_jd": 771429.5,
+      "end_jd": 773620.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8904916656242602,
+          "mean_elapsed_days": 29.527857099040986,
+          "mean_abs_difference_minutes": 37.97189286463473,
+          "mean_abs_anomaly_difference_deg": 25.780544608543273
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8568594872099154,
+          "mean_elapsed_days": 177.18792576873537,
+          "mean_abs_difference_minutes": 159.16039396351312,
+          "mean_abs_anomaly_difference_deg": 154.95479918654596
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8793573354343166,
+          "mean_elapsed_days": 383.90563713291425,
+          "mean_abs_difference_minutes": 39.4998209688385,
+          "mean_abs_anomaly_difference_deg": 24.28466127215266
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9750743676671364,
+          "mean_elapsed_days": 413.4314058454649,
+          "mean_abs_difference_minutes": 17.162800854071975,
+          "mean_abs_anomaly_difference_deg": 1.6962137344691295
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8690747074107772,
+          "mean_elapsed_days": 442.9573948134558,
+          "mean_abs_difference_minutes": 39.586558801327214,
+          "mean_abs_anomaly_difference_deg": 27.22473616497678
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9753274326081023,
+          "mean_elapsed_days": 826.8610852960365,
+          "mean_abs_difference_minutes": 19.392530954969317,
+          "mean_abs_anomaly_difference_deg": 3.18624152422568
+        }
+      },
+      "mean_residual_minutes": 594.5947985841918,
+      "mean_node_residual_deg": -11.645823083962581,
+      "mean_apogee_residual_deg": -2.9701513130191715
+    },
+    {
+      "window": "-2500",
+      "start_jd": 807953.5,
+      "end_jd": 810144.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8963402509038108,
+          "mean_elapsed_days": 29.524342842972583,
+          "mean_abs_difference_minutes": 37.69648717945977,
+          "mean_abs_anomaly_difference_deg": 25.734630961120438
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8693869120976937,
+          "mean_elapsed_days": 177.19620073421666,
+          "mean_abs_difference_minutes": 163.70205427602153,
+          "mean_abs_anomaly_difference_deg": 155.06291135602237
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8919691603938839,
+          "mean_elapsed_days": 383.9054548239763,
+          "mean_abs_difference_minutes": 38.12765448033566,
+          "mean_abs_anomaly_difference_deg": 24.287043132772418
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.973060855803084,
+          "mean_elapsed_days": 413.42566699255065,
+          "mean_abs_difference_minutes": 19.124592673033476,
+          "mean_abs_anomaly_difference_deg": 1.5623640733979538
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.867794756608968,
+          "mean_elapsed_days": 442.9484364778786,
+          "mean_abs_difference_minutes": 41.18842485913281,
+          "mean_abs_anomaly_difference_deg": 27.107695786309936
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9720497569445136,
+          "mean_elapsed_days": 826.849576351901,
+          "mean_abs_difference_minutes": 21.71562988675483,
+          "mean_abs_anomaly_difference_deg": 2.977539050561562
+        }
+      },
+      "mean_residual_minutes": 566.0356530841641,
+      "mean_node_residual_deg": -11.24043706006871,
+      "mean_apogee_residual_deg": -3.188402008712086
+    },
+    {
+      "window": "-2400",
+      "start_jd": 844477.5,
+      "end_jd": 846669.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.8924995832026775,
+          "mean_elapsed_days": 29.53852371619448,
+          "mean_abs_difference_minutes": 41.93702197910564,
+          "mean_abs_anomaly_difference_deg": 25.919903633507573
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.8769429559934379,
+          "mean_elapsed_days": 177.16823748247091,
+          "mean_abs_difference_minutes": 178.79022523598826,
+          "mean_abs_anomaly_difference_deg": 154.69757233222896
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.9175000855055255,
+          "mean_elapsed_days": 383.88421170056927,
+          "mean_abs_difference_minutes": 37.32616283329985,
+          "mean_abs_anomaly_difference_deg": 24.564583886573782
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.969675569065686,
+          "mean_elapsed_days": 413.4254394674017,
+          "mean_abs_difference_minutes": 22.029524912721797,
+          "mean_abs_anomaly_difference_deg": 1.517270367702123
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.8261671010449286,
+          "mean_elapsed_days": 442.96457260051585,
+          "mean_abs_difference_minutes": 52.77794719208032,
+          "mean_abs_anomaly_difference_deg": 27.318513732131457
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.9563915293378065,
+          "mean_elapsed_days": 826.8481258261637,
+          "mean_abs_difference_minutes": 24.403105879083594,
+          "mean_abs_anomaly_difference_deg": 2.9121586010391822
+        }
+      },
+      "mean_residual_minutes": 552.9664940133691,
+      "mean_node_residual_deg": -10.838626005673337,
+      "mean_apogee_residual_deg": -3.3884720087926365
+    },
+    {
+      "window": "-2300",
+      "start_jd": 881002.5,
+      "end_jd": 883193.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.888870811759397,
+          "mean_elapsed_days": 29.529573144155158,
+          "mean_abs_difference_minutes": 39.9264539959394,
+          "mean_abs_anomaly_difference_deg": 25.802964685161598
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8656355040056547,
+          "mean_elapsed_days": 177.17486784907797,
+          "mean_abs_difference_minutes": 164.53014820622388,
+          "mean_abs_anomaly_difference_deg": 154.7841978679921
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8967101030556011,
+          "mean_elapsed_days": 383.90150500571576,
+          "mean_abs_difference_minutes": 38.35883095891016,
+          "mean_abs_anomaly_difference_deg": 24.338647386814866
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9735148128773861,
+          "mean_elapsed_days": 413.4297381943344,
+          "mean_abs_difference_minutes": 19.295360748656094,
+          "mean_abs_anomaly_difference_deg": 1.63884946229781
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8458580044147962,
+          "mean_elapsed_days": 442.9564401659408,
+          "mean_abs_difference_minutes": 45.66132348283367,
+          "mean_abs_anomaly_difference_deg": 27.212263724647194
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9732950145959955,
+          "mean_elapsed_days": 826.8547130872257,
+          "mean_abs_difference_minutes": 21.286582264077403,
+          "mean_abs_anomaly_difference_deg": 3.0699246207729955
+        }
+      },
+      "mean_residual_minutes": 519.219550020439,
+      "mean_node_residual_deg": -10.43909552607146,
+      "mean_apogee_residual_deg": -3.576595781074144
+    },
+    {
+      "window": "-2200",
+      "start_jd": 917526.5,
+      "end_jd": 919717.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8984216898493371,
+          "mean_elapsed_days": 29.523334774375282,
+          "mean_abs_difference_minutes": 36.54999930079873,
+          "mean_abs_anomaly_difference_deg": 25.721460575891406
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8677939030540842,
+          "mean_elapsed_days": 177.1925619995848,
+          "mean_abs_difference_minutes": 161.43058866673314,
+          "mean_abs_anomaly_difference_deg": 155.01537140001133
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8845301785701158,
+          "mean_elapsed_days": 383.909067875782,
+          "mean_abs_difference_minutes": 38.31800314826799,
+          "mean_abs_anomaly_difference_deg": 24.23983872211395
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9763700787476757,
+          "mean_elapsed_days": 413.4266965255898,
+          "mean_abs_difference_minutes": 17.373804506845772,
+          "mean_abs_anomaly_difference_deg": 1.6298794737404567
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8872836442948093,
+          "mean_elapsed_days": 442.9464592588296,
+          "mean_abs_difference_minutes": 36.88861032821617,
+          "mean_abs_anomaly_difference_deg": 27.081863480237473
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9770626163426834,
+          "mean_elapsed_days": 826.8483868056412,
+          "mean_abs_difference_minutes": 16.633565915424537,
+          "mean_abs_anomaly_difference_deg": 3.0124859178042427
+        }
+      },
+      "mean_residual_minutes": 488.69043904885245,
+      "mean_node_residual_deg": -10.042179521776003,
+      "mean_apogee_residual_deg": -3.7450642194956383
+    },
+    {
+      "window": "-2100",
+      "start_jd": 954050.5,
+      "end_jd": 956241.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8881870163763762,
+          "mean_elapsed_days": 29.533481027994764,
+          "mean_abs_difference_minutes": 41.381115184152776,
+          "mean_abs_anomaly_difference_deg": 25.854021067306082
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.86925303305464,
+          "mean_elapsed_days": 177.16292049562531,
+          "mean_abs_difference_minutes": 171.30577518933399,
+          "mean_abs_anomaly_difference_deg": 154.62810606263753
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9115516688982107,
+          "mean_elapsed_days": 383.88780443285987,
+          "mean_abs_difference_minutes": 37.870623273927656,
+          "mean_abs_anomaly_difference_deg": 24.517644949735615
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9738308483720455,
+          "mean_elapsed_days": 413.42307055938096,
+          "mean_abs_difference_minutes": 19.26632937323302,
+          "mean_abs_anomaly_difference_deg": 1.5318844258696889
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8353214353711381,
+          "mean_elapsed_days": 442.95595352247483,
+          "mean_abs_difference_minutes": 48.596588661104946,
+          "mean_abs_anomaly_difference_deg": 27.205905742667163
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9684319496791172,
+          "mean_elapsed_days": 826.8421768673326,
+          "mean_abs_difference_minutes": 21.146633599115454,
+          "mean_abs_anomaly_difference_deg": 2.871452041736561
+        }
+      },
+      "mean_residual_minutes": 476.63159105398165,
+      "mean_node_residual_deg": -9.647963508532758,
+      "mean_apogee_residual_deg": -3.8978517587880543
+    },
+    {
+      "window": "-2000",
+      "start_jd": 990574.5,
+      "end_jd": 992766.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8882625834119001,
+          "mean_elapsed_days": 29.534983909908963,
+          "mean_abs_difference_minutes": 41.1466921807254,
+          "mean_abs_anomaly_difference_deg": 25.87365617327413
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8709333917685983,
+          "mean_elapsed_days": 177.16342035216033,
+          "mean_abs_difference_minutes": 168.39682516943225,
+          "mean_abs_anomaly_difference_deg": 154.63463667291285
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9118042803792892,
+          "mean_elapsed_days": 383.89101382488667,
+          "mean_abs_difference_minutes": 35.93989616229398,
+          "mean_abs_anomaly_difference_deg": 24.475714341646164
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9689673037658285,
+          "mean_elapsed_days": 413.4287564551826,
+          "mean_abs_difference_minutes": 21.218772229738533,
+          "mean_abs_anomaly_difference_deg": 1.5697109643788962
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8349113369157483,
+          "mean_elapsed_days": 442.9636629128087,
+          "mean_abs_difference_minutes": 48.187854338942444,
+          "mean_abs_anomaly_difference_deg": 27.306628690209052
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9699164941240634,
+          "mean_elapsed_days": 826.85592157851,
+          "mean_abs_difference_minutes": 20.56552607363657,
+          "mean_abs_anomaly_difference_deg": 3.012820476829442
+        }
+      },
+      "mean_residual_minutes": 452.01938789111335,
+      "mean_node_residual_deg": -9.256458931485872,
+      "mean_apogee_residual_deg": -4.033134147016798
+    },
+    {
+      "window": "-1900",
+      "start_jd": 1027099.5,
+      "end_jd": 1029290.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8953926913866023,
+          "mean_elapsed_days": 29.52401272891319,
+          "mean_abs_difference_minutes": 36.05429493426664,
+          "mean_abs_anomaly_difference_deg": 25.730318031078536
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8429340622266486,
+          "mean_elapsed_days": 177.1956096705895,
+          "mean_abs_difference_minutes": 157.43037649293376,
+          "mean_abs_anomaly_difference_deg": 155.0551891279067
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8799013642926254,
+          "mean_elapsed_days": 383.91019554005663,
+          "mean_abs_difference_minutes": 38.11377097073881,
+          "mean_abs_anomaly_difference_deg": 24.225105823068425
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9693790484093056,
+          "mean_elapsed_days": 413.42930291552716,
+          "mean_abs_difference_minutes": 19.12338886130601,
+          "mean_abs_anomaly_difference_deg": 1.6140651107233457
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8802024835227552,
+          "mean_elapsed_days": 442.9505887047715,
+          "mean_abs_difference_minutes": 35.958921016525416,
+          "mean_abs_anomaly_difference_deg": 27.135814564414797
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9748697426891458,
+          "mean_elapsed_days": 826.8559915897837,
+          "mean_abs_difference_minutes": 16.486651145488672,
+          "mean_abs_anomaly_difference_deg": 3.0578210996611355
+        }
+      },
+      "mean_residual_minutes": 417.4067941861781,
+      "mean_node_residual_deg": -8.868386526231998,
+      "mean_apogee_residual_deg": -4.151200494230977
+    },
+    {
+      "window": "-1800",
+      "start_jd": 1063623.5,
+      "end_jd": 1065814.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.8856775032377567,
+          "mean_elapsed_days": 29.530228471295356,
+          "mean_abs_difference_minutes": 39.5838289420951,
+          "mean_abs_anomaly_difference_deg": 25.811526514082704
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.8631245577091055,
+          "mean_elapsed_days": 177.17268048267664,
+          "mean_abs_difference_minutes": 162.54391274050525,
+          "mean_abs_anomaly_difference_deg": 154.75561999319606
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.9017808682671835,
+          "mean_elapsed_days": 383.89508303191377,
+          "mean_abs_difference_minutes": 37.542728004196,
+          "mean_abs_anomaly_difference_deg": 24.42255027705642
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.976167347852155,
+          "mean_elapsed_days": 413.4245219280806,
+          "mean_abs_difference_minutes": 17.348112176920548,
+          "mean_abs_anomaly_difference_deg": 1.5997707236448442
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.8487227725099228,
+          "mean_elapsed_days": 442.95224148179403,
+          "mean_abs_difference_minutes": 44.273592218756676,
+          "mean_abs_anomaly_difference_deg": 27.157408045363738
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.9811992966444804,
+          "mean_elapsed_days": 826.842710744109,
+          "mean_abs_difference_minutes": 17.33586662627281,
+          "mean_abs_anomaly_difference_deg": 2.916012352164975
+        }
+      },
+      "mean_residual_minutes": 403.46288300156596,
+      "mean_node_residual_deg": -8.482723589461596,
+      "mean_apogee_residual_deg": -4.25177209090411
+    },
+    {
+      "window": "-1700",
+      "start_jd": 1100147.5,
+      "end_jd": 1102338.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8922341257622008,
+          "mean_elapsed_days": 29.53615670109627,
+          "mean_abs_difference_minutes": 39.92641490412085,
+          "mean_abs_anomaly_difference_deg": 25.88897865406149
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8741002626697478,
+          "mean_elapsed_days": 177.15216035720454,
+          "mean_abs_difference_minutes": 169.23104609581915,
+          "mean_abs_anomaly_difference_deg": 154.48752518519578
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.917403865441026,
+          "mean_elapsed_days": 383.88613134124466,
+          "mean_abs_difference_minutes": 34.375130500583374,
+          "mean_abs_anomaly_difference_deg": 24.539503840233063
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9731206716429629,
+          "mean_elapsed_days": 413.42529114932984,
+          "mean_abs_difference_minutes": 19.618442349135876,
+          "mean_abs_anomaly_difference_deg": 1.5533107019453964
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8443659308844421,
+          "mean_elapsed_days": 442.96051984611444,
+          "mean_abs_difference_minutes": 47.91269699774556,
+          "mean_abs_anomaly_difference_deg": 27.2655646205328
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9744310132304161,
+          "mean_elapsed_days": 826.8457154457093,
+          "mean_abs_difference_minutes": 18.99831225366696,
+          "mean_abs_anomaly_difference_deg": 2.9114667770154954
+        }
+      },
+      "mean_residual_minutes": 386.31572486178294,
+      "mean_node_residual_deg": -8.099663650487596,
+      "mean_apogee_residual_deg": -4.3352846234093745
+    },
+    {
+      "window": "-1600",
+      "start_jd": 1136671.5,
+      "end_jd": 1138863.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8897285762139132,
+          "mean_elapsed_days": 29.524477846062524,
+          "mean_abs_difference_minutes": 36.72964766927778,
+          "mean_abs_anomaly_difference_deg": 25.736394772343445
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8369796899477974,
+          "mean_elapsed_days": 177.1859927552355,
+          "mean_abs_difference_minutes": 154.62924381553688,
+          "mean_abs_anomaly_difference_deg": 154.92954442471222
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8872224825455879,
+          "mean_elapsed_days": 383.908533153773,
+          "mean_abs_difference_minutes": 37.065847202158366,
+          "mean_abs_anomaly_difference_deg": 24.246824848593842
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9657030389550516,
+          "mean_elapsed_days": 413.42868973216974,
+          "mean_abs_difference_minutes": 20.523169074207544,
+          "mean_abs_anomaly_difference_deg": 1.560494093913446
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8604785460651233,
+          "mean_elapsed_days": 442.94998505942806,
+          "mean_abs_difference_minutes": 38.906403889848015,
+          "mean_abs_anomaly_difference_deg": 27.12792795669787
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9764333856854199,
+          "mean_elapsed_days": 826.8533242166235,
+          "mean_abs_difference_minutes": 17.244561259513315,
+          "mean_abs_anomaly_difference_deg": 2.979349328572659
+        }
+      },
+      "mean_residual_minutes": 352.9599337601984,
+      "mean_node_residual_deg": -7.720078467599451,
+      "mean_apogee_residual_deg": -4.402389024747581
+    },
+    {
+      "window": "-1500",
+      "start_jd": 1173196.5,
+      "end_jd": 1175387.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8881885054946136,
+          "mean_elapsed_days": 29.52589646393229,
+          "mean_abs_difference_minutes": 36.50311571329016,
+          "mean_abs_anomaly_difference_deg": 25.754928971153166
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8416550101307815,
+          "mean_elapsed_days": 177.18153454018895,
+          "mean_abs_difference_minutes": 150.61989020008374,
+          "mean_abs_anomaly_difference_deg": 154.87129798225504
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8865013104497166,
+          "mean_elapsed_days": 383.9021599504478,
+          "mean_abs_difference_minutes": 36.83000708212618,
+          "mean_abs_anomaly_difference_deg": 24.330090554072463
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9678079124320963,
+          "mean_elapsed_days": 413.4242817759475,
+          "mean_abs_difference_minutes": 19.57811096124351,
+          "mean_abs_anomaly_difference_deg": 1.5367197864629214
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8614853018741311,
+          "mean_elapsed_days": 442.9467407179941,
+          "mean_abs_difference_minutes": 38.73706526612326,
+          "mean_abs_anomaly_difference_deg": 27.085540735561683
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9789731440749823,
+          "mean_elapsed_days": 826.8420722441515,
+          "mean_abs_difference_minutes": 15.785700531433458,
+          "mean_abs_anomaly_difference_deg": 2.856861951579171
+        }
+      },
+      "mean_residual_minutes": 334.9214146326523,
+      "mean_node_residual_deg": -7.342917290443475,
+      "mean_apogee_residual_deg": -4.4519881052350545
+    },
+    {
+      "window": "-1400",
+      "start_jd": 1209720.5,
+      "end_jd": 1211911.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8945256532317081,
+          "mean_elapsed_days": 29.53759486172731,
+          "mean_abs_difference_minutes": 38.758032982275914,
+          "mean_abs_anomaly_difference_deg": 25.907768178468775
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8744009014790186,
+          "mean_elapsed_days": 177.15287110816536,
+          "mean_abs_difference_minutes": 162.76040080551277,
+          "mean_abs_anomaly_difference_deg": 154.49681112472265
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9157472307904992,
+          "mean_elapsed_days": 383.883976497737,
+          "mean_abs_difference_minutes": 33.31344786542849,
+          "mean_abs_anomaly_difference_deg": 24.567656804312126
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9765967748140129,
+          "mean_elapsed_days": 413.42483947637567,
+          "mean_abs_difference_minutes": 17.332976130768657,
+          "mean_abs_anomaly_difference_deg": 1.5986808164658417
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8546012740581255,
+          "mean_elapsed_days": 442.96139397684846,
+          "mean_abs_difference_minutes": 44.7803061922728,
+          "mean_abs_anomaly_difference_deg": 27.276985111723846
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9789190473344112,
+          "mean_elapsed_days": 826.8437564299016,
+          "mean_abs_difference_minutes": 16.922793203721877,
+          "mean_abs_anomaly_difference_deg": 2.9257348306366695
+        }
+      },
+      "mean_residual_minutes": 324.2530141609746,
+      "mean_node_residual_deg": -6.9685367160361125,
+      "mean_apogee_residual_deg": -4.481935704832623
+    },
+    {
+      "window": "-1300",
+      "start_jd": 1246244.5,
+      "end_jd": 1248435.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8829384333899315,
+          "mean_elapsed_days": 29.529527737341233,
+          "mean_abs_difference_minutes": 36.41076099229594,
+          "mean_abs_anomaly_difference_deg": 25.802371446537514
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8470298034321923,
+          "mean_elapsed_days": 177.1756531568073,
+          "mean_abs_difference_minutes": 147.53023260218256,
+          "mean_abs_anomaly_difference_deg": 154.79445788926012
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8970192753728247,
+          "mean_elapsed_days": 383.90049290534523,
+          "mean_abs_difference_minutes": 35.06675052227544,
+          "mean_abs_anomaly_difference_deg": 24.351870447083503
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.969753797422566,
+          "mean_elapsed_days": 413.4294822603542,
+          "mean_abs_difference_minutes": 18.453270429745317,
+          "mean_abs_anomaly_difference_deg": 1.615871700526207
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.843725890040302,
+          "mean_elapsed_days": 442.9574447071172,
+          "mean_abs_difference_minutes": 40.36278214305639,
+          "mean_abs_anomaly_difference_deg": 27.22538802414519
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9811571082608576,
+          "mean_elapsed_days": 826.8565392401018,
+          "mean_abs_difference_minutes": 14.762601603794357,
+          "mean_abs_anomaly_difference_deg": 3.057545060045273
+        }
+      },
+      "mean_residual_minutes": 297.239165051362,
+      "mean_node_residual_deg": -6.597097994361197,
+      "mean_apogee_residual_deg": -4.497492644517029
+    },
+    {
+      "window": "-1200",
+      "start_jd": 1282768.5,
+      "end_jd": 1284960.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.893703588801374,
+          "mean_elapsed_days": 29.522491057784094,
+          "mean_abs_difference_minutes": 33.539406259519026,
+          "mean_abs_anomaly_difference_deg": 25.710437444596554
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.8333550332165752,
+          "mean_elapsed_days": 177.1787594741622,
+          "mean_abs_difference_minutes": 142.2604457904463,
+          "mean_abs_anomaly_difference_deg": 154.83504182995998
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.8814314375946704,
+          "mean_elapsed_days": 383.90880628584716,
+          "mean_abs_difference_minutes": 34.81223055852517,
+          "mean_abs_anomaly_difference_deg": 24.243256386611534
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.9625485628729605,
+          "mean_elapsed_days": 413.4266673947997,
+          "mean_abs_difference_minutes": 19.93281438580302,
+          "mean_abs_anomaly_difference_deg": 1.526108313130534
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.8705733687384462,
+          "mean_elapsed_days": 442.9452370328285,
+          "mean_abs_difference_minutes": 34.730921963229775,
+          "mean_abs_anomaly_difference_deg": 27.06589513509802
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.9724101935815944,
+          "mean_elapsed_days": 826.8484059863109,
+          "mean_abs_difference_minutes": 16.6043999933816,
+          "mean_abs_anomaly_difference_deg": 2.8985245685190133
+        }
+      },
+      "mean_residual_minutes": 271.62799467891455,
+      "mean_node_residual_deg": -6.228665504846631,
+      "mean_apogee_residual_deg": -4.493320255800384
+    },
+    {
+      "window": "-1100",
+      "start_jd": 1319293.5,
+      "end_jd": 1321484.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8890116587953931,
+          "mean_elapsed_days": 29.53591406715345,
+          "mean_abs_difference_minutes": 36.052640831123476,
+          "mean_abs_anomaly_difference_deg": 25.885808649067524
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.861160679127099,
+          "mean_elapsed_days": 177.1496680117082,
+          "mean_abs_difference_minutes": 148.80076351137285,
+          "mean_abs_anomaly_difference_deg": 154.45496276800847
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9052498692201951,
+          "mean_elapsed_days": 383.88450425820514,
+          "mean_abs_difference_minutes": 32.166806930279144,
+          "mean_abs_anomaly_difference_deg": 24.56076162997967
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9659369480862733,
+          "mean_elapsed_days": 413.4224520497917,
+          "mean_abs_difference_minutes": 19.731443915516138,
+          "mean_abs_anomaly_difference_deg": 1.500660673511039
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8413107756441954,
+          "mean_elapsed_days": 442.95582947422656,
+          "mean_abs_difference_minutes": 41.414705240246604,
+          "mean_abs_anomaly_difference_deg": 27.204285056218904
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9713434679070756,
+          "mean_elapsed_days": 826.8359438033683,
+          "mean_abs_difference_minutes": 17.534003536338393,
+          "mean_abs_anomaly_difference_deg": 2.7612359782856744
+        }
+      },
+      "mean_residual_minutes": 264.98817181969815,
+      "mean_node_residual_deg": -5.863754714706017,
+      "mean_apogee_residual_deg": -4.470294718383574
+    },
+    {
+      "window": "-1000",
+      "start_jd": 1355817.5,
+      "end_jd": 1358008.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8867183186405438,
+          "mean_elapsed_days": 29.53179444774526,
+          "mean_abs_difference_minutes": 34.94335135878765,
+          "mean_abs_anomaly_difference_deg": 25.83198594821658
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8590287041221201,
+          "mean_elapsed_days": 177.16288559555474,
+          "mean_abs_difference_minutes": 142.16521107043852,
+          "mean_abs_anomaly_difference_deg": 154.62765009432738
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9062070252663521,
+          "mean_elapsed_days": 383.89531813950094,
+          "mean_abs_difference_minutes": 32.611879645923125,
+          "mean_abs_anomaly_difference_deg": 24.41947860364309
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.972516317754105,
+          "mean_elapsed_days": 413.4272199709861,
+          "mean_abs_difference_minutes": 17.040342148393393,
+          "mean_abs_anomaly_difference_deg": 1.6208475768450925
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8381337732958506,
+          "mean_elapsed_days": 442.95621506294424,
+          "mean_abs_difference_minutes": 39.77931427185313,
+          "mean_abs_anomaly_difference_deg": 27.209322760810792
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9762614546880263,
+          "mean_elapsed_days": 826.848146680454,
+          "mean_abs_difference_minutes": 15.822544732009588,
+          "mean_abs_anomaly_difference_deg": 2.9776977611300843
+        }
+      },
+      "mean_residual_minutes": 243.46473266949525,
+      "mean_node_residual_deg": -5.501062567626673,
+      "mean_apogee_residual_deg": -4.431255992484585
+    },
+    {
+      "window": "-900",
+      "start_jd": 1392341.5,
+      "end_jd": 1394532.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8954507515713097,
+          "mean_elapsed_days": 29.52239260525277,
+          "mean_abs_difference_minutes": 30.98640239759259,
+          "mean_abs_anomaly_difference_deg": 25.70915116531619
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8541240593345569,
+          "mean_elapsed_days": 177.18969513883007,
+          "mean_abs_difference_minutes": 136.34143372888073,
+          "mean_abs_anomaly_difference_deg": 154.9779159524314
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.885232992373556,
+          "mean_elapsed_days": 383.91044852353605,
+          "mean_abs_difference_minutes": 31.843324383018448,
+          "mean_abs_anomaly_difference_deg": 24.22180060176636
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9671166018880583,
+          "mean_elapsed_days": 413.42703209652876,
+          "mean_abs_difference_minutes": 17.819436226040125,
+          "mean_abs_anomaly_difference_deg": 1.5815106100056677
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8735374818039083,
+          "mean_elapsed_days": 442.94591568774246,
+          "mean_abs_difference_minutes": 32.47738716587172,
+          "mean_abs_anomaly_difference_deg": 27.0747617405826
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9780971878279381,
+          "mean_elapsed_days": 826.8494788290295,
+          "mean_abs_difference_minutes": 13.72269485388761,
+          "mean_abs_anomaly_difference_deg": 2.9691221976688182
+        }
+      },
+      "mean_residual_minutes": 217.3923006573239,
+      "mean_node_residual_deg": -5.141333073390563,
+      "mean_apogee_residual_deg": -4.371426562565544
+    },
+    {
+      "window": "-800",
+      "start_jd": 1428865.5,
+      "end_jd": 1431057.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8830470232446673,
+          "mean_elapsed_days": 29.530299467344015,
+          "mean_abs_difference_minutes": 33.034330629935006,
+          "mean_abs_anomaly_difference_deg": 25.812454075281927
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8439313702826474,
+          "mean_elapsed_days": 177.16558993755334,
+          "mean_abs_difference_minutes": 133.52795042316703,
+          "mean_abs_anomaly_difference_deg": 154.66298223930377
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8901953138224116,
+          "mean_elapsed_days": 383.89213730261247,
+          "mean_abs_difference_minutes": 31.433421435048345,
+          "mean_abs_anomaly_difference_deg": 24.461036139715468
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9563142838329568,
+          "mean_elapsed_days": 413.4222322732016,
+          "mean_abs_difference_minutes": 20.152034210041165,
+          "mean_abs_anomaly_difference_deg": 1.4561068925579008
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8252176579972472,
+          "mean_elapsed_days": 442.950571789568,
+          "mean_abs_difference_minutes": 38.507184627450115,
+          "mean_abs_anomaly_difference_deg": 27.135593567802886
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9601642182203406,
+          "mean_elapsed_days": 826.838544792769,
+          "mean_abs_difference_minutes": 19.36581407957103,
+          "mean_abs_anomaly_difference_deg": 2.753215128460696
+        }
+      },
+      "mean_residual_minutes": 207.89002422293697,
+      "mean_node_residual_deg": -4.785385490589879,
+      "mean_apogee_residual_deg": -4.2945834790721795
+    },
+    {
+      "window": "-700",
+      "start_jd": 1465390.5,
+      "end_jd": 1467581.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8917793451215149,
+          "mean_elapsed_days": 29.536945746560924,
+          "mean_abs_difference_minutes": 31.874171015232392,
+          "mean_abs_anomaly_difference_deg": 25.89928750877959
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8593700023962854,
+          "mean_elapsed_days": 177.15329095709944,
+          "mean_abs_difference_minutes": 135.53259533775204,
+          "mean_abs_anomaly_difference_deg": 154.50229643805002
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9093177724296263,
+          "mean_elapsed_days": 383.88650788685885,
+          "mean_abs_difference_minutes": 29.655257333375392,
+          "mean_abs_anomaly_difference_deg": 24.534584283338877
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9611618734416475,
+          "mean_elapsed_days": 413.4263527515189,
+          "mean_abs_difference_minutes": 19.236601246520877,
+          "mean_abs_anomaly_difference_deg": 1.5439212767636405
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8281132426205798,
+          "mean_elapsed_days": 442.96181155387234,
+          "mean_abs_difference_minutes": 38.828538572257855,
+          "mean_abs_anomaly_difference_deg": 27.2824407426483
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9616193585421511,
+          "mean_elapsed_days": 826.8467179339572,
+          "mean_abs_difference_minutes": 18.344360031187534,
+          "mean_abs_anomaly_difference_deg": 2.8918873867184764
+        }
+      },
+      "mean_residual_minutes": 194.52719974809804,
+      "mean_node_residual_deg": -4.432063866471933,
+      "mean_apogee_residual_deg": -4.198923002323936
+    },
+    {
+      "window": "-600",
+      "start_jd": 1501914.5,
+      "end_jd": 1504105.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.8931868093631039,
+          "mean_elapsed_days": 29.523480315063452,
+          "mean_abs_difference_minutes": 28.845665115561033,
+          "mean_abs_anomaly_difference_deg": 25.723362060522863
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.8542425363625624,
+          "mean_elapsed_days": 177.17678876725984,
+          "mean_abs_difference_minutes": 124.69627813638553,
+          "mean_abs_anomaly_difference_deg": 154.80929460488122
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.885971271549225,
+          "mean_elapsed_days": 383.9110342410971,
+          "mean_abs_difference_minutes": 28.985502570266686,
+          "mean_abs_anomaly_difference_deg": 24.214148219831827
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.9651950090039735,
+          "mean_elapsed_days": 413.4299760937393,
+          "mean_abs_difference_minutes": 16.696225179389852,
+          "mean_abs_anomaly_difference_deg": 1.6406236999809107
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.8599188565007654,
+          "mean_elapsed_days": 442.948649248248,
+          "mean_abs_difference_minutes": 31.371343983337283,
+          "mean_abs_anomaly_difference_deg": 27.110475624522124
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.9784147894431103,
+          "mean_elapsed_days": 826.8535817158854,
+          "mean_abs_difference_minutes": 12.492868652210591,
+          "mean_abs_anomaly_difference_deg": 3.0322997292101963
+        }
+      },
+      "mean_residual_minutes": 164.78259900659322,
+      "mean_node_residual_deg": -4.0819581696827765,
+      "mean_apogee_residual_deg": -4.0847673617522995
+    },
+    {
+      "window": "-500",
+      "start_jd": 1538438.5,
+      "end_jd": 1540629.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8847411959482138,
+          "mean_elapsed_days": 29.527463283762973,
+          "mean_abs_difference_minutes": 29.02808684651574,
+          "mean_abs_anomaly_difference_deg": 25.775399424050402
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8328543812336973,
+          "mean_elapsed_days": 177.1680994268185,
+          "mean_abs_difference_minutes": 117.14712612933533,
+          "mean_abs_anomaly_difference_deg": 154.69576863934563
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8798909709867873,
+          "mean_elapsed_days": 383.8972468583532,
+          "mean_abs_difference_minutes": 29.127545472173416,
+          "mean_abs_anomaly_difference_deg": 24.394279951213356
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.958158526033596,
+          "mean_elapsed_days": 413.4225441319092,
+          "mean_abs_difference_minutes": 17.51352884620428,
+          "mean_abs_anomaly_difference_deg": 1.5305850127911038
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8382845243617806,
+          "mean_elapsed_days": 442.9467959316384,
+          "mean_abs_difference_minutes": 33.00599323048935,
+          "mean_abs_anomaly_difference_deg": 27.086262100034265
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9691100333089173,
+          "mean_elapsed_days": 826.8378633294285,
+          "mean_abs_difference_minutes": 14.421807079697432,
+          "mean_abs_anomaly_difference_deg": 2.806945326704775
+        }
+      },
+      "mean_residual_minutes": 154.27061351821632,
+      "mean_node_residual_deg": -3.7348956796508257,
+      "mean_apogee_residual_deg": -3.951564891534136
+    },
+    {
+      "window": "-400",
+      "start_jd": 1574962.5,
+      "end_jd": 1577154.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8892924605454954,
+          "mean_elapsed_days": 29.53708182803151,
+          "mean_abs_difference_minutes": 28.37503481248062,
+          "mean_abs_anomaly_difference_deg": 25.901065409014855
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8432708115172712,
+          "mean_elapsed_days": 177.14535851511584,
+          "mean_abs_difference_minutes": 120.64024617292864,
+          "mean_abs_anomaly_difference_deg": 154.398659327583
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.9017353640468144,
+          "mean_elapsed_days": 383.8828266216137,
+          "mean_abs_difference_minutes": 27.00973839850211,
+          "mean_abs_anomaly_difference_deg": 24.582679900526706
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9483223009595131,
+          "mean_elapsed_days": 413.42286774683356,
+          "mean_abs_difference_minutes": 20.294527642428875,
+          "mean_abs_anomaly_difference_deg": 1.4596723360571033
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.817974367821664,
+          "mean_elapsed_days": 442.9580984608728,
+          "mean_abs_difference_minutes": 35.455631987523226,
+          "mean_abs_anomaly_difference_deg": 27.23392929687661
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9537407380752635,
+          "mean_elapsed_days": 826.8378769635303,
+          "mean_abs_difference_minutes": 18.172928150743246,
+          "mean_abs_anomaly_difference_deg": 2.734849416985556
+        }
+      },
+      "mean_residual_minutes": 145.54658173759645,
+      "mean_node_residual_deg": -3.3908081617111194,
+      "mean_apogee_residual_deg": -3.798647576250833
+    },
+    {
+      "window": "-300",
+      "start_jd": 1611487.5,
+      "end_jd": 1613678.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8842326893640383,
+          "mean_elapsed_days": 29.52674118924108,
+          "mean_abs_difference_minutes": 26.73148939054306,
+          "mean_abs_anomaly_difference_deg": 25.76596528131805
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8276771842904795,
+          "mean_elapsed_days": 177.17580922643708,
+          "mean_abs_difference_minutes": 109.88764246268308,
+          "mean_abs_anomaly_difference_deg": 154.79649693422473
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8844427109999801,
+          "mean_elapsed_days": 383.9048697619821,
+          "mean_abs_difference_minutes": 26.605741130646134,
+          "mean_abs_anomaly_difference_deg": 24.29468694969657
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9431328994960377,
+          "mean_elapsed_days": 413.428052819171,
+          "mean_abs_difference_minutes": 19.154868269339204,
+          "mean_abs_anomaly_difference_deg": 1.5544483272607532
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8197118934312055,
+          "mean_elapsed_days": 442.9504091014288,
+          "mean_abs_difference_minutes": 31.722352584918678,
+          "mean_abs_anomaly_difference_deg": 27.133468052338415
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9608090270263624,
+          "mean_elapsed_days": 826.8488990728106,
+          "mean_abs_difference_minutes": 15.351787705946228,
+          "mean_abs_anomaly_difference_deg": 2.9087525941010703
+        }
+      },
+      "mean_residual_minutes": 123.97720894247696,
+      "mean_node_residual_deg": -3.0501417371442208,
+      "mean_apogee_residual_deg": -3.628293351497119
+    },
+    {
+      "window": "-200",
+      "start_jd": 1648011.5,
+      "end_jd": 1650202.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8838873294423717,
+          "mean_elapsed_days": 29.523774666191805,
+          "mean_abs_difference_minutes": 25.237047352305012,
+          "mean_abs_anomaly_difference_deg": 25.727207748958303
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8204743420188328,
+          "mean_elapsed_days": 177.18386973705663,
+          "mean_abs_difference_minutes": 102.76575864292681,
+          "mean_abs_anomaly_difference_deg": 154.901807257472
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8815657932695835,
+          "mean_elapsed_days": 383.90705156024376,
+          "mean_abs_difference_minutes": 24.987586653623424,
+          "mean_abs_anomaly_difference_deg": 24.26618182252019
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9491518976597084,
+          "mean_elapsed_days": 413.42527948038185,
+          "mean_abs_difference_minutes": 17.234641034156084,
+          "mean_abs_anomaly_difference_deg": 1.5738874194657488
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.839562096355152,
+          "mean_elapsed_days": 442.944580802765,
+          "mean_abs_difference_minutes": 28.6188644284414,
+          "mean_abs_anomaly_difference_deg": 27.057321509588824
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9756828410171466,
+          "mean_elapsed_days": 826.8432446627361,
+          "mean_abs_difference_minutes": 11.426666867311882,
+          "mean_abs_anomaly_difference_deg": 2.8867221948054307
+        }
+      },
+      "mean_residual_minutes": 113.50966247604103,
+      "mean_node_residual_deg": -2.712027862444271,
+      "mean_apogee_residual_deg": -3.4393013687489358
+    },
+    {
+      "window": "-100",
+      "start_jd": 1684535.5,
+      "end_jd": 1686726.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.8846345630541866,
+          "mean_elapsed_days": 29.53843591756162,
+          "mean_abs_difference_minutes": 25.130202205398597,
+          "mean_abs_anomaly_difference_deg": 25.918756547075866
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.822942882985086,
+          "mean_elapsed_days": 177.15729190346758,
+          "mean_abs_difference_minutes": 101.65086134134427,
+          "mean_abs_anomaly_difference_deg": 154.5545686792842
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.8892426439025591,
+          "mean_elapsed_days": 383.8833475129213,
+          "mean_abs_difference_minutes": 24.279420062178566,
+          "mean_abs_anomaly_difference_deg": 24.57587447159315
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.9455918651684911,
+          "mean_elapsed_days": 413.4234178126408,
+          "mean_abs_difference_minutes": 17.199102401366975,
+          "mean_abs_anomaly_difference_deg": 1.5318081560850207
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.8280125469234808,
+          "mean_elapsed_days": 442.96001793325803,
+          "mean_abs_difference_minutes": 29.371886847540736,
+          "mean_abs_anomaly_difference_deg": 27.259007144563963
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.9669755404365391,
+          "mean_elapsed_days": 826.8391125073725,
+          "mean_abs_difference_minutes": 12.529691251668524,
+          "mean_abs_anomaly_difference_deg": 2.8019290190135866
+        }
+      },
+      "mean_residual_minutes": 110.58076608181,
+      "mean_node_residual_deg": -2.3772280436057844,
+      "mean_apogee_residual_deg": -3.228249858697556
+    },
+    {
+      "window": "0",
+      "start_jd": 1721059.5,
+      "end_jd": 1723251.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8743655412743269,
+          "mean_elapsed_days": 29.528538186160517,
+          "mean_abs_difference_minutes": 24.08881823545041,
+          "mean_abs_anomaly_difference_deg": 25.789442990802474
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.8046701653650816,
+          "mean_elapsed_days": 177.16525129475357,
+          "mean_abs_difference_minutes": 94.95534056688057,
+          "mean_abs_anomaly_difference_deg": 154.65855788153974
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8827430619703837,
+          "mean_elapsed_days": 383.89903862508714,
+          "mean_abs_difference_minutes": 23.01057165519136,
+          "mean_abs_anomaly_difference_deg": 24.370870573885462
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9210431284880254,
+          "mean_elapsed_days": 413.4254034486832,
+          "mean_abs_difference_minutes": 19.31353443302214,
+          "mean_abs_anomaly_difference_deg": 1.498374470445176
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.7862812665789045,
+          "mean_elapsed_days": 442.9496927108592,
+          "mean_abs_difference_minutes": 29.52616157673173,
+          "mean_abs_anomaly_difference_deg": 27.124108431520504
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9458903123719025,
+          "mean_elapsed_days": 826.8423645853966,
+          "mean_abs_difference_minutes": 15.584746188605608,
+          "mean_abs_anomaly_difference_deg": 2.7947766739174433
+        }
+      },
+      "mean_residual_minutes": 94.07365645156116,
+      "mean_node_residual_deg": -2.046742433839445,
+      "mean_apogee_residual_deg": -3.00152132997289
+    },
+    {
+      "window": "100",
+      "start_jd": 1757584.5,
+      "end_jd": 1759775.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8740100751553123,
+          "mean_elapsed_days": 29.522772926830825,
+          "mean_abs_difference_minutes": 22.45269041202248,
+          "mean_abs_anomaly_difference_deg": 25.71412005503368
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.7651014482609131,
+          "mean_elapsed_days": 177.18371889187256,
+          "mean_abs_difference_minutes": 89.16363532545374,
+          "mean_abs_anomaly_difference_deg": 154.89983646980514
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8767260490648455,
+          "mean_elapsed_days": 383.91051311527195,
+          "mean_abs_difference_minutes": 21.62815753431594,
+          "mean_abs_anomaly_difference_deg": 24.220956712636077
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9113416858530077,
+          "mean_elapsed_days": 413.4265439062108,
+          "mean_abs_difference_minutes": 19.96813232637942,
+          "mean_abs_anomaly_difference_deg": 1.5239329741701477
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.7941279112945737,
+          "mean_elapsed_days": 442.94373420744313,
+          "mean_abs_difference_minutes": 27.660811623021708,
+          "mean_abs_anomaly_difference_deg": 27.046260767684544
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9567645191952358,
+          "mean_elapsed_days": 826.8444254250043,
+          "mean_abs_difference_minutes": 14.082850852738256,
+          "mean_abs_anomaly_difference_deg": 2.8348870364857577
+        }
+      },
+      "mean_residual_minutes": 83.58557650164978,
+      "mean_node_residual_deg": -1.7182782823525824,
+      "mean_apogee_residual_deg": -2.7544691682166893
+    },
+    {
+      "window": "200",
+      "start_jd": 1794108.5,
+      "end_jd": 1796299.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8717631208263026,
+          "mean_elapsed_days": 29.532931733723373,
+          "mean_abs_difference_minutes": 20.960133695745306,
+          "mean_abs_anomaly_difference_deg": 25.846844554568726
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.7759227015156236,
+          "mean_elapsed_days": 177.15323204232504,
+          "mean_abs_difference_minutes": 82.30472527170444,
+          "mean_abs_anomaly_difference_deg": 154.50152671836554
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8710587789244298,
+          "mean_elapsed_days": 383.8883745286606,
+          "mean_abs_difference_minutes": 21.139984792251077,
+          "mean_abs_anomaly_difference_deg": 24.510196665539862
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9223555084903308,
+          "mean_elapsed_days": 413.4218616875587,
+          "mean_abs_difference_minutes": 16.703902361914515,
+          "mean_abs_anomaly_difference_deg": 1.5241962103215727
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.8106063812134575,
+          "mean_elapsed_days": 442.9516378503403,
+          "mean_abs_difference_minutes": 24.46090106426154,
+          "mean_abs_anomaly_difference_deg": 27.149521619137314
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9651825271956997,
+          "mean_elapsed_days": 826.8345988498464,
+          "mean_abs_difference_minutes": 11.068976496386787,
+          "mean_abs_anomaly_difference_deg": 2.7519721661700585
+        }
+      },
+      "mean_residual_minutes": 79.29644015844207,
+      "mean_node_residual_deg": -1.3930475903831294,
+      "mean_apogee_residual_deg": -2.4874625188285235
+    },
+    {
+      "window": "300",
+      "start_jd": 1830632.5,
+      "end_jd": 1832823.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.863849468737197,
+          "mean_elapsed_days": 29.534091262060716,
+          "mean_abs_difference_minutes": 20.211676658220487,
+          "mean_abs_anomaly_difference_deg": 25.861993756602008
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.774874092534189,
+          "mean_elapsed_days": 177.1514699201627,
+          "mean_abs_difference_minutes": 76.14501523401808,
+          "mean_abs_anomaly_difference_deg": 154.4785046465125
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8748145638980867,
+          "mean_elapsed_days": 383.8879351769116,
+          "mean_abs_difference_minutes": 18.677401482203944,
+          "mean_abs_anomaly_difference_deg": 24.515936782648172
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9004514699676197,
+          "mean_elapsed_days": 413.4237365656183,
+          "mean_abs_difference_minutes": 17.7619534637779,
+          "mean_abs_anomaly_difference_deg": 1.5415052913325757
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.7789916080626398,
+          "mean_elapsed_days": 442.9556937827137,
+          "mean_abs_difference_minutes": 24.15864361797349,
+          "mean_abs_anomaly_difference_deg": 27.202512250768642
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9557157052724181,
+          "mean_elapsed_days": 826.8405200750162,
+          "mean_abs_difference_minutes": 11.397210643829212,
+          "mean_abs_anomaly_difference_deg": 2.8225720916387944
+        }
+      },
+      "mean_residual_minutes": 68.96911936635907,
+      "mean_node_residual_deg": -1.0710802007696683,
+      "mean_apogee_residual_deg": -2.2004527618448813
+    },
+    {
+      "window": "400",
+      "start_jd": 1867156.5,
+      "end_jd": 1869348.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8629617796599377,
+          "mean_elapsed_days": 29.523020475420285,
+          "mean_abs_difference_minutes": 18.564585360558066,
+          "mean_abs_anomaly_difference_deg": 25.71735426975185
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.6910229010157966,
+          "mean_elapsed_days": 177.18458503246075,
+          "mean_abs_difference_minutes": 70.0272682922728,
+          "mean_abs_anomaly_difference_deg": 154.9111525699254
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8654523030103336,
+          "mean_elapsed_days": 383.9101458794865,
+          "mean_abs_difference_minutes": 17.666856656919737,
+          "mean_abs_anomaly_difference_deg": 24.225754636872733
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.8685076745045635,
+          "mean_elapsed_days": 413.427463664258,
+          "mean_abs_difference_minutes": 19.347024025395513,
+          "mean_abs_anomaly_difference_deg": 1.5264160256189039
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.7366367204013652,
+          "mean_elapsed_days": 442.9461795019728,
+          "mean_abs_difference_minutes": 25.456201899481023,
+          "mean_abs_anomaly_difference_deg": 27.078208465521115
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9252141475629754,
+          "mean_elapsed_days": 826.8487345075903,
+          "mean_abs_difference_minutes": 14.33425045531729,
+          "mean_abs_anomaly_difference_deg": 2.8799865412451107
+        }
+      },
+      "mean_residual_minutes": 53.69462515554718,
+      "mean_node_residual_deg": -0.7524044944899518,
+      "mean_apogee_residual_deg": -1.8944608970630659
+    },
+    {
+      "window": "500",
+      "start_jd": 1903681.5,
+      "end_jd": 1905872.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.8417058278703793,
+          "mean_elapsed_days": 29.530008145305956,
+          "mean_abs_difference_minutes": 17.54348757349559,
+          "mean_abs_anomaly_difference_deg": 25.808647961829674
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.665887005273421,
+          "mean_elapsed_days": 177.16485469430293,
+          "mean_abs_difference_minutes": 60.937396122709565,
+          "mean_abs_anomaly_difference_deg": 154.65337630884224
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.8382208286203264,
+          "mean_elapsed_days": 383.89740135577404,
+          "mean_abs_difference_minutes": 17.542407639444836,
+          "mean_abs_anomaly_difference_deg": 24.392261447150297
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.8231694838156492,
+          "mean_elapsed_days": 413.4256776954605,
+          "mean_abs_difference_minutes": 19.457085428179287,
+          "mean_abs_anomaly_difference_deg": 1.4911757949175366
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.6879285376565255,
+          "mean_elapsed_days": 442.95100926919065,
+          "mean_abs_difference_minutes": 24.1909879501909,
+          "mean_abs_anomaly_difference_deg": 27.14130922558701
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.8955571226998176,
+          "mean_elapsed_days": 826.8411936706398,
+          "mean_abs_difference_minutes": 14.085130653482802,
+          "mean_abs_anomaly_difference_deg": 2.762347898138694
+        }
+      },
+      "mean_residual_minutes": 45.20305758118629,
+      "mean_node_residual_deg": -0.43717001099675334,
+      "mean_apogee_residual_deg": -1.568032340107717
+    },
+    {
+      "window": "600",
+      "start_jd": 1940205.5,
+      "end_jd": 1942396.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8500316172582392,
+          "mean_elapsed_days": 29.53584680565926,
+          "mean_abs_difference_minutes": 15.016183660761135,
+          "mean_abs_anomaly_difference_deg": 25.88492987969294
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.6704165768306113,
+          "mean_elapsed_days": 177.14422998184284,
+          "mean_abs_difference_minutes": 53.519847381531314,
+          "mean_abs_anomaly_difference_deg": 154.38391507506316
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8379857725391691,
+          "mean_elapsed_days": 383.88375722708133,
+          "mean_abs_difference_minutes": 15.655051313462804,
+          "mean_abs_anomaly_difference_deg": 24.570521568705146
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.8296574999956783,
+          "mean_elapsed_days": 413.42179474370397,
+          "mean_abs_difference_minutes": 17.390606531873345,
+          "mean_abs_anomaly_difference_deg": 1.51328434594997
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.7121802892624092,
+          "mean_elapsed_days": 442.9550114122606,
+          "mean_abs_difference_minutes": 20.31863899364815,
+          "mean_abs_anomaly_difference_deg": 27.193597101754232
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9067231980228098,
+          "mean_elapsed_days": 826.8344099435135,
+          "mean_abs_difference_minutes": 11.80620504786139,
+          "mean_abs_anomaly_difference_deg": 2.736330113915538
+        }
+      },
+      "mean_residual_minutes": 36.48739811133694,
+      "mean_node_residual_deg": -0.12524709035874312,
+      "mean_apogee_residual_deg": -1.2215914562227077
+    },
+    {
+      "window": "700",
+      "start_jd": 1976729.5,
+      "end_jd": 1978920.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8378301878732884,
+          "mean_elapsed_days": 29.523923949682956,
+          "mean_abs_difference_minutes": 13.768529056073868,
+          "mean_abs_anomaly_difference_deg": 25.72915813316799
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.6200086160540619,
+          "mean_elapsed_days": 177.17768577262348,
+          "mean_abs_difference_minutes": 47.91313526932807,
+          "mean_abs_anomaly_difference_deg": 154.82101395240582
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.835362320087022,
+          "mean_elapsed_days": 383.90702031345916,
+          "mean_abs_difference_minutes": 13.998464700139937,
+          "mean_abs_anomaly_difference_deg": 24.26659006089383
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.7907250629630976,
+          "mean_elapsed_days": 413.4261592799293,
+          "mean_abs_difference_minutes": 17.215750951319933,
+          "mean_abs_anomaly_difference_deg": 1.5621010515681817
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.6485842484543475,
+          "mean_elapsed_days": 442.94584558970075,
+          "mean_abs_difference_minutes": 20.616867597199093,
+          "mean_abs_anomaly_difference_deg": 27.07384591190406
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9017786357338351,
+          "mean_elapsed_days": 826.8454576601051,
+          "mean_abs_difference_minutes": 11.497177732703479,
+          "mean_abs_anomaly_difference_deg": 2.887019321934886
+        }
+      },
+      "mean_residual_minutes": 20.194634718669427,
+      "mean_node_residual_deg": 0.1834959470848695,
+      "mean_apogee_residual_deg": -0.8557031801459385
+    },
+    {
+      "window": "800",
+      "start_jd": 2013253.5,
+      "end_jd": 2015445.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.811067269100753,
+          "mean_elapsed_days": 29.524861032589758,
+          "mean_abs_difference_minutes": 13.530928050614383,
+          "mean_abs_anomaly_difference_deg": 25.741401092535597
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.5065597387490794,
+          "mean_elapsed_days": 177.17517462133102,
+          "mean_abs_difference_minutes": 40.47387772184961,
+          "mean_abs_anomaly_difference_deg": 154.78820583798165
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.7749563453771798,
+          "mean_elapsed_days": 383.9042792967979,
+          "mean_abs_difference_minutes": 14.677058705663095,
+          "mean_abs_anomaly_difference_deg": 24.30240135921966
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.6823566273134056,
+          "mean_elapsed_days": 413.4246090776287,
+          "mean_abs_difference_minutes": 19.1127904728055,
+          "mean_abs_anomaly_difference_deg": 1.4858549937053467
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.532986342277863,
+          "mean_elapsed_days": 442.9448707294216,
+          "mean_abs_difference_minutes": 21.8301876836409,
+          "mean_abs_anomaly_difference_deg": 27.061109392385028
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.7775211181358567,
+          "mean_elapsed_days": 826.8409962101445,
+          "mean_abs_difference_minutes": 16.120377855132457,
+          "mean_abs_anomaly_difference_deg": 2.7714390589873545
+        }
+      },
+      "mean_residual_minutes": 10.984187966867074,
+      "mean_node_residual_deg": 0.4889393369147042,
+      "mean_apogee_residual_deg": -0.46894416011945844
+    },
+    {
+      "window": "900",
+      "start_jd": 2049778.5,
+      "end_jd": 2051969.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.7815911931782852,
+          "mean_elapsed_days": 29.536778313560692,
+          "mean_abs_difference_minutes": 12.422566475627358,
+          "mean_abs_anomaly_difference_deg": 25.897100001803366
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.3076362395060874,
+          "mean_elapsed_days": 177.14401058282579,
+          "mean_abs_difference_minutes": 31.59701970186742,
+          "mean_abs_anomaly_difference_deg": 154.3810486337048
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.724253455092038,
+          "mean_elapsed_days": 383.88294504414176,
+          "mean_abs_difference_minutes": 13.87776222202133,
+          "mean_abs_anomaly_difference_deg": 24.581132713736142
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.5168081321885195,
+          "mean_elapsed_days": 413.4219545202757,
+          "mean_abs_difference_minutes": 20.030875962227583,
+          "mean_abs_anomaly_difference_deg": 1.4332742677470511
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.3416408984428401,
+          "mean_elapsed_days": 442.9556786969375,
+          "mean_abs_difference_minutes": 22.183485800179383,
+          "mean_abs_anomaly_difference_deg": 27.202315155610048
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.6122026170400733,
+          "mean_elapsed_days": 826.8335365002985,
+          "mean_abs_difference_minutes": 17.225226832796697,
+          "mean_abs_anomaly_difference_deg": 2.6468741601995025
+        }
+      },
+      "mean_residual_minutes": 5.532965733594185,
+      "mean_node_residual_deg": 0.7910896541501561,
+      "mean_apogee_residual_deg": -0.062335672897459414
+    },
+    {
+      "window": "1000",
+      "start_jd": 2086302.5,
+      "end_jd": 2088493.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.749758811020921,
+          "mean_elapsed_days": 29.529446225740934,
+          "mean_abs_difference_minutes": 10.356376836561177,
+          "mean_abs_anomaly_difference_deg": 25.801306500009023
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.2601884189005462,
+          "mean_elapsed_days": 177.1640990761088,
+          "mean_abs_difference_minutes": 24.824965625782223,
+          "mean_abs_anomaly_difference_deg": 154.643504180401
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.6900840464098167,
+          "mean_elapsed_days": 383.89767133781197,
+          "mean_abs_difference_minutes": 12.293475063853576,
+          "mean_abs_anomaly_difference_deg": 24.388734140054257
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.4475752470493826,
+          "mean_elapsed_days": 413.42565388432314,
+          "mean_abs_difference_minutes": 16.57438045553863,
+          "mean_abs_anomaly_difference_deg": 1.550898195883723
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.24806040416142713,
+          "mean_elapsed_days": 442.9512871062399,
+          "mean_abs_difference_minutes": 19.41364827234361,
+          "mean_abs_anomaly_difference_deg": 27.14493915815033
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.6349761603662785,
+          "mean_elapsed_days": 826.8433684147641,
+          "mean_abs_difference_minutes": 13.018796670696009,
+          "mean_abs_anomaly_difference_deg": 2.8449291161389816
+        }
+      },
+      "mean_residual_minutes": -4.126556128565524,
+      "mean_node_residual_deg": 1.0899548445195035,
+      "mean_apogee_residual_deg": 0.36396385208119547
+    },
+    {
+      "window": "1100",
+      "start_jd": 2122826.5,
+      "end_jd": 2125017.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.7154598611889302,
+          "mean_elapsed_days": 29.522092680459387,
+          "mean_abs_difference_minutes": 9.867323219172052,
+          "mean_abs_anomaly_difference_deg": 25.705232657109875
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.1260910840329519,
+          "mean_elapsed_days": 177.17289567628092,
+          "mean_abs_difference_minutes": 20.840832179655198,
+          "mean_abs_anomaly_difference_deg": 154.7584314909788
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.6033974144373629,
+          "mean_elapsed_days": 383.9108536931341,
+          "mean_abs_difference_minutes": 12.78559371108009,
+          "mean_abs_anomaly_difference_deg": 24.216507073497095
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.32602282293891216,
+          "mean_elapsed_days": 413.4276067131489,
+          "mean_abs_difference_minutes": 17.2847629729353,
+          "mean_abs_anomaly_difference_deg": 1.5830620732956606
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.14774162162925464,
+          "mean_elapsed_days": 442.9444515844419,
+          "mean_abs_difference_minutes": 18.103855591267347,
+          "mean_abs_anomaly_difference_deg": 27.055633276002535
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.6000155090322082,
+          "mean_elapsed_days": 826.8482912250081,
+          "mean_abs_difference_minutes": 12.396660332984112,
+          "mean_abs_anomaly_difference_deg": 2.9142964190843137
+        }
+      },
+      "mean_residual_minutes": -7.240073016285896,
+      "mean_node_residual_deg": 1.385414172507226,
+      "mean_apogee_residual_deg": 0.8101257036199127
+    },
+    {
+      "window": "1200",
+      "start_jd": 2159350.5,
+      "end_jd": 2161542.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.6149103321622729,
+          "mean_elapsed_days": 29.535023105560406,
+          "mean_abs_difference_minutes": 10.514129251241684,
+          "mean_abs_anomaly_difference_deg": 25.874168263280314
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": 0.433642543977721,
+          "mean_elapsed_days": 177.14654205526526,
+          "mean_abs_difference_minutes": 12.994210327811102,
+          "mean_abs_anomaly_difference_deg": 154.41412224309803
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.4897014397290467,
+          "mean_elapsed_days": 383.88546039432015,
+          "mean_abs_difference_minutes": 12.747653659249915,
+          "mean_abs_anomaly_difference_deg": 24.548269741333268
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": -0.09139944052338768,
+          "mean_elapsed_days": 413.4219784316762,
+          "mean_abs_difference_minutes": 18.53378753364086,
+          "mean_abs_anomaly_difference_deg": 1.4445986441477572
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": -0.38660314568746834,
+          "mean_elapsed_days": 442.95373422259433,
+          "mean_abs_difference_minutes": 21.89084660198729,
+          "mean_abs_anomaly_difference_deg": 27.176910657792146
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.02494137251166314,
+          "mean_elapsed_days": 826.8338189791463,
+          "mean_abs_difference_minutes": 16.831541916598443,
+          "mean_abs_anomaly_difference_deg": 2.654193731185502
+        }
+      },
+      "mean_residual_minutes": -8.588878974519872,
+      "mean_node_residual_deg": 1.6775477056693961,
+      "mean_apogee_residual_deg": 1.2781460700189404
+    },
+    {
+      "window": "1300",
+      "start_jd": 2195875.5,
+      "end_jd": 2198066.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.6655093519083038,
+          "mean_elapsed_days": 29.53210506017945,
+          "mean_abs_difference_minutes": 11.009965119500682,
+          "mean_abs_anomaly_difference_deg": 25.836044090132276
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": 0.13126467315884785,
+          "mean_elapsed_days": 177.15481297356789,
+          "mean_abs_difference_minutes": 18.633934264893043,
+          "mean_abs_anomaly_difference_deg": 154.52218153639598
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.5879734343217886,
+          "mean_elapsed_days": 383.8916903003653,
+          "mean_abs_difference_minutes": 13.162276871868821,
+          "mean_abs_anomaly_difference_deg": 24.466876210392336
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.11786130062074766,
+          "mean_elapsed_days": 413.4235155843897,
+          "mean_abs_difference_minutes": 19.93989961221814,
+          "mean_abs_anomaly_difference_deg": 1.448827507489104
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": -0.13873713975820837,
+          "mean_elapsed_days": 442.95153349893707,
+          "mean_abs_difference_minutes": 21.665496981497537,
+          "mean_abs_anomaly_difference_deg": 27.148158271085126
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.31485546078443005,
+          "mean_elapsed_days": 826.8368879199413,
+          "mean_abs_difference_minutes": 17.52347656566164,
+          "mean_abs_anomaly_difference_deg": 2.6855973196949448
+        }
+      },
+      "mean_residual_minutes": -11.764240361548758,
+      "mean_node_residual_deg": 1.9664222707894041,
+      "mean_apogee_residual_deg": 1.765617804768218
+    },
+    {
+      "window": "1400",
+      "start_jd": 2232399.5,
+      "end_jd": 2234590.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.7143796663629765,
+          "mean_elapsed_days": 29.52219804007662,
+          "mean_abs_difference_minutes": 10.717238435802395,
+          "mean_abs_anomaly_difference_deg": 25.70660917725012
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.0665975811434528,
+          "mean_elapsed_days": 177.18367666258777,
+          "mean_abs_difference_minutes": 20.85202268708278,
+          "mean_abs_anomaly_difference_deg": 154.89928474545349
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.6162166771132151,
+          "mean_elapsed_days": 383.91097269753817,
+          "mean_abs_difference_minutes": 12.799128449109734,
+          "mean_abs_anomaly_difference_deg": 24.214952284367786
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.30404778895010587,
+          "mean_elapsed_days": 413.42661008924864,
+          "mean_abs_difference_minutes": 17.437034524977207,
+          "mean_abs_anomaly_difference_deg": 1.5502575385652164
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.09780668097808003,
+          "mean_elapsed_days": 442.9437792294075,
+          "mean_abs_difference_minutes": 19.365211151919123,
+          "mean_abs_anomaly_difference_deg": 27.046848978397335
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.5846654670111666,
+          "mean_elapsed_days": 826.8456074650014,
+          "mean_abs_difference_minutes": 13.381980263992496,
+          "mean_abs_anomaly_difference_deg": 2.864600962970954
+        }
+      },
+      "mean_residual_minutes": -10.312873838922462,
+      "mean_node_residual_deg": 2.251870970952883,
+      "mean_apogee_residual_deg": 2.2745728328509083
+    },
+    {
+      "window": "1500",
+      "start_jd": 2268923.5,
+      "end_jd": 2271114.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.7489189419444204,
+          "mean_elapsed_days": 29.52899695580111,
+          "mean_abs_difference_minutes": 10.964743911403499,
+          "mean_abs_anomaly_difference_deg": 25.79543680208567
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.20315813898556997,
+          "mean_elapsed_days": 177.1618029160069,
+          "mean_abs_difference_minutes": 24.041139395797956,
+          "mean_abs_anomaly_difference_deg": 154.6135049192948
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.6531619139120239,
+          "mean_elapsed_days": 383.8950276933,
+          "mean_abs_difference_minutes": 12.554853001578909,
+          "mean_abs_anomaly_difference_deg": 24.423273274289432
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.3911961737091425,
+          "mean_elapsed_days": 413.4227320442675,
+          "mean_abs_difference_minutes": 17.50378694012761,
+          "mean_abs_anomaly_difference_deg": 1.5188856491182046
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.24231244643013808,
+          "mean_elapsed_days": 442.94839548854696,
+          "mean_abs_difference_minutes": 18.149154479220762,
+          "mean_abs_anomaly_difference_deg": 27.107160261945687
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.6293513214685591,
+          "mean_elapsed_days": 826.8375762007199,
+          "mean_abs_difference_minutes": 13.272142551191475,
+          "mean_abs_anomaly_difference_deg": 2.7663479608029573
+        }
+      },
+      "mean_residual_minutes": -13.017765026841614,
+      "mean_node_residual_deg": 2.533844936540832,
+      "mean_apogee_residual_deg": 2.803645796566091
+    },
+    {
+      "window": "1600",
+      "start_jd": 2305447.5,
+      "end_jd": 2307639.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8107823360057532,
+          "mean_elapsed_days": 29.5364631778012,
+          "mean_abs_difference_minutes": 13.960610439311969,
+          "mean_abs_anomaly_difference_deg": 25.892982762754382
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.525708024364972,
+          "mean_elapsed_days": 177.14380795730497,
+          "mean_abs_difference_minutes": 42.03249439158861,
+          "mean_abs_anomaly_difference_deg": 154.37840133751183
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8098545922213891,
+          "mean_elapsed_days": 383.88306838115983,
+          "mean_abs_difference_minutes": 14.17786395329921,
+          "mean_abs_anomaly_difference_deg": 24.579521319411278
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.6878412627542404,
+          "mean_elapsed_days": 413.4219746913062,
+          "mean_abs_difference_minutes": 19.21149681508541,
+          "mean_abs_anomaly_difference_deg": 1.439266341420201
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.5195094938781016,
+          "mean_elapsed_days": 442.9559014494515,
+          "mean_abs_difference_minutes": 22.74288627808377,
+          "mean_abs_anomaly_difference_deg": 27.205225410346973
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.7584530536854432,
+          "mean_elapsed_days": 826.8348315202874,
+          "mean_abs_difference_minutes": 16.05568997076024,
+          "mean_abs_anomaly_difference_deg": 2.663738597600968
+        }
+      },
+      "mean_residual_minutes": -19.52241404032385,
+      "mean_node_residual_deg": 2.8123398779563655,
+      "mean_apogee_residual_deg": 3.353698282265534
+    },
+    {
+      "window": "1700",
+      "start_jd": 2341972.5,
+      "end_jd": 2344163.5,
+      "roots": 75,
+      "lag": {
+        "1": {
+          "pairs": 74,
+          "correlation": 0.8219919602918861,
+          "mean_elapsed_days": 29.524100870120566,
+          "mean_abs_difference_minutes": 15.484084968228597,
+          "mean_abs_anomaly_difference_deg": 25.731469593266386
+        },
+        "6": {
+          "pairs": 69,
+          "correlation": -0.5556523758740857,
+          "mean_elapsed_days": 177.17109479334044,
+          "mean_abs_difference_minutes": 47.936487249706104,
+          "mean_abs_anomaly_difference_deg": 154.73490301078115
+        },
+        "13": {
+          "pairs": 62,
+          "correlation": 0.8284609119397285,
+          "mean_elapsed_days": 383.9093914806107,
+          "mean_abs_difference_minutes": 15.268917014041255,
+          "mean_abs_anomaly_difference_deg": 24.235610835058115
+        },
+        "14": {
+          "pairs": 61,
+          "correlation": 0.739723153694649,
+          "mean_elapsed_days": 413.4287031055123,
+          "mean_abs_difference_minutes": 19.66175096933959,
+          "mean_abs_anomaly_difference_deg": 1.518323189075924
+        },
+        "15": {
+          "pairs": 60,
+          "correlation": 0.5618444541972057,
+          "mean_elapsed_days": 442.9467812969039,
+          "mean_abs_difference_minutes": 24.448321469128132,
+          "mean_abs_anomaly_difference_deg": 27.086070897643292
+        },
+        "28": {
+          "pairs": 47,
+          "correlation": 0.8281438177670611,
+          "mean_elapsed_days": 826.847993782236,
+          "mean_abs_difference_minutes": 16.235440614375662,
+          "mean_abs_anomaly_difference_deg": 2.825146148272057
+        }
+      },
+      "mean_residual_minutes": -15.92765088379383,
+      "mean_node_residual_deg": 3.087322019006308,
+      "mean_apogee_residual_deg": 3.9233996844579306
+    },
+    {
+      "window": "1800",
+      "start_jd": 2378496.5,
+      "end_jd": 2380687.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8409807580742744,
+          "mean_elapsed_days": 29.526632559881225,
+          "mean_abs_difference_minutes": 14.835569258422067,
+          "mean_abs_anomaly_difference_deg": 25.764546042085826
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.6157495502123805,
+          "mean_elapsed_days": 177.16943043227965,
+          "mean_abs_difference_minutes": 50.903640011435044,
+          "mean_abs_anomaly_difference_deg": 154.7131581848336
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.797448551605311,
+          "mean_elapsed_days": 383.9013213386347,
+          "mean_abs_difference_minutes": 16.328608124959665,
+          "mean_abs_anomaly_difference_deg": 24.341046991590463
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.7778846756957718,
+          "mean_elapsed_days": 413.42488737442375,
+          "mean_abs_difference_minutes": 18.573802940547466,
+          "mean_abs_anomaly_difference_deg": 1.513828577232094
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.6711954315627257,
+          "mean_elapsed_days": 442.94743435715435,
+          "mean_abs_difference_minutes": 20.874334266882833,
+          "mean_abs_anomaly_difference_deg": 27.09460310994994
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.8659867725549448,
+          "mean_elapsed_days": 826.8420303997017,
+          "mean_abs_difference_minutes": 13.400915901622046,
+          "mean_abs_anomaly_difference_deg": 2.7911429695419487
+        }
+      },
+      "mean_residual_minutes": -16.65465401938638,
+      "mean_node_residual_deg": 3.3588597225379324,
+      "mean_apogee_residual_deg": 4.516260738120134
+    },
+    {
+      "window": "1900",
+      "start_jd": 2415020.5,
+      "end_jd": 2417211.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8674042897477512,
+          "mean_elapsed_days": 29.536699090006262,
+          "mean_abs_difference_minutes": 18.5412607423655,
+          "mean_abs_anomaly_difference_deg": 25.8960649484793
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.7671872650410947,
+          "mean_elapsed_days": 177.14179846074651,
+          "mean_abs_difference_minutes": 72.15630260241382,
+          "mean_abs_anomaly_difference_deg": 154.35214732677144
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8798456469346407,
+          "mean_elapsed_days": 383.8814326679395,
+          "mean_abs_difference_minutes": 17.361288627640146,
+          "mean_abs_anomaly_difference_deg": 24.600891862284048
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.8902390386378247,
+          "mean_elapsed_days": 413.42091952833965,
+          "mean_abs_difference_minutes": 17.527784060686827,
+          "mean_abs_anomaly_difference_deg": 1.4924628036601482
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.7614574398556747,
+          "mean_elapsed_days": 442.9554986085948,
+          "mean_abs_difference_minutes": 25.319108110615762,
+          "mean_abs_anomaly_difference_deg": 27.19996230693501
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9333434064090892,
+          "mean_elapsed_days": 826.8332339891779,
+          "mean_abs_difference_minutes": 14.108142917570861,
+          "mean_abs_anomaly_difference_deg": 2.6917002737746993
+        }
+      },
+      "mean_residual_minutes": -23.157072803257286,
+      "mean_node_residual_deg": 3.6269895465424704,
+      "mean_apogee_residual_deg": 5.129259866634466
+    },
+    {
+      "window": "2000",
+      "start_jd": 2451544.5,
+      "end_jd": 2453736.5,
+      "roots": 74,
+      "lag": {
+        "1": {
+          "pairs": 73,
+          "correlation": 0.8626007887019344,
+          "mean_elapsed_days": 29.527160366187,
+          "mean_abs_difference_minutes": 21.696390319768696,
+          "mean_abs_anomaly_difference_deg": 25.77144181519377
+        },
+        "6": {
+          "pairs": 68,
+          "correlation": -0.7613556489301019,
+          "mean_elapsed_days": 177.16836463103948,
+          "mean_abs_difference_minutes": 83.08654613135492,
+          "mean_abs_anomaly_difference_deg": 154.69923352425204
+        },
+        "13": {
+          "pairs": 61,
+          "correlation": 0.8907429269220172,
+          "mean_elapsed_days": 383.90068469408016,
+          "mean_abs_difference_minutes": 19.90443283295045,
+          "mean_abs_anomaly_difference_deg": 24.349364733296884
+        },
+        "14": {
+          "pairs": 60,
+          "correlation": 0.9030367057570817,
+          "mean_elapsed_days": 413.4246729033533,
+          "mean_abs_difference_minutes": 19.394033297896385,
+          "mean_abs_anomaly_difference_deg": 1.4737946125282675
+        },
+        "15": {
+          "pairs": 59,
+          "correlation": 0.7382945713585467,
+          "mean_elapsed_days": 442.9472228106648,
+          "mean_abs_difference_minutes": 29.56612971879668,
+          "mean_abs_anomaly_difference_deg": 27.091839261302564
+        },
+        "28": {
+          "pairs": 46,
+          "correlation": 0.9221281577853699,
+          "mean_elapsed_days": 826.8404067194534,
+          "mean_abs_difference_minutes": 16.72370922792217,
+          "mean_abs_anomaly_difference_deg": 2.7334103902965805
+        }
+      },
+      "mean_residual_minutes": -19.100886979014486,
+      "mean_node_residual_deg": 3.8916487313738544,
+      "mean_apogee_residual_deg": 5.763794542552847
+    },
+    {
+      "window": "2020",
+      "start_jd": 2458849.5,
+      "end_jd": 2461406.5,
+      "roots": 87,
+      "lag": {
+        "1": {
+          "pairs": 86,
+          "correlation": 0.877216859158828,
+          "mean_elapsed_days": 29.526218825761706,
+          "mean_abs_difference_minutes": 19.141424840619397,
+          "mean_abs_anomaly_difference_deg": 25.759140618546606
+        },
+        "6": {
+          "pairs": 81,
+          "correlation": -0.7999800004904931,
+          "mean_elapsed_days": 177.18674496610154,
+          "mean_abs_difference_minutes": 77.57858109970887,
+          "mean_abs_anomaly_difference_deg": 154.93937203662546
+        },
+        "13": {
+          "pairs": 74,
+          "correlation": 0.8515287852299558,
+          "mean_elapsed_days": 383.9055134252255,
+          "mean_abs_difference_minutes": 20.291787799749827,
+          "mean_abs_anomaly_difference_deg": 24.28627750912067
+        },
+        "14": {
+          "pairs": 73,
+          "correlation": 0.901658423127195,
+          "mean_elapsed_days": 413.42702966186613,
+          "mean_abs_difference_minutes": 17.31504425814707,
+          "mean_abs_anomaly_difference_deg": 1.5466560028440122
+        },
+        "15": {
+          "pairs": 72,
+          "correlation": 0.8000984531840225,
+          "mean_elapsed_days": 442.9497621145177,
+          "mean_abs_difference_minutes": 23.20911929011345,
+          "mean_abs_anomaly_difference_deg": 27.12501518837219
+        },
+        "28": {
+          "pairs": 59,
+          "correlation": 0.9315150132779891,
+          "mean_elapsed_days": 826.849273512353,
+          "mean_abs_difference_minutes": 14.167871422181696,
+          "mean_abs_anomaly_difference_deg": 2.893876985810777
+        }
+      },
+      "mean_residual_minutes": -17.434562675911806,
+      "mean_node_residual_deg": 3.9454453631180626,
+      "mean_apogee_residual_deg": 5.887507892376609
+    }
+  ],
+  "total_oppositions": 3944,
+  "reference_at_2027_utc0": {
+    "time_ut": "2027-01-01T00:00:00",
+    "jd_ut": 2461406.5,
+    "ss_minus_swiss_phase_deg": -2.082565408466138,
+    "ss_minus_swiss_mean_node_deg": 3.9546129142959217,
+    "ss_minus_swiss_mean_apogee_deg": 5.804385351602377,
+    "qualification": "Same numerical UT-like axis and assumed common plane; no actual observation."
+  },
+  "observed_event_time_checks": [
+    {
+      "jd_nominal_ut": "3543478259/1440",
+      "longitude_offset_arcmin": 34.94822154225858,
+      "lunar_latitude_arcmin": 33.79858793295507,
+      "planar_center_separation_arcmin": 48.61813175378588,
+      "lunar_diameter_arcmin": 29.973791606756496,
+      "umbra_diameter_arcmin": 75.37220675848697,
+      "intersection_status": "PARTIAL_OR_CONTAINED_OVERLAP",
+      "time_ut_like": "2025-03-14T06:59:00",
+      "observation_context": "during observed 2025 totality"
+    },
+    {
+      "jd_nominal_ut": "7383842/3",
+      "longitude_offset_arcmin": 18.02712266984429,
+      "lunar_latitude_arcmin": 5.18537572757533,
+      "planar_center_separation_arcmin": 18.75807221410935,
+      "lunar_diameter_arcmin": 30.851184305925194,
+      "umbra_diameter_arcmin": 79.41066507572171,
+      "intersection_status": "TOTAL_UMBRAL_OVERLAP",
+      "time_ut_like": "2026-08-28T04:00:00",
+      "observation_context": "approximate time of reported partial image"
+    }
+  ],
+  "source_moon_manda_quadrants_deg": {
+    "0": -0.0,
+    "90": -5.046037946428571,
+    "180": -0.0,
+    "270": 5.046037946428571
+  },
+  "source_2025_sampled_shadow_window": {
+    "axis": "R94_NOMINAL_JD",
+    "mid_nominal_jd": "6151871849061373893009/2500000000000000",
+    "source_phase_residual_deg": 5.684341886080802e-14,
+    "motion_mode": "DERIVATIVE",
+    "latitude_witness": "UNVE_R94_DECLARED",
+    "moon_diameter_arcmin": 29.974157089282805,
+    "shadow_diameter_arcmin": 75.37341858103349,
+    "relative_motion_arcmin_per_day": 680.6238967379841,
+    "window": {
+      "opposition_separation_arcmin": 36.770688826629275,
+      "outer_threshold_arcmin": 52.67378783515815,
+      "inner_threshold_arcmin": 22.699630745875343,
+      "outer_contact_offsets_ghatika": [
+        -3.0516040209985302,
+        3.597962246991593
+      ],
+      "inner_totality_offsets_ghatika": [],
+      "minimum": {
+        "status": "SAMPLED_LOCAL_MINIMUM",
+        "offset_ghatika": 0.2725015444747361,
+        "separation_arcmin": 36.639591324839515
+      },
+      "samples": 145,
+      "half_window_ghatika": 15.0,
+      "actual_sample_step_ghatika": 0.20833333333333334,
+      "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+    },
+    "qualification": "Opt-in IV.20 sampled window; no observer, visibility, global-exclusion or observational certificate."
+  },
+  "qualification": "Six-year windows per century, not continuous full-era coverage; 2020 through 2026 only. Swiss is a reference model, not an observation. Ancient time, physical plane, apsis/node equivalence are assumptions. Correlations use overlapping pairs and are descriptive, not significance or independent validation."
+}

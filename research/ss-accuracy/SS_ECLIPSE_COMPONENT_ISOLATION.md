@@ -51,7 +51,7 @@ Example input, with an already calculated source opposition, and no Swiss input:
 }
 ```
 
-The output `OFF_SYZYGY_UMBRAL_OVERLAP` is a source-plane sampled result only; it is not a global visibility or historical-observation certificate. Other results include `OVERLAP_AT_OPPOSITION`, `INDETERMINATE_WINDOW_BOUNDARY`, `POSSIBLE_UNBRACKETED_OVERLAP` and `NO_SAMPLED_UMBRAL_OVERLAP`.
+The output `OFF_SYZYGY_UMBRAL_OVERLAP` is a source-plane sampled result only; it is not a global visibility or historical-observation certificate. Other results include `OVERLAP_AT_OPPOSITION`, `TANGENT_AT_OPPOSITION`, `INDETERMINATE_WINDOW_BOUNDARY`, `POSSIBLE_UNBRACKETED_OVERLAP` and `NO_SAMPLED_UMBRAL_OVERLAP`.
 
 With Swiss Ephemeris 2.10.03 and the checksummed external data described in `SS_KALI_MANDA_CENTURY_WINDOWS.md`, reproduce the component trace:
 
@@ -64,3 +64,4 @@ PYTHONPATH=optimized python -m unittest discover -s tests -p 'test_eclipse_conta
 ```
 
 The companion JSON files provide each contact's component values and the three source-window cases. Tests verify the additive API, three cases, unchanged legacy result, no 2025 totality claim, input validation and component-accounting identity.
+

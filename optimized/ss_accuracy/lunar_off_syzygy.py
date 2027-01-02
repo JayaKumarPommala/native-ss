@@ -24,7 +24,9 @@ def lunar_off_syzygy_window(opposition_jd, axis, *, latitude_witness, manda_witn
           half_window_ghatika=half_window_ghatika,sample_step_ghatika=sample_step_seconds/1440.)
     window=out['window'];sep=window['opposition_separation_arcmin'];outer=window['outer_threshold_arcmin']
     minimum=window['minimum'];roots=window['outer_contact_offsets_ghatika']
-    if sep<=outer:
+    if sep==outer:
+        classification='TANGENT_AT_OPPOSITION'
+    elif sep<outer:
         classification='OVERLAP_AT_OPPOSITION'
     elif minimum['status']!='SAMPLED_LOCAL_MINIMUM':
         classification='INDETERMINATE_WINDOW_BOUNDARY'

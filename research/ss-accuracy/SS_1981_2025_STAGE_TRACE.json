@@ -1,0 +1,269 @@
+{
+  "events": [
+    {
+      "date": "1981-07-17",
+      "swiss_type": "partial",
+      "ss_source_type": "partial",
+      "ss_opposition_jd": 2444802.661617655,
+      "swiss_opposition_jd": 2444802.693629954,
+      "ss_minus_swiss_opposition_minutes": -46.09771080315113,
+      "source_at_source_opposition": {
+        "latitude_arcmin": 55.20706289310343,
+        "longitudinal_offset_arcmin": 6.0606453189393505e-09,
+        "separation_arcmin": 55.20706289310343,
+        "node_deg": 102.31270589771192,
+        "moon_apsis_deg": 214.259122291009,
+        "moon_manda_deg": -4.402004256411762,
+        "sun_manda_deg": -0.5264597789628475,
+        "sun_daily_deg": 0.9487178753815328,
+        "moon_daily_deg": 12.636773121855072,
+        "moon_radius_arcmin": 15.344791009026029,
+        "umbra_radius_arcmin": 39.686542172387774
+      },
+      "source_at_swiss_opposition": {
+        "latitude_arcmin": 53.343939516546996,
+        "longitudinal_offset_arcmin": 22.449728058210212,
+        "separation_arcmin": 57.87543669841823,
+        "node_deg": 102.31100973205693,
+        "moon_apsis_deg": 214.2626879140391,
+        "moon_manda_deg": -4.41927679131973,
+        "sun_manda_deg": -0.5276405303034996,
+        "sun_daily_deg": 0.9487188275087988,
+        "moon_daily_deg": 12.636812491948035,
+        "moon_radius_arcmin": 15.344838815997218,
+        "umbra_radius_arcmin": 39.686686072388575
+      },
+      "swiss_latitude_at_swiss_opposition_arcmin": 39.55362622541672,
+      "own_opposition_latitude_difference_arcmin": 15.653436667686712,
+      "reference_maximum_jd": 2444802.699208961,
+      "source_at_reference_maximum": {
+        "latitude_arcmin": 53.01923939756869,
+        "longitudinal_offset_arcmin": 26.362206561049106,
+        "separation_arcmin": 59.211533344983735,
+        "node_deg": 102.310714129418,
+        "moon_apsis_deg": 214.2633093200757,
+        "moon_manda_deg": -4.42228686768971,
+        "sun_manda_deg": -0.5278463049700921,
+        "sun_daily_deg": 0.9487189934418438,
+        "moon_daily_deg": 12.63681935326133,
+        "moon_radius_arcmin": 15.344847147666824,
+        "umbra_radius_arcmin": 39.686711150909595
+      },
+      "reference_maximum_component_diagnostic": {
+        "source_separation_arcmin": 59.211533344983735,
+        "phase_replaced_separation_arcmin": 53.163302626827424,
+        "latitude_replaced_separation_arcmin": 47.21395200616198,
+        "reference_separation_arcmin": 39.36354060761916,
+        "phase_component_arcmin": 6.949321058349568,
+        "latitude_component_arcmin": 12.89867167901501,
+        "source_minus_reference_arcmin": 19.847992737364578,
+        "label": "1981-07-17 reference maximum",
+        "contact": "U1",
+        "jd_ut": 2444802.699208961,
+        "source_longitudinal_offset_arcmin": 26.362206561049106,
+        "source_latitude_arcmin": 53.01923939756869,
+        "reference_longitudinal_offset_arcmin": 3.9111379283957604,
+        "reference_latitude_relative_shadow_arcmin": 39.168754502444244,
+        "source_moon_diameter_arcmin": 30.68969429533365,
+        "source_umbra_diameter_arcmin": 79.37342230181919,
+        "relevant_threshold_arcmin": 55.031558298576414,
+        "source_margin_arcmin": 4.179975046407321,
+        "reference_geometry_source_threshold_margin_arcmin": -15.668017690957257,
+        "qualification": "Reference coordinates substituted only as diagnostics; physical reference-plane/time equivalence unproved. Planar distance and source threshold, not an independent shadow measurement."
+      },
+      "source_window_motions": {
+        "DERIVATIVE": {
+          "classification": "OFF_SYZYGY_UMBRAL_OVERLAP",
+          "opposition_sep_arcmin": 55.20706289310343,
+          "outer_threshold_arcmin": 55.0313331814138,
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.3893157129071557,
+            "separation_arcmin": 55.01792025639553
+          },
+          "outer_offsets_ghatika": [
+            0.285724653766084,
+            0.4929069134945166
+          ],
+          "outer_duration_minutes": 4.972374233482382,
+          "inner_offsets_ghatika": [],
+          "qualification": "Opt-in sampled source-plane search only; no observer, penumbra, physical visibility, global exclusion or observational certification. Tangencies or multiple minima may be missed."
+        },
+        "SS_II_47_49": {
+          "classification": "OFF_SYZYGY_UMBRAL_OVERLAP",
+          "opposition_sep_arcmin": 55.20706289310343,
+          "outer_threshold_arcmin": 55.02123986729731,
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.3893941124120225,
+            "separation_arcmin": 55.01792052176741
+          },
+          "outer_offsets_ghatika": [
+            0.337852849674393,
+            0.44093530840243433
+          ],
+          "outer_duration_minutes": 2.473979009472992,
+          "inner_offsets_ghatika": [],
+          "qualification": "Opt-in sampled source-plane search only; no observer, penumbra, physical visibility, global exclusion or observational certification. Tangencies or multiple minima may be missed."
+        }
+      },
+      "published_catalog": {
+        "catalog": "EclipseWise DE405 / Danjon",
+        "maximum_ut": "04:46:48.2",
+        "moon_radius_arcmin": 15.225,
+        "umbra_radius_arcmin": 40.842,
+        "u1_ut": "03:25:14.4",
+        "u4_ut": "06:08:29.0",
+        "u1_u4_minutes": 163.24333333333334
+      },
+      "source_minus_published_umbra_radius_arcmin": -1.1552888490904039,
+      "source_minus_published_moon_radius_arcmin": 0.11984714766682458,
+      "iv12_original_fixed_latitude_duration": {
+        "outer_minutes": null,
+        "inner_minutes": null
+      },
+      "iv12_reference_latitude_counterfactual": {
+        "outer_minutes": 157.13152752139584,
+        "inner_minutes": null
+      },
+      "qualification": "Different-opposition latitude comparison and reference substitutions are conditional diagnostics, not observations or inputs to SS. Published shadow is a modeled reference with its own atmospheric convention."
+    },
+    {
+      "date": "2025-03-14",
+      "swiss_type": "total",
+      "ss_source_type": "partial",
+      "ss_opposition_jd": 2460748.739624549,
+      "swiss_opposition_jd": 2460748.787955956,
+      "ss_minus_swiss_opposition_minutes": -69.59722593426704,
+      "source_at_source_opposition": {
+        "latitude_arcmin": 36.77068885873968,
+        "longitudinal_offset_arcmin": -3.792456482187845e-07,
+        "separation_arcmin": 36.77068885873968,
+        "node_deg": 337.4127551891142,
+        "moon_apsis_deg": 190.37969961164356,
+        "moon_manda_deg": 3.531749381448504,
+        "sun_manda_deg": 2.0496547017863693,
+        "sun_daily_deg": 0.9984574221846287,
+        "moon_daily_deg": 12.342189034484363,
+        "moon_radius_arcmin": 14.987078544641403,
+        "umbra_radius_arcmin": 37.686709290516745
+      },
+      "source_at_swiss_opposition": {
+        "latitude_arcmin": 33.973972678651045,
+        "longitudinal_offset_arcmin": 32.89530507299105,
+        "separation_arcmin": 47.28987117147686,
+        "node_deg": 337.4101943585843,
+        "moon_apsis_deg": 190.38508290441726,
+        "moon_manda_deg": 3.491429681473541,
+        "sun_manda_deg": 2.050275986270383,
+        "sun_daily_deg": 0.9984572351129373,
+        "moon_daily_deg": 12.342047383199883,
+        "moon_radius_arcmin": 14.986906537964101,
+        "umbra_radius_arcmin": 37.68613897179567
+      },
+      "swiss_latitude_at_swiss_opposition_arcmin": 19.126538209337376,
+      "own_opposition_latitude_difference_arcmin": 17.644150649402306,
+      "reference_maximum_jd": 2460748.7908112216,
+      "source_at_reference_maximum": {
+        "latitude_arcmin": 33.80794952161246,
+        "longitudinal_offset_arcmin": 34.83864212094659,
+        "separation_arcmin": 48.545941495528645,
+        "node_deg": 337.4100430728723,
+        "moon_apsis_deg": 190.38540093220965,
+        "moon_manda_deg": 3.489047507836067,
+        "sun_manda_deg": 2.0503126894962107,
+        "sun_daily_deg": 0.9984572240711032,
+        "moon_daily_deg": 12.3420390148965,
+        "moon_radius_arcmin": 14.98689637636151,
+        "umbra_radius_arcmin": 37.68610527903709
+      },
+      "reference_maximum_component_diagnostic": {
+        "source_separation_arcmin": 48.545941495528645,
+        "phase_replaced_separation_arcmin": 33.86121222876947,
+        "latitude_replaced_separation_arcmin": 39.651033949610884,
+        "reference_separation_arcmin": 19.02834073658742,
+        "phase_component_arcmin": 17.653711239891322,
+        "latitude_component_arcmin": 11.863889519049904,
+        "source_minus_reference_arcmin": 29.517600758941224,
+        "label": "2025-03-14 reference maximum",
+        "contact": "TOTAL",
+        "jd_ut": 2460748.7908112216,
+        "source_longitudinal_offset_arcmin": 34.83864212094659,
+        "source_latitude_arcmin": 33.80794952161246,
+        "reference_longitudinal_offset_arcmin": 1.8984843285818442,
+        "reference_latitude_relative_shadow_arcmin": 18.93339664301684,
+        "source_moon_diameter_arcmin": 29.97379275272302,
+        "source_umbra_diameter_arcmin": 75.37221055807419,
+        "relevant_threshold_arcmin": 22.699208902675583,
+        "source_margin_arcmin": 25.846732592853062,
+        "reference_geometry_source_threshold_margin_arcmin": -3.6708681660881624,
+        "qualification": "Reference coordinates substituted only as diagnostics; physical reference-plane/time equivalence unproved. Planar distance and source threshold, not an independent shadow measurement."
+      },
+      "source_window_motions": {
+        "DERIVATIVE": {
+          "classification": "OVERLAP_AT_OPPOSITION",
+          "opposition_sep_arcmin": 36.77068885873968,
+          "outer_threshold_arcmin": 52.67378783515815,
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.27250121071537403,
+            "separation_arcmin": 36.63959135683539
+          },
+          "outer_offsets_ghatika": [
+            -3.0516040180349435,
+            3.597962244491834
+          ],
+          "outer_duration_minutes": 159.58959030064267,
+          "inner_offsets_ghatika": [],
+          "qualification": "Opt-in sampled source-plane search only; no observer, penumbra, physical visibility, global exclusion or observational certification. Tangencies or multiple minima may be missed."
+        },
+        "SS_II_47_49": {
+          "classification": "OVERLAP_AT_OPPOSITION",
+          "opposition_sep_arcmin": 36.77068885873968,
+          "outer_threshold_arcmin": 52.636485634537685,
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.2726759323369622,
+            "separation_arcmin": 36.63957240315351
+          },
+          "outer_offsets_ghatika": [
+            -3.048758397812942,
+            3.595466187117095
+          ],
+          "outer_duration_minutes": 159.4613900383209,
+          "inner_offsets_ghatika": [],
+          "qualification": "Opt-in sampled source-plane search only; no observer, penumbra, physical visibility, global exclusion or observational certification. Tangencies or multiple minima may be missed."
+        }
+      },
+      "published_catalog": {
+        "catalog": "EclipseWise DE430 / Herald-Sinnott",
+        "maximum_ut": "06:58:44.5",
+        "moon_radius_arcmin": 14.88,
+        "umbra_radius_arcmin": 39.42,
+        "u1_ut": "05:09:22.6",
+        "u4_ut": "08:48:18.5"
+      },
+      "source_minus_published_umbra_radius_arcmin": -1.7338947209629083,
+      "source_minus_published_moon_radius_arcmin": 0.10689637636150984,
+      "iv12_original_fixed_latitude_duration": {
+        "outer_minutes": 159.5889948272923,
+        "inner_minutes": null
+      },
+      "iv12_reference_latitude_counterfactual": {
+        "outer_minutes": 207.67153020456863,
+        "inner_minutes": 51.72868880361432
+      },
+      "qualification": "Different-opposition latitude comparison and reference substitutions are conditional diagnostics, not observations or inputs to SS. Published shadow is a modeled reference with its own atmospheric convention."
+    }
+  ],
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "ss_seeded_by_swiss": false,
+  "sources": {
+    "1981_photo": "https://www.rasc.ca/sites/default/files/publications/nn-1981-12.pdf",
+    "1981_catalog": "https://www.eclipsewise.com/lunar/LEprime/1901-2000/LE1981Jul17Pprime.html",
+    "2025_observation": "https://alpo-astronomy.org/content/Eclipse/Reports/2026-08-28/ALPO_Lunar_Eclipse_Report_Robert_H_Hays_Jr_2025-03-14.pdf",
+    "2025_catalog": "https://eclipsewise.com/lunar/LEprime/2001-2100/LE2025Mar14Tprime.html"
+  },
+  "limitations": "1981 photograph has no exact exposure time in caption; 2025 visual timings lack uncertainty. Source nominal clock=UT and frame alignment are assumptions. Published radii are calculated, not measured. Fixed-latitude chord counterfactual is not a prediction or implemented correction; moving latitude and timing effects remain."
+}

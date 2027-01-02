@@ -1,5 +1,6 @@
 """Known missed off-opposition grazing and unchanged default workflow."""
 import unittest
+from unittest.mock import patch
 from fractions import Fraction
 from ss_accuracy import api, lunar_off_syzygy as addon, r94_workflows as r
 from ss_recovered.source_lunar_events import source_lunar_eclipses
@@ -30,6 +31,13 @@ class LunarOffSyzygyTests(unittest.TestCase):
                 out=addon.lunar_off_syzygy_window(mid,r.AXIS,latitude_witness='UNVE_R94_DECLARED',manda_witness='UNVE_R94_DECLARED')
                 self.assertEqual(out['classification'],'OFF_SYZYGY_UMBRAL_OVERLAP')
                 self.assertEqual(len(out['window']['outer_contact_offsets_ghatika']),2)
+    def test_exact_opposition_tangency_is_not_overlap(self):
+        synthetic={'window':{'opposition_separation_arcmin':50.0,'outer_threshold_arcmin':50.0,
+                   'minimum':{'status':'SAMPLED_LOCAL_MINIMUM','separation_arcmin':50.0},
+                   'outer_contact_offsets_ghatika':[0.0]}}
+        with patch.object(addon.r,'lunar_window_audit',return_value=synthetic):
+            out=addon.lunar_off_syzygy_window('2444802.661617655',r.AXIS,latitude_witness='UNVE_R94_DECLARED',manda_witness='UNVE_R94_DECLARED')
+        self.assertEqual(out['classification'],'TANGENT_AT_OPPOSITION')
     def test_2025_totality_remains_unresolved(self):
         out=addon.lunar_off_syzygy_window('2460748.739624549',r.AXIS,latitude_witness='UNVE_R94_DECLARED',manda_witness='UNVE_R94_DECLARED')
         self.assertEqual(out['classification'],'OVERLAP_AT_OPPOSITION')

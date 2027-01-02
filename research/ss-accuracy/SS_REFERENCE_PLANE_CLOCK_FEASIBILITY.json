@@ -1,0 +1,137 @@
+{
+  "modes": {
+    "DERIVATIVE": {
+      "required_shift_U1_minutes": 37.42914520204067,
+      "required_shift_U4_minutes": 96.42288878560066,
+      "difference_minutes": 58.99374358355999,
+      "source_minus_observed_duration_minutes": -58.99374358355999,
+      "minimum_equal_residual_allowance_minutes": 29.496871791779995,
+      "zero_tolerance_overlap": {
+        "status": "DISJOINT",
+        "intersection_minutes": null,
+        "gap_minutes": 58.99374358355999
+      },
+      "halfwidth_is_actual_uncertainty": false,
+      "inner_contacts_detected": 0,
+      "min_source_separation_arcmin": 36.63959135683543,
+      "inner_threshold_arcmin": 22.699630745875343
+    },
+    "SS_II_47_49": {
+      "required_shift_U1_minutes": 37.360850125551224,
+      "required_shift_U4_minutes": 96.48279458284378,
+      "difference_minutes": 59.12194445729256,
+      "source_minus_observed_duration_minutes": -59.12194445729256,
+      "minimum_equal_residual_allowance_minutes": 29.56097222864628,
+      "zero_tolerance_overlap": {
+        "status": "DISJOINT",
+        "intersection_minutes": null,
+        "gap_minutes": 59.12194445729256
+      },
+      "halfwidth_is_actual_uncertainty": false,
+      "inner_contacts_detected": 0,
+      "min_source_separation_arcmin": 36.639572403153416,
+      "inner_threshold_arcmin": 22.677286078382828
+    }
+  },
+  "plane_samples": [
+    {
+      "year": 1500,
+      "jd_ut": 2269003.5,
+      "sun_lat_of_date_arcmin": 0.006096498296387792,
+      "sun_lat_j2000_arcmin": 0.8062580823440009,
+      "moon_lat_of_date_arcmin": 272.2897386996724,
+      "moon_lat_j2000_arcmin": 274.5222246873191,
+      "moon_minus_mean_node_of_date_deg": 63.11673727990137,
+      "moon_minus_mean_node_j2000_deg": 63.12103588012491,
+      "moon_node_arc_j2000_minus_date_deg": 0.004298600223535232,
+      "qualification": "Swiss frame choices only; neither is asserted to be the historical SS plane."
+    },
+    {
+      "year": 1600,
+      "jd_ut": 2305527.5,
+      "sun_lat_of_date_arcmin": 0.005597198859859446,
+      "sun_lat_j2000_arcmin": 0.5707241895109323,
+      "moon_lat_of_date_arcmin": 185.81967806835075,
+      "moon_lat_j2000_arcmin": 188.95973850084508,
+      "moon_minus_mean_node_of_date_deg": 143.57862587137328,
+      "moon_minus_mean_node_j2000_deg": 143.57864298403427,
+      "moon_node_arc_j2000_minus_date_deg": 1.711266099846398e-05,
+      "qualification": "Swiss frame choices only; neither is asserted to be the historical SS plane."
+    },
+    {
+      "year": 1700,
+      "jd_ut": 2342052.5,
+      "sun_lat_of_date_arcmin": -0.004463732507990896,
+      "sun_lat_j2000_arcmin": 0.40310237933762605,
+      "moon_lat_of_date_arcmin": -170.76581950792462,
+      "moon_lat_j2000_arcmin": -169.76908302762274,
+      "moon_minus_mean_node_of_date_deg": -146.63081148226712,
+      "moon_minus_mean_node_j2000_deg": -146.6290523972568,
+      "moon_node_arc_j2000_minus_date_deg": 0.0017590850103204048,
+      "qualification": "Swiss frame choices only; neither is asserted to be the historical SS plane."
+    },
+    {
+      "year": 1800,
+      "jd_ut": 2378576.5,
+      "sun_lat_of_date_arcmin": -0.005647106983548375,
+      "sun_lat_j2000_arcmin": 0.22827064756760923,
+      "moon_lat_of_date_arcmin": -286.2255414934795,
+      "moon_lat_j2000_arcmin": -287.0268514762701,
+      "moon_minus_mean_node_of_date_deg": -67.19756505139048,
+      "moon_minus_mean_node_j2000_deg": -67.19568647395369,
+      "moon_node_arc_j2000_minus_date_deg": 0.0018785774367984232,
+      "qualification": "Swiss frame choices only; neither is asserted to be the historical SS plane."
+    },
+    {
+      "year": 1900,
+      "jd_ut": 2415100.5,
+      "sun_lat_of_date_arcmin": 0.0020898782783707126,
+      "sun_lat_j2000_arcmin": 0.10009145691011528,
+      "moon_lat_of_date_arcmin": -50.31778255169384,
+      "moon_lat_j2000_arcmin": -51.05478246127558,
+      "moon_minus_mean_node_of_date_deg": -10.758664343303622,
+      "moon_minus_mean_node_j2000_deg": -10.758728469134553,
+      "moon_node_arc_j2000_minus_date_deg": -6.412583093151625e-05,
+      "qualification": "Swiss frame choices only; neither is asserted to be the historical SS plane."
+    },
+    {
+      "year": 2000,
+      "jd_ut": 2451624.5,
+      "sun_lat_of_date_arcmin": 0.004744956017513608,
+      "sun_lat_j2000_arcmin": 0.00457246661227477,
+      "moon_lat_of_date_arcmin": 283.80280452333574,
+      "moon_lat_j2000_arcmin": 283.8032692766847,
+      "moon_minus_mean_node_of_date_deg": 69.86015938197414,
+      "moon_minus_mean_node_j2000_deg": 69.86015711975767,
+      "moon_node_arc_j2000_minus_date_deg": -2.2622164692620572e-06,
+      "qualification": "Swiss frame choices only; neither is asserted to be the historical SS plane."
+    },
+    {
+      "year": 2026,
+      "jd_ut": 2461121.5,
+      "sun_lat_of_date_arcmin": 0.007361322112689198,
+      "sun_lat_j2000_arcmin": -0.014804540986931836,
+      "moon_lat_of_date_arcmin": 276.4965365806967,
+      "moon_lat_j2000_arcmin": 276.3505387704665,
+      "moon_minus_mean_node_of_date_deg": 62.561282089379176,
+      "moon_minus_mean_node_j2000_deg": 62.56147598182122,
+      "moon_node_arc_j2000_minus_date_deg": 0.0001938924420414878,
+      "qualification": "Swiss frame choices only; neither is asserted to be the historical SS plane."
+    }
+  ],
+  "independent_2019_lunar_fit": {
+    "ut": "2019-01-21T04:41:38.09",
+    "jd_ut": 2458504.6955797453,
+    "observed_derived_ra_hours": 8.16674,
+    "observed_derived_dec_deg": 20.43615,
+    "swiss_j2000_ra_hours": 8.166887314593593,
+    "swiss_j2000_dec_deg": 20.435062846999198,
+    "swiss_minus_fit_ra_coordinate_arcsec": 7.95498805398438,
+    "swiss_minus_fit_dec_arcsec": -3.9137508028915136,
+    "qualification": "Image-derived Moon-centre fit; source does not provide full covariance or a complete apparent-place comparison. Not a direct node, time offset, or historical SS-plane measurement."
+  },
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "ss_seeded_by_swiss": false,
+  "limitations": "Clock intervals are numerical consistency checks, not inferred observational uncertainties or promoted corrections. Eclipse visual timing and shadow-edge uncertainty unknown. Swiss ecliptic-of-date/J2000 examples do not authenticate the SS plane. The 2019 position is an image-derived fit with incomplete covariance. A clock translation cannot produce an inner contact absent in the same fixed modeled window."
+}

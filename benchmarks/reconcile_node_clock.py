@@ -38,6 +38,19 @@ def recent(ssrows):
     dates={(2025,3,14),(2025,9,7),(2026,3,3),(2026,8,28)}
     return [r for r in ssrows if (int(r['year']),int(r['month']),int(r['day'])) in dates]
 
+def validated_recent(ssrows):
+    """Require one event per target date and return calendar order.
+
+    Input CSV order is not a trustworthy observation label. In particular,
+    never associate Hays's 2025 contact report with whichever row came first.
+    """
+    rows=recent(ssrows)
+    by_date={(int(r['year']),int(r['month']),int(r['day'])):r for r in rows}
+    required={(2025,3,14),(2025,9,7),(2026,3,3),(2026,8,28)}
+    if len(rows)!=len(required) or set(by_date)!=required:
+        raise ValueError('one unique reference event is required for each of four dates')
+    return [by_date[key] for key in sorted(required)]
+
 def instant(sw,core,row):
     t=float(row['swiss_opposition_jd']);q=Fraction(str(t));p=core.reduced(q);moon=core.corrected(q,'Moon')['longitude_deg']
     trop=2|64; sid=trop|65536
@@ -88,11 +101,10 @@ def contact_check(row):
 
 def run(lib,ephe,events):
     sw=Swiss(lib,ephe);core=ss.Core('UNVE_R94_DECLARED',manda_witness='UNVE_R94_DECLARED')
-    with open(events,newline='',encoding='utf8') as f:rows=recent(list(csv.DictReader(f)))
-    if len(rows)!=4:raise ValueError('four lunar events required')
+    with open(events,newline='',encoding='utf8') as f:rows=validated_recent(list(csv.DictReader(f)))
     result={'events':[instant(sw,core,r) for r in rows],
       'crossings':[dict(date=f"{r['year']}-{int(r['month']):02d}-{int(r['day']):02d}",**crossing(sw,core,float(r['swiss_opposition_jd']))) for r in rows],
-      'observation_2025':contact_check(rows[0]),
+      'observation_2025':contact_check(next(r for r in rows if (int(r['year']),int(r['month']),int(r['day']))==(2025,3,14))),
       'observation_2026_august_approx_0400_ut':obs.lunar_shadow_series(['2461280.6666666666667'],ss.AXIS,witness='RANGANATHA_RECURRENCE',manda_witness='UNVE_R94_DECLARED')['instants'][0],
       'nominal_epoch_jd':str(ss.EPOCH),'nominal_epoch_longitude_offset_seconds':float((Fraction('588465.5')-ss.EPOCH)*86400),
       'epoch_convention':'Nominal epoch already subtracts 75°46′ / 360 from its declared base JD. Physical UT interpretation is not certified; do not apply the same shift twice.',

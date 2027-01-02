@@ -31,6 +31,16 @@ class NodeClockTests(unittest.TestCase):
             self.assertAlmostEqual(x['jd_ut'],1000.037,places=7)
     def test_declared_epoch_already_contains_one_ujjain_offset(self):
         self.assertEqual((Fraction('588465.5')-r.ss.EPOCH)*86400,18184)
+    def test_unordered_events_are_matched_by_date_not_input_order(self):
+        rows=[{'year':str(y),'month':str(m),'day':str(d)} for y,m,d in
+              [(2026,8,28),(2025,9,7),(2025,3,14),(2026,3,3)]]
+        checked=r.validated_recent(rows)
+        self.assertEqual((checked[0]['year'],checked[0]['month'],checked[0]['day']),('2025','3','14'))
+        self.assertEqual(len(checked),4)
+    def test_duplicate_date_cannot_substitute_for_missing_observation(self):
+        rows=[{'year':str(y),'month':str(m),'day':str(d)} for y,m,d in
+              [(2025,3,14),(2025,3,14),(2026,3,3),(2026,8,28)]]
+        with self.assertRaisesRegex(ValueError,'one unique'):r.validated_recent(rows)
     def test_recent_event_selection_requires_dates(self):
         rows=[{'year':'2025','month':'3','day':'14'},{'year':'2024','month':'3','day':'14'}]
         self.assertEqual(r.recent(rows),[rows[0]])

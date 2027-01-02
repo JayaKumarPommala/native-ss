@@ -1,0 +1,118 @@
+{
+  "cases": [
+    {
+      "swiss_reference_event_date": "1601-06-15",
+      "source_opposition_jd": "2305979.202331076",
+      "legacy_event_count": 0,
+      "legacy_syzygy_no_overlap_count": 1,
+      "opt_in": {
+        "status": "COMPUTED",
+        "profile": "SS_LUNAR_OFF_SYZYGY_V1",
+        "classification": "OFF_SYZYGY_UMBRAL_OVERLAP",
+        "axis": "R94_NOMINAL_JD",
+        "opposition_jd": "576494800582769/250000000",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "manda_witness": "UNVE_R94_DECLARED",
+        "motion_mode": "DERIVATIVE",
+        "window": {
+          "opposition_separation_arcmin": 52.24137442327216,
+          "outer_threshold_arcmin": 52.07526383878806,
+          "inner_threshold_arcmin": 22.754435536489336,
+          "outer_contact_offsets_ghatika": [
+            0.2670568620903536,
+            0.5205429594225397
+          ],
+          "inner_totality_offsets_ghatika": [],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.39379990981890545,
+            "separation_arcmin": 52.05603479958316
+          },
+          "samples": 721,
+          "half_window_ghatika": 15.0,
+          "actual_sample_step_ghatika": 0.041666666666666664,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in sampled source-plane search only; no observer, penumbra, physical visibility, global exclusion or observational certification. Tangencies or multiple minima may be missed."
+      },
+      "source_sampled_duration_minutes": 6.083666335972466
+    },
+    {
+      "swiss_reference_event_date": "1887-08-03",
+      "source_opposition_jd": "2410487.319159653",
+      "legacy_event_count": 0,
+      "legacy_syzygy_no_overlap_count": 1,
+      "opt_in": {
+        "status": "COMPUTED",
+        "profile": "SS_LUNAR_OFF_SYZYGY_V1",
+        "classification": "OFF_SYZYGY_UMBRAL_OVERLAP",
+        "axis": "R94_NOMINAL_JD",
+        "opposition_jd": "2410487319159653/1000000000",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "manda_witness": "UNVE_R94_DECLARED",
+        "motion_mode": "DERIVATIVE",
+        "window": {
+          "opposition_separation_arcmin": 55.84086929968564,
+          "outer_threshold_arcmin": 55.673021885141594,
+          "inner_threshold_arcmin": 24.64847342399443,
+          "outer_contact_offsets_ghatika": [
+            0.25344812717703347,
+            0.5249072102839906
+          ],
+          "inner_totality_offsets_ghatika": [],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.38917767521941526,
+            "separation_arcmin": 55.64973899991038
+          },
+          "samples": 721,
+          "half_window_ghatika": 15.0,
+          "actual_sample_step_ghatika": 0.041666666666666664,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in sampled source-plane search only; no observer, penumbra, physical visibility, global exclusion or observational certification. Tangencies or multiple minima may be missed."
+      },
+      "source_sampled_duration_minutes": 6.51501799456697
+    },
+    {
+      "swiss_reference_event_date": "1981-07-17",
+      "source_opposition_jd": "2444802.661617655",
+      "legacy_event_count": 0,
+      "legacy_syzygy_no_overlap_count": 1,
+      "opt_in": {
+        "status": "COMPUTED",
+        "profile": "SS_LUNAR_OFF_SYZYGY_V1",
+        "classification": "OFF_SYZYGY_UMBRAL_OVERLAP",
+        "axis": "R94_NOMINAL_JD",
+        "opposition_jd": "488960532323531/200000000",
+        "latitude_witness": "UNVE_R94_DECLARED",
+        "manda_witness": "UNVE_R94_DECLARED",
+        "motion_mode": "DERIVATIVE",
+        "window": {
+          "opposition_separation_arcmin": 55.20706289310343,
+          "outer_threshold_arcmin": 55.0313331814138,
+          "inner_threshold_arcmin": 24.341751163361746,
+          "outer_contact_offsets_ghatika": [
+            0.285724653766084,
+            0.4929069134945166
+          ],
+          "inner_totality_offsets_ghatika": [],
+          "minimum": {
+            "status": "SAMPLED_LOCAL_MINIMUM",
+            "offset_ghatika": 0.3893157129071557,
+            "separation_arcmin": 55.01792025639553
+          },
+          "samples": 721,
+          "half_window_ghatika": 15.0,
+          "actual_sample_step_ghatika": 0.041666666666666664,
+          "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+        },
+        "qualification": "Opt-in sampled source-plane search only; no observer, penumbra, physical visibility, global exclusion or observational certification. Tangencies or multiple minima may be missed."
+      },
+      "source_sampled_duration_minutes": 4.972374233482382
+    }
+  ],
+  "qualification": "Events selected by Swiss; source only finds a very shallow bounded overlap; no observational accuracy certification.",
+  "ss_constants_changed": false,
+  "baseline_changed": false
+}

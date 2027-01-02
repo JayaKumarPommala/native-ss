@@ -9,6 +9,7 @@ from . import exact, source_rules, epoch_rules, planet_rules, r94_workflows, con
 from . import ss_only, ss_v5, ss_v6, ss_v7, ss_v8, ss_v9, resolution, resolution17, resolution18, resolution20
 from . import eclipse_intersections
 from . import observational_intersections, observation_holdout, observation_frame_v2, measured_epoch
+from . import lunar_off_syzygy
 from ss_recovered.api import UNVE
 
 EXACT_PROFILE='SS_EXACT_ARITHMETIC_V1'
@@ -56,7 +57,9 @@ def _dispatch(req,info=None):
     _finite_inputs(args)
     if info is not None:
         info['stage']='dispatch'
-    if profile == measured_epoch.PROFILE and op == 'predict_from_measured_epoch':
+    if profile == lunar_off_syzygy.PROFILE and op == 'lunar_off_syzygy_window':
+        ret = lunar_off_syzygy.lunar_off_syzygy_window(**args)
+    elif profile == measured_epoch.PROFILE and op == 'predict_from_measured_epoch':
         ret = measured_epoch.predict_from_measured_epoch(**args)
     elif profile == observation_frame_v2.PROFILE and op == 'predict_lunar_holdouts':
         ret = observation_frame_v2.predict_lunar_holdouts(**args)
@@ -119,3 +122,4 @@ def _dispatch(req,info=None):
     if (profile==observation_holdout.PROFILE and op=='predict_lunar_holdouts') or (profile==observational_intersections.PROFILE and op in ('observed_eclipse_intersections','lunar_eclipse_anchor','lunar_shadow_series')):
         envelope['reference_frame_guard']='NOT_CHECKED_LEGACY_PROFILE_USE_SS_OBSERVATION_HOLDOUT_V2'
     return envelope
+

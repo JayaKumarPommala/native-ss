@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "date": "2025-03-14",
+      "jd_ut": 2460748.787955956,
+      "ss_moon_minus_node_deg": 172.77452144908216,
+      "swiss_moon_minus_mean_node_deg": 176.2725642140606,
+      "swiss_moon_minus_true_node_deg": 176.55499490297643,
+      "ss_minus_swiss_mean_node_deg": 3.9498949367328464,
+      "ss_minus_swiss_true_node_deg": 4.232325625648684,
+      "swiss_true_minus_mean_node_deg": -0.2824306889158379,
+      "sidereal_tropical_mean_arc_difference_deg": 5.684341886080802e-14,
+      "sidereal_tropical_true_arc_difference_deg": 0.0,
+      "swiss_sidereal_minus_tropical_lat_arcmin": 0.0,
+      "swiss_delta_t_seconds": 68.9806029778186,
+      "swiss_tt_vs_ut_moon_longitude_arcsec": 0.0
+    },
+    {
+      "date": "2025-09-07",
+      "jd_ut": 2460926.25618166,
+      "ss_moon_minus_node_deg": -7.5075888626014375,
+      "swiss_moon_minus_mean_node_deg": -2.897673131844556,
+      "swiss_moon_minus_true_node_deg": -2.9581102974806868,
+      "ss_minus_swiss_mean_node_deg": 3.9511680857727924,
+      "ss_minus_swiss_true_node_deg": 3.8907309201366616,
+      "swiss_true_minus_mean_node_deg": 0.060437165636130885,
+      "sidereal_tropical_mean_arc_difference_deg": -5.684341886080802e-14,
+      "sidereal_tropical_true_arc_difference_deg": 0.0,
+      "swiss_sidereal_minus_tropical_lat_arcmin": 3.3306690738754696e-15,
+      "swiss_delta_t_seconds": 68.93224353569441,
+      "swiss_tt_vs_ut_moon_longitude_arcsec": 0.0
+    },
+    {
+      "date": "2026-03-03",
+      "jd_ut": 2461102.984653171,
+      "ss_moon_minus_node_deg": -179.9138984774715,
+      "swiss_moon_minus_mean_node_deg": -176.01720669297785,
+      "swiss_moon_minus_true_node_deg": -176.08623579898685,
+      "ss_minus_swiss_mean_node_deg": 3.952435842260172,
+      "ss_minus_swiss_true_node_deg": 3.8834067362511746,
+      "swiss_true_minus_mean_node_deg": 0.06902910600899759,
+      "sidereal_tropical_mean_arc_difference_deg": 0.0,
+      "sidereal_tropical_true_arc_difference_deg": 0.0,
+      "swiss_sidereal_minus_tropical_lat_arcmin": 0.0,
+      "swiss_delta_t_seconds": 68.87965410478009,
+      "swiss_tt_vs_ut_moon_longitude_arcsec": 0.0
+    },
+    {
+      "date": "2026-08-28",
+      "jd_ut": 2461280.67954171,
+      "ss_moon_minus_node_deg": 1.2646899466780042,
+      "swiss_moon_minus_mean_node_deg": 5.395551227460999,
+      "swiss_moon_minus_true_node_deg": 5.060471123543039,
+      "ss_minus_swiss_mean_node_deg": 3.953710448162667,
+      "ss_minus_swiss_true_node_deg": 3.618630344244707,
+      "swiss_true_minus_mean_node_deg": 0.33508010391796006,
+      "sidereal_tropical_mean_arc_difference_deg": 0.0,
+      "sidereal_tropical_true_arc_difference_deg": 0.0,
+      "swiss_sidereal_minus_tropical_lat_arcmin": -6.661338147750939e-15,
+      "swiss_delta_t_seconds": 68.82710596684115,
+      "swiss_tt_vs_ut_moon_longitude_arcsec": 0.0
+    }
+  ],
+  "crossings": [
+    {
+      "date": "2025-03-14",
+      "jd_ut": 2460749.0736166663,
+      "branch": "descending",
+      "swiss_moon_minus_true_node_deg": 179.99999997617067,
+      "latitude_before_arcmin": 0.6689763287934648,
+      "latitude_after_arcmin": -0.6689062403806405
+    },
+    {
+      "date": "2025-09-07",
+      "jd_ut": 2460926.4637932004,
+      "branch": "ascending",
+      "swiss_moon_minus_true_node_deg": 1.766119339663419e-08,
+      "latitude_before_arcmin": -0.7918258886465789,
+      "latitude_after_arcmin": 0.791966403777269
+    },
+    {
+      "date": "2026-03-03",
+      "jd_ut": 2461102.691101847,
+      "branch": "descending",
+      "swiss_moon_minus_true_node_deg": -179.9999999612881,
+      "latitude_before_arcmin": 0.7414467853948844,
+      "latitude_after_arcmin": -0.7413002730763137
+    },
+    {
+      "date": "2026-08-28",
+      "jd_ut": 2461280.281787851,
+      "branch": "ascending",
+      "swiss_moon_minus_true_node_deg": -1.93137452697556e-08,
+      "latitude_before_arcmin": -0.7025746537076428,
+      "latitude_after_arcmin": 0.7027046366554233
+    }
+  ],
+  "observation_2025": {
+    "DERIVATIVE": {
+      "contacts": {
+        "U1": {
+          "reported_ut": "05:09:15",
+          "ss_nominal_jd": 2460748.6887644823,
+          "ss_minus_reported_minutes": -37.42914520204067
+        },
+        "U2": {
+          "reported_ut": "06:26:05",
+          "ss_nominal_jd": null,
+          "ss_minus_reported_minutes": null
+        },
+        "U3": {
+          "reported_ut": "07:31:35",
+          "ss_nominal_jd": null,
+          "ss_minus_reported_minutes": null
+        },
+        "U4": {
+          "reported_ut": "08:47:50",
+          "ss_nominal_jd": 2460748.7995905867,
+          "ss_minus_reported_minutes": -96.42288878560066
+        }
+      },
+      "inner_contact_count": 0,
+      "sampled_minimum_arcmin": 36.63959135683543,
+      "inner_threshold_arcmin": 22.699630745875343,
+      "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+    },
+    "SS_II_47_49": {
+      "contacts": {
+        "U1": {
+          "reported_ut": "05:09:15",
+          "ss_nominal_jd": 2460748.6888119094,
+          "ss_minus_reported_minutes": -37.360850125551224
+        },
+        "U2": {
+          "reported_ut": "06:26:05",
+          "ss_nominal_jd": null,
+          "ss_minus_reported_minutes": null
+        },
+        "U3": {
+          "reported_ut": "07:31:35",
+          "ss_nominal_jd": null,
+          "ss_minus_reported_minutes": null
+        },
+        "U4": {
+          "reported_ut": "08:47:50",
+          "ss_nominal_jd": 2460748.7995489854,
+          "ss_minus_reported_minutes": -96.48279458284378
+        }
+      },
+      "inner_contact_count": 0,
+      "sampled_minimum_arcmin": 36.639572403153416,
+      "inner_threshold_arcmin": 22.677286078382828,
+      "qualification": "Sampled sign changes and a local minimum only; off-grid tangencies or multiple minima may be missed."
+    }
+  },
+  "observation_2026_august_approx_0400_ut": {
+    "jd_nominal_ut": "24612806666666666667/10000000000000",
+    "longitude_offset_arcmin": 18.02712266986987,
+    "lunar_latitude_arcmin": 5.1853757275774734,
+    "planar_center_separation_arcmin": 18.758072214134526,
+    "lunar_diameter_arcmin": 30.851184305890683,
+    "umbra_diameter_arcmin": 79.41066507560667,
+    "intersection_status": "TOTAL_UMBRAL_OVERLAP"
+  },
+  "nominal_epoch_jd": "6355425127/10800",
+  "nominal_epoch_longitude_offset_seconds": 18184.0,
+  "epoch_convention": "Nominal epoch already subtracts 75\u00b046\u2032 / 360 from its declared base JD. Physical UT interpretation is not certified; do not apply the same shift twice.",
+  "qualification": "Swiss tropical and sidereal test uses same ecliptic plane; common-zero cancellation does not establish physical SS ecliptic alignment. True node is osculating/model-derived, not a directly observed point. TT\u2212UT is modeled \u0394T, not UTC\u2212UT1. Visual-contact clock and shadow-edge uncertainties are unstated. Source local minima are sampled; missing inner contacts are not proof of absence globally.",
+  "ss_constants_changed": false,
+  "baseline_changed": false,
+  "ss_seeded_by_swiss": false
+}
